@@ -1,5 +1,5 @@
-/** PT-ESTUDO — texto-base por ID e blocos com elementos visuais na ordem original. */
-import { getTextoBase } from '../data/portugues/textos-base.js';
+/** MAT-RACLOG-ESTUDO — texto-base por ID e blocos com elementos visuais na ordem original. */
+import { getTextoBase } from '../data/textos-base.js';
 import { renderQuestionMedia } from './question-media.js';
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const validImage = path => typeof path === 'string' && /^assets\/questoes-reais\/[a-z0-9\/_-]+\.(png|jpe?g|webp|gif)$/i.test(path) && !path.includes('..');

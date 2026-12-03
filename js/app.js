@@ -1,4 +1,3 @@
-import "./data/questions-f23-lote02.js"; // MAT-RACLOG-ESTUDO: entrada legada inativa para questões administrativas.
 import { loadState, saveState } from "./core/storage.js";
 import { isSaveBlocked, reportSaveFailure } from "./core/save-failure-ui.js";
 import { inspectStoredProgress, showStorageSafetyWarning } from "./core/storage-safety.js";
@@ -58,16 +57,13 @@ function renderCurrentPage() {
   state.navigation.currentRoute = normalizeRoute(state.navigation.currentRoute);
   document.title = `MAT-RACLOG-ESTUDO — ${getRouteTitle(state.navigation.currentRoute)}`;
   setActiveNavigation(state.navigation.currentRoute);
-  // A Fase B não pode expor as questões portuguesas herdadas, mesmo sob a nova chave.
-  // A trava se libera automaticamente quando o catálogo da Fase C for exclusivamente MAT/RAC.
+  // Trava protetiva: somente dados curriculares MAT/RAC validados entram no motor.
+  // Módulos pendentes podem ser listados, sem abrir atividades ou salvar notas.
   if (!CURRICULUM_READY && !['configuracoes','sobre'].includes(state.navigation.currentRoute)) {
-    mainElement.innerHTML = `<section class="module-detail" aria-labelledby="transition-title">
-      <h1 class="page-title" id="transition-title">Matemática e Raciocínio Lógico</h1>
-      <p class="page-subtitle">Fase B concluída: identidade e armazenamento independentes.</p>
-      <article class="module-stage"><h2>Conteúdo em preparação</h2>
-      <p>A cópia original ainda contém materiais de Português e Redação Oficial. Esses materiais estão temporariamente desativados para impedir registros no progresso de Matemática.</p>
-      <p>O catálogo e as atividades serão ativados na Fase C. Os recursos de backup e configuração já usam identidade própria.</p>
-      <button type="button" class="btn btn-primary" data-nav="configuracoes">Abrir Configurações</button></article></section>`;
+    mainElement.innerHTML = `<section class="module-detail" aria-labelledby="catalog-error-title">
+      <h1 class="page-title" id="catalog-error-title">Catálogo em verificação</h1>
+      <p class="notice">A estrutura curricular está incompleta ou contém um módulo publicado sem materiais validados. Nenhuma atividade poderá ser realizada antes da correção.</p>
+      <button class="btn" type="button" data-nav="configuracoes">Abrir Configurações</button></section>`;
     return;
   }
   if (catalogErrors.length) {

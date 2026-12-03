@@ -148,8 +148,8 @@ test('B07: backup do Drive preserva identidade e recusa dados externos',()=>{
   assert.throws(()=>buildDriveBackup(JSON.stringify({...state,appId:'pt-estudo'})));
 });
 
-test('B08: catálogo PT está desativado até a próxima fase',async()=>{
-  assert.equal(CURRICULUM_READY,false);
+test('B08: somente catálogo MAT/RAC estruturalmente válido está disponível',async()=>{
+  assert.equal(CURRICULUM_READY,true);
   const index=await readFile(new URL('../index.html',import.meta.url),'utf8');
   const app=await readFile(new URL('../js/app.js',import.meta.url),'utf8');
   const theme=await readFile(new URL('../js/core/theme-toggle.js',import.meta.url),'utf8');
@@ -171,17 +171,17 @@ test('B10: backup cru de outro aplicativo é recusado',()=>{
   assert.equal(normalizeRecoveryInput({...createInitialState(),appId:'info-estudo'}).ok,false);
 });
 
-test('B11: inicialização do motor mostra aviso transitório sem acessar outras chaves',async()=>{
+test('B11: inicialização mostra painel MAT/RAC sem acessar outras chaves',async()=>{
   const storage=new TrackingStorage({...foreign});
-  const main={innerHTML:'',textContent:'',querySelector(){return null;}};
+  const main={innerHTML:'',textContent:'',querySelector(){return null;},querySelectorAll(){return[];}};
   globalThis.window={localStorage:storage,addEventListener(){}};
   globalThis.document={title:'',getElementById:k=>k==='main'?main:null,
     addEventListener(){},querySelectorAll(){return[]},querySelector(){return null},documentElement:{dataset:{}}};
   globalThis.Element=class Element {};
   await import('../js/app.js');
   assert.match(document.title,/MAT-RACLOG-ESTUDO/);
-  assert.match(main.innerHTML,/Conteúdo em preparação/);
-  assert.match(main.innerHTML,/temporariamente desativados/);
+  assert.match(main.innerHTML,/Seu painel de estudos/);
+  assert.match(main.innerHTML,/matriz curricular/);
   assert.equal(document.documentElement.dataset.f22BackupControls,'ready');
   assert.ok(storage.calls.every(([,key])=>key===STORAGE_KEY),JSON.stringify(storage.calls));
 });

@@ -87,7 +87,7 @@ export function renderDashboard(mainElement,state) {
   const nextDue=s.scheduled.filter(x=>Date.parse(x.dueAt)>Date.now()).sort((a,b)=>Date.parse(a.dueAt)-Date.parse(b.dueAt))[0];
   const copy=s.active.length?
     `Você iniciou ${s.active.length} módulo(s). Os módulos concluídos saem das pendências, mas continuam disponíveis em Módulos.`:
-    'Escolha um módulo para começar. Seu progresso aparecerá aqui à medida que estudar.';
+    'Consulte a matriz curricular em Módulos. Aulas e questões serão liberadas em lotes durante a Fase D.';
   mainElement.innerHTML=`<section aria-labelledby="pageTitle" id="dashboard-focus">
     <h1 class="page-title" id="pageTitle">Seu painel de estudos</h1>
     <p class="page-subtitle">${esc(copy)}</p>
@@ -102,7 +102,7 @@ export function renderDashboard(mainElement,state) {
     <section id="dashboard-pending" aria-labelledby="dashboard-pending-heading">
       <h2 class="section-title" id="dashboard-pending-heading">O que estudar agora</h2>
       ${next.length?`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:12px">${next.map(moduleCard).join('')}</div>`:
-      `<p class="notice">${s.active.length?'Não há módulos iniciados pendentes. Continue revisando ou escolha outro módulo.':'Nenhum módulo iniciado. Escolha um módulo para começar.'}</p>`}
+      `<p class="notice">${s.active.length?'Não há módulos iniciados pendentes. Continue revisando ou escolha outro módulo.':'Nenhum módulo iniciado. Os módulos em preparação ainda não geram progresso.'}</p>`}
       <p style="margin:12px 0"><button type="button" class="btn" data-nav="modulos">Ver todos os módulos</button></p>
     </section>
     <section id="dashboard-reviews" aria-labelledby="dashboard-reviews-heading">
