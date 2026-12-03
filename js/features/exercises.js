@@ -17,30 +17,47 @@ const REVIEW = Object.freeze({seguro:{days:7,label:'Acertei com segurança'},duv
 const selfAssessOptions=(correct)=>correct?['seguro','duvida','chute']:['desconhecimento','pegadinha','interpretacao','desatencao'];
 const shuffle=a=>{const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;};
 export function exercisePool(moduleId){return questionsForModule(moduleId).filter(q=>q?.tipo!=='REAL'&&q?.origem!=='REAL')}
+/** Verifica inventário inteiro ANTES de iniciar (não apenas o total agregado). */
+export function exerciseInventory(moduleId){
+ const module=getModuleById(moduleId);
+ const questions=exercisePool(moduleId);
+ if(!module)return {ready:false,reasons:['Módulo indisponível'],mediumCount:0,hardCount:0,totalPerAttempt:0};
+ const reasons=[];
+ for(const topic of module.subtopics){
+  const pool=questions.filter(q=>q.subtopicId===topic.id);
+  const med=pool.filter(q=>q.difficulty==='media');
+  const hard=pool.filter(q=>q.difficulty==='dificil');
+  if(med.filter(q=>q.type==='ce').length!==1||med.filter(q=>q.type!=='ce').length!==1)
+    reasons.push(`${topic.id}: devem existir 1 média C/E e 1 média de outro formato`);
+  if(hard.length<2)reasons.push(`${topic.id}: faltam questões difíceis (mínimo 2)`);
+ }
+ const mediumCount=questions.filter(q=>q.difficulty==='media').length;
+ const hardCount=questions.filter(q=>q.difficulty==='dificil').length;
+ if(hardCount<6)reasons.push('Módulo necessita de ao menos 6 difíceis para sorteio');
+ return {ready:reasons.length===0,reasons,mediumCount,hardCount,
+   totalPerAttempt:module.subtopics.length*2+6};
+}
 export function createExerciseSession(state,moduleId){
- const all=exercisePool(moduleId),base=all.filter(q=>q.difficulty==='media');
+ const spec=exerciseInventory(moduleId);
+ if(!spec.ready)return false;
+ const all=exercisePool(moduleId), module=getModuleById(moduleId);
+ // Duas médias de cada subtópico, inclusive C/E; nenhuma média é omitida.
+ const base=module.subtopics.flatMap(t=>all.filter(q=>q.subtopicId===t.id&&q.difficulty==='media'));
  const hard=all.filter(q=>q.difficulty==='dificil');
- if(!base.length||hard.length<6)return false;
- // Distribui as seis questões difíceis por subtópico sempre que possível.
- // Primeiro escolhe uma de cada subtópico; depois completa as vagas com
- // questões restantes, sem repetir ID, embaralhando a cada tentativa.
+ // Primeira rodada: sorteia até uma difícil por subtópico.
+ // Quando há mais de 6 subtópicos, escolhe aleatoriamente seis deles.
  const grouped=new Map();
  for(const q of shuffle(hard)){
-  const key=q.subtopicId||'sem-subtopico';
-  if(!grouped.has(key))grouped.set(key,[]);
-  grouped.get(key).push(q);
+  if(!grouped.has(q.subtopicId))grouped.set(q.subtopicId,[]);
+  grouped.get(q.subtopicId).push(q);
  }
  const groups=shuffle([...grouped.values()]);
  const chosen=[];
- for(const group of groups){
-  if(chosen.length>=6)break;
-  chosen.push(group.shift());
- }
- const remaining=shuffle(groups.flat());
- chosen.push(...remaining.slice(0,6-chosen.length));
+ for(const group of groups){if(chosen.length>=6)break;chosen.push(group.shift());}
+ // Segunda rodada: preenche até seis, nunca repetindo questões.
+ chosen.push(...shuffle(groups.flat()).slice(0,6-chosen.length));
+ if(base.length!==module.subtopics.length*2||chosen.length!==6)return false;
  const ids=[...base,...chosen].map(q=>q.id);
- // A permutação é criada uma única vez e persistida para toda a tentativa.
- // Cada número aponta para o índice ORIGINAL no banco de questões.
  const optionOrders=Object.fromEntries(ids.map(id=>{
   const q=all.find(item=>item.id===id);
   return [id,q.type==='ce'?[0,1]:shuffle(q.options.map((_,i)=>i))];
@@ -86,10 +103,10 @@ export function assessExercise(state,moduleId,qid,reason){
 }
 
 export function renderExercises(main,moduleId,state){
- const all=exercisePool(moduleId),s=state.progress?.exercises?.[moduleId];
- if(!all.length){main.innerHTML='<section class="exercise-panel"><button class="btn" data-action="exercise-back">← Voltar ao módulo</button><h1>Exercícios em preparação</h1><p>As questões deste módulo ainda não foram elaboradas.</p></section>';return;}
+ const all=exercisePool(moduleId),s=state.progress?.exercises?.[moduleId],spec=exerciseInventory(moduleId);
+ if(!spec.ready){main.innerHTML='<section class="exercise-panel"><button class="btn" data-action="exercise-back">← Voltar ao módulo</button><h1>Exercícios em preparação</h1><p>É necessário ter duas questões médias (uma C/E) e duas difíceis por subtópico, com ao menos seis difíceis no módulo.</p></section>';return;}
  const summary=exerciseSummary(state,moduleId);
- if(!s?.ids?.length){main.innerHTML=`<section class="exercise-panel"><button class="btn" data-action="exercise-back">← Voltar ao módulo</button><h1>Praticar o que aprendi</h1><p>${all.filter(q=>q.difficulty==='media').length} questões de aprendizagem e 6 difíceis sorteadas entre ${all.filter(q=>q.difficulty==='dificil').length} disponíveis.</p><p>Você receberá a correção após responder a cada questão. As respostas são salvas no navegador.</p><button class="btn btn-primary" data-action="exercise-start">Iniciar atividade</button></section>`;return;}
+ if(!s?.ids?.length){main.innerHTML=`<section class="exercise-panel"><button class="btn" data-action="exercise-back">← Voltar ao módulo</button><h1>Praticar o que aprendi</h1><p>${spec.mediumCount} questões médias (2 por subtópico) e 6 difíceis sorteadas entre ${spec.hardCount} disponíveis; total de ${spec.totalPerAttempt} por tentativa.</p><p>Você receberá a correção após responder a cada questão. As respostas são salvas no navegador.</p><button class="btn btn-primary" data-action="exercise-start">Iniciar atividade</button></section>`;return;}
  const cursor=Math.min(Math.max(Number(s.cursor)||0,0),s.ids.length-1);
  const current=all.find(x=>x.id===s.ids[cursor]);
  const selected=s.answers[current.id],answered=Number.isInteger(selected),assessed=!!s.assessments?.[current.id],idx=s.ids.indexOf(current.id);

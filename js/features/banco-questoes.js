@@ -39,7 +39,7 @@ const situations = [
 const types = {
   ce: 'Certo ou Errado', classica: 'Múltipla escolha', vf: 'Verdadeiro/Falso',
   vfseq: 'Sequência V/F', afirmacoes: 'Assertivas I, II, III',
-  combinacao: 'Combinação', associacao: 'Associação', lacunas: 'Lacunas', exceto: 'EXCETO'
+  combinacao: 'Combinação', associacao: 'Associação', lacunas: 'Lacunas', caso: 'Estudo de caso / Situação-problema', exceto: 'EXCETO'
 };
 const difficultyLabels = {facil: 'Fácil', media: 'Média', dificil: 'Difícil'};
 const REVIEW = Object.freeze({
