@@ -1,4 +1,4 @@
-/** PT-ESTUDO — testes em armazenamento simulado; progresso real somente leitura. */
+/** MAT-RACLOG-ESTUDO — testes em armazenamento simulado; progresso real somente leitura. */
 import { STORAGE_KEY } from './storage.js';
 import { createInitialState, normalizeState } from './state.js';
 import { inspectStoredProgress, validateStateForSaving } from './storage-safety.js';
@@ -29,7 +29,7 @@ export function runStorageRoundtripTests(realStorage = window.localStorage) {
   const checks = [];
   const check = (name, passed, detail = '') => checks.push({ name, passed: !!passed, detail });
   const state = createInitialState();
-  state.progress.modules['POR-01'] = { percentage: 42, completed: false };
+  state.progress.modules['MAT-01'] = { percentage: 42, completed: false };
   state.progress.questionHistory['Q-EXEMPLO'] = [{ correct: true, at: '2026-01-01T00:00:00.000Z' }];
   state.progress.errors.push({ questionId: 'Q-ERRO', count: 1 });
   const original = JSON.stringify(state);
@@ -38,9 +38,9 @@ export function runStorageRoundtripTests(realStorage = window.localStorage) {
     check('Primeiro salvamento em instalação vazia', simulatedSave(isolated, state).ok);
     const loaded = inspectStoredProgress(isolated);
     check('Recarga simulada mantém módulos, histórico e erros', loaded.ok && JSON.stringify(normalizeState(loaded.state).progress) === JSON.stringify(state.progress));
-    state.progress.modules['POR-01'].percentage = 75;
+    state.progress.modules['MAT-01'].percentage = 75;
     check('Segundo salvamento confirmado', simulatedSave(isolated, state).ok);
-    check('Segunda recarga conserva a última alteração', inspectStoredProgress(isolated).state?.progress.modules['POR-01']?.percentage === 75);
+    check('Segunda recarga conserva a última alteração', inspectStoredProgress(isolated).state?.progress.modules['MAT-01']?.percentage === 75);
     const corrupt = mockStorage({ [STORAGE_KEY]: '{arquivo-incompleto' });
     const corruptBefore = corrupt.snapshot();
     check('JSON corrompido não é substituído', !simulatedSave(corrupt, state).ok && corrupt.snapshot() === corruptBefore);
@@ -64,7 +64,7 @@ export function runStorageRoundtripTests(realStorage = window.localStorage) {
   return { ok: checks.every(c => c.passed), checks, realStorageReadOnly: true };
 }
 export function formatStorageRoundtripTests(report) {
-  return ['PT-ESTUDO | TESTES DE CARREGAMENTO E SALVAMENTO',
+  return ['MAT-RACLOG-ESTUDO | TESTES DE CARREGAMENTO E SALVAMENTO',
     'Escritas apenas em Map simulado; armazenamento real consultado sem modificações.', '',
     ...report.checks.map(c => `${c.passed ? 'OK' : 'FALHA'} — ${c.name}${c.detail ? ': ' + c.detail : ''}`), '',
     report.ok ? 'Verificações concluídas sem falhas.' : 'Há verificações pendentes ou falhas. Preserve backups.',

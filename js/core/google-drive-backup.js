@@ -1,4 +1,4 @@
-/** PT-ESTUDO — Google Drive manual (GIS / drive.file), separado do ADM-ESTUDO.
+/** MAT-RACLOG-ESTUDO — Google Drive manual (GIS / drive.file), com pasta e backup próprios.
  * Token somente em memória. Não mescla dispositivos; confirma e verifica cada gravação.
  */
 import { DRIVE_OAUTH_CONFIG } from '../config/google-drive-oauth.js';
@@ -94,21 +94,21 @@ function parseRemote(raw){
   return {payload,summary:checked.summary};
 }
 async function createRemote(folderId,serialized){
-  const boundary=`ptEstudo${Date.now()}${Math.random().toString(16).slice(2)}`;
-  const meta={name:DRIVE_OAUTH_CONFIG.fileName,mimeType:FILE_MIME,parents:[folderId],description:'Backup manual PT-ESTUDO — Português e Redação Oficial'};
+  const boundary=`matRaclogEstudo${Date.now()}${Math.random().toString(16).slice(2)}`;
+  const meta={name:DRIVE_OAUTH_CONFIG.fileName,mimeType:FILE_MIME,parents:[folderId],description:'Backup manual MAT-RACLOG-ESTUDO — Matemática e Raciocínio Lógico'};
   const body=new Blob([`--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n${JSON.stringify(meta)}\r\n`,
     `--${boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n`,serialized,`\r\n--${boundary}--`]);
   return call(UPLOAD+'?uploadType=multipart&fields=id,name,version,modifiedTime',{method:'POST',headers:{'Content-Type':`multipart/related; boundary=${boundary}`},body});
 }
 const metadata=id=>call(`${API}/${encodeURIComponent(id)}?fields=id,name,version,modifiedTime,size,parents`);
 async function archiveRemote(id){
-  const name=`PT-ESTUDO-progresso-anterior-${new Date().toISOString().replace(/[:.]/g,'-')}.json`;
+  const name=`MAT-RACLOG-ESTUDO-progresso-anterior-${new Date().toISOString().replace(/[:.]/g,'-')}.json`;
   return call(`${API}/${encodeURIComponent(id)}/copy?fields=id,name`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name})});
 }
 async function saveOnDrive(ask,show){
   const local=readLocalBackup();const {folder,file}=await locate();
   if(!file){
-    if(!ask('Criar o primeiro backup do PT-ESTUDO no Google Drive?'))return 'Envio cancelado.';
+    if(!ask('Criar o primeiro backup do MAT-RACLOG-ESTUDO no Google Drive?'))return 'Envio cancelado.';
     if(window.localStorage.getItem(STORAGE_KEY)!==local.raw)throw Error('Progresso local alterado durante o envio.');
     const destination=folder||await findFolder(true);
     const created=await createRemote(destination.id,local.serialized);
@@ -119,7 +119,7 @@ async function saveOnDrive(ask,show){
   const old=parseRemote(await remoteText(file));
   if(samePedagogicalProgress(local.payload,old.payload))return 'O progresso pedagógico já está salvo no Drive. Nenhuma gravação necessária.';
   show('Comparando versões do progresso local e remoto…');
-  if(!ask(`Substituir backup do PT-ESTUDO no Drive (${dateText(file.modifiedTime)}) pelo deste aparelho? Será feita uma cópia remota anterior. Não haverá mesclagem.`))return 'Envio cancelado.';
+  if(!ask(`Substituir backup do MAT-RACLOG-ESTUDO no Drive (${dateText(file.modifiedTime)}) pelo deste aparelho? Será feita uma cópia remota anterior. Não haverá mesclagem.`))return 'Envio cancelado.';
   if(!ask('CONFIRMAÇÃO FINAL: arquivar o backup anterior e substituir pelo progresso atual?'))return 'Envio cancelado.';
   if(window.localStorage.getItem(STORAGE_KEY)!==local.raw)throw Error('Progresso local alterado. Operação cancelada.');
   const before=await metadata(file.id);
@@ -130,17 +130,17 @@ async function saveOnDrive(ask,show){
   await call(`${UPLOAD}/${encodeURIComponent(file.id)}?uploadType=media&fields=id,name,version,modifiedTime`,{method:'PATCH',headers:{'Content-Type':'application/json'},body:local.serialized});
   const verified=parseRemote(await remoteText(file));
   if(!samePedagogicalProgress(verified.payload,local.payload))throw Error('Atualização realizada mas conteúdo não confere; preserve os backups.');
-  return 'Backup PT-ESTUDO atualizado e verificado. A versão anterior foi arquivada.';
+  return 'Backup MAT-RACLOG-ESTUDO atualizado e verificado. A versão anterior foi arquivada.';
 }
 async function restoreFromDrive(ask){
-  const {file}=await locate();if(!file)throw Error('Nenhum backup PT-ESTUDO encontrado no Drive.');
+  const {file}=await locate();if(!file)throw Error('Nenhum backup MAT-RACLOG-ESTUDO encontrado no Drive.');
   const raw=await remoteText(file);const checked=parseRemote(raw);
   const local=inspectStoredProgress();if(!local.ok)throw Error('Restauração bloqueada: '+local.message);
   const before=window.localStorage.getItem(STORAGE_KEY);
   const prepared=await prepareProgressRestore(new File([raw],DRIVE_OAUTH_CONFIG.fileName,{type:FILE_MIME}));
   if(!prepared.ok)throw Error('Restauração bloqueada: '+prepared.message);
   const summary=checked.summary;
-  if(!ask(`Restaurar backup PT-ESTUDO de ${dateText(file.modifiedTime)}? ${summary.modules} módulos; ${summary.lessons} aulas; ${summary.errors} erros. O progresso local será substituído, não mesclado.`))return 'Restauração cancelada.';
+  if(!ask(`Restaurar backup MAT-RACLOG-ESTUDO de ${dateText(file.modifiedTime)}? ${summary.modules} módulos; ${summary.lessons} aulas; ${summary.errors} erros. O progresso local será substituído, não mesclado.`))return 'Restauração cancelada.';
   if(!ask('CONFIRMAÇÃO FINAL: a restauração solicitará download do estado anterior. Continuar?'))return 'Restauração cancelada.';
   if(window.localStorage.getItem(STORAGE_KEY)!==before)throw Error('Progresso local alterado; restauração cancelada.');
   const result=restoreProgressBackup(prepared,true);if(!result.ok)throw Error(result.message);
@@ -190,7 +190,7 @@ export function installDriveBackupUI(root){
     }catch(e){operationBusy=false;show(readableError(e));update();}
   });
   save.addEventListener('click',()=>run(()=>saveOnDrive(window.confirm.bind(window),show),'Validando progresso local…'));
-  restore.addEventListener('click',()=>run(()=>restoreFromDrive(window.confirm.bind(window)),'Consultando backup PT-ESTUDO…'));
+  restore.addEventListener('click',()=>run(()=>restoreFromDrive(window.confirm.bind(window)),'Consultando backup MAT-RACLOG-ESTUDO…'));
   disconnect.addEventListener('click',()=>{if(operationBusy)return;
     if(token&&window.google?.accounts?.oauth2?.revoke)try{window.google.accounts.oauth2.revoke(token,()=>{});}catch{}
     token=null;expiresAt=0;show('Conta desconectada. Progresso e backups preservados.');update();});

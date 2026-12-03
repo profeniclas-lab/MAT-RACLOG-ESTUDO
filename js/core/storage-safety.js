@@ -1,4 +1,4 @@
-/** PT-ESTUDO — validação não destrutiva e isolamento de identidade. */
+/** MAT-RACLOG-ESTUDO — validação não destrutiva e isolamento de identidade. */
 import { STORAGE_KEY } from './storage.js';
 import { STATE_SCHEMA_VERSION, APP_ID } from './state.js';
 import { inspectProgressIdentity } from './progress-identity.js';
@@ -39,9 +39,9 @@ export function validateStateForSaving(state) {
 
 export function showStorageSafetyWarning(status) {
   if (status?.ok || typeof document === 'undefined') return;
-  if (document.getElementById('pt-storage-safety-warning')) return;
+  if (document.getElementById('mat-storage-safety-warning')) return;
   const notice = document.createElement('section');
-  notice.id = 'pt-storage-safety-warning';
+  notice.id = 'mat-storage-safety-warning';
   notice.setAttribute('role', 'alert');
   notice.style.cssText = 'position:fixed;inset:12px;z-index:2147483647;overflow:auto;background:#fff9ed;color:#352400;border:3px solid #a65c00;border-radius:12px;padding:24px;box-shadow:0 0 0 9999px rgba(0,0,0,.55);max-width:760px;max-height:calc(100vh - 24px);margin:auto;font:16px/1.5 system-ui';
   const heading = document.createElement('h2'); heading.textContent = 'Progresso protegido — gravações bloqueadas';

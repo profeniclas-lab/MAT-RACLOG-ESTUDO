@@ -1,10 +1,11 @@
-/** PT-ESTUDO — reinício simples por decisão explícita, sem upload obrigatório.
+/** MAT-RACLOG-ESTUDO — reinício simples por decisão explícita, sem upload obrigatório.
  * Opera sobre a versão mais recente do navegador, nunca sobre snapshot antigo.
  */
 import { STORAGE_KEY } from './storage.js';
 import { inspectStoredProgress, validateStateForSaving } from './storage-safety.js';
 import { createInitialState } from './state.js';
 import { getModuleById, MODULES } from '../data/modules.js';
+import { CURRICULUM_READY } from './curriculum-status.js';
 import { questionsForModule } from '../data/questions.js';
 
 const obj = value => value && typeof value === 'object' && !Array.isArray(value) ? value : {};
@@ -21,6 +22,7 @@ export function planProgressReset(current, scope = 'total', moduleId = '') {
       message:'Todo o histórico de estudo será reiniciado. Suas preferências serão preservadas.'};
   }
   if (scope !== 'modulo') return {ok:false,message:'Tipo de reinício desconhecido.'};
+  if (!CURRICULUM_READY) return {ok:false,message:'Reinício por módulo disponível após a Fase C.'};
   const module = getModuleById(moduleId);
   if (!module) return {ok:false,message:'Selecione um módulo válido.'};
   const result = clone(current), p = result.progress;
@@ -88,7 +90,7 @@ export function inspectResetReadOnly(storage=window.localStorage) {
     }
     add('Nenhum arquivo de backup é obrigatório',true);
   } catch(e) {add('Leitura dos dados existentes',false);}
-  return {version:'PT-CORR-01',date:new Date().toISOString(),checks,ok:checks.every(x=>x.passed),readOnly:true};
+  return {version:'MAT-FB-01',date:new Date().toISOString(),checks,ok:checks.every(x=>x.passed),readOnly:true};
 }
 export function installResetUI(main) {
   const card=main.querySelector('#settings-reset');
@@ -96,7 +98,7 @@ export function installResetUI(main) {
   card.innerHTML=`<h2 style="font-size:17px;margin:0 0 8px">↻ Reiniciar progresso</h2>
     <p>Escolha entre reiniciar todo o progresso de estudos ou apenas um módulo.</p>
     <label>Alcance <select id="reset-scope" style="display:block;padding:8px;margin:8px 0">
-      <option value="total">Todo o progresso</option><option value="modulo">Somente um módulo</option></select></label>
+      <option value="total">Todo o progresso</option><option value="modulo" ${CURRICULUM_READY ? '' : 'disabled'}>Somente um módulo</option></select></label>
     <label id="reset-module-wrap" hidden>Módulo <select id="reset-module" style="display:block;padding:8px;margin:8px 0"></select></label>
     <p class="page-subtitle"><strong>Importante:</strong> esta operação não pode ser desfeita automaticamente. Recomendamos exportar um backup JSON antes, mas isso não é obrigatório.</p>
     <button type="button" class="btn btn-danger" id="reset-execute" data-reset-progress="1">Reiniciar progresso</button>
@@ -107,7 +109,7 @@ export function installResetUI(main) {
     <pre id="reset-audit-result" role="status" style="white-space:pre-wrap;margin-top:10px"></pre>`;
   const scope=card.querySelector('#reset-scope'),select=card.querySelector('#reset-module');
   const wrap=card.querySelector('#reset-module-wrap'),result=card.querySelector('#reset-result');
-  for (const module of MODULES) {const option=document.createElement('option');option.value=module.id;option.textContent=module.id+' — '+module.title;select.append(option);}
+  for (const module of (CURRICULUM_READY ? MODULES : [])) {const option=document.createElement('option');option.value=module.id;option.textContent=module.id+' — '+module.title;select.append(option);}
   scope.addEventListener('change',()=>{wrap.hidden=scope.value!=='modulo';result.textContent='';});
   card.querySelector('#reset-execute').addEventListener('click',()=>{
     const type=scope.value,id=select.value;
@@ -122,14 +124,14 @@ export function installResetUI(main) {
   let report='';const output=card.querySelector('#reset-audit-result');const download=card.querySelector('#reset-audit-download');
   card.querySelector('#reset-audit').addEventListener('click',()=>{
     const r=inspectResetReadOnly();
-    report=['PT-ESTUDO | VERIFICAÇÃO DE REINÍCIO',r.date,
+    report=['MAT-RACLOG-ESTUDO | VERIFICAÇÃO DE REINÍCIO',r.date,
       ...r.checks.map(x=>(x.passed?'OK':'FALHA')+' — '+x.name),'Somente leitura.'].join('\n');
     output.textContent=report;download.disabled=false;
   });
   download.addEventListener('click',()=>{
     if(!report)return;
     const blob=new Blob([report],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');
-    a.href=url;a.download='pt-estudo-verificacao-reinicio.txt';document.body.appendChild(a);
+    a.href=url;a.download='mat-raclog-estudo-verificacao-reinicio.txt';document.body.appendChild(a);
     try{a.click();}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
   });
 }

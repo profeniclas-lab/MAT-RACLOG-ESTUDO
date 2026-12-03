@@ -1,4 +1,4 @@
-/** PT-ESTUDO — exportação manual e não destrutiva do estado salvo. */
+/** MAT-RACLOG-ESTUDO — exportação manual e não destrutiva do estado salvo. */
 import { STORAGE_KEY } from './storage.js';
 import { inspectStoredProgress } from './storage-safety.js';
 import { BACKUP_FORMAT, validateProgressBackup } from './progress-backup-validator.js';
@@ -18,7 +18,7 @@ export function exportProgressBackup() {
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
   link.href = url;
-  link.download = `pt-estudo-backup-${createdAt.slice(0,10)}-${createdAt.slice(11,19).replace(/:/g,'-')}.json`;
+  link.download = `mat-raclog-estudo-backup-${createdAt.slice(0,10)}-${createdAt.slice(11,19).replace(/:/g,'-')}.json`;
   document.body.appendChild(link);
   try {link.click();} finally {link.remove();window.setTimeout(()=>URL.revokeObjectURL(url),30000);}
   return {ok:true,message:'Download do backup solicitado. Confirme que o arquivo foi salvo no dispositivo.'};

@@ -1,5 +1,6 @@
 export const STATE_SCHEMA_VERSION = 3;
-export const APP_ID = 'pt-estudo';
+import { APP_ID as ISOLATED_APP_ID } from './app-identity.js';
+export const APP_ID = ISOLATED_APP_ID;
 
 export function createInitialState() {
   return {
@@ -23,7 +24,7 @@ export function createInitialState() {
 export function normalizeState(candidate) {
   const initial = createInitialState();
   if (!candidate || typeof candidate !== "object" || Array.isArray(candidate)) return initial;
-  // Falha fechada: jamais transforma um estado administrativo em Português.
+  // Falha fechada: jamais transforma estados de outro aplicativo em MAT-RACLOG.
   if (candidate.schemaVersion !== STATE_SCHEMA_VERSION || candidate.appId !== APP_ID) return initial;
   return {
     ...initial, ...candidate,

@@ -1,4 +1,4 @@
-import "./data/questions-f23-lote02.js"; // PT-ESTUDO: entrada legada inativa para questões administrativas.
+import "./data/questions-f23-lote02.js"; // MAT-RACLOG-ESTUDO: entrada legada inativa para questões administrativas.
 import { loadState, saveState } from "./core/storage.js";
 import { isSaveBlocked, reportSaveFailure } from "./core/save-failure-ui.js";
 import { inspectStoredProgress, showStorageSafetyWarning } from "./core/storage-safety.js";
@@ -9,6 +9,7 @@ import { renderDashboard } from "./features/dashboard.js";
 import { refreshAchievementCopy } from "./core/achievement-copy.js";
 import { recordQuestionAttempt, assessLatestQuestionAttempt } from "./core/question-attempts.js";
 import { MODULES } from "./data/modules.js";
+import { CURRICULUM_READY } from "./core/curriculum-status.js";
 import { moduleAchievement } from "./features/module-achievement.js";
 import { recordJourneyEvent, setJourneyGoal } from "./core/study-journey.js";
 import { renderJourneyPage, renderJourneyDashboardSummary } from "./features/jornada.js";
@@ -28,11 +29,11 @@ import { renderReviewList, renderReviewQuestion, beginReview, answerReview, asse
 
 const storageSafety = inspectStoredProgress();
 const state = loadState();
-if (storageSafety.ok) refreshUnifiedReviewQueue(state);
+if (storageSafety.ok && CURRICULUM_READY) refreshUnifiedReviewQueue(state);
 else showStorageSafetyWarning(storageSafety);
 const mainElement = document.getElementById("main");
 const catalogErrors = validateCatalog();
-if (catalogErrors.length) console.error("[PT-ESTUDO] Catálogo inválido:", catalogErrors);
+if (catalogErrors.length) console.error("[MAT-RACLOG-ESTUDO] Catálogo inválido:", catalogErrors);
 let activeView = 'module';
 let lessonSubtopicId = null;
 let lessonAnswerShown = false;
@@ -55,8 +56,20 @@ function renderCurrentPage() {
   if (!mainElement) return;
   // Converte antigas rotas sem página e recupera rotas desconhecidas sem afetar o progresso.
   state.navigation.currentRoute = normalizeRoute(state.navigation.currentRoute);
-  document.title = `PT-ESTUDO — ${getRouteTitle(state.navigation.currentRoute)}`;
+  document.title = `MAT-RACLOG-ESTUDO — ${getRouteTitle(state.navigation.currentRoute)}`;
   setActiveNavigation(state.navigation.currentRoute);
+  // A Fase B não pode expor as questões portuguesas herdadas, mesmo sob a nova chave.
+  // A trava se libera automaticamente quando o catálogo da Fase C for exclusivamente MAT/RAC.
+  if (!CURRICULUM_READY && !['configuracoes','sobre'].includes(state.navigation.currentRoute)) {
+    mainElement.innerHTML = `<section class="module-detail" aria-labelledby="transition-title">
+      <h1 class="page-title" id="transition-title">Matemática e Raciocínio Lógico</h1>
+      <p class="page-subtitle">Fase B concluída: identidade e armazenamento independentes.</p>
+      <article class="module-stage"><h2>Conteúdo em preparação</h2>
+      <p>A cópia original ainda contém materiais de Português e Redação Oficial. Esses materiais estão temporariamente desativados para impedir registros no progresso de Matemática.</p>
+      <p>O catálogo e as atividades serão ativados na Fase C. Os recursos de backup e configuração já usam identidade própria.</p>
+      <button type="button" class="btn btn-primary" data-nav="configuracoes">Abrir Configurações</button></article></section>`;
+    return;
+  }
   if (catalogErrors.length) {
     mainElement.textContent = "Erro de validação no catálogo. Consulte o console do navegador.";
     return;
@@ -96,6 +109,7 @@ function commitAndRender(journeyActivity = null) {
   }
   // Evento inserido no mesmo estado pedagógico antes da gravação única.
   // Cada ação tem ID estável; reabrir páginas ou clicar sem concluir não rende XP.
+  if (journeyActivity && !CURRICULUM_READY) return;
   if (journeyActivity) recordJourneyEvent(state, journeyActivity);
   refreshUnifiedReviewQueue(state);
   const result = saveState(state);
@@ -278,4 +292,4 @@ document.addEventListener('click', event => {
 setupNavigation({ onNavigate: navigateTo });
 initBackupControls();
 renderCurrentPage();
-console.info('[PT-ESTUDO] Navegação, flashcards, Jornada e backup em Configurações disponíveis.');
+console.info('[MAT-RACLOG-ESTUDO] Navegação, flashcards, Jornada e backup em Configurações disponíveis.');

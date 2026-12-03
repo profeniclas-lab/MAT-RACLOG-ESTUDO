@@ -1,4 +1,4 @@
-/** PT-ESTUDO — manutenção e testes: funções existentes, sem escrita no progresso. */
+/** MAT-RACLOG-ESTUDO — manutenção e testes: funções existentes, sem escrita no progresso. */
 import { renderIntegrationReportButton } from '../core/integration-report.js';
 import { renderPedagogicalFlowTestsButton } from '../core/pedagogical-flow-tests.js';
 import { renderStorageRoundtripTestsButton } from '../core/storage-roundtrip-tests.js';
@@ -43,7 +43,7 @@ function consistencyLines() {
   } catch (error) { return [`Não foi possível concluir a verificação de consistência: ${String(error?.message || error)}`]; }
 }
 export function formatMaintenanceReport(report) {
-  return ['PT-ESTUDO — RELATÓRIO DE MANUTENÇÃO', 'Gerado em: '+report.generatedAt,
+  return ['MAT-RACLOG-ESTUDO — RELATÓRIO DE MANUTENÇÃO', 'Gerado em: '+report.generatedAt,
     'VERIFICAÇÃO ESTRUTURAL: '+(report.ok?'APROVADA':'COM FALHAS'),
     ...report.checks.map(c=>`${c.passed?'OK':'FALHA'} — ${c.name}`),
     '', 'CONSISTÊNCIA DOS REGISTROS (SOMENTE LEITURA)',...consistencyLines(),
@@ -81,7 +81,7 @@ export function installMaintenanceUI(main) {
   download.addEventListener('click',()=>{
     if(!report)return;
     const url=URL.createObjectURL(new Blob([report],{type:'text/plain;charset=utf-8'}));
-    const a=document.createElement('a');a.href=url;a.download='pt-estudo-manutencao.txt';
+    const a=document.createElement('a');a.href=url;a.download='mat-raclog-estudo-manutencao.txt';
     document.body.appendChild(a);try{a.click();}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
   });
 }

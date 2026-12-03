@@ -1,4 +1,4 @@
-/** PT-ESTUDO — auditoria integrada. Progresso real somente leitura; simulações em memória.
+/** MAT-RACLOG-ESTUDO — auditoria integrada. Progresso real somente leitura; simulações em memória.
  * Mantém os contratos runPhase22Audit, formatPhase22Audit e installPhase22AuditUI.
  */
 import { STORAGE_KEY } from '../core/storage.js';
@@ -164,7 +164,7 @@ export function runPhase22Audit(settingsRoot){
     ],homologated:false};
 }
 export function formatPhase22Audit(r){
-  const lines=[`PT-ESTUDO — AUDITORIA INTEGRADA ${r.version}`,`Gerado em ${r.generatedAt}`,
+  const lines=[`MAT-RACLOG-ESTUDO — AUDITORIA INTEGRADA ${r.version}`,`Gerado em ${r.generatedAt}`,
     `AUTO: ${r.ok?'APROVADAS':'COM FALHAS'} (${r.passed}/${r.total})`,
     'Somente leitura do progresso real; cenários destrutivos isolados em memória.',''];
   for(const g of r.groups){lines.push('=== '+g.name.toUpperCase()+' ===');
@@ -177,7 +177,7 @@ export function installPhase22AuditUI(main){
   const anchor=main.querySelector('#settings-maintenance');if(!anchor)return;
   const section=document.createElement('section');section.id='settings-final-audit';section.className='settings-card';
   section.style.cssText='background:var(--surface,#fff);border:1px solid var(--border,#e2e8f0);border-radius:10px;padding:18px;margin:12px 0';
-  section.innerHTML=`<h2 style="font-size:17px;margin:0 0 8px">✅ Auditoria integrada — PT-ESTUDO</h2>
+  section.innerHTML=`<h2 style="font-size:17px;margin:0 0 8px">✅ Auditoria integrada — MAT-RACLOG-ESTUDO</h2>
     <p>Verifica critérios de aproveitamento, integridade e reinício com testes isolados. Não modifica seu progresso.</p>
     <button type="button" class="btn btn-primary" id="f22-final-run">Executar auditoria integrada</button>
     <button type="button" class="btn" id="f22-final-download" disabled>Baixar relatório TXT</button>
@@ -192,7 +192,7 @@ export function installPhase22AuditUI(main){
   download.addEventListener('click',()=>{
     if(!report)return;
     const url=URL.createObjectURL(new Blob([report],{type:'text/plain;charset=utf-8'}));
-    const a=document.createElement('a');a.href=url;a.download='pt-estudo-auditoria-integrada.txt';
+    const a=document.createElement('a');a.href=url;a.download='mat-raclog-estudo-auditoria-integrada.txt';
     document.body.appendChild(a);try{a.click();}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
   });
 }

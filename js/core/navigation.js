@@ -1,4 +1,4 @@
-/** ADM-ESTUDO — Fase 22-A / Lote 2: navegação e rotas.
+/** MAT-RACLOG-ESTUDO — Fase 22-A / Lote 2: navegação e rotas.
  * Não altera notas, respostas nem outros registros pedagógicos.
  */
 const ROUTES = Object.freeze({

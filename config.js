@@ -1,24 +1,23 @@
 /* ============================================================
-   CONFIGURAÇÃO — App de Administração + Direito Administrativo
+   CONFIGURAÇÃO LEGADA NÃO CARREGADA — identidade isolada MAT-RACLOG
    v1.1 — adiciona blocos para as 4 melhorias pedagógicas
    ============================================================ */
 
 window.APP_CONFIG = {
 
   /* ---------- Identidade visual ---------- */
-  appName: 'ADM-ESTUDO',
-  appSubtitle: 'Administração + Direito Administrativo',
+  appName: 'MAT-RACLOG-ESTUDO',
+  appSubtitle: 'Matemática e Raciocínio Lógico',
   appVersion: '1.1',
   schemaVersion: 2,
 
   /* ---------- Persistência ---------- */
-  storageKey: 'admDireitoAdm.state',
+  storageKey: 'matRaclogEstudo.v1.state',
 
   /* ---------- Áreas da matéria ---------- */
   areaLabels: {
-    ADM: 'Administração',
-    AP:  'Administração Pública',
-    DA:  'Direito Administrativo',
+    MAT: 'Matemática',
+    RAC: 'Raciocínio Lógico',
     REV: 'Revisão Integrada'
   },
 

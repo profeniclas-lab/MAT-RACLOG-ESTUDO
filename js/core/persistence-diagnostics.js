@@ -1,4 +1,4 @@
-/** PT-ESTUDO — ensaios isolados de persistência; o progresso real é somente lido. */
+/** MAT-RACLOG-ESTUDO — ensaios isolados de persistência; o progresso real é somente lido. */
 import { STORAGE_KEY } from './storage.js';
 import { createInitialState } from './state.js';
 import { inspectStoredProgress, validateStateForSaving } from './storage-safety.js';
@@ -74,7 +74,7 @@ export function runPersistenceDiagnostics(storage = window.localStorage) {
   return { ok: checks.every(c => c.passed), readOnlyOnRealStorage: true, checks };
 }
 export function formatPersistenceDiagnostics(report) {
-  return ['DIAGNÓSTICO DE PERSISTÊNCIA — PT-ESTUDO',
+  return ['DIAGNÓSTICO DE PERSISTÊNCIA — MAT-RACLOG-ESTUDO',
     'Testes de escrita somente em armazenamento simulado. Armazenamento real: somente leitura.', '',
     ...report.checks.map(c => `${c.passed ? 'OK' : 'FALHA'} — ${c.label}${c.detail ? ': ' + c.detail : ''}`), '',
     report.ok ? 'Verificações concluídas sem alertas.' : 'Existem falhas: preserve backups e investigue antes de restaurar.',

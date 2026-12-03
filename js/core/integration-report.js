@@ -1,4 +1,4 @@
-/** PT-ESTUDO — consolidação não destrutiva dos testes de persistência e dos fluxos pedagógicos. */
+/** MAT-RACLOG-ESTUDO — consolidação não destrutiva dos testes de persistência e dos fluxos pedagógicos. */
 import { runPersistenceDiagnostics } from './persistence-diagnostics.js';
 import { runStorageRoundtripTests } from './storage-roundtrip-tests.js';
 import { runRestoreConflictTests } from './restore-conflict-tests.js';
@@ -28,13 +28,13 @@ export function runIntegrationReport() {
     manualPending:['Recarga real em perfil de testes','Conflito entre duas abas reais','Restauração real em perfil separado','Confirmação de salvamento após cada fluxo pedagógico'],homologated:false};
 }
 export function formatIntegrationReport(r) {
-  return ['PT-ESTUDO | RELATÓRIO INTEGRADO','Relatório gerado em '+r.generatedAt,'NÃO HOMOLOGADO: testes manuais pendentes.',`Suítes: ${r.summary.ok} OK, ${r.summary.failed} FALHA, ${r.summary.pending} PENDENTE.`,'',...r.suites.flatMap(s=>[`${s.status} — ${s.name}`,...s.checks.map(c=>`  ${c.status} — ${c.name}${c.detail?': '+c.detail:''}`),...(s.note?[s.note]:[])]),'','TESTES MANUAIS PENDENTES:',...r.manualPending.map(x=>'- '+x),'','Nenhuma restauração real é executada por este relatório.'].join('\n');
+  return ['MAT-RACLOG-ESTUDO | RELATÓRIO INTEGRADO','Relatório gerado em '+r.generatedAt,'NÃO HOMOLOGADO: testes manuais pendentes.',`Suítes: ${r.summary.ok} OK, ${r.summary.failed} FALHA, ${r.summary.pending} PENDENTE.`,'',...r.suites.flatMap(s=>[`${s.status} — ${s.name}`,...s.checks.map(c=>`  ${c.status} — ${c.name}${c.detail?': '+c.detail:''}`),...(s.note?[s.note]:[])]),'','TESTES MANUAIS PENDENTES:',...r.manualPending.map(x=>'- '+x),'','Nenhuma restauração real é executada por este relatório.'].join('\n');
 }
 export function downloadIntegrationReport(report) {
   const content=formatIntegrationReport(report);
   const blob=new Blob([content],{type:'text/plain;charset=utf-8'});
   const url=URL.createObjectURL(blob);
-  const link=document.createElement('a');link.href=url;link.download='pt-estudo-relatorio-integrado.txt';
+  const link=document.createElement('a');link.href=url;link.download='mat-raclog-estudo-relatorio-integrado.txt';
   document.body.appendChild(link);
   try{link.click();}finally{link.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
 }

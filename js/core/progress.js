@@ -1,4 +1,4 @@
-/** ADM-ESTUDO — Fase 23, Lote 4. Cálculo DERIVADO, sem escrita no progresso.
+/** MAT-RACLOG-ESTUDO — Fase 23, Lote 4. Cálculo DERIVADO, sem escrita no progresso.
  * Pesos pedagógicos: diagnóstico 20, aulas 30, exercícios 30, banco 20.
  * Aulas se dividem em leitura/conclusão (15) e autoavaliação (15).
  * Pontos parciais exigem evidência proporcional de atividades realizadas.

@@ -1,4 +1,4 @@
-/** PT-ESTUDO — Dashboard focado, somente leitura.
+/** MAT-RACLOG-ESTUDO — Dashboard focado, somente leitura.
  * Mantém export dashboardSummary; testes técnicos estão em Configurações.
  * Não grava, migra, apaga ou recalcula os registros persistidos.
  */
@@ -75,7 +75,7 @@ export function dashboardLayoutChecks(root) {
   return {version:'PT-CORR-01',generatedAt:new Date().toISOString(),readOnly:true,ok:checks.every(x=>x[1]),checks:checks.map(([name,passed])=>({name,passed}))};
 }
 export function formatDashboardLayoutReport(r) {
-  return ['PT-ESTUDO | VERIFICAÇÃO DO DASHBOARD','Gerado em: '+r.generatedAt,
+  return ['MAT-RACLOG-ESTUDO | VERIFICAÇÃO DO DASHBOARD','Gerado em: '+r.generatedAt,
     'Teste estrutural: '+(r.ok?'APROVADO':'COM FALHAS'),
     ...r.checks.map(x=>`${x.passed?'OK':'FALHA'} — ${x.name}`),
     'Somente leitura; nenhuma resposta é alterada.',
@@ -117,7 +117,7 @@ export function renderDashboard(mainElement,state) {
       </div>
     </section>
     <section style="margin:20px 0;border-top:1px solid var(--border,#e2e8f0);padding-top:14px" aria-label="Verificação estrutural do Dashboard">
-      <details><summary style="cursor:pointer">Verificação do Dashboard — PT-ESTUDO</summary>
+      <details><summary style="cursor:pointer">Verificação do Dashboard — MAT-RACLOG-ESTUDO</summary>
         <p>Teste estrutural de leitura, sem alterações no progresso.</p>
         <button type="button" class="btn" id="dashboard-audit">Verificar estrutura</button>
         <button type="button" class="btn" id="dashboard-audit-download" disabled>Baixar relatório TXT</button>
@@ -138,7 +138,7 @@ export function renderDashboard(mainElement,state) {
   down?.addEventListener('click',()=>{
     if(!report)return;
     const url=URL.createObjectURL(new Blob([report],{type:'text/plain;charset=utf-8'}));
-    const a=document.createElement('a');a.href=url;a.download='pt-estudo-verificacao-dashboard.txt';
+    const a=document.createElement('a');a.href=url;a.download='mat-raclog-estudo-verificacao-dashboard.txt';
     document.body.appendChild(a);try{a.click();}finally{a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);}
   });
 }

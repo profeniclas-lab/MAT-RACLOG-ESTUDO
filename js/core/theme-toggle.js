@@ -1,7 +1,7 @@
-/** PT-ESTUDO — preferência visual isolada, sem alterar estado pedagógico. */
+/** MAT-RACLOG-ESTUDO — preferência visual isolada, sem alterar estado pedagógico. */
 (function () {
   'use strict';
-  const THEME_KEY = 'ptEstudo.ui.theme';
+  const THEME_KEY = 'matRaclogEstudo.ui.theme';
   const buttonSelector = '[data-theme-toggle]';
 
   function isDark() {
@@ -32,7 +32,7 @@
     try {
       window.localStorage.setItem(THEME_KEY, next);
     } catch (error) {
-      console.warn('[PT-ESTUDO] Não foi possível salvar a preferência visual.', error);
+      console.warn('[MAT-RACLOG-ESTUDO] Não foi possível salvar a preferência visual.', error);
     }
     refreshThemeControls();
   }
