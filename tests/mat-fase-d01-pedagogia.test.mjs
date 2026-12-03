@@ -18,14 +18,14 @@ import {inspectProgressIdentity} from '../js/core/progress-identity.js';
 import {validateProgressBackup} from '../js/core/progress-backup-validator.js';
 import {BACKUP_FORMAT,STORAGE_KEY} from '../js/core/app-identity.js';
 
-const ids=['MAT-01','MAT-02'];
+const ids=['MAT-01','MAT-02','MAT-03','MAT-04'];
 const count=(pool,p)=>pool.filter(p).length;
 const root=()=>({innerHTML:'',querySelector(){return null;},querySelectorAll(){return[];}});
 const backup=state=>({format:BACKUP_FORMAT,backupVersion:1,createdAt:new Date().toISOString(),storageKey:STORAGE_KEY,schemaVersion:3,state});
 
-test('D01: libera apenas MAT-01 e MAT-02; mantém demais 36 planejados',()=>{
+test('D01: libera MAT-01 a MAT-04; mantém demais 34 planejados',()=>{
  assert.deepEqual(MODULES.map(m=>m.id),ids);
- assert.equal(PENDING_MODULES.length,36);
+ assert.equal(PENDING_MODULES.length,34);
  assert.equal(ALL_PLANNED_MODULES.length,38);
  assert.equal(CURRICULUM_READY,true);
  assert.ok(MODULES.every(isPublishedModuleReady));
@@ -43,7 +43,7 @@ test('D02: um diagnóstico e uma aula completa por subtópico',()=>{
    for(const f of fields)assert.ok(l?.[f]?.length>25,`${t.id} campo ${f} demasiado curto`);
   }
  }
- assert.equal(Object.keys(LESSONS).length,10);
+ assert.equal(Object.keys(LESSONS).length,20);
 });
 
 test('D03: quatro questões autorais por subtópico, níveis exatos e sete formatos',()=>{
@@ -74,7 +74,7 @@ test('D03: quatro questões autorais por subtópico, níveis exatos e sete forma
   }
  }
  assert.deepEqual([...formats].sort(),['afirmacoes','associacao','caso','ce','classica','lacunas','vfseq'].sort());
- assert.equal(QUESTIONS.length,40);
+ assert.equal(QUESTIONS.length,80);
 });
 
 test('D04: sessões de exercícios usam TODAS as médias e seis difíceis sorteadas',()=>{
@@ -159,7 +159,7 @@ test('D07: correção, autoavaliação e revisão completam uma tentativa',()=>{
 
 test('D08: Banco, Flashcards e Simulados exibem a nova disciplina',()=>{
  const state=createInitialState();
- for(const [render,label] of [[renderQuestionBank,/40/],[renderFlashcards,/10/],[renderSimulados,/40/]]){
+ for(const [render,label] of [[renderQuestionBank,/80/],[renderFlashcards,/20/],[renderSimulados,/80/]]){
   const target=root();render(target,state);
   assert.match(target.innerHTML,label);
   assert.doesNotMatch(target.innerHTML,/Q-POR|Q-RED/);

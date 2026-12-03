@@ -1,4 +1,4 @@
-/** Fase D01 — uma aula completa por subtópico liberado. */
+/** Aulas MAT: texto autoral por subtópico. Lotes D01+D02. */
 export const MAT_LESSONS = Object.freeze({
   "MAT-01-001": {
     "objective": "Classificar números nos conjuntos N, Z, Q e R, distinguindo os irracionais.",
@@ -99,5 +99,105 @@ export const MAT_LESSONS = Object.freeze({
     "summary": "Parte = fração×total. Novo restante = total−parte. Se o texto disser “do restante”, atualize a base.",
     "reviewQuestion": "De 90 fichas, 2/3 são usadas. Que fração e quantidade permanecem?",
     "reviewAnswer": "Resta 1−2/3 = 1/3, isto é, 30 fichas."
+  },
+  "MAT-03-001": {
+    "objective": "Aplicar propriedades de potências com expoentes inteiros positivos, nulos e negativos.",
+    "concept": "Para base a não nula: aᵐ·aⁿ=aᵐ⁺ⁿ, aᵐ/aⁿ=aᵐ⁻ⁿ, (aᵐ)ⁿ=aᵐⁿ, a⁰=1 e a⁻ⁿ=1/aⁿ.",
+    "explanation": "Potência significa multiplicação repetida para expoente natural positivo. Ao multiplicar potências de MESMA base, somam-se expoentes; ao dividir, subtraem-se. Uma potência de potência multiplica expoentes: (2³)²=2⁶. Expoente negativo não torna o resultado negativo: 2⁻³=1/8. A base zero não admite expoente zero ou negativo nesta abordagem. Observe os parênteses: (−3)²=9, enquanto −3²=−9. Não aplique aᵐ+aⁿ=aᵐ⁺ⁿ: tal propriedade não existe para a soma.",
+    "example": "Calcule (2³×2⁻¹)²: dentro dos parênteses 2³×2⁻¹=2²=4; elevando ao quadrado, 4²=16, ou 2⁴=16.",
+    "examTip": "Em provas, armadilhas comuns são expoente negativo, troca entre soma e produto de potências e sinais fora dos parênteses.",
+    "summary": "Mesma base: produto soma expoentes, quociente subtrai; potência de potência multiplica; expoente negativo inverte.",
+    "reviewQuestion": "Qual é o valor de (−2)³ + 2⁻²?",
+    "reviewAnswer": "(−2)³=−8 e 2⁻²=1/4; logo o resultado é −8+1/4=−31/4."
+  },
+  "MAT-03-002": {
+    "objective": "Calcular raízes quadradas e cúbicas, simplificar radicais e identificar restrições no conjunto dos reais.",
+    "concept": "√x indica a raiz quadrada principal (não negativa) de x≥0; ∛x pode ser negativa; √(a²)=|a| para a real.",
+    "explanation": "Uma raiz quadrada exata é o número não negativo cujo quadrado produz o radicando: √64=8. Um número negativo não tem raiz quadrada real, mas tem raiz cúbica real: ∛(−8)=−2. Para simplificar √72, fatorize 72=36×2 e obtenha 6√2. Pode-se distribuir uma raiz quadrada sobre produto de fatores não negativos, mas NÃO sobre soma: √(9+16)=5, enquanto √9+√16=7. A regra √(a²)=|a| evita o erro de escrever √(−5)²=−5.",
+    "example": "Simplifique √50+√8−√18: √50=5√2, √8=2√2 e √18=3√2; então (5+2−3)√2=4√2.",
+    "examTip": "Diferencie uma equação x²=25 (duas soluções: ±5) do símbolo √25 (apenas 5). Em radicais, procure quadrados perfeitos.",
+    "summary": "Raiz quadrada principal é não negativa. √(a²)=|a|. Extraia fatores quadrados perfeitos de radicandos.",
+    "reviewQuestion": "Por que √(16+9) é diferente de √16+√9?",
+    "reviewAnswer": "√25=5, mas √16+√9=4+3=7. Não existe propriedade distributiva da raiz sobre adição."
+  },
+  "MAT-03-003": {
+    "objective": "Converter números para notação científica e operar potências de dez corretamente.",
+    "concept": "Notação científica: a×10ⁿ, com 1≤|a|<10 e expoente inteiro n. Mover a vírgula muda n na direção oposta.",
+    "explanation": "Para representar 45.000, mova a vírgula quatro casas à esquerda: 4,5×10⁴. Para 0,00031, mova quatro casas à direita: 3,1×10⁻⁴. O coeficiente deve ter um único algarismo não nulo antes da vírgula. Compare grandezas pela potência de dez e, em caso de expoentes iguais, pelo coeficiente. Multiplicando, opere os coeficientes e some os expoentes: (2×10³)(3×10⁵)=6×10⁸. Se o coeficiente sair maior ou igual a dez, normalize novamente: 12×10⁶=1,2×10⁷. Na divisão, subtraia expoentes.",
+    "example": "(7,5×10⁵)/(2,5×10²)=(7,5/2,5)×10^(5−2)=3×10³, isto é, 3.000.",
+    "examTip": "Verifique primeiro se o número é muito grande (expoente positivo) ou pequeno, entre zero e um (expoente negativo).",
+    "summary": "Forma a×10ⁿ com 1≤|a|<10; multiplicação soma expoentes; divisão subtrai; normalize o coeficiente final.",
+    "reviewQuestion": "Quanto vale (4×10⁻³)×(5×10²), já na forma científica?",
+    "reviewAnswer": "4×5=20 e −3+2=−1: 20×10⁻¹ = 2×10⁰ = 2."
+  },
+  "MAT-03-004": {
+    "objective": "Resolver expressões com potências, raízes e operações combinadas sem alterar a precedência.",
+    "concept": "Agrupamentos primeiro, depois potências e raízes; em seguida produtos e divisões da esquerda para a direita; por fim somas e subtrações.",
+    "explanation": "Expressões misturando radicais, potências e parênteses são resolvidas em etapas. Em 30−2³×√9, primeiro 2³=8 e √9=3, depois 8×3=24, por fim 30−24=6. Não troque (−2)² por −2². Potência de uma soma requer primeiro resolver o agrupamento: (2+3)²=25, mas 2²+3²=13. A raiz principal também não distribui sobre uma soma: √(16+9)=5, mas √16+√9=7. Anote cada linha da transformação para evitar que um sinal seja esquecido.",
+    "example": "Calcule [√144+2⁴]÷7: √144=12 e 2⁴=16; dentro dos colchetes 12+16=28; 28÷7=4.",
+    "examTip": "Antes de marcar a alternativa, substitua todos os valores das potências e raízes e confira sinais, parênteses e divisões.",
+    "summary": "Agrupamentos → potências/raízes → multiplicação/divisão → soma/subtração. Não há distributividade de potência ou raiz sobre adição.",
+    "reviewQuestion": "Calcule 4²−√81÷3 e explique a ordem.",
+    "reviewAnswer": "4²=16; √81=9; 9÷3=3; então 16−3=13."
+  },
+  "MAT-03-005": {
+    "objective": "Comparar ordens de grandeza, estimar produtos e localizar raízes entre inteiros.",
+    "concept": "Uma estimativa usa arredondamentos controlados e limites conhecidos. Em notação científica, o expoente organiza comparações de escala.",
+    "explanation": "Para comparar 9×10⁵ e 1,1×10⁶, escreva ambos na mesma escala: 9×10⁵=0,9×10⁶, logo o segundo é maior. Uma aproximação de 2,4×10³×3,1×10¹ é 7,44×10⁴; um arredondamento para um algarismo significativo dá cerca de 7×10⁴. Para localizar √70, use 8²=64 e 9²=81; portanto 8<√70<9. “Ordem de grandeza” pode significar a potência de dez mais próxima em logaritmo: nesse critério, a fronteira entre 10ⁿ e 10ⁿ⁺¹ é √10×10ⁿ, não 5×10ⁿ. Em problemas de estimativa, explicite o grau de arredondamento pedido.",
+    "example": "Estimando 98×203: 100×200=20.000. O cálculo exato, se necessário, é 98×(200+3)=19.600+294=19.894; a estimativa é coerente.",
+    "examTip": "Atenção à expressão “aproximadamente”: use arredondamento e compare resultados, mas se a banca pedir valor exato, calcule o valor exato.",
+    "summary": "Compare expoentes; use limites de quadrados para raízes; estime com números próximos e verifique o tamanho do erro.",
+    "reviewQuestion": "Sem calcular a raiz decimalmente, entre quais inteiros está √90?",
+    "reviewAnswer": "Entre 9 e 10, pois 9²=81<90<100=10²."
+  },
+  "MAT-04-001": {
+    "objective": "Aplicar critérios de divisibilidade e justificar por que eles funcionam.",
+    "concept": "Critérios: por 2 (último algarismo par), 3/9 (soma dos algarismos múltipla de 3/9), 4 (últimos dois algarismos), 5 (termina em 0 ou 5), 6 (por 2 e 3) e 10 (termina em 0).",
+    "explanation": "Para dividir sem fazer uma conta extensa, observe os dígitos. Ex.: 3.564 é múltiplo de 2 (termina em 4), de 3 (3+5+6+4=18), de 4 (64 é múltiplo de 4), de 6 (por 2 e 3) e de 9 (soma 18), mas não de 5 ou 10 (não termina em 0 ou 5). Um número divisível por 9 sempre é por 3; a recíproca é falsa: 12 é divisível por 3 e não por 9. Divisibilidade por 6 exige AMBAS as condições de 2 e 3. Para 8, confira os três últimos algarismos. Teste cada critério separadamente antes de combinar condições.",
+    "example": "Qual algarismo x torna 24x4 divisível simultaneamente por 9 e por 4? A soma é 10+x; para ser múltipla de 9, x=8. Os dois últimos algarismos tornam-se 84, múltiplo de 4. Número: 2484.",
+    "examTip": "Uma banca pode exigir duas condições simultâneas e apresentar respostas que cumprem apenas uma delas; verifique ambas.",
+    "summary": "2: par; 3/9: soma dos dígitos; 4: últimos dois; 5: final 0/5; 6: por 2 E 3; 10: final 0.",
+    "reviewQuestion": "O número 7.326 é divisível por 6 e por 9? Justifique.",
+    "reviewAnswer": "É par e a soma 7+3+2+6=18 é múltipla de 3 e 9: sim, é divisível por 6 e por 9."
+  },
+  "MAT-04-002": {
+    "objective": "Reconhecer números primos, decompor inteiros positivos em fatores primos e contar divisores.",
+    "concept": "Um primo tem exatamente dois divisores positivos distintos: 1 e ele próprio. O número 1 não é primo. A fatoração de um inteiro positivo maior que 1 em primos é única, salvo a ordem.",
+    "explanation": "Para fatorar 180, divida sucessivamente por primos: 180=2×90=2²×45=2²×3²×5. Todo divisor positivo é formado escolhendo expoentes de 2 entre 0 e 2 (3 escolhas), de 3 entre 0 e 2 (3 escolhas) e de 5 entre 0 e 1 (2 escolhas). Portanto há 3×3×2=18 divisores positivos. Um número composto tem mais de dois divisores positivos. O número 2 é o único primo par. Para verificar se 97 é primo, basta testar primos até √97<10: 2, 3, 5 e 7, nenhum divide 97.",
+    "example": "Fatore 360: 360=2³×3²×5. O total de divisores positivos é (3+1)(2+1)(1+1)=4×3×2=24.",
+    "examTip": "Bancas misturam fatores primos e quantidade de divisores. O expoente aumenta em 1 ao contar possibilidades: não multiplique somente os expoentes.",
+    "summary": "Primo: dois divisores positivos. Fatoração em primos é única. Nº de divisores de pᵃqᵇ… = (a+1)(b+1)…",
+    "reviewQuestion": "Quantos divisores positivos tem 72=2³×3²?",
+    "reviewAnswer": "(3+1)(2+1)=4×3=12 divisores positivos."
+  },
+  "MAT-04-003": {
+    "objective": "Calcular mínimos múltiplos comuns e interpretar coincidência de ciclos periódicos.",
+    "concept": "O MMC(a,b) é o menor inteiro positivo divisível por ambos; obtém-se, na fatoração, escolhendo os maiores expoentes de cada primo.",
+    "explanation": "Para MMC(12,18,30), decomponha: 12=2²×3, 18=2×3² e 30=2×3×5. Pegue 2², 3² e 5, obtendo 180. Em situações periódicas, 180 minutos significa que, após um encontro inicial, haverá nova coincidência 180 minutos depois. O MMC também serve para obter denominadores comuns na soma de frações. Não confunda com MDC: o MMC costuma crescer e deve ser múltiplo de TODOS os números envolvidos.",
+    "example": "Dois avisos disparam a cada 16 e 24 minutos. MMC(16,24)=48. Se ocorrerem juntos às 9h10, voltarão a coincidir 48 minutos depois: 9h58.",
+    "examTip": "Reconheça palavras como “voltam a coincidir”, “juntos novamente” e “menor tempo comum”. Se houver três intervalos, use os três no MMC.",
+    "summary": "MMC: menores períodos comuns; fatoração usa maiores expoentes; confira se o resultado é divisível por todos os valores.",
+    "reviewQuestion": "Qual é o menor múltiplo comum de 6, 10 e 15?",
+    "reviewAnswer": "6=2×3, 10=2×5, 15=3×5; MMC=2×3×5=30."
+  },
+  "MAT-04-004": {
+    "objective": "Calcular o máximo divisor comum e aplicá-lo a repartições e agrupamentos sem sobras.",
+    "concept": "MDC(a,b) é o maior inteiro positivo que divide ambos; na fatoração, selecionam-se os fatores primos comuns com seus menores expoentes.",
+    "explanation": "Fatore 90=2×3²×5 e 126=2×3²×7. Os fatores comuns são 2×3²=18, então MDC=18. Se esses números representarem objetos a serem repartidos no maior número possível de kits idênticos, serão 18 kits, cada um com 90/18=5 itens do primeiro tipo e 126/18=7 do segundo. O algoritmo de Euclides também calcula MDC usando restos sucessivos: MDC(84,30)=MDC(30,24)=MDC(24,6)=6. O maior divisor comum nunca supera o menor número positivo de entrada.",
+    "example": "Uma escola possui 48 lápis e 72 borrachas, e deseja o máximo de pacotes idênticos sem sobra. MDC(48,72)=24; cada pacote terá 2 lápis e 3 borrachas.",
+    "examTip": "“Maior quantidade de kits idênticos”, “maior medida que divide tudo” e “sem deixar sobras” são pistas para MDC; cheque a pergunta exata.",
+    "summary": "MDC: maior divisor comum; fatoração usa os menores expoentes compartilhados. Depois divida cada quantidade pelo MDC.",
+    "reviewQuestion": "Qual é o MDC(54,72) e o tamanho dos grupos de cada tipo?",
+    "reviewAnswer": "54=2×3³ e 72=2³×3²; MDC=2×3²=18. Em 18 grupos, são 3 itens do primeiro tipo e 4 do segundo."
+  },
+  "MAT-04-005": {
+    "objective": "Identificar a operação adequada (MMC ou MDC) em ciclos, embalagens e repartições contextualizadas.",
+    "concept": "MMC procura o primeiro múltiplo comum positivo, útil para simultaneidade periódica. MDC procura o maior divisor comum, útil para particionar sem sobra com a maior quantidade de grupos.",
+    "explanation": "Antes de fatorar, faça a pergunta: “quero um tempo/quantidade que seja múltiplo de tudo?” — MMC; ou “quero um número que divida todos os totais?” — MDC. Exemplo A: ônibus chegam a cada 20 e 30 minutos, juntos às 8h; MMC(20,30)=60, então juntos novamente às 9h. Exemplo B: 84 lápis e 126 canetas serão divididos em máximo de kits iguais: MDC=42; cada kit terá 84/42=2 lápis e 126/42=3 canetas. Também vale para dois inteiros positivos a e b a relação MMC(a,b)×MDC(a,b)=a×b. Compare a resposta com a realidade: o MDC precisa dividir ambas as quantidades; o MMC deve ser múltiplo de ambas.",
+    "example": "Uma equipe revisa a cada 18 dias e outra a cada 24. A primeira revisão simultânea após hoje ocorrerá em MMC(18,24)=72 dias. Se, em vez disso, houver 72 pastas e 90 envelopes para kits iguais, o máximo será MDC(72,90)=18 kits.",
+    "examTip": "Não decida só pela palavra “maior” ou “menor”: identifique se o resultado precisa ser múltiplo ou divisor dos números do enunciado.",
+    "summary": "Ciclos/simultaneidade → MMC. Kits/grupos idênticos máximos sem sobras → MDC. Confira se o resultado tem a propriedade adequada.",
+    "reviewQuestion": "Uma prova pede o maior comprimento de fita que pode dividir exatamente segmentos de 72 cm e 120 cm. Usa MMC ou MDC e qual o valor?",
+    "reviewAnswer": "MDC, pois o comprimento deve dividir ambos os segmentos. MDC(72,120)=24 cm."
   }
 });
