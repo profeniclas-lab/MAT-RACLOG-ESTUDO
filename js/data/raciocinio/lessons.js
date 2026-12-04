@@ -1,4 +1,4 @@
-/** Fases D13/D14 — aulas RAC-01 a RAC-04 */
+/** Fases D13–D15 — aulas RAC-01 a RAC-06 */
 export const RAC_LESSONS = Object.freeze({
   "RAC-01-001": {
     "objective": "Distinguir proposição, sentença aberta, comando, pergunta e expressão com referência indefinida.",
@@ -199,5 +199,105 @@ export const RAC_LESSONS = Object.freeze({
     "summary": "Absorção reduz redundâncias; distributividade fatoriza; complemento gera V ou F constantes.",
     "reviewQuestion": "Simplifique (p∨q)∧(p∨¬q) e justifique pela distributividade.",
     "reviewAnswer": "(p∨q)∧(p∨¬q)=p∨(q∧¬q)=p∨F=p, pois q∧¬q é sempre falso."
+  },
+  "RAC-05-001": {
+    "objective": "Negar proposições compostas com E e OU, inclusive frases administrativas contextualizadas.",
+    "concept": "Leis de De Morgan: ¬(p∧q)≡¬p∨¬q; ¬(p∨q)≡¬p∧¬q.",
+    "explanation": "Uma conjunção afirma que duas situações ocorrem juntas. Negá-la exige negar pelo menos uma delas, não necessariamente ambas: ¬(p∧q) é ¬p∨¬q. Já uma disjunção inclusiva admite p, q ou ambos; para negá-la é preciso que nenhuma ocorra: ¬(p∨q) é ¬p∧¬q. A língua natural costuma esconder o escopo da negação, por isso delimite a frase inteira antes de transformá-la. “Não é verdade que o protocolo chegou ou foi registrado” equivale a “o protocolo não chegou e não foi registrado”. Para conferir, experimente uma linha com p=V e q=F: ¬(p∧q) é V, mas ¬p∧¬q é F. Esse contraexemplo evidencia a troca indevida de E por E.",
+    "example": "Se p=“o ofício foi encaminhado” e q=“o aviso foi publicado”, negar “p ou q” resulta em “o ofício não foi encaminhado E o aviso não foi publicado”. Com p=F e q=V, a disjunção é V e sua negação é F.",
+    "examTip": "Ao negar E, use OU; ao negar OU, use E. Só negue os componentes abrangidos pelos parênteses.",
+    "summary": "A negação muda cada componente e inverte E/OU; o escopo delimita o que é negado.",
+    "reviewQuestion": "Negue: “O documento foi rubricado OU o formulário foi validado”.",
+    "reviewAnswer": "O documento não foi rubricado E o formulário não foi validado; ambos devem falhar para a disjunção ser falsa."
+  },
+  "RAC-05-002": {
+    "objective": "Aplicar negação correta da implicação e da bicondicional, distinguindo-as da contrapositiva.",
+    "concept": "¬(p→q)≡p∧¬q; ¬(p↔q)≡(p∧¬q)∨(¬p∧q).",
+    "explanation": "A condicional p→q é falsa somente quando o antecedente p é verdadeiro e o consequente q é falso. Logo sua negação é p∧¬q, uma conjunção, e não outra implicação. Não confunda negar com contrapôr: ¬q→¬p é equivalente à condicional original, não sua negação. A bicondicional p↔q exige concordância entre os valores de p e q; negá-la significa que eles diferem, obtendo o OU exclusivo (p∧¬q)∨(¬p∧q). Para frases administrativas, atribua p e q antes de escolher a alternativa; as palavras “se”, “então”, “se e somente se” delimitam estruturas diferentes. Verifique o caso p=V,q=F: a condicional falha e sua negação é verdadeira, enquanto a bicondicional também falha e sua negação é verdadeira.",
+    "example": "A norma “Se há protocolo (p), então existe recibo (q)” é negada pelo cenário em que há protocolo mas não existe recibo. Já “o sistema abre se e somente se a senha é válida” é negado quando um desses estados ocorre sem o outro.",
+    "examTip": "Negar “se p, então q” é p E não q. Negar “p se e somente se q” é fazer p e q discordarem.",
+    "summary": "Condicional negada: p∧¬q. Bicondicional negada: p⊕q, isto é, valores diferentes.",
+    "reviewQuestion": "A negação de p↔q é verdadeira se p=F e q=V? Justifique.",
+    "reviewAnswer": "Sim. F↔V é falsa pela discordância, então sua negação é verdadeira; também satisfaz ¬p∧q."
+  },
+  "RAC-05-003": {
+    "objective": "Interpretar os símbolos ∀ e ∃ sobre domínio explícito e reconhecer contraexemplos.",
+    "concept": "∀x P(x): todos satisfazem P. ∃x P(x): há ao menos um. O domínio é essencial.",
+    "explanation": "O quantificador universal ∀ significa “para todo elemento do domínio”; para provar a afirmação, é preciso considerar todos os elementos permitidos, embora uma regra geral possa simplificar a prova. Uma única exceção basta para refutá-la. O quantificador existencial ∃ significa “existe pelo menos um”; um único exemplo concreto prova sua verdade, e não exige unicidade. O domínio transforma a interpretação: “todo x é positivo” é falso nos inteiros, mas pode ser verdadeiro no conjunto dos naturais positivos. Dizer “existe” não significa “existe exatamente um”. Em concursos, identifique o universo de pessoas, documentos ou números antes de traduzir “todos”, “algum” e “há”. O erro recorrente é tratar um exemplo como prova universal ou uma exceção como negação do existencial.",
+    "example": "No conjunto {2,4,6}, ∀x (x é par) é verdadeira. ∃x (x é maior que 5) também é verdadeira, pois x=6. A afirmação ∀x (x é maior que 5) é falsa, porque 2 e 4 são contraexemplos.",
+    "examTip": "Um exemplo confirma “algum”; um contraexemplo derruba “todo”. Sempre declare o domínio.",
+    "summary": "∀ exige todos os elementos; ∃ exige pelo menos um; quantificadores são relativos ao domínio.",
+    "reviewQuestion": "Se o domínio é {1,2,3}, avalie ∃x(x>2) e ∀x(x>2).",
+    "reviewAnswer": "∃ é verdadeira porque x=3 funciona; ∀ é falsa porque x=1 e x=2 não satisfazem x>2."
+  },
+  "RAC-05-004": {
+    "objective": "Negar quantificadores com troca entre universal e existencial e negação do predicado.",
+    "concept": "¬∀x P(x)≡∃x ¬P(x); ¬∃x P(x)≡∀x ¬P(x).",
+    "explanation": "A negação de “todos os elementos têm propriedade P” precisa apenas de um elemento sem a propriedade. Em símbolos, ¬∀x P(x) equivale a ∃x ¬P(x). Para negar “algum elemento tem P”, é preciso garantir que nenhum tenha P: ¬∃x P(x) equivale a ∀x ¬P(x). “Nenhum elemento tem P” é outra forma de ∀x ¬P(x); sua negação é “algum elemento tem P”. A expressão “algum” em lógica significa ao menos um, podendo ser todos. É inadequado negar “todos compareceram” por “ninguém compareceu”, pois pode haver comparecimento parcial. Para comprovar, considere um grupo de três pessoas: duas comparecem, uma não; a afirmação universal é falsa, e sua negação existencial é verdadeira, embora “ninguém compareceu” seja falso.",
+    "example": "Num grupo de cinco candidaturas, quatro foram deferidas e uma indeferida: “todas foram deferidas” é falsa; “ao menos uma não foi deferida” é verdadeira; “nenhuma foi deferida” é falsa. Isso distingue negação lógica de oposição exagerada.",
+    "examTip": "Para negar “todo”, escreva “existe ao menos um que não”. Para negar “algum”, escreva “nenhum”.",
+    "summary": "Negar ∀ troca por ∃ e nega P; negar ∃ troca por ∀ e nega P.",
+    "reviewQuestion": "Qual é a negação de “nenhum documento tem assinatura digital”?",
+    "reviewAnswer": "“Pelo menos um documento tem assinatura digital”, pois negar “nenhum P” equivale a “algum P”."
+  },
+  "RAC-05-005": {
+    "objective": "Resolver enunciados de concursos com negações aninhadas e quantificadores contextuais.",
+    "concept": "Traduza frases para fórmulas, delimite o alcance de NÃO e negue a estrutura externa.",
+    "explanation": "Questões de concursos frequentemente apresentam frases longas como “não é verdade que todos os relatórios foram assinados ou arquivados”. Antes de negar, identifique o que está sob o NÃO e quais operadores ligam os blocos. Se a frase base é “todos os relatórios têm assinatura ou registro”, a negação é “existe relatório sem assinatura e sem registro”: a negação troca ∀ por ∃, transforma OU em E e nega ambos os predicados. Em estruturas como ¬¬P, a dupla negação devolve P; negar uma condicional gera antecedente verdadeiro e consequente falso. Evite retirar o NÃO apenas verbalmente: aplique as equivalências por camadas e confira um cenário concreto que satisfaça a negação sem satisfazer a frase original. Expressões “pelo menos um” e “exatamente um” não são sinônimas.",
+    "example": "Se “Todo relatório tem data OU número” é falso, há pelo menos um relatório sem data E sem número. É suficiente imaginar apenas esse relatório para invalidar a frase universal, mesmo que os outros relatórios estejam completos.",
+    "examTip": "Identifique o quantificador externo, aplique a negação ao predicado composto e confira um contraexemplo.",
+    "summary": "Negações combinadas pedem três passos: domínio, escopo e transformação lógica, sem exagerar conclusões.",
+    "reviewQuestion": "Negue “Todos os processos estão abertos OU concluídos”.",
+    "reviewAnswer": "Existe pelo menos um processo que não está aberto E não está concluído; é a negação correta do OU dentro do universal."
+  },
+  "RAC-06-001": {
+    "objective": "Identificar premissas, conclusão, indicadores textuais e forma abstrata do argumento.",
+    "concept": "Argumento: conjunto de premissas apresentadas para justificar uma conclusão.",
+    "explanation": "Na lógica dedutiva, um argumento é organizado em premissas e conclusão. As premissas são as afirmações tomadas como ponto de partida, mesmo quando uma delas é factualmente falsa; a conclusão é a proposição que se pretende derivar. Palavras como “logo”, “portanto” e “assim” frequentemente introduzem conclusão; “pois”, “porque” e “dado que” podem introduzir premissas, mas a posição no texto não determina a função de cada frase. A estrutura deve ser reconhecida pelo papel inferencial, não pelo assunto. Exemplo formal: p→q; p; portanto q. Uma narrativa pode misturar observações, justificativas e conclusão, exigindo separar o que é dado do que é inferido. Nem toda sequência de frases é um argumento: uma lista descritiva sem conclusão defendida não apresenta inferência.",
+    "example": "“Se o prazo terminou, o protocolo foi fechado. O prazo terminou. Logo, o protocolo foi fechado.” A primeira e a segunda frases são premissas; a terceira é conclusão. Abstraindo, obtemos p→q; p; ∴q.",
+    "examTip": "Sublinhe “portanto” e “pois”, mas confirme o papel lógico de cada sentença na inferência.",
+    "summary": "Premissa fornece razão; conclusão é a tese inferida. Símbolos ajudam a enxergar a forma.",
+    "reviewQuestion": "Identifique a conclusão em: “Todo parecer aprovado foi revisado; este parecer foi aprovado; portanto foi revisado”.",
+    "reviewAnswer": "A conclusão é “este parecer foi revisado”; as duas afirmações anteriores funcionam como premissas."
+  },
+  "RAC-06-002": {
+    "objective": "Distinguir validade dedutiva, verdade factual das proposições e solidez do argumento.",
+    "concept": "Validade é preservação necessária de verdade: premissas verdadeiras implicam conclusão verdadeira.",
+    "explanation": "Um argumento dedutivo é válido quando não existe situação em que todas as suas premissas são verdadeiras e sua conclusão é falsa. Isso não garante que suas premissas são verdadeiras no mundo real. Por exemplo: “Todos os peixes voam; sardinha é peixe; logo sardinha voa” possui forma válida de aplicação de uma regra universal, ainda que a primeira premissa seja factualmente falsa. Um argumento sólido combina validade com premissas verdadeiras; assim a conclusão também será verdadeira. Um argumento inválido pode ter conclusão verdadeira por acaso, o que não conserta a forma. Para examinar validade, substitua o conteúdo por letras e busque contraexemplo simultâneo às premissas. Cuidado: a verdade isolada da conclusão não prova validade, e a falsidade de uma premissa não prova invalidade.",
+    "example": "Premissas: “Todo X é Y” e “a pertence a X”. Conclusão: “a pertence a Y”. A forma é válida para qualquer interpretação de X e Y: se as duas premissas forem verdadeiras, a conclusão necessariamente o será.",
+    "examTip": "Validade pergunta “poderiam as premissas ser V e a conclusão F?”; factualidade pergunta o que ocorre no mundo.",
+    "summary": "Validade não significa premissas verdadeiras. Solidez exige forma válida e premissas verdadeiras.",
+    "reviewQuestion": "Se um argumento válido tem todas as premissas verdadeiras, a conclusão pode ser falsa?",
+    "reviewAnswer": "Não. Isso contradiz a definição de validade dedutiva: esse conjunto de valores seria um contraexemplo impossível."
+  },
+  "RAC-06-003": {
+    "objective": "Aplicar modus ponens e modus tollens a problemas com condicionais.",
+    "concept": "Modus ponens: p→q, p ⊢ q. Modus tollens: p→q, ¬q ⊢ ¬p.",
+    "explanation": "O modus ponens aplica uma condição suficiente: se p implica q e p ocorre, então q deve ocorrer. O modus tollens usa a contrapositiva: se p implica q e q não ocorre, p tampouco pode ter ocorrido. As duas inferências são válidas, isto é, não existem valores que tornem todas as premissas verdadeiras e a conclusão falsa. Em linguagem natural, não inverta a seta. De “se o relatório foi protocolado, então recebeu número” e “recebeu número”, não se pode concluir que foi protocolado: pode ter recebido número por outro caminho. Da mesma forma, “não foi protocolado” não garante que “não recebeu número”. Para resolver, escreva p e q, identifique a premissa adicional e escolha a regra correspondente.",
+    "example": "Se p significa “sistema acessado” e q “login registrado”, de p→q e p concluímos q por modus ponens. De p→q e ¬q concluímos ¬p por modus tollens: sem registro não houve acesso que satisfizesse a regra.",
+    "examTip": "Antecedente afirmado permite concluir consequente; consequente negado permite negar antecedente.",
+    "summary": "Ponens: p→q e p dão q. Tollens: p→q e ¬q dão ¬p.",
+    "reviewQuestion": "De p→q e ¬q, qual conclusão é válida e como ela se chama?",
+    "reviewAnswer": "Concluímos ¬p, por modus tollens, porque p=V tornaria q necessariamente verdadeira."
+  },
+  "RAC-06-004": {
+    "objective": "Reconhecer as duas falácias condicionais comuns e construir contraexemplos.",
+    "concept": "Afirmação do consequente: p→q, q ⊬ p. Negação do antecedente: p→q, ¬p ⊬ ¬q.",
+    "explanation": "A implicação p→q só proíbe a linha p=V, q=F. Ela permite p=F, q=V: por isso conhecer q=V não obriga p=V, e conhecer p=F não obriga q=F. O raciocínio “se o documento foi assinado, então foi arquivado; foi arquivado; logo foi assinado” é inválido, pois o documento pode ter sido arquivado sem assinatura. A segunda falácia aparece em “não foi assinado; logo não foi arquivado”, que também falha pelo mesmo par F,V. Essas inferências confundem condição suficiente com necessária. Na prova, compare a estrutura oferecida com ponens e tollens; uma inferência aparentemente plausível sobre fatos cotidianos pode continuar inválida do ponto de vista dedutivo.",
+    "example": "Escolha p=F e q=V. A premissa p→q é V. Na afirmação do consequente, q é V mas a conclusão p é F. Na negação do antecedente, ¬p é V mas a conclusão ¬q é F. Um único par refuta as duas formas.",
+    "examTip": "Para refutar uma inferência, mantenha as premissas verdadeiras e faça a conclusão falsa.",
+    "summary": "Não conclua p a partir de q; não conclua ¬q a partir de ¬p, mesmo com p→q.",
+    "reviewQuestion": "Qual par p,q refuta as duas falácias usuais relacionadas a p→q?",
+    "reviewAnswer": "p=F e q=V: a implicação e a premissa adicional valem V, mas ambas as conclusões falham."
+  },
+  "RAC-06-005": {
+    "objective": "Testar validade com atribuições de verdade e reconhecer argumentos inválidos por um contraexemplo.",
+    "concept": "Contraexemplo de validade = premissas todas V e conclusão F na mesma atribuição.",
+    "explanation": "Para testar formalmente um argumento, identifique as premissas P1,P2,... e a conclusão C. Procure uma linha em que P1∧P2∧... seja V e C seja F. Se existir ao menos uma, o argumento é inválido. Se não existir nenhuma linha assim, o argumento é válido. É possível escrever a fórmula (P1∧P2∧...)→C: sua tautologicidade corresponde à validade do argumento. Um contraexemplo não é simplesmente uma premissa falsa, nem uma conclusão falsa isoladamente: é a combinação simultânea. Para três variáveis há oito atribuições; restrições das premissas podem reduzir o trabalho. Por exemplo, de p∨q e ¬p conclui-se q validamente, pois a primeira exige q=V quando p=F. Esse método é equivalente à resolução por tabelas-verdade, porém permite eliminar linhas incompatíveis com as premissas.",
+    "example": "Argumento: p∨q; ¬p; logo q. Se ¬p=V, então p=F; para p∨q=V é preciso q=V. Não existe linha com premissas V e conclusão q=F, portanto a forma é válida. Já p→q; q; logo p falha com p=F,q=V.",
+    "examTip": "Busque V em todas as premissas e F na conclusão; se não conseguir, explique por que é impossível.",
+    "summary": "Um único contraexemplo prova invalidade; validade exige ausência de contraexemplos.",
+    "reviewQuestion": "Teste p∨q e ¬p, concluindo q: essa inferência é válida?",
+    "reviewAnswer": "Sim. Com ¬p verdadeira temos p falsa; para p∨q permanecer verdadeira, q precisa ser verdadeira."
   }
 });

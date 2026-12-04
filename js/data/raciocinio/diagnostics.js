@@ -1,4 +1,4 @@
-/** Fases D13/D14 — flashcards por subtópico RAC */
+/** Fases D13–D15 — diagnóstico de um cartão por subtópico RAC */
 export const RAC_DIAGNOSTICS = Object.freeze({
   "RAC-01": [
     {
@@ -106,6 +106,60 @@ export const RAC_DIAGNOSTICS = Object.freeze({
       "subtopicId": "RAC-04-005",
       "front": "Por que p∨(p∧q) pode ser simplificada para p? A resposta depende de q?",
       "back": "Pela absorção, p∨(p∧q)≡p; se p é V, toda a expressão é V; se p é F, ambos os termos são F."
+    }
+  ],
+  "RAC-05": [
+    {
+      "subtopicId": "RAC-05-001",
+      "front": "Qual é a negação lógica de “Ana conferiu o processo e Bruno assinou o despacho”?",
+      "back": "“Ana não conferiu o processo OU Bruno não assinou o despacho”; basta falhar uma das duas condições."
+    },
+    {
+      "subtopicId": "RAC-05-002",
+      "front": "Como negar “se o requerimento está completo, então será analisado”?",
+      "back": "É afirmar: “o requerimento está completo E não será analisado”, ou seja, p∧¬q."
+    },
+    {
+      "subtopicId": "RAC-05-003",
+      "front": "Qual é a diferença entre “para todo x, P(x)” e “existe x tal que P(x)”?",
+      "back": "O universal exige que todos os elementos satisfaçam P; o existencial exige pelo menos um elemento."
+    },
+    {
+      "subtopicId": "RAC-05-004",
+      "front": "Como negar “todos os servidores concluíram o treinamento”?",
+      "back": "“Pelo menos um servidor não concluiu o treinamento”; não é “nenhum servidor concluiu”."
+    },
+    {
+      "subtopicId": "RAC-05-005",
+      "front": "Se a afirmativa “todos A são B” é falsa, o que se pode concluir com segurança?",
+      "back": "Existe ao menos um elemento A que não é B; não se pode concluir que nenhum A é B."
+    }
+  ],
+  "RAC-06": [
+    {
+      "subtopicId": "RAC-06-001",
+      "front": "Qual é a diferença entre uma premissa e uma conclusão num argumento?",
+      "back": "Premissas são afirmações usadas como razões; conclusão é a afirmação que se pretende sustentar."
+    },
+    {
+      "subtopicId": "RAC-06-002",
+      "front": "Um argumento pode ser válido mesmo que suas premissas sejam falsas na realidade?",
+      "back": "Sim. Validade diz respeito à forma: não pode haver premissas todas verdadeiras e conclusão falsa."
+    },
+    {
+      "subtopicId": "RAC-06-003",
+      "front": "Quais são as duas regras válidas: p→q e p; ou p→q e ¬q?",
+      "back": "Ambas. A primeira conclui q (modus ponens); a segunda conclui ¬p (modus tollens)."
+    },
+    {
+      "subtopicId": "RAC-06-004",
+      "front": "Por que “p→q; q; logo p” não é uma inferência necessariamente válida?",
+      "back": "Porque q pode ser verdadeira mesmo quando p é falsa; isso é afirmação do consequente."
+    },
+    {
+      "subtopicId": "RAC-06-005",
+      "front": "O que precisa acontecer para demonstrar que um argumento dedutivo é inválido?",
+      "back": "Encontrar uma atribuição com todas as premissas verdadeiras e conclusão falsa."
     }
   ]
 });

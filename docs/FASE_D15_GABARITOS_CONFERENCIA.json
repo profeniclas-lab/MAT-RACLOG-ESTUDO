@@ -1,0 +1,311 @@
+{
+  "fase": "D15",
+  "modulos": [
+    "RAC-05",
+    "RAC-06"
+  ],
+  "totalQuestoesNovas": 40,
+  "observacao": "O campo answer é índice zero-based; alternativas são embaralhadas na tela exceto C/E.",
+  "porSubtopico": {
+    "RAC-05-001": [
+      {
+        "id": "Q-RAC-05-001-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Certo",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-05-001-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "O documento não foi enviado E não foi recebido.",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-05-001-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "respostaCorreta": "V, V, F",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-05-001-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Cadastro inativo ou assinatura inválida, admitindo que ambas falhem.",
+        "indiceZeroBased": 2
+      }
+    ],
+    "RAC-05-002": [
+      {
+        "id": "Q-RAC-05-002-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Errado",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-05-002-02",
+        "formato": "lacunas",
+        "dificuldade": "media",
+        "respostaCorreta": "p∧¬q; diferentes",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-05-002-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Somente I e II",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-05-002-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Cadastro liberado e documentação inválida.",
+        "indiceZeroBased": 2
+      }
+    ],
+    "RAC-05-003": [
+      {
+        "id": "Q-RAC-05-003-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Errado",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-05-003-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "∀x∈D, x é par",
+        "indiceZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-05-003-03",
+        "formato": "associacao",
+        "dificuldade": "dificil",
+        "respostaCorreta": "1-B, 2-C, 3-A",
+        "indiceZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-05-003-04",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "respostaCorreta": "V, V, F",
+        "indiceZeroBased": 0
+      }
+    ],
+    "RAC-05-004": [
+      {
+        "id": "Q-RAC-05-004-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Certo",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-05-004-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "Pelo menos um formulário não foi assinado.",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-05-004-03",
+        "formato": "lacunas",
+        "dificuldade": "dificil",
+        "respostaCorreta": "∃x ¬P(x); ∀x ¬P(x)",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-05-004-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "A existência de um único pedido aprovado.",
+        "indiceZeroBased": 0
+      }
+    ],
+    "RAC-05-005": [
+      {
+        "id": "Q-RAC-05-005-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Certo",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-05-005-02",
+        "formato": "vfseq",
+        "dificuldade": "media",
+        "respostaCorreta": "V, F, V",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-05-005-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Somente I e II",
+        "indiceZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-05-005-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Existe contrato que não foi assinado e não foi arquivado.",
+        "indiceZeroBased": 1
+      }
+    ],
+    "RAC-06-001": [
+      {
+        "id": "Q-RAC-06-001-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Certo",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-06-001-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "Há registro.",
+        "indiceZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-06-001-03",
+        "formato": "associacao",
+        "dificuldade": "dificil",
+        "respostaCorreta": "1-C, 2-A, 3-B",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-06-001-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "As premissas são “documentação completa” e “norma determina o deferimento”; a conclusão é “pedido deve ser deferido”.",
+        "indiceZeroBased": 0
+      }
+    ],
+    "RAC-06-002": [
+      {
+        "id": "Q-RAC-06-002-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Errado",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-06-002-02",
+        "formato": "lacunas",
+        "dificuldade": "media",
+        "respostaCorreta": "válido; sólido",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-06-002-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Apenas I e II",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-06-002-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Válido na forma, mas não sólido se a primeira premissa for falsa.",
+        "indiceZeroBased": 1
+      }
+    ],
+    "RAC-06-003": [
+      {
+        "id": "Q-RAC-06-003-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Certo",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-06-003-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "p→q e p",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-06-003-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "respostaCorreta": "V, V, F",
+        "indiceZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-06-003-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "O sistema não foi acessado.",
+        "indiceZeroBased": 1
+      }
+    ],
+    "RAC-06-004": [
+      {
+        "id": "Q-RAC-06-004-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Errado",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-06-004-02",
+        "formato": "associacao",
+        "dificuldade": "media",
+        "respostaCorreta": "1-B, 2-C, 3-A",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-06-004-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Somente III",
+        "indiceZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-06-004-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "É inválido por afirmação do consequente: parecer favorável pode existir sem deferimento.",
+        "indiceZeroBased": 2
+      }
+    ],
+    "RAC-06-005": [
+      {
+        "id": "Q-RAC-06-005-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Errado",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-06-005-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "p=F, q=V",
+        "indiceZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-06-005-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "respostaCorreta": "V, F, V",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-06-005-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Válido: não existe atribuição com ambas as premissas V e q falsa.",
+        "indiceZeroBased": 2
+      }
+    ]
+  }
+}
