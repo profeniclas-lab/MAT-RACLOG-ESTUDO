@@ -1004,4 +1004,105 @@ export const MAT_LESSONS = Object.freeze({
     "reviewQuestion": "Um piso de 15×10 m tem uma área interna de 5×4 m sem revestimento. Quantos m² serão revestidos?",
     "reviewAnswer": "Área total=150 m²; exclusão=20 m²; revestimento=130 m²."
   }
+,
+  "MAT-21-001": {
+    "objective": "Reconhecer prismas retos, suas dimensões e calcular volumes a partir da área da base.",
+    "concept": "Para um prisma reto, V=A_base×h; para paralelepípedo retângulo, V=comprimento×largura×altura.",
+    "explanation": "Um prisma possui duas bases congruentes e paralelas; suas faces laterais são paralelogramos. No prisma reto, arestas laterais são perpendiculares às bases. O volume mede espaço ocupado: calcule primeiro a área da base (em m² ou cm²) e multiplique pela altura perpendicular (em m ou cm) para obter unidade cúbica. Um paralelepípedo retângulo tem base retangular e volume c×l×h. No cubo, todas as três dimensões são iguais, sendo um caso particular. Não confunda a altura do prisma com a altura do desenho ou com a diagonal espacial. Numa caixa com dimensões 5, 4 e 3 cm, o volume é 60 cm³; dobrar apenas o comprimento produz 120 cm³, não 480. Para bases triangulares, calcule a área do triângulo antes de multiplicar pela altura do sólido. Em concursos, identifique as unidades e verifique se há parte vazia ou preenchimento parcial.",
+    "example": "Uma caixa de base 8 cm × 5 cm e altura 4 cm tem área da base de 40 cm² e volume de 40×4=160 cm³. Se estiver preenchida até metade da altura, o conteúdo ocupa 80 cm³.",
+    "examTip": "Multiplicar as três dimensões funciona apenas para bases retangulares. Para outros prismas, calcule a área da base correta.",
+    "summary": "Prisma reto: duas bases congruentes; volume = área da base × altura perpendicular. Unidade final cúbica.",
+    "reviewQuestion": "Um prisma reto tem base triangular de área 18 cm² e altura 7 cm. Quanto mede seu volume?",
+    "reviewAnswer": "V=18×7=126 cm³, porque se multiplica a área da base pela altura do prisma."
+  },
+  "MAT-21-002": {
+    "objective": "Aplicar fórmulas de volume do cubo e cilindro e distinguir raio, diâmetro e altura.",
+    "concept": "V_cubo=a³; V_cilindro=πr²h. O diâmetro é igual a duas vezes o raio.",
+    "explanation": "O cubo é um prisma reto com todas as arestas iguais: seu volume é a³. O cilindro circular reto possui bases circulares congruentes e volume igual à área da base circular πr² multiplicada por sua altura. Quando o enunciado dá o diâmetro, divida-o por dois antes de elevar o raio ao quadrado. Para um cilindro de diâmetro 8 cm e altura 10 cm, r=4 e V=160π cm³. Se o raio dobra e a altura fica constante, o volume quadruplica; se só a altura dobra, o volume dobra. Não confunda volume com área lateral do cilindro, que é 2πrh. Resultados exatos podem ser mantidos com π, sem arredondamento. Para aproximar, use o π fornecido pela questão. Lembre-se de que cm³ é unidade cúbica, enquanto cm² mede superfície; um tanque com tampa exige cálculos de área diferentes dos de volume.",
+    "example": "Cilindro com diâmetro de 6 cm e altura de 8 cm: r=3 cm, V=π×9×8=72π cm³. Cubo de aresta 5 cm: V=125 cm³.",
+    "examTip": "Se aparecer diâmetro, converta para raio antes de aplicar πr²h; dobrar raio quadruplica o volume.",
+    "summary": "Cubo a³; cilindro πr²h. Área circular πr², raio = diâmetro/2; volume usa unidade cúbica.",
+    "reviewQuestion": "Um cilindro de raio 2 m e altura 7 m tem qual volume exato?",
+    "reviewAnswer": "V=π×2²×7=28π m³; a potência recai sobre o raio, não sobre a altura."
+  },
+  "MAT-21-003": {
+    "objective": "Reconhecer as fórmulas básicas de volume de pirâmide, cone e esfera e seus elementos.",
+    "concept": "Pirâmide V=A_base×h/3; cone V=πr²h/3; esfera V=4πr³/3.",
+    "explanation": "Pirâmides possuem base poligonal e faces laterais triangulares que chegam a um vértice; cones têm base circular e vértice. Para sólidos de mesma base e mesma altura perpendicular, a pirâmide tem um terço do volume do prisma correspondente, e o cone tem um terço do cilindro correspondente. A esfera é composta por pontos do espaço a uma distância até r de seu centro: seu volume é 4πr³/3, sem altura separada. Exemplo: cone com raio 3 e altura 6 tem volume π×9×6/3=18π. Uma esfera com raio 3 tem volume 4π×27/3=36π. Em problemas com pirâmides e cones, use sempre a altura perpendicular à base, não a geratriz ou uma aresta lateral inclinada. Se todas as dimensões de um sólido aumentam por fator 2, o volume aumenta por fator 8: o volume escala com o cubo do fator linear.",
+    "example": "Pirâmide de base quadrada de lado 6 m e altura 9 m: área da base=36 m²; volume=36×9/3=108 m³. Um prisma de mesma base e altura teria 324 m³.",
+    "examTip": "O divisor 3 é obrigatório para pirâmide e cone; não o aplique à esfera. A altura é perpendicular à base.",
+    "summary": "Pirâmide A_base h/3; cone πr²h/3; esfera 4πr³/3. Volumes variam com o cubo da escala.",
+    "reviewQuestion": "Qual é o volume exato de uma esfera com raio 3 cm?",
+    "reviewAnswer": "V=(4/3)π×27=36π cm³; a esfera não possui base plana nem altura independente."
+  },
+  "MAT-21-004": {
+    "objective": "Calcular superfícies externas de sólidos e diferenciar embalagem aberta, fechada e área lateral.",
+    "concept": "Caixa fechada: A_total=2(ab+ac+bc). Cubo fechado: 6a². Cilindro fechado: 2πrh+2πr².",
+    "explanation": "Área superficial mede material para revestir um sólido, não espaço interno. Um paralelepípedo retângulo fechado possui três pares de faces congruentes: ab, ac e bc, logo A_total=2(ab+ac+bc). Uma caixa sem tampa elimina a área da face superior, enquanto uma caixa sem fundo elimina a inferior; cuidado para não retirar duas faces por engano. A planificação permite visualizar cada retângulo que será cortado do papelão. O cubo de aresta a possui seis faces quadradas, totalizando 6a². O cilindro circular reto tem superfície lateral 2πrh e duas bases circulares de área πr² cada: fechado, A=2πrh+2πr²; sem tampa, A=2πrh+πr². Se o cilindro não tiver fundo, tampouco tampa, resta somente a lateral. Na prova, destaque palavras como aberta, fechada, sem tampa e sem fundo, além de manter todas as medidas na mesma unidade.",
+    "example": "Caixa de 5×4×3 cm sem tampa: fundo 5×4=20 cm², duas faces 5×3=30 cm² e duas 4×3=24 cm². Total=74 cm², enquanto fechada seriam 94 cm².",
+    "examTip": "Uma caixa sem tampa não perde as paredes: retira-se uma única face superior. Área é quadrada, volume é cúbico.",
+    "summary": "Planificação soma faces expostas; cubo 6a²; caixa fechada 2(ab+ac+bc); cilindro fechado 2πrh+2πr².",
+    "reviewQuestion": "Um cubo fechado de aresta 3 cm precisa de quantos cm² de material para revestir todas as faces?",
+    "reviewAnswer": "Área total=6×3²=54 cm². Seu volume, diferente da área, seria 3³=27 cm³."
+  },
+  "MAT-21-005": {
+    "objective": "Resolver situações com capacidade, preenchimento, vazão e conversão de volumes para litros.",
+    "concept": "1 m³=1.000 litros; 1 dm³=1 litro; 1 cm³=1 mL. Volume útil depende do nível preenchido.",
+    "explanation": "Em caixas-d’água, reservatórios e embalagens, primeiro calcule o volume geométrico nas unidades pedidas e só depois converta para capacidade. Um metro cúbico contém mil decímetros cúbicos, logo equivale a mil litros. Um centímetro cúbico corresponde a 1 mL; portanto, 2.500 cm³ equivalem a 2,5 L. Um tanque retangular de 1,2 m por 0,5 m por 0,8 m tem capacidade 0,48 m³=480 L. Se for preenchido até 75%, o volume útil será 360 L. Para vazão constante, tempo=volume÷vazão, com unidades compatíveis: 600 L a 20 L/min exigem 30 minutos. Cuidado com medidas externas, espaço ocupado por objetos e diferença entre capacidade total e ocupação atual. Em questões sobre enchimento, verifique se há saída simultânea de água: a vazão efetiva é entrada menos saída quando ambas estão em funcionamento.",
+    "example": "Reservatório de 2 m × 0,8 m × 0,5 m possui 0,8 m³=800 L. Preenchido em 3/4, contém 600 L; com entrada líquida de 25 L/min faltam 200 L e serão necessários 8 min.",
+    "examTip": "Converta m³ para litros multiplicando por mil; não multiplique medidas em metros por mil antes de calcular o volume.",
+    "summary": "1 m³=1.000 L; 1 dm³=1 L; 1 cm³=1 mL. Tempo de enchimento=volume restante/vazão líquida.",
+    "reviewQuestion": "Um tanque comporta 1,5 m³ e está 40% cheio. Quantos litros faltam para completá-lo?",
+    "reviewAnswer": "Capacidade total=1.500 L; faltam 60%=900 L. O volume que já existe no tanque é 600 L."
+  },
+  "MAT-22-001": {
+    "objective": "Ler frequências absolutas, relativas e acumuladas, conferindo totais e categorias.",
+    "concept": "Frequência absoluta é contagem; relativa é contagem/total; acumulada soma classes anteriores.",
+    "explanation": "Tabelas de frequência organizam a quantidade de ocorrências por categoria ou classe. Frequência absoluta é a contagem direta; frequência relativa é essa contagem dividida pelo total, expressa como fração ou percentual. A frequência acumulada soma sucessivamente as contagens até uma classe ordenada; não faz sentido acumulá-la em ordem arbitrária sem significado. Considere uma tabela de protocolos recebidos: manhã 15, tarde 20, noite 5. O total é 40; as frequências relativas são 37,5%, 50% e 12,5%, somando 100%. Se as classes tiverem durações diferentes, contagens absolutas não devem ser confundidas com taxas por hora. Ao interpretar tabelas, observe unidade, período, subtotais e se alguma categoria foi omitida. Percentuais arredondados podem produzir soma próxima, mas não exatamente 100%; não corrija o total usando valores arredondados antes de conferir as contagens originais.",
+    "example": "Registros por tipo: A=18, B=12 e C=10. Total=40. A corresponde a 45%, B a 30%, C a 25%. Frequência acumulada na ordem A,B,C: 18,30,40.",
+    "examTip": "Confira se os valores representam pessoas, ocorrências ou percentuais; o denominador da frequência relativa é sempre o total pertinente.",
+    "summary": "Absoluta: contagem; relativa: contagem/total; acumulada: soma sucessiva em ordem definida.",
+    "reviewQuestion": "Uma tabela traz frequências 9, 6 e 15. Qual a participação da última categoria?",
+    "reviewAnswer": "O total é 9+6+15=30, e a categoria final representa 15/30=50% do total."
+  },
+  "MAT-22-002": {
+    "objective": "Interpretar e comparar valores em gráficos de barras, colunas e linhas a partir de escalas e legendas.",
+    "concept": "Barras e colunas representam magnitudes por categoria; linha mostra variação ao longo de uma sequência, sobretudo temporal.",
+    "explanation": "Um gráfico de colunas pode comparar quantidade de atendimentos por setor; barras horizontais ajudam quando os nomes são longos. O gráfico de linhas destaca mudanças de uma variável ao longo do tempo. Antes de concluir, leia título, eixos, unidades e legenda. Se o eixo vertical começa em 90 em vez de zero, diferenças visuais podem parecer maiores; o cálculo absoluto continua usando os valores escritos. Dados de uma série mensal 100, 120 e 115 indicam aumento de 20 unidades no segundo mês e redução de 5 no terceiro; isso não significa que o terceiro esteja abaixo do primeiro. Em gráfico com duas séries, não misture a legenda de um setor com a de outro. Quando uma questão fornece a tabela equivalente aos pontos do gráfico, use os valores exatos, sem precisar estimar alturas de colunas desenhadas. Variação absoluta é valor final menos inicial; variação relativa exige dividir pela base inicial.",
+    "example": "Uma série de chamados por mês apresenta jan=24, fev=30 e mar=21. O pico é fevereiro. De janeiro a março houve queda de 3 chamados, embora de janeiro a fevereiro tenha ocorrido aumento.",
+    "examTip": "Diferenças absolutas e percentuais são distintas. Verifique se a escala do eixo começa em zero e se há mais de uma série.",
+    "summary": "Colunas/barras comparam categorias; linhas mostram tendência. Leia eixos, unidade, legenda e pontos exatos.",
+    "reviewQuestion": "Uma linha liga os valores 50, 70, 65. Qual o maior valor e qual a variação do segundo para o terceiro ponto?",
+    "reviewAnswer": "Maior valor: 70. Variação do segundo ao terceiro: 65−70=−5 unidades."
+  },
+  "MAT-22-003": {
+    "objective": "Converter participações percentuais em ângulos e quantidades e interpretar setores de um total.",
+    "concept": "Um setor de θ graus representa θ/360 do todo; o ângulo correspondente a p% é 360×p/100.",
+    "explanation": "Gráficos de setores dividem um todo em partes proporcionais, desde que as categorias sejam mutuamente exclusivas e cubram o universo descrito. A soma dos setores é 360°, correspondente a 100%. Se uma categoria reúne 15% dos 200 registros, tem 30 registros e ângulo de 54° (0,15×360). Um setor de 90° representa 25% do total, não 90%. Não transforme percentuais de bases diferentes em fatias de uma única pizza: o denominador deve ser o mesmo para todos os setores. Quando o total é conhecido, converta a fração angular em quantidade multiplicando pelo total; quando a quantidade de uma categoria é conhecida, pode-se recuperar o total dividindo por sua fração. Se um gráfico mostra 40%, 35% e um setor restante, este último é 25%. Percentuais arredondados devem ser tratados com cuidado; se o item pede valor exato, privilegie as frações fornecidas.",
+    "example": "Num setor de 108° de um gráfico com 250 processos, a fração é 108/360=30%. Essa categoria possui 75 processos; os demais 175 pertencem a outros setores.",
+    "examTip": "Para contagens por setor, confirme o total antes de aplicar o percentual. Graus do ângulo não são unidades percentuais.",
+    "summary": "Um círculo tem 360°=100%; ângulo do setor=360°×proporção; quantidade=setor×total.",
+    "reviewQuestion": "Um setor de 45° em um gráfico de 480 respostas representa quantas respostas?",
+    "reviewAnswer": "45/360=1/8=12,5%; 480/8=60 respostas."
+  },
+  "MAT-22-004": {
+    "objective": "Calcular variações absolutas, relativas e acumuladas entre períodos, escolhendo a base correta.",
+    "concept": "Variação absoluta=final−inicial; variação percentual=(final−inicial)/inicial×100%, se inicial ≠0.",
+    "explanation": "Ao comparar períodos, a diferença absoluta informa quantas unidades foram ganhas ou perdidas; a variação percentual mostra essa diferença em relação ao valor inicial pertinente. Uma equipe produziu 50 relatórios em janeiro e 60 em fevereiro: aumento de 10 relatórios ou 20%. Se em março produziu 54, a queda sobre fevereiro é 6/60=10%, não 6/50=12%. Variações sucessivas usam bases sucessivas: aumentar 10% e depois reduzir 10% produz fator 1,10×0,90=0,99, ou queda líquida de 1%. Uma taxa de crescimento não pode ser calculada pelo método usual com base inicial zero; nesse caso, informe a variação absoluta e esclareça a impossibilidade de percentual convencional. Leia se a questão pede comparação período a período, valor acumulado ou comparação contra período-base. Índices com base 100 também podem aparecer, sem significar unidades físicas.",
+    "example": "Uma secretaria registra 200 pedidos num mês, 240 no próximo e 216 no seguinte. A primeira variação é +20%; a segunda é −10%; do primeiro ao terceiro, (216−200)/200=+8%.",
+    "examTip": "A base percentual muda a cada comparação; +20% seguido de −20% não anula exatamente a mudança.",
+    "summary": "Variação %=(final−inicial)/inicial. Para taxas sucessivas, multiplique os fatores (1+t).",
+    "reviewQuestion": "Um indicador cai de 150 para 120. Qual a variação percentual em relação a 150?",
+    "reviewAnswer": "A diferença é −30; percentual=−30/150=−20%, isto é, queda de 20%."
+  },
+  "MAT-22-005": {
+    "objective": "Cruzar tabelas, séries e percentuais sem dupla contagem, mantendo o mesmo universo e período.",
+    "concept": "Conferência de dados exige identificar unidade, período, denominador, categorias sobrepostas e a relação saldo final=saldo inicial+entradas−saídas.",
+    "explanation": "Problemas administrativos frequentemente apresentam dados de fontes diferentes: tabela de atendimentos por setor, gráfico de evolução mensal e percentual de processos concluídos. A combinação só é válida quando o universo, o período e a unidade são compatíveis. Suponha 30 processos pendentes no início do mês, 80 recebidos e 70 concluídos. Saldo pendente final=30+80−70=40. Se um gráfico informa 70 conclusões e uma tabela desagrega essas mesmas 70 por setor, não some o total do gráfico aos subtotais da tabela: são as mesmas ocorrências. Para encontrar um percentual, esclareça se a taxa de conclusão se refere aos recebidos no mês, ao estoque total em tratamento ou a outra base. Uma variação percentual calculada sobre 80 entradas não equivale a uma calculada sobre 110 processos disponíveis. Ao ler fontes combinadas, escreva quais grandezas representam estoque, fluxo, subconjunto e total; isso evita resultados numericamente plausíveis mas conceitualmente errados.",
+    "example": "Um setor começa com 25 solicitações pendentes, recebe 50 e conclui 60. No fim, restam 25+50−60=15. Se duas equipes concluíram 35 e 25, não se somam novamente 60 de um gráfico que totaliza ambas.",
+    "examTip": "Antes de somar dados de fontes distintas, verifique se são parcelas novas ou detalhamentos do mesmo total.",
+    "summary": "Cruzar fontes: compatibilizar período e universo. Saldo final = saldo inicial + entradas − saídas.",
+    "reviewQuestion": "Saldo inicial 40, entradas 75 e saídas 90. Qual o saldo final e por que não somar saídas ao saldo?",
+    "reviewAnswer": "O saldo final é 40+75−90=25. Saídas reduzem o estoque; não representam novas entradas."
+  }
 });

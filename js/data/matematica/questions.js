@@ -11610,4 +11610,1165 @@ export const MAT_QUESTIONS = Object.freeze([
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }
+,
+  {
+    "id": "Q-MAT-21-001-01",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-001",
+    "topic": "Prismas e paralelepípedos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em um prisma reto, o volume é igual à área da base multiplicada pela altura perpendicular à base.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A relação V=A_base×h vale para prismas e usa a altura perpendicular à base.",
+      "Incorreta: A afirmação expressa a fórmula correta do volume do prisma reto."
+    ],
+    "explanation": "A relação V=A_base×h vale para prismas e usa a altura perpendicular à base.",
+    "trap": "Confundir altura perpendicular com diagonal inclinada do prisma.",
+    "newExample": "Base de 12 cm² e altura de 5 cm produzem volume de 60 cm³.",
+    "challenge": "Se a altura duplicar mantendo a base, como muda o volume?",
+    "concept": "Para um prisma reto, V=A_base×h; para paralelepípedo retângulo, V=comprimento×largura×altura.",
+    "examTip": "Multiplicar as três dimensões funciona apenas para bases retangulares. Para outros prismas, calcule a área da base correta.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-001-02",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-001",
+    "topic": "Prismas e paralelepípedos",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Um prisma reto de base triangular com área de 15 cm² e altura de 8 cm possui qual volume?",
+    "options": [
+      "23 cm³",
+      "60 cm³",
+      "120 cm³",
+      "240 cm³"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 23 é soma de área da base com altura, operação inválida.",
+      "Incorreta: 60 seria metade do volume correto, aplicando divisão desnecessária.",
+      "Correta: Multiplica-se a área da base pela altura do sólido: 15×8=120 cm³.",
+      "Incorreta: 240 seria o dobro do volume, sem justificativa geométrica."
+    ],
+    "explanation": "Multiplica-se a área da base pela altura do sólido: 15×8=120 cm³.",
+    "trap": "Dividir por dois como se o sólido fosse um triângulo plano.",
+    "newExample": "Se a base medir 9 cm² e a altura 4 cm, o volume vale 36 cm³.",
+    "challenge": "Que altura teria prisma de base 15 cm² e volume 180 cm³?",
+    "concept": "Para um prisma reto, V=A_base×h; para paralelepípedo retângulo, V=comprimento×largura×altura.",
+    "examTip": "Multiplicar as três dimensões funciona apenas para bases retangulares. Para outros prismas, calcule a área da base correta.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-001-03",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-001",
+    "topic": "Prismas e paralelepípedos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um compartimento retangular mede internamente 2 m de comprimento, 1,5 m de largura e 0,8 m de altura. Se for preenchido a 80%, qual será o volume ocupado, em litros?",
+    "options": [
+      "1.920 L",
+      "2.400 L",
+      "1.200 L",
+      "1.600 L"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Volume total=2×1,5×0,8=2,4 m³=2.400 L. A ocupação é 80% de 2.400, isto é, 1.920 L.",
+      "Incorreta: 2.400 L é a capacidade total, desconsiderando os 80%.",
+      "Incorreta: 1.200 L corresponde à metade do total, não a 80%.",
+      "Incorreta: 1.600 L resultaria de trocar a capacidade correta por 2.000 L."
+    ],
+    "explanation": "Volume total=2×1,5×0,8=2,4 m³=2.400 L. A ocupação é 80% de 2.400, isto é, 1.920 L.",
+    "trap": "Aplicar o percentual antes de manter compatíveis as unidades e converter m³ em L.",
+    "newExample": "Se o mesmo compartimento estivesse a 50%, conteria 1.200 L.",
+    "challenge": "Quantos litros restariam livres após o preenchimento de 80%?",
+    "concept": "Para um prisma reto, V=A_base×h; para paralelepípedo retângulo, V=comprimento×largura×altura.",
+    "examTip": "Multiplicar as três dimensões funciona apenas para bases retangulares. Para outros prismas, calcule a área da base correta.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-001-04",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-001",
+    "topic": "Prismas e paralelepípedos",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Um prisma reto tem base de área 30 cm² e altura 6 cm. I. Seu volume é 180 cm³. II. Se só a altura duplicar, o volume será 360 cm³. III. Se só a área da base triplicar, o volume será 600 cm³. Quais estão corretas?",
+    "options": [
+      "Apenas I",
+      "Apenas I e II",
+      "Apenas II e III",
+      "I, II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: II também é verdadeira: duplicar a altura duplica o volume.",
+      "Correta: V=30×6=180 cm³; altura dupla gera 360 cm³. Base três vezes maior gera 540 cm³, não 600.",
+      "Incorreta: III é falsa, porque 90×6=540 cm³.",
+      "Incorreta: III é falsa: o valor 600 não corresponde a 3×180."
+    ],
+    "explanation": "V=30×6=180 cm³; altura dupla gera 360 cm³. Base três vezes maior gera 540 cm³, não 600.",
+    "trap": "Aplicar fator de escala incorreto a uma única dimensão.",
+    "newExample": "Uma base de 12 cm² e altura 4 cm gera 48 cm³; triplicar apenas a base gera 144 cm³.",
+    "challenge": "Qual seria o volume se altura e área da base duplicassem simultaneamente?",
+    "concept": "Para um prisma reto, V=A_base×h; para paralelepípedo retângulo, V=comprimento×largura×altura.",
+    "examTip": "Multiplicar as três dimensões funciona apenas para bases retangulares. Para outros prismas, calcule a área da base correta.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-002-01",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-002",
+    "topic": "Cubo, cilindro e volume",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Mantida a altura de um cilindro, dobrar o raio de sua base faz o volume dobrar.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O volume depende do quadrado do raio, não de forma linear; dobrar raio não dobra volume.",
+      "Correta: Como V=πr²h, dobrar r multiplica r² por quatro e, portanto, quadruplica o volume."
+    ],
+    "explanation": "Como V=πr²h, dobrar r multiplica r² por quatro e, portanto, quadruplica o volume.",
+    "trap": "Tratar o raio como fator linear apesar de aparecer elevado ao quadrado.",
+    "newExample": "De r=2 para r=4, mantendo h, a razão de volumes é 16/4=4.",
+    "challenge": "Qual o fator de aumento do volume se o raio triplicar?",
+    "concept": "V_cubo=a³; V_cilindro=πr²h. O diâmetro é igual a duas vezes o raio.",
+    "examTip": "Se aparecer diâmetro, converta para raio antes de aplicar πr²h; dobrar raio quadruplica o volume.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-002-02",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-002",
+    "topic": "Cubo, cilindro e volume",
+    "type": "vfseq",
+    "difficulty": "media",
+    "stem": "Julgue: I. Cubo com aresta 4 cm tem volume 64 cm³. II. Cilindro de raio 2 cm e altura 3 cm tem volume 12π cm³. III. Cilindro com diâmetro 6 cm e altura 3 cm tem volume 54π cm³. Qual a sequência V/F?",
+    "options": [
+      "V, V, V",
+      "V, F, F",
+      "V, V, F",
+      "F, V, F"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: III é falsa porque o diâmetro 6 corresponde a raio 3.",
+      "Incorreta: II é verdadeira: o raio 2 ao quadrado fornece 4.",
+      "Correta: 4³=64; π×2²×3=12π; com diâmetro 6, r=3 e volume=π×9×3=27π, não 54π.",
+      "Incorreta: I é verdadeira: o volume do cubo é 4³=64."
+    ],
+    "explanation": "4³=64; π×2²×3=12π; com diâmetro 6, r=3 e volume=π×9×3=27π, não 54π.",
+    "trap": "Substituir diâmetro diretamente como se fosse raio.",
+    "newExample": "Diâmetro de 8 e altura de 2 dão r=4 e volume 32π.",
+    "challenge": "Calcule o volume de cilindro de diâmetro 10 e altura 2.",
+    "concept": "V_cubo=a³; V_cilindro=πr²h. O diâmetro é igual a duas vezes o raio.",
+    "examTip": "Se aparecer diâmetro, converta para raio antes de aplicar πr²h; dobrar raio quadruplica o volume.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-002-03",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-002",
+    "topic": "Cubo, cilindro e volume",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Um cilindro circular reto possui diâmetro de 10 cm e altura de 8 cm. Qual é seu volume exato?",
+    "options": [
+      "800π cm³",
+      "400π cm³",
+      "200π cm³",
+      "80π cm³"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 800π usa o diâmetro 10 no lugar do raio 5.",
+      "Incorreta: 400π é o dobro do cálculo correto, sem motivo.",
+      "Correta: Diâmetro 10 significa raio 5: V=π×5²×8=200π cm³.",
+      "Incorreta: 80π não eleva o raio corretamente ao quadrado."
+    ],
+    "explanation": "Diâmetro 10 significa raio 5: V=π×5²×8=200π cm³.",
+    "trap": "Elevar o diâmetro ao quadrado no lugar do raio.",
+    "newExample": "Com diâmetro 4 e altura 5, V=π×2²×5=20π cm³.",
+    "challenge": "Se a altura desse cilindro passar para 12 cm, qual será o volume?",
+    "concept": "V_cubo=a³; V_cilindro=πr²h. O diâmetro é igual a duas vezes o raio.",
+    "examTip": "Se aparecer diâmetro, converta para raio antes de aplicar πr²h; dobrar raio quadruplica o volume.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-002-04",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-002",
+    "topic": "Cubo, cilindro e volume",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "stem": "Complete: aumentar a aresta de um cubo de 3 cm para 6 cm multiplica seu volume por __; triplicar o raio de um cilindro sem alterar a altura multiplica seu volume por __.",
+    "options": [
+      "4 e 3",
+      "8 e 9",
+      "6 e 27",
+      "8 e 3"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: No cubo o fator correto é 2³=8; no cilindro, 3²=9.",
+      "Correta: O cubo passa de 27 para 216 cm³: fator 8. O cilindro depende de r²: triplicar r gera fator 9.",
+      "Incorreta: 6 e 27 não correspondem às potências das mudanças lineares propostas.",
+      "Incorreta: O segundo fator é 9, não 3, pois o raio está ao quadrado."
+    ],
+    "explanation": "O cubo passa de 27 para 216 cm³: fator 8. O cilindro depende de r²: triplicar r gera fator 9.",
+    "trap": "Misturar fator de comprimento com fator de volume.",
+    "newExample": "Quadruplicar o raio de cilindro de altura fixa multiplica o volume por 16.",
+    "challenge": "E se as três dimensões de uma caixa retangular aumentarem três vezes?",
+    "concept": "V_cubo=a³; V_cilindro=πr²h. O diâmetro é igual a duas vezes o raio.",
+    "examTip": "Se aparecer diâmetro, converta para raio antes de aplicar πr²h; dobrar raio quadruplica o volume.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-003-01",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-003",
+    "topic": "Pirâmide, cone e esfera: noções",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Um cone e um cilindro de mesmo raio da base e mesma altura têm volumes na proporção de 1 para 3.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O volume do cone é πr²h/3, exatamente um terço de πr²h, volume do cilindro correspondente.",
+      "Incorreta: A razão 1:3 decorre diretamente do fator um terço na fórmula do cone."
+    ],
+    "explanation": "O volume do cone é πr²h/3, exatamente um terço de πr²h, volume do cilindro correspondente.",
+    "trap": "Esquecer a divisão por três ao usar a fórmula do cone.",
+    "newExample": "Para r=2 e h=3, o cilindro mede 12π cm³ e o cone mede 4π cm³.",
+    "challenge": "Uma pirâmide e um prisma de mesma base e altura também seguem qual razão?",
+    "concept": "Pirâmide V=A_base×h/3; cone V=πr²h/3; esfera V=4πr³/3.",
+    "examTip": "O divisor 3 é obrigatório para pirâmide e cone; não o aplique à esfera. A altura é perpendicular à base.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-003-02",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-003",
+    "topic": "Pirâmide, cone e esfera: noções",
+    "type": "afirmacoes",
+    "difficulty": "media",
+    "stem": "Considere: I. Pirâmide de base 24 cm² e altura 9 cm tem volume 72 cm³. II. Cone de raio 2 cm e altura 3 cm tem volume 4π cm³. III. Esfera de raio 3 cm tem volume 27π cm³. Quais afirmações são verdadeiras?",
+    "options": [
+      "Apenas I e II",
+      "Apenas II e III",
+      "Apenas I e III",
+      "I, II e III"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Pirâmide=24×9/3=72; cone=π×2²×3/3=4π; esfera=4π×3³/3=36π, não 27π.",
+      "Incorreta: III é falsa porque esfera tem fator 4/3, resultando em 36π.",
+      "Incorreta: II é verdadeira, mas III é falsa pela fórmula da esfera.",
+      "Incorreta: III não é verdadeira; o valor correto é 36π."
+    ],
+    "explanation": "Pirâmide=24×9/3=72; cone=π×2²×3/3=4π; esfera=4π×3³/3=36π, não 27π.",
+    "trap": "Usar πr³ em lugar de (4/3)πr³ para esfera.",
+    "newExample": "Esfera de raio 2 tem volume 32π/3 cm³.",
+    "challenge": "Qual a altura de pirâmide de base 15 cm² e volume 50 cm³?",
+    "concept": "Pirâmide V=A_base×h/3; cone V=πr²h/3; esfera V=4πr³/3.",
+    "examTip": "O divisor 3 é obrigatório para pirâmide e cone; não o aplique à esfera. A altura é perpendicular à base.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-003-03",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-003",
+    "topic": "Pirâmide, cone e esfera: noções",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um recipiente em forma de cone reto tem raio da base de 3 cm e altura perpendicular de 8 cm. Qual é a sua capacidade geométrica exata, sem considerar a espessura?",
+    "options": [
+      "72π cm³",
+      "24π cm³",
+      "18π cm³",
+      "8π cm³"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 72π é volume do cilindro de mesmas dimensões, sem dividir por três.",
+      "Correta: V=πr²h/3=π×9×8/3=24π cm³. Não é o volume do cilindro correspondente.",
+      "Incorreta: 18π corresponderia a um cone de altura 6 cm.",
+      "Incorreta: 8π omite um fator de três ao avaliar π×9×8/3."
+    ],
+    "explanation": "V=πr²h/3=π×9×8/3=24π cm³. Não é o volume do cilindro correspondente.",
+    "trap": "Utilizar a fórmula do cilindro em recipiente cônico.",
+    "newExample": "Cone de r=2 e h=9 tem volume π×4×9/3=12π.",
+    "challenge": "Com o mesmo raio, qual altura daria volume 30π?",
+    "concept": "Pirâmide V=A_base×h/3; cone V=πr²h/3; esfera V=4πr³/3.",
+    "examTip": "O divisor 3 é obrigatório para pirâmide e cone; não o aplique à esfera. A altura é perpendicular à base.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-003-04",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-003",
+    "topic": "Pirâmide, cone e esfera: noções",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe sólidos a volumes: 1. Cilindro de raio 2 e altura 6; 2. Cone de raio 2 e altura 6; 3. Esfera de raio 3. A) 36π; B) 8π; C) 24π (todos em cm³). Qual associação correta?",
+    "options": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-B, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-C, 3-A"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A esfera tem volume 36π e não 24π; já cilindro vale 24π.",
+      "Correta: Cilindro=π×4×6=24π (C); cone=24π/3=8π (B); esfera=4π×27/3=36π (A).",
+      "Incorreta: O cone mede 8π, não 36π, pela divisão por três.",
+      "Incorreta: O cilindro mede 24π, não 8π."
+    ],
+    "explanation": "Cilindro=π×4×6=24π (C); cone=24π/3=8π (B); esfera=4π×27/3=36π (A).",
+    "trap": "Trocar as fórmulas de volume de cone e cilindro.",
+    "newExample": "Cilindro com r=3, h=3 possui 27π; cone correspondente, 9π.",
+    "challenge": "Compare o volume da esfera com o do cilindro desse enunciado.",
+    "concept": "Pirâmide V=A_base×h/3; cone V=πr²h/3; esfera V=4πr³/3.",
+    "examTip": "O divisor 3 é obrigatório para pirâmide e cone; não o aplique à esfera. A altura é perpendicular à base.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-004-01",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-004",
+    "topic": "Área superficial e planificações simples",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Um cubo fechado com aresta de 3 cm possui área superficial total de 27 cm².",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O número 27 mede o volume 3³, enquanto a área superficial é 54 cm².",
+      "Correta: Área total=6×3²=54 cm²; 27 cm³ é o volume do cubo, não sua área superficial."
+    ],
+    "explanation": "Área total=6×3²=54 cm²; 27 cm³ é o volume do cubo, não sua área superficial.",
+    "trap": "Confundir a³ (volume) com 6a² (área superficial).",
+    "newExample": "Para cubo de aresta 2, área=24 cm² e volume=8 cm³.",
+    "challenge": "Determine a área superficial de cubo com aresta 5 cm.",
+    "concept": "Caixa fechada: A_total=2(ab+ac+bc). Cubo fechado: 6a². Cilindro fechado: 2πrh+2πr².",
+    "examTip": "Uma caixa sem tampa não perde as paredes: retira-se uma única face superior. Área é quadrada, volume é cúbico.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-004-02",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-004",
+    "topic": "Área superficial e planificações simples",
+    "type": "associacao",
+    "difficulty": "media",
+    "stem": "Associe as superfícies externas: 1. Cubo fechado de aresta 2 cm; 2. Caixa fechada 2×3×4 cm; 3. Cilindro fechado de raio 1 cm e altura 3 cm. A) 52 cm²; B) 8π cm²; C) 24 cm². Qual associação correta?",
+    "options": [
+      "1-A, 2-C, 3-B",
+      "1-C, 2-B, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: A caixa não tem superfície igual a 24; esse valor é do cubo.",
+      "Incorreta: Cilindro tem área em múltiplos de π; não é 52.",
+      "Correta: Cubo=6×2²=24 (C); caixa=2(6+8+12)=52 (A); cilindro=2π×1×3+2π×1²=8π (B).",
+      "Incorreta: Cubo não produz 8π, pois todas as suas faces são quadradas."
+    ],
+    "explanation": "Cubo=6×2²=24 (C); caixa=2(6+8+12)=52 (A); cilindro=2π×1×3+2π×1²=8π (B).",
+    "trap": "Não distinguir a planificação de sólido com faces planas da superfície curva do cilindro.",
+    "newExample": "Uma caixa 1×2×3 tem área total 2(2+3+6)=22 cm².",
+    "challenge": "Qual é a área externa da mesma caixa sem a tampa superior de 2×3?",
+    "concept": "Caixa fechada: A_total=2(ab+ac+bc). Cubo fechado: 6a². Cilindro fechado: 2πrh+2πr².",
+    "examTip": "Uma caixa sem tampa não perde as paredes: retira-se uma única face superior. Área é quadrada, volume é cúbico.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-004-03",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-004",
+    "topic": "Área superficial e planificações simples",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Uma caixa retangular mede 5×4×3 cm. I. Fechada, a área superficial é 94 cm². II. Sem tampa de 5×4 cm, são 74 cm². III. Seu volume interno é 120 cm³. Assinale a sequência V/F.",
+    "options": [
+      "V, F, V",
+      "V, V, F",
+      "V, V, V",
+      "F, V, F"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: II é verdadeira: uma única tampa de 20 cm² foi retirada.",
+      "Correta: Fechada: 2(20+15+12)=94. Sem tampa: 94−20=74. Volume: 5×4×3=60 cm³, não 120.",
+      "Incorreta: III é falsa: o volume é 60 cm³.",
+      "Incorreta: I é verdadeira: a soma das seis faces vale 94 cm²."
+    ],
+    "explanation": "Fechada: 2(20+15+12)=94. Sem tampa: 94−20=74. Volume: 5×4×3=60 cm³, não 120.",
+    "trap": "Confundir a quantidade de faces retiradas e área com volume.",
+    "newExample": "Caixa 3×2×1 fechada: área=22 cm² e volume=6 cm³.",
+    "challenge": "Qual seria a área sem fundo e sem tampa da caixa 5×4×3?",
+    "concept": "Caixa fechada: A_total=2(ab+ac+bc). Cubo fechado: 6a². Cilindro fechado: 2πrh+2πr².",
+    "examTip": "Uma caixa sem tampa não perde as paredes: retira-se uma única face superior. Área é quadrada, volume é cúbico.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-004-04",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-004",
+    "topic": "Área superficial e planificações simples",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Um cilindro circular reto de raio 3 cm e altura 4 cm será revestido externamente na lateral e no fundo, mas ficará sem tampa. Qual é a área exata a revestir?",
+    "options": [
+      "24π cm²",
+      "33π cm²",
+      "42π cm²",
+      "48π cm²"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 24π inclui apenas a lateral, deixando de fora o fundo.",
+      "Correta: Área lateral=2π×3×4=24π; fundo=π×3²=9π; total sem tampa=33π cm².",
+      "Incorreta: 42π adiciona as duas bases, mas o recipiente está sem tampa.",
+      "Incorreta: 48π dobra indevidamente a área lateral."
+    ],
+    "explanation": "Área lateral=2π×3×4=24π; fundo=π×3²=9π; total sem tampa=33π cm².",
+    "trap": "Somar duas bases mesmo com a tampa explicitamente ausente.",
+    "newExample": "Com raio 2 e altura 3, lateral=12π, fundo=4π, total sem tampa=16π.",
+    "challenge": "Como ficaria a área se também fosse retirada a base inferior?",
+    "concept": "Caixa fechada: A_total=2(ab+ac+bc). Cubo fechado: 6a². Cilindro fechado: 2πrh+2πr².",
+    "examTip": "Uma caixa sem tampa não perde as paredes: retira-se uma única face superior. Área é quadrada, volume é cúbico.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-005-01",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-005",
+    "topic": "Problemas com caixas, reservatórios e capacidade",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Uma capacidade de 1 m³ corresponde a 1.000 litros, desconsiderando a espessura das paredes.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: 1 m=10 dm; então 1 m³=1.000 dm³; como 1 dm³=1 L, o volume é de 1.000 litros.",
+      "Incorreta: A equivalência 1 m³=1.000 L é a conversão padronizada de volume em capacidade."
+    ],
+    "explanation": "1 m=10 dm; então 1 m³=1.000 dm³; como 1 dm³=1 L, o volume é de 1.000 litros.",
+    "trap": "Converter unidade cúbica com fator linear de dez ou cem.",
+    "newExample": "0,25 m³ de água equivalem a 250 litros.",
+    "challenge": "Converta 1.800 cm³ para litros.",
+    "concept": "1 m³=1.000 litros; 1 dm³=1 litro; 1 cm³=1 mL. Volume útil depende do nível preenchido.",
+    "examTip": "Converta m³ para litros multiplicando por mil; não multiplique medidas em metros por mil antes de calcular o volume.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-005-02",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-005",
+    "topic": "Problemas com caixas, reservatórios e capacidade",
+    "type": "caso",
+    "difficulty": "media",
+    "stem": "Um reservatório interno tem 2 m de comprimento, 1 m de largura e 0,75 m de profundidade. Qual sua capacidade máxima?",
+    "options": [
+      "750 L",
+      "1.000 L",
+      "1.500 L",
+      "2.000 L"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 750 L usa apenas metade do volume do reservatório.",
+      "Incorreta: 1.000 L desconsidera a dimensão de comprimento igual a 2 m.",
+      "Correta: V=2×1×0,75=1,5 m³. Convertendo m³ para litros, 1,5×1.000=1.500 L.",
+      "Incorreta: 2.000 L equivale ao volume de 2 m³, como se a profundidade fosse 1 m."
+    ],
+    "explanation": "V=2×1×0,75=1,5 m³. Convertendo m³ para litros, 1,5×1.000=1.500 L.",
+    "trap": "Deixar a profundidade em outra unidade ou converter m³ para litros incorretamente.",
+    "newExample": "Reservatório 1×0,5×1 m possui 0,5 m³=500 L.",
+    "challenge": "A 60% da capacidade, quantos litros haveria no reservatório original?",
+    "concept": "1 m³=1.000 litros; 1 dm³=1 litro; 1 cm³=1 mL. Volume útil depende do nível preenchido.",
+    "examTip": "Converta m³ para litros multiplicando por mil; não multiplique medidas em metros por mil antes de calcular o volume.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-005-03",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-005",
+    "topic": "Problemas com caixas, reservatórios e capacidade",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "stem": "Um tanque de 1,2 m³ está 35% cheio. Complete: nele há __ de líquido e faltam __ para completar a capacidade.",
+    "options": [
+      "350 L e 850 L",
+      "420 L e 780 L",
+      "420 L e 1.200 L",
+      "780 L e 420 L"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 350 L calcula percentual como se a capacidade fosse 1.000 L.",
+      "Correta: 1,2 m³=1.200 L. Volume atual=0,35×1.200=420 L; restante=1.200−420=780 L.",
+      "Incorreta: 1.200 L é a capacidade total, não o volume que falta.",
+      "Incorreta: Os valores foram trocados: 35% é 420 L, não 780 L."
+    ],
+    "explanation": "1,2 m³=1.200 L. Volume atual=0,35×1.200=420 L; restante=1.200−420=780 L.",
+    "trap": "Trocar parte ocupada por parte livre ou esquecer a conversão de m³ para L.",
+    "newExample": "Em tanque de 800 L a 25%, há 200 L e faltam 600 L.",
+    "challenge": "Quantos litros faltarão depois de acrescentar mais 180 L ao tanque descrito?",
+    "concept": "1 m³=1.000 litros; 1 dm³=1 litro; 1 cm³=1 mL. Volume útil depende do nível preenchido.",
+    "examTip": "Converta m³ para litros multiplicando por mil; não multiplique medidas em metros por mil antes de calcular o volume.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-21-005-04",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-005",
+    "topic": "Problemas com caixas, reservatórios e capacidade",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Um tanque retangular de dimensões internas 2×1×0,5 m começa vazio e recebe 50 L/min. I. Sua capacidade é 1.000 L. II. Após 12 minutos conterá 600 L. III. Nesse instante faltam 300 L para completar. Quais proposições estão corretas?",
+    "options": [
+      "Apenas I",
+      "Apenas I e II",
+      "Apenas II e III",
+      "I, II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: II é verdadeira porque 12×50=600 L.",
+      "Correta: Volume=1 m³=1.000 L. Em 12 min entram 12×50=600 L. Faltam 400 L, não 300.",
+      "Incorreta: I é verdadeira; III é falsa porque restam 400 L.",
+      "Incorreta: III é falsa: 1.000−600=400 L, não 300."
+    ],
+    "explanation": "Volume=1 m³=1.000 L. Em 12 min entram 12×50=600 L. Faltam 400 L, não 300.",
+    "trap": "Subtrair o volume já recebido de um total incorreto ou confundir minutos com litros.",
+    "newExample": "A 25 L/min, preencher 500 L exige 20 minutos.",
+    "challenge": "Quanto tempo adicional a 50 L/min será preciso para encher o tanque?",
+    "concept": "1 m³=1.000 litros; 1 dm³=1 litro; 1 cm³=1 mL. Volume útil depende do nível preenchido.",
+    "examTip": "Converta m³ para litros multiplicando por mil; não multiplique medidas em metros por mil antes de calcular o volume.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-001-01",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-001",
+    "topic": "Tabelas de frequências e totais",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em uma tabela com 24 ocorrências, uma categoria de frequência absoluta 6 representa frequência relativa de 6%.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O número 6 é contagem absoluta; dividido por 24 representa 25% do total.",
+      "Correta: Frequência relativa=6/24=0,25=25%, não 6%. Frequência absoluta e relativa têm escalas diferentes."
+    ],
+    "explanation": "Frequência relativa=6/24=0,25=25%, não 6%. Frequência absoluta e relativa têm escalas diferentes.",
+    "trap": "Ler a contagem como porcentagem sem dividir pelo total.",
+    "newExample": "Em 40 atendimentos, 10 de uma categoria representam 25%.",
+    "challenge": "Quantas ocorrências representariam 12,5% de um total de 80?",
+    "concept": "Frequência absoluta é contagem; relativa é contagem/total; acumulada soma classes anteriores.",
+    "examTip": "Confira se os valores representam pessoas, ocorrências ou percentuais; o denominador da frequência relativa é sempre o total pertinente.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-001-02",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-001",
+    "topic": "Tabelas de frequências e totais",
+    "type": "vfseq",
+    "difficulty": "media",
+    "stem": "Uma tabela registra A=8, B=12, C=20 ocorrências, nessa ordem. I. Total=40. II. B representa 30% do total. III. A frequência acumulada até a categoria B é 30. Qual sequência V/F?",
+    "options": [
+      "V, F, V",
+      "V, V, V",
+      "V, V, F",
+      "F, V, F"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: II é verdadeira porque 12/40=0,30.",
+      "Incorreta: III é falsa: acumulada até B é apenas A+B=20.",
+      "Correta: Total=8+12+20=40; B=12/40=30%; acumulada até B=8+12=20, não 30.",
+      "Incorreta: I é verdadeira: os três valores somam 40."
+    ],
+    "explanation": "Total=8+12+20=40; B=12/40=30%; acumulada até B=8+12=20, não 30.",
+    "trap": "Confundir frequência acumulada com total geral ou soma incluindo categorias posteriores.",
+    "newExample": "Uma tabela de 3, 7 e 10 ocorrências tem acumuladas 3, 10, 20.",
+    "challenge": "Se a ordem mudar para C, A, B, qual a frequência acumulada até A?",
+    "concept": "Frequência absoluta é contagem; relativa é contagem/total; acumulada soma classes anteriores.",
+    "examTip": "Confira se os valores representam pessoas, ocorrências ou percentuais; o denominador da frequência relativa é sempre o total pertinente.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-001-03",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-001",
+    "topic": "Tabelas de frequências e totais",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "A unidade A registrou 18 solicitações, B registrou 30 e C registrou 12. Qual a participação conjunta de A e B no total?",
+    "options": [
+      "48%",
+      "60%",
+      "80%",
+      "90%"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: O valor 48 é a contagem absoluta de A+B; escrever 48% confunde ocorrências com participação relativa.",
+      "Incorreta: 60 é o total absoluto e não a participação conjunta percentual.",
+      "Correta: Total=18+30+12=60, e A+B=48. A participação é 48/60=0,80=80%.",
+      "Incorreta: 90% pressupõe 54 ocorrências em A+B, mas foram 48."
+    ],
+    "explanation": "Total=18+30+12=60, e A+B=48. A participação é 48/60=0,80=80%.",
+    "trap": "Dividir pelo subtotal em vez de pelo total das três unidades.",
+    "newExample": "Se A=10 e B=20 em total de 50, representam juntos 60%.",
+    "challenge": "Qual a participação isolada da unidade C no mesmo total?",
+    "concept": "Frequência absoluta é contagem; relativa é contagem/total; acumulada soma classes anteriores.",
+    "examTip": "Confira se os valores representam pessoas, ocorrências ou percentuais; o denominador da frequência relativa é sempre o total pertinente.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-001-04",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-001",
+    "topic": "Tabelas de frequências e totais",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Em uma tabela de 40 registros, A=12, B=18 e C=10. Qual é a diferença, em pontos percentuais, entre as frequências relativas de B e C?",
+    "options": [
+      "8 pontos percentuais",
+      "15 pontos percentuais",
+      "20 pontos percentuais",
+      "45 pontos percentuais"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 8 é a diferença entre contagens absolutas, não percentuais.",
+      "Incorreta: 15 não corresponde a (18−10)/40×100.",
+      "Correta: B=18/40=45%; C=10/40=25%; diferença=45−25=20 pontos percentuais.",
+      "Incorreta: 45% é a frequência de B, não a diferença entre B e C."
+    ],
+    "explanation": "B=18/40=45%; C=10/40=25%; diferença=45−25=20 pontos percentuais.",
+    "trap": "Responder diferença de contagens como se fossem pontos percentuais.",
+    "newExample": "Se X tem 50% e Y tem 30%, a diferença é 20 pontos percentuais.",
+    "challenge": "Que percentual dos 40 registros corresponde a A?",
+    "concept": "Frequência absoluta é contagem; relativa é contagem/total; acumulada soma classes anteriores.",
+    "examTip": "Confira se os valores representam pessoas, ocorrências ou percentuais; o denominador da frequência relativa é sempre o total pertinente.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-002-01",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-002",
+    "topic": "Gráficos de barras, colunas e linhas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em um gráfico de colunas com valores mensais de 15, 25 e 20 unidades, a segunda coluna representa o maior valor.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Os três valores são 15, 25 e 20; o segundo é maior que os outros dois.",
+      "Incorreta: 25 unidades, da segunda coluna, supera 15 e 20."
+    ],
+    "explanation": "Os três valores são 15, 25 e 20; o segundo é maior que os outros dois.",
+    "trap": "Confundir valor mais alto com período mais recente.",
+    "newExample": "Para 10, 12, 9, a segunda coluna também é máxima.",
+    "challenge": "Qual foi a variação absoluta entre a segunda e terceira colunas do enunciado?",
+    "concept": "Barras e colunas representam magnitudes por categoria; linha mostra variação ao longo de uma sequência, sobretudo temporal.",
+    "examTip": "Diferenças absolutas e percentuais são distintas. Verifique se a escala do eixo começa em zero e se há mais de uma série.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-002-02",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-002",
+    "topic": "Gráficos de barras, colunas e linhas",
+    "type": "associacao",
+    "difficulty": "media",
+    "stem": "Uma série temporal apresenta jan=12, fev=18, mar=15. Associe 1. Mês de maior valor; 2. Variação absoluta jan→mar; 3. Variação absoluta fev→mar. A) fevereiro; B) +3; C) −3. Assinale.",
+    "options": [
+      "1-B, 2-A, 3-C",
+      "1-A, 2-C, 3-B",
+      "1-A, 2-B, 3-C",
+      "1-C, 2-B, 3-A"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: O mês de maior valor não é a variação +3.",
+      "Incorreta: As variações são +3 e −3 nesta ordem, não o inverso.",
+      "Correta: Maior valor=fevereiro (18), variação jan→mar=15−12=+3 e fev→mar=15−18=−3.",
+      "Incorreta: Maior valor é fevereiro e não uma diferença negativa."
+    ],
+    "explanation": "Maior valor=fevereiro (18), variação jan→mar=15−12=+3 e fev→mar=15−18=−3.",
+    "trap": "Usar o maior valor absoluto como se fosse a variação entre períodos.",
+    "newExample": "Em 5, 9, 8 o pico é o segundo e a variação do primeiro ao terceiro vale +3.",
+    "challenge": "Calcule a variação de janeiro a fevereiro dessa série.",
+    "concept": "Barras e colunas representam magnitudes por categoria; linha mostra variação ao longo de uma sequência, sobretudo temporal.",
+    "examTip": "Diferenças absolutas e percentuais são distintas. Verifique se a escala do eixo começa em zero e se há mais de uma série.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-002-03",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-002",
+    "topic": "Gráficos de barras, colunas e linhas",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Um gráfico de linha é representado pelos valores jan=100, fev=120, mar=108. I. De jan para fev, houve alta de 20%. II. De fev para mar, houve queda de 10%. III. De jan para mar, houve alta de 8%. Quais estão corretas?",
+    "options": [
+      "Apenas I e II",
+      "Apenas II e III",
+      "I, II e III",
+      "Apenas I e III"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: III também é verdadeira: 108 é 8% maior que 100.",
+      "Incorreta: I também é verdadeira: de 100 para 120 são +20%.",
+      "Correta: 20/100=20%, −12/120=−10% e 8/100=8%, logo as três afirmações procedem.",
+      "Incorreta: II também é verdadeira: de 120 para 108 são −10%."
+    ],
+    "explanation": "20/100=20%, −12/120=−10% e 8/100=8%, logo as três afirmações procedem.",
+    "trap": "Somar percentuais de bases diferentes como se fossem diretamente comparáveis.",
+    "newExample": "Variações +20% e −10% produzem fator 1,2×0,9=1,08.",
+    "challenge": "Calcule a variação absoluta entre o primeiro e o último mês.",
+    "concept": "Barras e colunas representam magnitudes por categoria; linha mostra variação ao longo de uma sequência, sobretudo temporal.",
+    "examTip": "Diferenças absolutas e percentuais são distintas. Verifique se a escala do eixo começa em zero e se há mais de uma série.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-002-04",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-002",
+    "topic": "Gráficos de barras, colunas e linhas",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "stem": "Duas séries de um gráfico têm valores A=(20,25,30) e B=(30,30,25). Complete: o total da série B é __ e a diferença A−B no terceiro ponto é __.",
+    "options": [
+      "75 e 5",
+      "85 e 5",
+      "85 e 10",
+      "80 e −5"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 75 é a soma de A, não de B.",
+      "Correta: B soma 30+30+25=85. No terceiro ponto, A=30 e B=25, então A−B=5.",
+      "Incorreta: No terceiro ponto a diferença é 30−25=5, não 10.",
+      "Incorreta: O total de B é 85 e a diferença do terceiro ponto é positiva."
+    ],
+    "explanation": "B soma 30+30+25=85. No terceiro ponto, A=30 e B=25, então A−B=5.",
+    "trap": "Misturar a soma temporal de uma série com a de outra por confusão de legenda.",
+    "newExample": "Para C=(4,6,8) e D=(6,6,4), total D=16 e diferença final C−D=4.",
+    "challenge": "Qual das duas séries possui maior soma nos três pontos?",
+    "concept": "Barras e colunas representam magnitudes por categoria; linha mostra variação ao longo de uma sequência, sobretudo temporal.",
+    "examTip": "Diferenças absolutas e percentuais são distintas. Verifique se a escala do eixo começa em zero e se há mais de uma série.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-003-01",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-003",
+    "topic": "Gráficos de setores e percentuais",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em gráfico de setores, um ângulo central de 90° representa 90% do total apresentado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Noventa graus correspondem a um quarto do círculo, não a noventa por cento.",
+      "Correta: A proporção é 90°/360°=1/4, portanto 25%; graus não equivalem diretamente a percentuais."
+    ],
+    "explanation": "A proporção é 90°/360°=1/4, portanto 25%; graus não equivalem diretamente a percentuais.",
+    "trap": "Confundir o número de graus com percentual de participação.",
+    "newExample": "Setor de 180° corresponde a metade, isto é, 50% do todo.",
+    "challenge": "Qual ângulo central representa 10% do total?",
+    "concept": "Um setor de θ graus representa θ/360 do todo; o ângulo correspondente a p% é 360×p/100.",
+    "examTip": "Para contagens por setor, confirme o total antes de aplicar o percentual. Graus do ângulo não são unidades percentuais.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-003-02",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-003",
+    "topic": "Gráficos de setores e percentuais",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Em gráfico de setores com 150 ocorrências, um setor de 144° representa __ do total e contém __ ocorrências.",
+    "options": [
+      "20% e 30",
+      "40% e 60",
+      "45% e 45",
+      "60% e 90"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 144° não é um quinto do círculo: corresponde a 40%.",
+      "Correta: 144/360=0,40=40%; 0,40×150=60 ocorrências.",
+      "Incorreta: 45% não decorre da razão 144/360.",
+      "Incorreta: 60% corresponderia a 216°, e não a 144°."
+    ],
+    "explanation": "144/360=0,40=40%; 0,40×150=60 ocorrências.",
+    "trap": "Dividir o ângulo por 100 em vez de por 360.",
+    "newExample": "Setor de 72° num total de 200 representa 20% e contém 40 registros.",
+    "challenge": "Qual ângulo representaria 60% do mesmo círculo?",
+    "concept": "Um setor de θ graus representa θ/360 do todo; o ângulo correspondente a p% é 360×p/100.",
+    "examTip": "Para contagens por setor, confirme o total antes de aplicar o percentual. Graus do ângulo não são unidades percentuais.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-003-03",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-003",
+    "topic": "Gráficos de setores e percentuais",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um gráfico de setores descreve 240 pedidos: setor A=40%, B=35% e C corresponde ao restante. Quantos pedidos pertencem juntos a B e C?",
+    "options": [
+      "60",
+      "84",
+      "144",
+      "156"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 60 representa apenas C, que contém 25% de 240.",
+      "Incorreta: 84 representa apenas B, que contém 35% de 240.",
+      "Correta: C=100−40−35=25%. Logo, B+C=60% do total e 0,60×240=144 pedidos.",
+      "Incorreta: 156 seria 65% do total; não corresponde a B+C=60%."
+    ],
+    "explanation": "C=100−40−35=25%. Logo, B+C=60% do total e 0,60×240=144 pedidos.",
+    "trap": "Não calcular o setor restante antes de juntar as categorias.",
+    "newExample": "Se os setores somam 50% e 20%, o restante é 30%.",
+    "challenge": "Quantos pedidos estão apenas no setor A?",
+    "concept": "Um setor de θ graus representa θ/360 do todo; o ângulo correspondente a p% é 360×p/100.",
+    "examTip": "Para contagens por setor, confirme o total antes de aplicar o percentual. Graus do ângulo não são unidades percentuais.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-003-04",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-003",
+    "topic": "Gráficos de setores e percentuais",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Em gráfico de setores com 500 casos, A tem ângulo de 72°, B de 108° e C de 180°. I. A reúne 100 casos. II. B reúne 150 casos. III. C reúne 200 casos. Assinale V/F.",
+    "options": [
+      "F, V, V",
+      "V, F, V",
+      "V, V, V",
+      "V, V, F"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: I é verdadeira: 72° representa 20% dos 500 casos.",
+      "Incorreta: II é verdadeira: 108° representa 30% dos casos.",
+      "Incorreta: III é falsa: 180° corresponde à metade dos 500 casos, isto é, 250.",
+      "Correta: A=72/360×500=100; B=108/360×500=150; C=180/360×500=250, não 200."
+    ],
+    "explanation": "A=72/360×500=100; B=108/360×500=150; C=180/360×500=250, não 200.",
+    "trap": "Multiplicar graus pelo total sem normalizar por 360°.",
+    "newExample": "Setor de 36° em 500 casos reúne 50 casos.",
+    "challenge": "Quantos casos há juntos em A e C?",
+    "concept": "Um setor de θ graus representa θ/360 do todo; o ângulo correspondente a p% é 360×p/100.",
+    "examTip": "Para contagens por setor, confirme o total antes de aplicar o percentual. Graus do ângulo não são unidades percentuais.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-004-01",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-004",
+    "topic": "Taxas de crescimento e comparação temporal",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Um indicador que passa de 100 para 125 apresenta crescimento percentual de 25% em relação ao valor inicial.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O acréscimo é 25 e a base inicial é 100: 25/100=25%.",
+      "Incorreta: A variação percentual foi corretamente medida sobre a base inicial 100."
+    ],
+    "explanation": "O acréscimo é 25 e a base inicial é 100: 25/100=25%.",
+    "trap": "Usar como base o valor final em vez do inicial.",
+    "newExample": "Passar de 80 para 100 é aumento de 20/80=25%.",
+    "challenge": "De 125 para 100 a queda percentual seria também 25%?",
+    "concept": "Variação absoluta=final−inicial; variação percentual=(final−inicial)/inicial×100%, se inicial ≠0.",
+    "examTip": "A base percentual muda a cada comparação; +20% seguido de −20% não anula exatamente a mudança.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-004-02",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-004",
+    "topic": "Taxas de crescimento e comparação temporal",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Um setor registrou 80 atendimentos em abril e 92 em maio. Qual foi o crescimento percentual sobre abril?",
+    "options": [
+      "12%",
+      "15%",
+      "20%",
+      "25%"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 12 é a variação absoluta, não a porcentagem sobre a base 80.",
+      "Correta: Aumento absoluto=92−80=12; relativo=12/80=0,15=15%.",
+      "Incorreta: 20% de 80 seria acréscimo de 16 atendimentos.",
+      "Incorreta: 25% de 80 seria acréscimo de 20 atendimentos."
+    ],
+    "explanation": "Aumento absoluto=92−80=12; relativo=12/80=0,15=15%.",
+    "trap": "Confundir diferença em unidades com taxa percentual.",
+    "newExample": "De 60 para 72, crescimento=12/60=20%.",
+    "challenge": "Quantos atendimentos equivalem a 10% de 80?",
+    "concept": "Variação absoluta=final−inicial; variação percentual=(final−inicial)/inicial×100%, se inicial ≠0.",
+    "examTip": "A base percentual muda a cada comparação; +20% seguido de −20% não anula exatamente a mudança.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-004-03",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-004",
+    "topic": "Taxas de crescimento e comparação temporal",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Uma série mensal apresenta 200, 250 e 225 registros. I. Do primeiro ao segundo mês, houve alta de 25%. II. Do segundo ao terceiro, queda de 10%. III. Do primeiro ao terceiro, aumento de 25%. Quais são verdadeiras?",
+    "options": [
+      "Apenas I e II",
+      "Apenas I e III",
+      "Apenas II e III",
+      "I, II e III"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: (250−200)/200=25%; (225−250)/250=−10%; (225−200)/200=12,5%, não 25%.",
+      "Incorreta: III é falsa: a variação total é 12,5%, mas II é verdadeira.",
+      "Incorreta: I também é verdadeira, porque 50/200=25%.",
+      "Incorreta: III é falsa: o indicador final é 225, não 250."
+    ],
+    "explanation": "(250−200)/200=25%; (225−250)/250=−10%; (225−200)/200=12,5%, não 25%.",
+    "trap": "Usar o crescimento do primeiro salto como crescimento total de todo o período.",
+    "newExample": "Fatores 1,25×0,9=1,125 representam alta líquida de 12,5%.",
+    "challenge": "Qual a variação absoluta do primeiro ao terceiro mês?",
+    "concept": "Variação absoluta=final−inicial; variação percentual=(final−inicial)/inicial×100%, se inicial ≠0.",
+    "examTip": "A base percentual muda a cada comparação; +20% seguido de −20% não anula exatamente a mudança.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-004-04",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-004",
+    "topic": "Taxas de crescimento e comparação temporal",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Um indicador assume os valores 100, 120 e 108 nos períodos 1, 2 e 3. Associe 1. Variação absoluta 1→2; 2. Variação percentual 2→3; 3. Variação percentual 1→3. A) +20; B) +8%; C) −10%. Qual a associação correta?",
+    "options": [
+      "1-A, 2-C, 3-B",
+      "1-B, 2-C, 3-A",
+      "1-A, 2-B, 3-C",
+      "1-C, 2-A, 3-B"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: 1→2: 120−100=+20 (A). 2→3: −12/120=−10% (C). 1→3: +8/100=+8% (B).",
+      "Incorreta: O primeiro item é diferença absoluta +20, não taxa de +8%.",
+      "Incorreta: A passagem 2→3 é queda de 10%, não aumento de 8%.",
+      "Incorreta: O primeiro item é +20 unidades, não −10%."
+    ],
+    "explanation": "1→2: 120−100=+20 (A). 2→3: −12/120=−10% (C). 1→3: +8/100=+8% (B).",
+    "trap": "Misturar diferença absoluta, porcentagem e diferentes bases de comparação.",
+    "newExample": "Para 50, 60, 54: diferença 1→2=+10, taxa 2→3=−10%, taxa 1→3=+8%.",
+    "challenge": "Qual a variação percentual do período 1 ao período 2?",
+    "concept": "Variação absoluta=final−inicial; variação percentual=(final−inicial)/inicial×100%, se inicial ≠0.",
+    "examTip": "A base percentual muda a cada comparação; +20% seguido de −20% não anula exatamente a mudança.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-005-01",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-005",
+    "topic": "Questões com múltiplas fontes de dados",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Um setor inicia com 30 casos pendentes, recebe 80 novos e conclui 70. Seu saldo final de pendências é de 180 casos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A soma 30+80+70 mistura entradas com saídas, produzindo valor incorreto.",
+      "Correta: Saldo final=30+80−70=40 casos; conclusões reduzem estoque, não são adicionadas."
+    ],
+    "explanation": "Saldo final=30+80−70=40 casos; conclusões reduzem estoque, não são adicionadas.",
+    "trap": "Somar saídas como se fossem novas entradas.",
+    "newExample": "Saldo inicial 10, entradas 20 e saídas 15 deixam saldo de 15.",
+    "challenge": "Qual saldo resultaria se fossem concluídos apenas 60 dos 80 novos casos?",
+    "concept": "Conferência de dados exige identificar unidade, período, denominador, categorias sobrepostas e a relação saldo final=saldo inicial+entradas−saídas.",
+    "examTip": "Antes de somar dados de fontes distintas, verifique se são parcelas novas ou detalhamentos do mesmo total.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-005-02",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-005",
+    "topic": "Questões com múltiplas fontes de dados",
+    "type": "caso",
+    "difficulty": "media",
+    "stem": "Um protocolo começa o mês com 20 solicitações pendentes. Durante o mês, entram 60 e são concluídas 50. Quantas permanecem pendentes ao final?",
+    "options": [
+      "10",
+      "20",
+      "30",
+      "80"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 10 desconsidera o estoque inicial de 20.",
+      "Incorreta: 20 reproduz o saldo inicial, ignorando os movimentos.",
+      "Correta: Saldo final=20 iniciais+60 entradas−50 concluídas=30 pendências.",
+      "Incorreta: 80 contabiliza entradas mas não desconta as 50 conclusões."
+    ],
+    "explanation": "Saldo final=20 iniciais+60 entradas−50 concluídas=30 pendências.",
+    "trap": "Misturar quantidade recebida no mês com saldo total disponível.",
+    "newExample": "Com saldo inicial 5, entradas 10 e conclusões 12, saldo final=3.",
+    "challenge": "Quantas conclusões seriam necessárias para encerrar o mês sem pendências?",
+    "concept": "Conferência de dados exige identificar unidade, período, denominador, categorias sobrepostas e a relação saldo final=saldo inicial+entradas−saídas.",
+    "examTip": "Antes de somar dados de fontes distintas, verifique se são parcelas novas ou detalhamentos do mesmo total.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-005-03",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-005",
+    "topic": "Questões com múltiplas fontes de dados",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Um relatório informa estoque inicial de 40 processos, 70 novos recebidos e 50 concluídos. A tabela das equipes informa 30 conclusões da equipe A e 20 da B, já incluídas nas 50 do relatório. Qual é o estoque final?",
+    "options": [
+      "10 processos",
+      "40 processos",
+      "60 processos",
+      "110 processos"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 10 resulta de descontar 50 duas vezes (40+70−50−50).",
+      "Incorreta: 40 ignora a diferença entre entradas e conclusões.",
+      "Correta: As 30+20 conclusões detalham o total 50, não são saídas adicionais. Saldo=40+70−50=60.",
+      "Incorreta: 110 soma estoque inicial e entradas sem descontar as 50 saídas."
+    ],
+    "explanation": "As 30+20 conclusões detalham o total 50, não são saídas adicionais. Saldo=40+70−50=60.",
+    "trap": "Dupla contagem dos mesmos registros porque aparecem em fontes diferentes.",
+    "newExample": "Saldo inicial 20, entradas 40, conclusões 30 já desagregadas por equipes deixam 30.",
+    "challenge": "Se o setor concluísse mais 10 processos após o relatório, qual seria o saldo?",
+    "concept": "Conferência de dados exige identificar unidade, período, denominador, categorias sobrepostas e a relação saldo final=saldo inicial+entradas−saídas.",
+    "examTip": "Antes de somar dados de fontes distintas, verifique se são parcelas novas ou detalhamentos do mesmo total.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-22-005-04",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-005",
+    "topic": "Questões com múltiplas fontes de dados",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Um setor tinha 15 processos pendentes, recebeu 85 novos e concluiu 60. A tabela de equipes detalha as 60 conclusões como 35 e 25. I. O saldo final é 40. II. As conclusões das equipes somam 60. III. O relatório e a tabela representam juntos 120 conclusões distintas. Qual sequência V/F?",
+    "options": [
+      "V, V, V",
+      "V, F, F",
+      "V, V, F",
+      "F, V, F"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: III é falsa porque a tabela desagrega o total do relatório.",
+      "Incorreta: II é verdadeira: 35+25=60.",
+      "Correta: Saldo=15+85−60=40. As equipes têm 35+25=60, mas são as mesmas 60 do relatório, não outras 60.",
+      "Incorreta: I é verdadeira: 15+85−60=40."
+    ],
+    "explanation": "Saldo=15+85−60=40. As equipes têm 35+25=60, mas são as mesmas 60 do relatório, não outras 60.",
+    "trap": "Tratar subtotal detalhado em outra fonte como observação adicional.",
+    "newExample": "Se 80 registros totais são divididos em grupos de 45 e 35, não existem 160 registros.",
+    "challenge": "Se a entrada caísse para 65, mantendo as conclusões, qual seria o saldo final?",
+    "concept": "Conferência de dados exige identificar unidade, período, denominador, categorias sobrepostas e a relação saldo final=saldo inicial+entradas−saídas.",
+    "examTip": "Antes de somar dados de fontes distintas, verifique se são parcelas novas ou detalhamentos do mesmo total.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  }
 ]);

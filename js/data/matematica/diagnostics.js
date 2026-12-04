@@ -544,4 +544,59 @@ export const MAT_DIAGNOSTICS = Object.freeze({
       "back": "Área do retângulo =80 m²; a abertura quadrada mede 9 m². A região restante possui 80−9=71 m²."
     }
   ]
+,
+  "MAT-21": [
+    {
+      "subtopicId": "MAT-21-001",
+      "front": "O que caracteriza um prisma reto e como calcular o volume de uma caixa retangular de 6 m por 3 m por 2 m?",
+      "back": "Prisma tem duas bases paralelas e congruentes. Em prisma reto, volume = área da base × altura. Na caixa retangular, V=6×3×2=36 m³; são três medidas de comprimento multiplicadas."
+    },
+    {
+      "subtopicId": "MAT-21-002",
+      "front": "Qual é o volume de um cubo de aresta 4 cm e de um cilindro de raio 3 cm e altura 5 cm?",
+      "back": "Cubo: V=a³=4³=64 cm³. Cilindro circular reto: V=πr²h=π×3²×5=45π cm³. Não esqueça de elevar somente o raio ao quadrado."
+    },
+    {
+      "subtopicId": "MAT-21-003",
+      "front": "Por que uma pirâmide e um cone com mesma base e altura de um prisma ou cilindro correspondente têm apenas um terço do volume?",
+      "back": "Para pirâmide e cone, V=A_base×h/3. A esfera tem fórmula específica V=4πr³/3. O fator 1/3 não vale para a esfera."
+    },
+    {
+      "subtopicId": "MAT-21-004",
+      "front": "Uma caixa retangular fechada tem dimensões 4, 3 e 2 cm. Como somar as áreas de suas seis faces?",
+      "back": "A área total de paralelepípedo fechado é 2(ab+ac+bc); para 4, 3 e 2: 2(12+8+6)=52 cm². Não confunda esse resultado com volume 24 cm³."
+    },
+    {
+      "subtopicId": "MAT-21-005",
+      "front": "Como converter o volume de um reservatório de 2 m por 1,5 m por 1 m para litros?",
+      "back": "Volume=2×1,5×1=3 m³. Como 1 m³=1.000 L, a capacidade máxima é 3.000 litros, desconsiderando paredes e espaço não preenchido."
+    }
+  ],
+  "MAT-22": [
+    {
+      "subtopicId": "MAT-22-001",
+      "front": "Uma tabela informa 8, 12 e 5 atendimentos em três turnos. Qual o total e qual a frequência relativa do segundo turno?",
+      "back": "Total=8+12+5=25 atendimentos. Frequência relativa do segundo turno=12/25=48%. A soma das frequências relativas deve ser 100%."
+    },
+    {
+      "subtopicId": "MAT-22-002",
+      "front": "Se as vendas de janeiro a março foram 30, 45 e 40 unidades, qual mês teve maior valor e qual foi a variação de fevereiro para março?",
+      "back": "Fevereiro teve o maior valor (45). De fevereiro para março houve redução de 5 unidades. Gráfico de linha destaca a evolução temporal; barras e colunas facilitam comparações."
+    },
+    {
+      "subtopicId": "MAT-22-003",
+      "front": "Em um gráfico de pizza, um setor de 72° representa qual percentual do total? Se o total é 150 pessoas, quantas estão nesse setor?",
+      "back": "72/360=20% do círculo; 20% de 150=30 pessoas. Em gráfico de setores, os ângulos centrais somam 360°."
+    },
+    {
+      "subtopicId": "MAT-22-004",
+      "front": "Uma quantidade passa de 80 para 100 e depois para 90. Qual o crescimento do primeiro ao segundo período e a queda do segundo ao terceiro?",
+      "back": "De 80 para 100: (100−80)/80=25% de aumento. De 100 para 90: (90−100)/100=−10% de variação, isto é, queda de 10%."
+    },
+    {
+      "subtopicId": "MAT-22-005",
+      "front": "Um relatório apresenta 90 pedidos recebidos, 60 concluídos e 15 ainda pendentes do mês anterior. É correto somar todos como novos pedidos?",
+      "back": "Não. Os 15 pendentes são estoque anterior, não entradas novas. É necessário distinguir fluxo de entrada, conclusão e saldo, evitando somar categorias ou períodos diferentes."
+    }
+  ]
 });
