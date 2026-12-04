@@ -10449,4 +10449,1165 @@ export const MAT_QUESTIONS = Object.freeze([
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }
+,
+  {
+    "id": "Q-MAT-19-001-01",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-001",
+    "topic": "Ângulos e retas paralelas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em duas retas paralelas cortadas por uma transversal, ângulos alternos internos são congruentes.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O paralelismo garante a igualdade das medidas de ângulos alternos internos.",
+      "Incorreta: A afirmação é verdadeira justamente por se tratar de retas paralelas."
+    ],
+    "explanation": "O paralelismo garante a igualdade das medidas de ângulos alternos internos.",
+    "trap": "Usar a propriedade sem conferir se as retas são paralelas.",
+    "newExample": "Se um alterno interno mede 48°, o outro também mede 48°.",
+    "challenge": "Se um colateral interno mede 48°, encontre seu par.",
+    "concept": "Ângulos complementares somam 90°; suplementares somam 180°; opostos pelo vértice são congruentes.",
+    "examTip": "Antes de aplicar a igualdade dos alternos internos, confirme que as retas são paralelas.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-001-02",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-001",
+    "topic": "Ângulos e retas paralelas",
+    "type": "vfseq",
+    "difficulty": "media",
+    "stem": "Julgue: I. Dois ângulos complementares somam 90°. II. Dois suplementares somam 180°. III. Ângulos opostos pelo vértice têm mesma medida. Qual a sequência?",
+    "options": [
+      "V, V, F",
+      "V, F, V",
+      "V, V, V",
+      "F, V, V"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: III é verdadeira: opostos pelo vértice são congruentes.",
+      "Incorreta: II é verdadeira: suplementares somam 180°.",
+      "Correta: As três propriedades são corretas: 90°, 180° e congruência dos opostos pelo vértice.",
+      "Incorreta: I é verdadeira: complementares somam 90°."
+    ],
+    "explanation": "As três propriedades são corretas: 90°, 180° e congruência dos opostos pelo vértice.",
+    "trap": "Confundir complementar (90°) com suplementar (180°).",
+    "newExample": "Se o ângulo vale 35°, seu complemento é 55° e seu suplemento é 145°.",
+    "challenge": "Explique por que um ângulo obtuso não pode ter complemento positivo.",
+    "concept": "Ângulos complementares somam 90°; suplementares somam 180°; opostos pelo vértice são congruentes.",
+    "examTip": "Antes de aplicar a igualdade dos alternos internos, confirme que as retas são paralelas.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-001-03",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-001",
+    "topic": "Ângulos e retas paralelas",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Duas ruas paralelas são cruzadas por uma transversal. Dois ângulos colaterais internos medem (3x+10)° e (2x+20)°. Quanto vale x?",
+    "options": [
+      "26",
+      "30",
+      "28",
+      "32"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: x=26 produz soma angular 160°, diferente de 180°.",
+      "Correta: Colaterais internos em paralelas são suplementares: 3x+10+2x+20=180, 5x=150, x=30.",
+      "Incorreta: x=28 gera soma angular 170°, diferente de 180°.",
+      "Incorreta: x=32 gera soma angular 190°, não suplementar."
+    ],
+    "explanation": "Colaterais internos em paralelas são suplementares: 3x+10+2x+20=180, 5x=150, x=30.",
+    "trap": "Tomar colaterais internos como ângulos iguais em vez de suplementares.",
+    "newExample": "Se os dois ângulos são 4x e 2x+30, então 6x+30=180 e x=25.",
+    "challenge": "Calcule as medidas dos dois ângulos para x=30.",
+    "concept": "Ângulos complementares somam 90°; suplementares somam 180°; opostos pelo vértice são congruentes.",
+    "examTip": "Antes de aplicar a igualdade dos alternos internos, confirme que as retas são paralelas.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-001-04",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-001",
+    "topic": "Ângulos e retas paralelas",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Duas retas paralelas são cortadas por uma transversal. Um ângulo agudo mede 58°. I. O alterno interno correspondente mede 58°. II. O seu adjacente linear mede 122°. III. Seu complemento mede 32°. Assinale.",
+    "options": [
+      "Apenas I e II",
+      "Apenas I e III",
+      "I, II e III",
+      "Apenas II e III"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: III também é verdadeira porque 58+32=90.",
+      "Incorreta: II também é verdadeira porque 58+122=180.",
+      "Correta: Alterno interno=58°, suplementar=180−58=122° e complemento=90−58=32°; as três proposições valem.",
+      "Incorreta: I também é verdadeira por paralelismo."
+    ],
+    "explanation": "Alterno interno=58°, suplementar=180−58=122° e complemento=90−58=32°; as três proposições valem.",
+    "trap": "Confundir pares geométricos com operações diferentes entre 90° e 180°.",
+    "newExample": "Para ângulo de 40°, suplemento 140° e complemento 50°.",
+    "challenge": "Que aconteceria com o complemento se o ângulo fosse obtuso?",
+    "concept": "Ângulos complementares somam 90°; suplementares somam 180°; opostos pelo vértice são congruentes.",
+    "examTip": "Antes de aplicar a igualdade dos alternos internos, confirme que as retas são paralelas.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-002-01",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-002",
+    "topic": "Triângulos: tipos e soma dos ângulos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Três segmentos com medidas 4 cm, 5 cm e 9 cm podem formar um triângulo não degenerado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A igualdade na soma dos menores com o maior impede um triângulo de área positiva.",
+      "Correta: A desigualdade triangular é estrita: 4+5=9, logo os segmentos ficam alinhados e não formam triângulo."
+    ],
+    "explanation": "A desigualdade triangular é estrita: 4+5=9, logo os segmentos ficam alinhados e não formam triângulo.",
+    "trap": "Aceitar igualdade em vez de exigir soma estritamente maior.",
+    "newExample": "Lados 4, 5 e 8 formam triângulo porque 4+5>8.",
+    "challenge": "Verifique se 7, 8 e 16 podem formar triângulo.",
+    "concept": "Num triângulo euclidiano, A+B+C=180° e cada lado é menor que a soma dos outros dois.",
+    "examTip": "Use desigualdade triangular estrita; se a soma de dois lados for igual ao terceiro, não existe triângulo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-002-02",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-002",
+    "topic": "Triângulos: tipos e soma dos ângulos",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Dois ângulos internos de um triângulo medem 45° e 65°. Qual é o terceiro ângulo?",
+    "options": [
+      "60°",
+      "65°",
+      "70°",
+      "80°"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 60° somado a 45° e 65° dá apenas 170°.",
+      "Incorreta: 65° não completa a soma de 180°, mas gera 175°.",
+      "Correta: A soma interna é 180°: 180−45−65=70°.",
+      "Incorreta: 80° geraria total de 190°, acima de 180°."
+    ],
+    "explanation": "A soma interna é 180°: 180−45−65=70°.",
+    "trap": "Achar que a soma interna vale 360° como a de um quadrilátero.",
+    "newExample": "Se dois ângulos medem 40° e 80°, o terceiro é 60°.",
+    "challenge": "Classifique um triângulo cujos ângulos são 45°, 65° e 70°.",
+    "concept": "Num triângulo euclidiano, A+B+C=180° e cada lado é menor que a soma dos outros dois.",
+    "examTip": "Use desigualdade triangular estrita; se a soma de dois lados for igual ao terceiro, não existe triângulo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-002-03",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-002",
+    "topic": "Triângulos: tipos e soma dos ângulos",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Um triângulo isósceles possui ângulo do vértice igual a 44°. Julgue: I. Cada ângulo da base vale 68°. II. É acutângulo. III. Seus três lados têm a mesma medida. Qual sequência V/F?",
+    "options": [
+      "V, V, F",
+      "V, F, V",
+      "F, V, F",
+      "V, V, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Os ângulos da base são (180−44)/2=68°. Todos são agudos, mas isósceles não exige três lados iguais.",
+      "Incorreta: II é verdadeira, pois 44° e 68° são agudos; III é falsa.",
+      "Incorreta: I é verdadeira por simetria, e III é falsa.",
+      "Incorreta: Três lados iguais definiriam equilátero de 60°, incompatível com 44°."
+    ],
+    "explanation": "Os ângulos da base são (180−44)/2=68°. Todos são agudos, mas isósceles não exige três lados iguais.",
+    "trap": "Confundir triângulo isósceles com equilátero.",
+    "newExample": "Se vértice mede 80°, a base possui ângulos de 50°.",
+    "challenge": "O mesmo triângulo seria equilátero? Justifique.",
+    "concept": "Num triângulo euclidiano, A+B+C=180° e cada lado é menor que a soma dos outros dois.",
+    "examTip": "Use desigualdade triangular estrita; se a soma de dois lados for igual ao terceiro, não existe triângulo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-002-04",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-002",
+    "topic": "Triângulos: tipos e soma dos ângulos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma estrutura triangular tem ângulos internos x°, (2x+10)° e (3x−10)°. Qual o maior ângulo interno?",
+    "options": [
+      "80°",
+      "90°",
+      "70°",
+      "100°"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A soma é x+2x+10+3x−10=6x=180, logo x=30; ângulos 30°,70°,80°.",
+      "Incorreta: 90° surgiria de adotar um x maior que 30.",
+      "Incorreta: 70° é o segundo ângulo, não o maior.",
+      "Incorreta: 100° não resulta de x=30 na expressão 3x−10."
+    ],
+    "explanation": "A soma é x+2x+10+3x−10=6x=180, logo x=30; ângulos 30°,70°,80°.",
+    "trap": "Resolver a equação mas não identificar qual expressão é a maior.",
+    "newExample": "Se ângulos são x, x+20 e x+40, então x=40 e o maior vale 80°.",
+    "challenge": "Classifique pelos ângulos o triângulo 30°,70°,80°.",
+    "concept": "Num triângulo euclidiano, A+B+C=180° e cada lado é menor que a soma dos outros dois.",
+    "examTip": "Use desigualdade triangular estrita; se a soma de dois lados for igual ao terceiro, não existe triângulo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-003-01",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-003",
+    "topic": "Congruência e semelhança básicas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Dois triângulos que possuem os três ângulos correspondentes iguais são necessariamente congruentes.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Igualdade dos ângulos não assegura igualdade dos lados: um pode ser ampliação do outro.",
+      "Correta: Três ângulos iguais garantem semelhança (AAA), mas os triângulos podem ter tamanhos diferentes."
+    ],
+    "explanation": "Três ângulos iguais garantem semelhança (AAA), mas os triângulos podem ter tamanhos diferentes.",
+    "trap": "Tratar semelhança como se fosse congruência.",
+    "newExample": "Triângulos de lados 3,4,5 e 6,8,10 têm os mesmos ângulos, mas não são congruentes.",
+    "challenge": "Diga qual medida precisa coincidir para garantir a mesma escala.",
+    "concept": "Triângulos semelhantes têm ângulos correspondentes iguais e lados correspondentes proporcionais; congruentes possuem lados correspondentes iguais.",
+    "examTip": "Igualdade de ângulos caracteriza semelhança, não igualdade obrigatória de tamanhos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-003-02",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-003",
+    "topic": "Congruência e semelhança básicas",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Triângulos semelhantes têm razão de comprimentos 2:3 (menor:maior). Se um lado do menor mede 8 cm, o correspondente no maior mede ____ cm.",
+    "options": [
+      "10",
+      "12",
+      "14",
+      "16"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 10 não preserva a proporção 2:3 entre 8 e o correspondente.",
+      "Correta: A razão 2:3 implica 8×3/2=12 cm no maior triângulo.",
+      "Incorreta: 14 implica razão 4:7, diferente de 2:3.",
+      "Incorreta: 16 corresponderia a razão 1:2, não 2:3."
+    ],
+    "explanation": "A razão 2:3 implica 8×3/2=12 cm no maior triângulo.",
+    "trap": "Inverter a razão ou somar 3 em vez de multiplicar por 3/2.",
+    "newExample": "Se lado menor vale 6 e a razão é 3:5, maior corresponde a 10.",
+    "challenge": "Qual seria a medida menor correspondente a 24 no maior?",
+    "concept": "Triângulos semelhantes têm ângulos correspondentes iguais e lados correspondentes proporcionais; congruentes possuem lados correspondentes iguais.",
+    "examTip": "Igualdade de ângulos caracteriza semelhança, não igualdade obrigatória de tamanhos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-003-03",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-003",
+    "topic": "Congruência e semelhança básicas",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Dois triângulos semelhantes têm lados correspondentes de 6 cm e 15 cm. Se a área do menor vale 24 cm², qual é a área do maior?",
+    "options": [
+      "60 cm²",
+      "96 cm²",
+      "150 cm²",
+      "240 cm²"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 60 multiplica a área pela razão linear, erro clássico.",
+      "Incorreta: 96 usa fator 4, mas a razão quadrática correta é 6,25.",
+      "Correta: A razão linear é 15/6=2,5. Áreas variam com seu quadrado: 24×2,5²=24×6,25=150 cm².",
+      "Incorreta: 240 aplica fator 10, que não corresponde ao quadrado da razão 2,5."
+    ],
+    "explanation": "A razão linear é 15/6=2,5. Áreas variam com seu quadrado: 24×2,5²=24×6,25=150 cm².",
+    "trap": "Multiplicar área pelo fator linear e esquecer o quadrado.",
+    "newExample": "Uma ampliação de 3 vezes o lado aumenta a área 9 vezes.",
+    "challenge": "Qual a razão entre os perímetros desses triângulos?",
+    "concept": "Triângulos semelhantes têm ângulos correspondentes iguais e lados correspondentes proporcionais; congruentes possuem lados correspondentes iguais.",
+    "examTip": "Igualdade de ângulos caracteriza semelhança, não igualdade obrigatória de tamanhos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-003-04",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-003",
+    "topic": "Congruência e semelhança básicas",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Um triângulo menor possui lado 4 cm, perímetro 14 cm e área 8 cm². Outro triângulo semelhante tem razão linear de ampliação 3. Associe: 1. Lado correspondente; 2. Perímetro; 3. Área. A) 72 cm²; B) 12 cm; C) 42 cm. Qual associação?",
+    "options": [
+      "1-A, 2-C, 3-B",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-A, 3-C"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Lado é grandeza linear e não possui valor 72 cm².",
+      "Correta: O lado é 4×3=12 cm (B); perímetro 14×3=42 cm (C); área 8×3²=72 cm² (A).",
+      "Incorreta: Perímetro deveria valer 42 cm e lado 12 cm.",
+      "Incorreta: Área deve medir 72 cm²; perímetro não mede 72 cm²."
+    ],
+    "explanation": "O lado é 4×3=12 cm (B); perímetro 14×3=42 cm (C); área 8×3²=72 cm² (A).",
+    "trap": "Misturar grandezas lineares e quadráticas nas proporções geométricas.",
+    "newExample": "Com fator linear 2, lado e perímetro duplicam, mas área quadruplica.",
+    "challenge": "Qual seria a nova área se a razão linear fosse 4?",
+    "concept": "Triângulos semelhantes têm ângulos correspondentes iguais e lados correspondentes proporcionais; congruentes possuem lados correspondentes iguais.",
+    "examTip": "Igualdade de ângulos caracteriza semelhança, não igualdade obrigatória de tamanhos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-004-01",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-004",
+    "topic": "Teorema de Pitágoras",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em um triângulo retângulo com catetos de 5 cm e 12 cm, a hipotenusa mede 17 cm.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Somar 5+12 ignora o cálculo dos quadrados e da raiz exigido por Pitágoras.",
+      "Correta: Pitágoras: √(5²+12²)=√169=13 cm; 17 cm seria a soma aritmética dos catetos."
+    ],
+    "explanation": "Pitágoras: √(5²+12²)=√169=13 cm; 17 cm seria a soma aritmética dos catetos.",
+    "trap": "Somar os catetos em vez de usar a raiz da soma dos quadrados.",
+    "newExample": "Catetos 6 e 8 têm hipotenusa √(36+64)=10.",
+    "challenge": "Calcule a hipotenusa quando os catetos medem 9 e 12.",
+    "concept": "Em triângulo retângulo, hipotenusa²=cateto₁²+cateto₂²; a hipotenusa é o maior lado.",
+    "examTip": "Identifique primeiro o ângulo reto e o maior lado; nunca use Pitágoras indiscriminadamente.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-004-02",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-004",
+    "topic": "Teorema de Pitágoras",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Um triângulo retângulo possui hipotenusa 13 cm e um cateto 5 cm. Qual a medida do outro cateto?",
+    "options": [
+      "8 cm",
+      "10 cm",
+      "12 cm",
+      "18 cm"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 8 é a diferença 13−5, sem elevar ao quadrado.",
+      "Incorreta: 10 não satisfaz 5²+10²=13².",
+      "Correta: O cateto vale √(13²−5²)=√(169−25)=√144=12 cm.",
+      "Incorreta: 18 é soma de hipotenusa e cateto, incompatível com o maior lado."
+    ],
+    "explanation": "O cateto vale √(13²−5²)=√(169−25)=√144=12 cm.",
+    "trap": "Somar ou subtrair diretamente os comprimentos em Pitágoras.",
+    "newExample": "Com hipotenusa 10 e cateto 6, o outro cateto é 8.",
+    "challenge": "Qual seria a hipotenusa de um triângulo de catetos 12 e 16?",
+    "concept": "Em triângulo retângulo, hipotenusa²=cateto₁²+cateto₂²; a hipotenusa é o maior lado.",
+    "examTip": "Identifique primeiro o ângulo reto e o maior lado; nunca use Pitágoras indiscriminadamente.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-004-03",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-004",
+    "topic": "Teorema de Pitágoras",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma escada de 10 m encosta em parede vertical, com pé a 6 m da parede, em piso horizontal. A que altura chega a extremidade superior?",
+    "options": [
+      "6 m",
+      "8 m",
+      "10 m",
+      "12 m"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 6 m é a distância horizontal fornecida, não a altura.",
+      "Correta: A escada é hipotenusa: h²+6²=10²; h²=64 e h=8 m.",
+      "Incorreta: 10 m é o comprimento inclinado da escada, não a altura vertical.",
+      "Incorreta: 12 m excede a hipotenusa, que precisa ser o maior lado."
+    ],
+    "explanation": "A escada é hipotenusa: h²+6²=10²; h²=64 e h=8 m.",
+    "trap": "Tratar comprimento inclinado como altura vertical.",
+    "newExample": "Escada de 13 m a 5 m da parede alcança 12 m de altura.",
+    "challenge": "Se o pé afastar-se de 6 m para 8 m, com escada de 10 m, qual a nova altura?",
+    "concept": "Em triângulo retângulo, hipotenusa²=cateto₁²+cateto₂²; a hipotenusa é o maior lado.",
+    "examTip": "Identifique primeiro o ângulo reto e o maior lado; nunca use Pitágoras indiscriminadamente.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-004-04",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-004",
+    "topic": "Teorema de Pitágoras",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Considere um triângulo de lados 8, 15 e 17. I. É retângulo. II. O lado 17 é hipotenusa. III. Seu perímetro é 42. Julgue V/F.",
+    "options": [
+      "V, V, F",
+      "V, F, V",
+      "F, V, V",
+      "V, V, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: 8²+15²=64+225=289=17²; hipotenusa 17; perímetro 8+15+17=40, não 42.",
+      "Incorreta: O perímetro verdadeiro vale 40, de modo que III é falsa.",
+      "Incorreta: O maior lado 17 é a hipotenusa, então II é verdadeira.",
+      "Incorreta: III é falsa: soma dos lados vale 40 e não 42."
+    ],
+    "explanation": "8²+15²=64+225=289=17²; hipotenusa 17; perímetro 8+15+17=40, não 42.",
+    "trap": "Confundir a condição pitagórica com o cálculo do perímetro.",
+    "newExample": "Para lados 6,8,10, temos triângulo retângulo e perímetro 24.",
+    "challenge": "Qual é a área do triângulo de lados 8,15,17?",
+    "concept": "Em triângulo retângulo, hipotenusa²=cateto₁²+cateto₂²; a hipotenusa é o maior lado.",
+    "examTip": "Identifique primeiro o ângulo reto e o maior lado; nunca use Pitágoras indiscriminadamente.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-005-01",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-005",
+    "topic": "Perímetros, diagonais e problemas geométricos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Um retângulo de lados 7 cm e 4 cm possui perímetro de 22 cm.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: P=2(7+4)=22 cm; a medida corresponde ao comprimento do contorno.",
+      "Incorreta: O valor 22 está correto pela soma 7+4+7+4."
+    ],
+    "explanation": "P=2(7+4)=22 cm; a medida corresponde ao comprimento do contorno.",
+    "trap": "Confundir perímetro 2(a+b) com área a×b.",
+    "newExample": "Um retângulo 9×2 tem perímetro 2(9+2)=22 unidades.",
+    "challenge": "Qual seria o perímetro se um lado passasse de 4 para 6?",
+    "concept": "Perímetro é a soma das medidas do contorno; diagonal de retângulo liga vértices opostos e vale √(a²+b²).",
+    "examTip": "Perímetro soma o contorno. Diagonal não é aresta do contorno; para retângulo, usa Pitágoras.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-005-02",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-005",
+    "topic": "Perímetros, diagonais e problemas geométricos",
+    "type": "associacao",
+    "difficulty": "media",
+    "stem": "Em um quadrado de lado 5 cm, associe: 1. Perímetro; 2. Área; 3. Diagonal. Valores: A) 25 cm²; B) 5√2 cm; C) 20 cm. Qual associação está correta?",
+    "options": [
+      "1-A, 2-C, 3-B",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-A, 3-C"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O item 1 precisa ter unidade linear, não cm².",
+      "Correta: Perímetro=4×5=20 cm (C); área=5²=25 cm² (A); diagonal=5√2 cm (B).",
+      "Incorreta: O item 2 indica área e deve corresponder a cm².",
+      "Incorreta: Diagonal não vale 20 cm; é 5√2 cm."
+    ],
+    "explanation": "Perímetro=4×5=20 cm (C); área=5²=25 cm² (A); diagonal=5√2 cm (B).",
+    "trap": "Desconsiderar as unidades ao associar grandezas.",
+    "newExample": "Para lado 4, o quadrado tem perímetro 16, área 16 e diagonal 4√2.",
+    "challenge": "Faça a mesma associação para lado 6 cm.",
+    "concept": "Perímetro é a soma das medidas do contorno; diagonal de retângulo liga vértices opostos e vale √(a²+b²).",
+    "examTip": "Perímetro soma o contorno. Diagonal não é aresta do contorno; para retângulo, usa Pitágoras.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-005-03",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-005",
+    "topic": "Perímetros, diagonais e problemas geométricos",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Um retângulo possui perímetro de 46 cm. Seu comprimento é 5 cm maior que a largura. Qual é sua diagonal?",
+    "options": [
+      "√253 cm",
+      "√269 cm",
+      "√277 cm",
+      "√289 cm"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: √253 não é a soma dos quadrados de 9 e 14.",
+      "Incorreta: √269 não é igual a 81+196.",
+      "Correta: 2(c+l)=46, então c+l=23 e c=l+5; l=9, c=14. Diagonal=√(9²+14²)=√277 cm.",
+      "Incorreta: √289=17 supõe catetos 8 e 15, cujas dimensões não satisfazem c−l=5."
+    ],
+    "explanation": "2(c+l)=46, então c+l=23 e c=l+5; l=9, c=14. Diagonal=√(9²+14²)=√277 cm.",
+    "trap": "Achar dimensões pelo semiperímetro mas não conferir a diferença de lados.",
+    "newExample": "Se soma dos lados é 17 e diferença é 7, lados 5 e 12 dão diagonal 13.",
+    "challenge": "Determine a área do retângulo de lados 9 e 14.",
+    "concept": "Perímetro é a soma das medidas do contorno; diagonal de retângulo liga vértices opostos e vale √(a²+b²).",
+    "examTip": "Perímetro soma o contorno. Diagonal não é aresta do contorno; para retângulo, usa Pitágoras.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-19-005-04",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-005",
+    "topic": "Perímetros, diagonais e problemas geométricos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma cerca deve contornar um terreno retangular de 18 m por 12 m, mas terá um portão de 3 m que dispensa cerca. Quantos metros de cerca serão necessários?",
+    "options": [
+      "60 m",
+      "57 m",
+      "54 m",
+      "63 m"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 60 m é o contorno completo, antes de descontar o portão.",
+      "Correta: Perímetro=2(18+12)=60 m; desconta-se a abertura do portão de 3 m: 60−3=57 m.",
+      "Incorreta: 54 m desconta duas vezes a mesma abertura de 3 m.",
+      "Incorreta: 63 m soma o portão ao perímetro, mas ele substitui trecho da cerca."
+    ],
+    "explanation": "Perímetro=2(18+12)=60 m; desconta-se a abertura do portão de 3 m: 60−3=57 m.",
+    "trap": "Confundir a área em m² com o perímetro em metros.",
+    "newExample": "Um terreno 10×8 com portão de 2 m exige 36−2=34 m de cerca.",
+    "challenge": "Se o mesmo terreno tivesse dois portões de 2 m cada, quanto cercar?",
+    "concept": "Perímetro é a soma das medidas do contorno; diagonal de retângulo liga vértices opostos e vale √(a²+b²).",
+    "examTip": "Perímetro soma o contorno. Diagonal não é aresta do contorno; para retângulo, usa Pitágoras.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-001-01",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-001",
+    "topic": "Quadriláteros e polígonos usuais",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Todo losango é um quadrado, pois suas quatro medidas de lados são iguais.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Quatro lados congruentes não tornam todos os ângulos necessariamente retos.",
+      "Correta: O losango exige quatro lados iguais, mas seus ângulos podem não ser retos; o quadrado exige também quatro ângulos de 90°."
+    ],
+    "explanation": "O losango exige quatro lados iguais, mas seus ângulos podem não ser retos; o quadrado exige também quatro ângulos de 90°.",
+    "trap": "Confundir condição suficiente de quadrado com condição de losango.",
+    "newExample": "Um losango com ângulos de 60° e 120° não é quadrado.",
+    "challenge": "Todo quadrado é losango? Justifique a relação entre as classes.",
+    "concept": "A soma dos ângulos internos de polígono convexo de n lados é (n−2)×180°; paralelogramos têm lados opostos paralelos e iguais.",
+    "examTip": "Quando o enunciado menciona trapézio, confira a convenção adotada; para ângulos, identifique o número de lados.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-001-02",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-001",
+    "topic": "Quadriláteros e polígonos usuais",
+    "type": "afirmacoes",
+    "difficulty": "media",
+    "stem": "Sobre polígonos convexos: I. Um pentágono tem soma interna de 540°. II. Um quadrilátero tem soma interna de 360°. III. Um hexágono tem soma interna de 900°. Quais afirmativas são corretas?",
+    "options": [
+      "Apenas I",
+      "Apenas I e II",
+      "Apenas II e III",
+      "I, II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: II também é correta porque (4−2)180°=360°.",
+      "Correta: S=(n−2)180°: pentágono=540°, quadrilátero=360° e hexágono=720°, não 900°.",
+      "Incorreta: III é incorreta porque (6−2)180°=720°.",
+      "Incorreta: III não é verdadeira; 900° é soma interna de heptágono."
+    ],
+    "explanation": "S=(n−2)180°: pentágono=540°, quadrilátero=360° e hexágono=720°, não 900°.",
+    "trap": "Usar n×180° em vez de (n−2)×180°.",
+    "newExample": "Heptágono convexo tem (7−2)×180°=900°.",
+    "challenge": "Qual a soma interna de um octógono convexo?",
+    "concept": "A soma dos ângulos internos de polígono convexo de n lados é (n−2)×180°; paralelogramos têm lados opostos paralelos e iguais.",
+    "examTip": "Quando o enunciado menciona trapézio, confira a convenção adotada; para ângulos, identifique o número de lados.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-001-03",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-001",
+    "topic": "Quadriláteros e polígonos usuais",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe cada polígono convexo à soma dos ângulos internos: 1. Pentágono; 2. Hexágono; 3. Octógono. A) 1.080°; B) 540°; C) 720°. Qual associação correta?",
+    "options": [
+      "1-C, 2-B, 3-A",
+      "1-B, 2-C, 3-A",
+      "1-A, 2-C, 3-B",
+      "1-B, 2-A, 3-C"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Pentágono tem 540°, não 720°; hexágono tem 720°, não 540°.",
+      "Correta: Pentágono (5−2)180=540° (B); hexágono=720° (C); octógono (8−2)180=1.080° (A).",
+      "Incorreta: Octógono tem 1.080° e pentágono não corresponde a esse valor.",
+      "Incorreta: Hexágono tem 720°, e não 1.080°."
+    ],
+    "explanation": "Pentágono (5−2)180=540° (B); hexágono=720° (C); octógono (8−2)180=1.080° (A).",
+    "trap": "Confundir quantidade de vértices com quantidade de triângulos n−2.",
+    "newExample": "Decágono convexo tem (10−2)180°=1.440°.",
+    "challenge": "Encontre a soma interna de um eneágono.",
+    "concept": "A soma dos ângulos internos de polígono convexo de n lados é (n−2)×180°; paralelogramos têm lados opostos paralelos e iguais.",
+    "examTip": "Quando o enunciado menciona trapézio, confira a convenção adotada; para ângulos, identifique o número de lados.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-001-04",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-001",
+    "topic": "Quadriláteros e polígonos usuais",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma praça tem formato de polígono convexo com todos os seus nove lados. Qual é a soma de seus ângulos internos?",
+    "options": [
+      "1.080°",
+      "1.260°",
+      "1.440°",
+      "1.620°"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 1.080° corresponde a oito lados, pois (8−2)180=1.080°.",
+      "Correta: Polígono de nove lados: S=(9−2)×180°=7×180°=1.260°.",
+      "Incorreta: 1.440° corresponde a dez lados, e não nove.",
+      "Incorreta: 1.620° corresponde a onze lados, não nove."
+    ],
+    "explanation": "Polígono de nove lados: S=(9−2)×180°=7×180°=1.260°.",
+    "trap": "Substituir n por n−1 ou n−3 na fórmula de soma.",
+    "newExample": "Polígono de sete lados tem (7−2)×180°=900°.",
+    "challenge": "Quantas diagonais partem de um único vértice desse eneágono?",
+    "concept": "A soma dos ângulos internos de polígono convexo de n lados é (n−2)×180°; paralelogramos têm lados opostos paralelos e iguais.",
+    "examTip": "Quando o enunciado menciona trapézio, confira a convenção adotada; para ângulos, identifique o número de lados.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-002-01",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-002",
+    "topic": "Perímetros e áreas de retângulos e triângulos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Um triângulo de base 12 cm e altura perpendicular 5 cm tem área de 30 cm².",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A=base×altura/2=12×5/2=30 cm².",
+      "Incorreta: Dividir o produto base×altura por dois produz 30 cm², portanto a afirmação é correta."
+    ],
+    "explanation": "A=base×altura/2=12×5/2=30 cm².",
+    "trap": "Deixar de dividir por dois no cálculo da área triangular.",
+    "newExample": "Base 8 e altura 3 dão área 8×3/2=12 unidades quadradas.",
+    "challenge": "Qual altura deve ter triângulo de área 36 cm² e base 12 cm?",
+    "concept": "Retângulo: A=base×altura e P=2(base+altura). Triângulo: A=base×altura perpendicular/2.",
+    "examTip": "Triângulo usa altura perpendicular; não substitua pela medida de um lado oblíquo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-002-02",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-002",
+    "topic": "Perímetros e áreas de retângulos e triângulos",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Um retângulo de comprimento 9 m e largura 4 m tem área igual a:",
+    "options": [
+      "13 m²",
+      "26 m²",
+      "36 m²",
+      "72 m²"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 13 é a soma dos lados, mas área exige o produto.",
+      "Incorreta: 26 corresponde ao perímetro 2(9+4), não à área.",
+      "Correta: A=9×4=36 m²; comprimento e largura são perpendiculares.",
+      "Incorreta: 72 é o dobro da área verdadeira."
+    ],
+    "explanation": "A=9×4=36 m²; comprimento e largura são perpendiculares.",
+    "trap": "Trocar área, perímetro ou o dobro da área.",
+    "newExample": "Um retângulo 6×7 ocupa 42 m².",
+    "challenge": "Que perímetro tem o retângulo de 9 m por 4 m?",
+    "concept": "Retângulo: A=base×altura e P=2(base+altura). Triângulo: A=base×altura perpendicular/2.",
+    "examTip": "Triângulo usa altura perpendicular; não substitua pela medida de um lado oblíquo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-002-03",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-002",
+    "topic": "Perímetros e áreas de retângulos e triângulos",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Um triângulo retângulo tem catetos de 9 e 12 cm. Julgue: I. Sua área é 54 cm². II. Sua hipotenusa mede 15 cm. III. Seu perímetro mede 36 cm. Qual sequência V/F?",
+    "options": [
+      "V, V, F",
+      "V, F, V",
+      "F, V, V",
+      "V, V, V"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: III também é correta, pois 9+12+15=36.",
+      "Incorreta: II é verdadeira pela tripla 9-12-15.",
+      "Incorreta: I é verdadeira porque os catetos são perpendiculares.",
+      "Correta: A=9×12/2=54 cm²; hipotenusa=√(81+144)=15 cm; perímetro=9+12+15=36 cm."
+    ],
+    "explanation": "A=9×12/2=54 cm²; hipotenusa=√(81+144)=15 cm; perímetro=9+12+15=36 cm.",
+    "trap": "Confundir 9×12 (área do retângulo) com área do triângulo.",
+    "newExample": "Catetos 3 e 4: área 6, hipotenusa 5 e perímetro 12.",
+    "challenge": "Calcule os três valores para catetos 5 e 12.",
+    "concept": "Retângulo: A=base×altura e P=2(base+altura). Triângulo: A=base×altura perpendicular/2.",
+    "examTip": "Triângulo usa altura perpendicular; não substitua pela medida de um lado oblíquo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-002-04",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-002",
+    "topic": "Perímetros e áreas de retângulos e triângulos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um terreno retangular tem 12 m de comprimento e perímetro de 40 m. Qual é sua área?",
+    "options": [
+      "80 m²",
+      "96 m²",
+      "120 m²",
+      "144 m²"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 80 corresponde a 10×8, com comprimento incorreto.",
+      "Correta: 2(12+l)=40, logo l=8 m. Assim, A=12×8=96 m².",
+      "Incorreta: 120 supõe largura 10, que daria perímetro 44.",
+      "Incorreta: 144 usa largura 12, mas daria perímetro 48."
+    ],
+    "explanation": "2(12+l)=40, logo l=8 m. Assim, A=12×8=96 m².",
+    "trap": "Usar o perímetro diretamente como se fosse a área.",
+    "newExample": "Retângulo com P=30 e lado 9 tem outro lado 6 e área 54.",
+    "challenge": "Se o perímetro fosse 44 m, com comprimento 12, qual seria a nova área?",
+    "concept": "Retângulo: A=base×altura e P=2(base+altura). Triângulo: A=base×altura perpendicular/2.",
+    "examTip": "Triângulo usa altura perpendicular; não substitua pela medida de um lado oblíquo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-003-01",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-003",
+    "topic": "Áreas de paralelogramos e trapézios",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Um paralelogramo de base 10 cm e altura perpendicular 6 cm tem área de 30 cm².",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Divisão por dois não se aplica ao paralelogramo inteiro: o resultado correto é 60 cm².",
+      "Correta: A área é base vezes altura: 10×6=60 cm²; dividir por dois seria fórmula de triângulo."
+    ],
+    "explanation": "A área é base vezes altura: 10×6=60 cm²; dividir por dois seria fórmula de triângulo.",
+    "trap": "Aplicar indevidamente a divisão por dois na fórmula do paralelogramo.",
+    "newExample": "Com base 8 e altura 5, a área do paralelogramo é 40 cm².",
+    "challenge": "Que base tem paralelogramo de área 72 cm² e altura 9?",
+    "concept": "Paralelogramo: A=b×h; trapézio: A=(B+b)h/2; losango: A=Dd/2 pelas diagonais.",
+    "examTip": "Lado oblíquo não é altura, a menos que seja perpendicular à base; atenção a essa armadilha.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-003-02",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-003",
+    "topic": "Áreas de paralelogramos e trapézios",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Um trapézio tem bases paralelas 14 cm e 8 cm e altura perpendicular 5 cm. Sua área é ____ cm².",
+    "options": [
+      "45",
+      "55",
+      "65",
+      "110"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 45 resultaria de usar a soma das bases como 18 em vez de 22.",
+      "Correta: A=(B+b)×h/2=(14+8)×5/2=22×2,5=55 cm².",
+      "Incorreta: 65 seria área de trapézio com bases somando 26, não 22.",
+      "Incorreta: 110 ignora a divisão por dois da média das bases."
+    ],
+    "explanation": "A=(B+b)×h/2=(14+8)×5/2=22×2,5=55 cm².",
+    "trap": "Esquecer média das bases ou confundir altura com o lado oblíquo.",
+    "newExample": "Com bases 10 e 6 e altura 3, A=(10+6)3/2=24.",
+    "challenge": "Qual seria a área se a altura aumentasse de 5 para 8?",
+    "concept": "Paralelogramo: A=b×h; trapézio: A=(B+b)h/2; losango: A=Dd/2 pelas diagonais.",
+    "examTip": "Lado oblíquo não é altura, a menos que seja perpendicular à base; atenção a essa armadilha.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-003-03",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-003",
+    "topic": "Áreas de paralelogramos e trapézios",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe cada figura à área: 1. Paralelogramo base 9 e altura 4; 2. Trapézio bases 10 e 6, altura 5; 3. Losango diagonais 12 e 8. A) 48; B) 36; C) 40. Qual associação?",
+    "options": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Paralelogramo não tem área 48, mas 36.",
+      "Correta: Paralelogramo 9×4=36 (B); trapézio (10+6)×5/2=40 (C); losango 12×8/2=48 (A).",
+      "Incorreta: Paralelogramo não vale 40; o trapézio vale 40.",
+      "Incorreta: Trapézio não vale 48 e losango não vale 40."
+    ],
+    "explanation": "Paralelogramo 9×4=36 (B); trapézio (10+6)×5/2=40 (C); losango 12×8/2=48 (A).",
+    "trap": "Usar a mesma fórmula de área para todas as figuras.",
+    "newExample": "Losango de diagonais 10 e 6 tem área 30.",
+    "challenge": "Verifique as áreas se todas as alturas fossem duplicadas.",
+    "concept": "Paralelogramo: A=b×h; trapézio: A=(B+b)h/2; losango: A=Dd/2 pelas diagonais.",
+    "examTip": "Lado oblíquo não é altura, a menos que seja perpendicular à base; atenção a essa armadilha.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-003-04",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-003",
+    "topic": "Áreas de paralelogramos e trapézios",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um canteiro tem forma de trapézio cujas bases paralelas medem 18 m e 10 m. A altura perpendicular é de 6 m. Qual sua área?",
+    "options": [
+      "56 m²",
+      "72 m²",
+      "84 m²",
+      "168 m²"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 56 corresponderia a usar altura 4, não 6.",
+      "Incorreta: 72 não corresponde à média das bases, 14, multiplicada por 6.",
+      "Correta: A=(18+10)×6/2=28×3=84 m².",
+      "Incorreta: 168 é o dobro da área, pois ignora a divisão por 2."
+    ],
+    "explanation": "A=(18+10)×6/2=28×3=84 m².",
+    "trap": "Tratar trapézio como retângulo de base maior, ignorando a média das bases.",
+    "newExample": "Bases 12 e 8, altura 5: A=(12+8)×5/2=50 m².",
+    "challenge": "Se a altura passasse a 9 m, qual seria a área?",
+    "concept": "Paralelogramo: A=b×h; trapézio: A=(B+b)h/2; losango: A=Dd/2 pelas diagonais.",
+    "examTip": "Lado oblíquo não é altura, a menos que seja perpendicular à base; atenção a essa armadilha.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-004-01",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-004",
+    "topic": "Circunferência, círculo e setor básico",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Se o raio de um círculo dobra, sua área torna-se quatro vezes a original.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A=πr². Trocando r por 2r resulta π(2r)²=4πr², quatro vezes a área inicial.",
+      "Incorreta: O expoente dois na fórmula confirma a quadruplicação da área."
+    ],
+    "explanation": "A=πr². Trocando r por 2r resulta π(2r)²=4πr², quatro vezes a área inicial.",
+    "trap": "Confundir fator linear do comprimento com fator quadrático da área.",
+    "newExample": "Raio de 3 para 6: área de 9π para 36π.",
+    "challenge": "Se o raio triplicar, qual é o fator de aumento da área?",
+    "concept": "C=2πr=πd; A=πr². Um setor de θ graus tem fração θ/360 da área do círculo.",
+    "examTip": "Círculo (região) versus circunferência (contorno): unidades, fórmulas e fatores de escala diferentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-004-02",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-004",
+    "topic": "Circunferência, círculo e setor básico",
+    "type": "vfseq",
+    "difficulty": "media",
+    "stem": "Um círculo tem raio 5 cm. Julgue: I. O comprimento da circunferência é 10π cm. II. A área do círculo é 25π cm². III. O diâmetro é 2,5 cm. Qual sequência V/F?",
+    "options": [
+      "V, F, V",
+      "V, V, F",
+      "F, V, F",
+      "V, V, V"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A segunda afirmação é verdadeira: área de raio 5 é 25π.",
+      "Correta: C=2π×5=10π cm, A=π×5²=25π cm², diâmetro=2×5=10 cm.",
+      "Incorreta: A primeira afirmação é verdadeira: C=10π, não 5π.",
+      "Incorreta: III é falsa porque o diâmetro é 10 cm."
+    ],
+    "explanation": "C=2π×5=10π cm, A=π×5²=25π cm², diâmetro=2×5=10 cm.",
+    "trap": "Trocar diâmetro com metade do raio.",
+    "newExample": "Para raio 2, o comprimento é 4π e área 4π.",
+    "challenge": "Com raio 7, determine C, A e diâmetro.",
+    "concept": "C=2πr=πd; A=πr². Um setor de θ graus tem fração θ/360 da área do círculo.",
+    "examTip": "Círculo (região) versus circunferência (contorno): unidades, fórmulas e fatores de escala diferentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-004-03",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-004",
+    "topic": "Circunferência, círculo e setor básico",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Uma região é um setor de 120° de círculo de raio 6 cm. Qual é sua área exata?",
+    "options": [
+      "6π cm²",
+      "9π cm²",
+      "12π cm²",
+      "18π cm²"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 6π resulta de tomar setor de 60°, um sexto do círculo.",
+      "Incorreta: 9π corresponde a setor de 90°, um quarto do círculo.",
+      "Correta: A_setor=(120/360)π×6²=(1/3)×36π=12π cm².",
+      "Incorreta: 18π corresponde a setor de 180°, meio círculo."
+    ],
+    "explanation": "A_setor=(120/360)π×6²=(1/3)×36π=12π cm².",
+    "trap": "Aplicar fração do ângulo ao raio, e não à área inteira.",
+    "newExample": "Setor 90° em círculo de raio 4 tem área 4π.",
+    "challenge": "Qual a área de um setor 30° com raio 6?",
+    "concept": "C=2πr=πd; A=πr². Um setor de θ graus tem fração θ/360 da área do círculo.",
+    "examTip": "Círculo (região) versus circunferência (contorno): unidades, fórmulas e fatores de escala diferentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-004-04",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-004",
+    "topic": "Circunferência, círculo e setor básico",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um jardim semicircular de raio 4 m precisa de cerca em todo o contorno, inclusive no lado reto do diâmetro. Qual comprimento de cerca?",
+    "options": [
+      "4π m",
+      "8π m",
+      "4π+8 m",
+      "8π+8 m"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 4π cobre apenas o arco, mas esquece o diâmetro.",
+      "Incorreta: 8π é a circunferência inteira, não o semicírculo com base.",
+      "Correta: O arco do semicírculo mede metade de 2πr, ou πr=4π. O lado reto é diâmetro 8; total 4π+8 m.",
+      "Incorreta: 8π+8 inclui uma circunferência completa e o diâmetro, superestimando."
+    ],
+    "explanation": "O arco do semicírculo mede metade de 2πr, ou πr=4π. O lado reto é diâmetro 8; total 4π+8 m.",
+    "trap": "Esquecer que perímetro de semicírculo inclui seu diâmetro.",
+    "newExample": "Semicírculo de raio 3: contorno 3π+6.",
+    "challenge": "Qual a área do mesmo jardim semicircular de raio 4?",
+    "concept": "C=2πr=πd; A=πr². Um setor de θ graus tem fração θ/360 da área do círculo.",
+    "examTip": "Círculo (região) versus circunferência (contorno): unidades, fórmulas e fatores de escala diferentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-005-01",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-005",
+    "topic": "Figuras compostas e áreas sombreadas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Uma região de 12×8 m, da qual se retira um quadrado de 4×4 m sem sobreposição, fica com 80 m².",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Retângulo 12×8=96 m²; quadrado 4²=16 m²; restante 96−16=80 m².",
+      "Incorreta: A subtração correta das áreas dá 80 m², conforme a afirmação."
+    ],
+    "explanation": "Retângulo 12×8=96 m²; quadrado 4²=16 m²; restante 96−16=80 m².",
+    "trap": "Somar a área retirada em vez de subtrair da região maior.",
+    "newExample": "De retângulo 10×6 retirando quadrado 2×2, sobram 56 m².",
+    "challenge": "Qual seria a área se o recorte fosse de 5×4?",
+    "concept": "A região composta pode ser calculada pela soma de áreas não sobrepostas ou pela subtração da parte retirada de uma figura maior.",
+    "examTip": "Evite somar sobreposições duas vezes. Sem desenho, descreva o recorte e a região restante com clareza.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-005-02",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-005",
+    "topic": "Figuras compostas e áreas sombreadas",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Um pátio mede 15 m por 10 m e possui um jardim de 3 m por 4 m que não será pavimentado. Que área receberá piso?",
+    "options": [
+      "12 m²",
+      "138 m²",
+      "150 m²",
+      "162 m²"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 12 m² representa somente o jardim, não a área pavimentada.",
+      "Correta: Área do pátio=150 m²; jardim=12 m². Pavimentação=150−12=138 m².",
+      "Incorreta: 150 m² ignora o jardim que deve ser excluído.",
+      "Incorreta: 162 m² soma o jardim ao pátio, contando área indevida."
+    ],
+    "explanation": "Área do pátio=150 m²; jardim=12 m². Pavimentação=150−12=138 m².",
+    "trap": "Não distinguir região total e região que deve ser retirada.",
+    "newExample": "Pátio 8×7 com canteiro 2×3: piso 56−6=50 m².",
+    "challenge": "Qual área de piso se o jardim aumentasse para 5×4?",
+    "concept": "A região composta pode ser calculada pela soma de áreas não sobrepostas ou pela subtração da parte retirada de uma figura maior.",
+    "examTip": "Evite somar sobreposições duas vezes. Sem desenho, descreva o recorte e a região restante com clareza.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-005-03",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-005",
+    "topic": "Figuras compostas e áreas sombreadas",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Um retângulo de 10×8 m contém dois canteiros NÃO sobrepostos, de áreas 12 m² e 18 m². I. A área livre é 50 m². II. A área ocupada por canteiros é 30 m². III. Se os canteiros fossem sobrepostos em 5 m², a união de suas áreas seria 35 m². Quais corretas?",
+    "options": [
+      "Apenas I",
+      "Apenas II e III",
+      "Apenas I e II",
+      "I, II e III"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: II também é verdadeira, pois 12+18=30.",
+      "Incorreta: III é falsa: a união seria 25, não 35.",
+      "Correta: Área total 80, canteiros separados somam 30, livre 50. Se houvesse sobreposição 5, união=12+18−5=25, não 35.",
+      "Incorreta: III é falsa; a sobreposição deve ser subtraída para evitar dupla contagem."
+    ],
+    "explanation": "Área total 80, canteiros separados somam 30, livre 50. Se houvesse sobreposição 5, união=12+18−5=25, não 35.",
+    "trap": "Somar a interseção na fórmula da união, quando deve subtrair.",
+    "newExample": "Duas áreas 20 e 15 com interseção 4 possuem união 31.",
+    "challenge": "E se a sobreposição fosse de 8 m², qual a união?",
+    "concept": "A região composta pode ser calculada pela soma de áreas não sobrepostas ou pela subtração da parte retirada de uma figura maior.",
+    "examTip": "Evite somar sobreposições duas vezes. Sem desenho, descreva o recorte e a região restante com clareza.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-20-005-04",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-005",
+    "topic": "Figuras compostas e áreas sombreadas",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma sala retangular mede 10 m por 8 m. No centro há uma ilha circular de raio 2 m que não receberá piso. Qual área será revestida (expressão exata)?",
+    "options": [
+      "80−2π m²",
+      "80−4π m²",
+      "80+4π m²",
+      "20−4π m²"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 80−2π usa o raio sem elevá-lo ao quadrado.",
+      "Correta: Retângulo: 10×8=80 m². Ilha circular: π×2²=4π m². Revestimento: 80−4π m².",
+      "Incorreta: 80+4π soma a área excluída em vez de subtraí-la.",
+      "Incorreta: 20−4π usa o perímetro parcial como se fosse área total."
+    ],
+    "explanation": "Retângulo: 10×8=80 m². Ilha circular: π×2²=4π m². Revestimento: 80−4π m².",
+    "trap": "Calcular comprimento da circunferência em vez de área do círculo.",
+    "newExample": "Sala 6×5 com disco de raio 1: área coberta 30−π.",
+    "challenge": "Se o raio da ilha dobrasse para 4 m e coubesse na sala, qual área restaria?",
+    "concept": "A região composta pode ser calculada pela soma de áreas não sobrepostas ou pela subtração da parte retirada de uma figura maior.",
+    "examTip": "Evite somar sobreposições duas vezes. Sem desenho, descreva o recorte e a região restante com clareza.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  }
 ]);

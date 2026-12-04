@@ -489,4 +489,59 @@ export const MAT_DIAGNOSTICS = Object.freeze({
       "back": "1h30=1,5 h. A velocidade média escalar é 90/1,5=60 km/h. Convertendo, 60÷3,6≈16,67 m/s."
     }
   ]
+,
+  "MAT-19": [
+    {
+      "subtopicId": "MAT-19-001",
+      "front": "Quando duas retas paralelas são cortadas por uma transversal, por que os ângulos alternos internos são iguais? E quanto somam dois ângulos adjacentes que formam uma reta?",
+      "back": "Em paralelas cortadas por transversal, ângulos alternos internos e correspondentes têm a mesma medida. Dois ângulos adjacentes que formam uma linha reta são suplementares e somam 180°."
+    },
+    {
+      "subtopicId": "MAT-19-002",
+      "front": "É possível construir um triângulo com lados de 3, 4 e 8 unidades? E qual é a soma dos ângulos internos de qualquer triângulo plano?",
+      "back": "Não: 3+4=7 não é maior que 8, contrariando a desigualdade triangular. Em geometria plana euclidiana, os três ângulos internos de um triângulo somam 180°."
+    },
+    {
+      "subtopicId": "MAT-19-003",
+      "front": "Dois triângulos têm ângulos correspondentes 40°, 60° e 80°. Isso prova congruência ou apenas semelhança? O que mais caracteriza triângulos congruentes?",
+      "back": "A igualdade dos três ângulos garante semelhança, não congruência. Congruência exige mesma forma e mesmo tamanho, por critérios como LLL, LAL ou ALA com correspondências corretas."
+    },
+    {
+      "subtopicId": "MAT-19-004",
+      "front": "Quando podemos aplicar a²+b²=c² e qual lado é representado por c? Um triângulo de lados 6, 8 e 10 é retângulo?",
+      "back": "A relação vale em triângulos retângulos, com a e b catetos e c a hipotenusa, oposta ao ângulo reto. Como 6²+8²=36+64=100=10², esse triângulo é retângulo."
+    },
+    {
+      "subtopicId": "MAT-19-005",
+      "front": "Uma moldura retangular mede 7 cm por 4 cm. Qual é o perímetro e como calcular sua diagonal?",
+      "back": "O perímetro é 2(7+4)=22 cm. A diagonal mede √(7²+4²)=√65 cm, aproximadamente 8,06 cm."
+    }
+  ],
+  "MAT-20": [
+    {
+      "subtopicId": "MAT-20-001",
+      "front": "Qual é a soma dos ângulos internos de um pentágono simples convexo? O que caracteriza um paralelogramo e um trapézio?",
+      "back": "Um pentágono tem soma dos ângulos internos de (5−2)×180°=540°. Paralelogramo tem dois pares de lados opostos paralelos; no uso escolar brasileiro, trapézio costuma ter exatamente um par de lados opostos paralelos."
+    },
+    {
+      "subtopicId": "MAT-20-002",
+      "front": "Um retângulo mede 8 m por 3 m. Qual é sua área? E por que a área de um triângulo com base 8 m e altura 3 m é metade disso?",
+      "back": "Área do retângulo é 8×3=24 m². Um triângulo com base 8 m e altura perpendicular 3 m tem área 8×3/2=12 m²."
+    },
+    {
+      "subtopicId": "MAT-20-003",
+      "front": "Como calcular a área de um paralelogramo de base 9 cm e altura 4 cm? E a de um trapézio de bases 12 e 6 cm e altura 5 cm?",
+      "back": "Paralelogramo: multiplique base pela altura perpendicular, A=9×4=36 cm². Trapézio: use a média das bases, A=(12+6)×5/2=45 cm²."
+    },
+    {
+      "subtopicId": "MAT-20-004",
+      "front": "Qual a diferença entre circunferência e círculo? Se o raio é 4 cm, quais são comprimento e área?",
+      "back": "Circunferência é o contorno, comprimento C=2πr=8π cm. Círculo é a região interna delimitada pelo contorno, área A=πr²=16π cm²."
+    },
+    {
+      "subtopicId": "MAT-20-005",
+      "front": "Uma região em forma de L é obtida de um retângulo de 10×8 m retirando-se um quadrado de 3×3 m. Qual é a área restante?",
+      "back": "Área do retângulo =80 m²; a abertura quadrada mede 9 m². A região restante possui 80−9=71 m²."
+    }
+  ]
 });

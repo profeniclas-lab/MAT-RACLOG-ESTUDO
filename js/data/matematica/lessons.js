@@ -903,4 +903,105 @@ export const MAT_LESSONS = Object.freeze({
     "reviewQuestion": "Um ônibus percorre 150 km em 2 h 30 min. Qual a velocidade média?",
     "reviewAnswer": "2 h 30 min=2,5 h; v=150/2,5=60 km/h."
   }
+,
+  "MAT-19-001": {
+    "objective": "Identificar ângulos opostos pelo vértice, complementares, suplementares e relações entre paralelas.",
+    "concept": "Ângulos complementares somam 90°; suplementares somam 180°; opostos pelo vértice são congruentes.",
+    "explanation": "Um ângulo mede a abertura entre semirretas de mesma origem e costuma ser expresso em graus. Na interseção de retas, ângulos opostos pelo vértice são iguais; ângulos adjacentes sobre uma mesma linha reta somam 180°. Se retas paralelas são cortadas por uma transversal, ângulos correspondentes e alternos internos são congruentes, enquanto colaterais internos somam 180°. Essa propriedade depende do paralelismo: retas quaisquer não garantem tais igualdades. Para descobrir um ângulo desconhecido, identifique claramente a posição indicada no enunciado antes de calcular. Por exemplo, se um ângulo agudo mede 65°, seu adjacente suplementar mede 115°, e o oposto pelo vértice mede 65°. Em questões sem figura, o texto deve dizer a relação geométrica, não exigir uma imagem inexistente.",
+    "example": "Duas paralelas são cortadas por transversal; um ângulo interno de um lado mede 72°. O alterno interno mede 72°; o colateral interno do mesmo lado mede 108°, pois 180−72=108.",
+    "examTip": "Antes de aplicar a igualdade dos alternos internos, confirme que as retas são paralelas.",
+    "summary": "Complementares: 90°. Suplementares: 180°. Opostos pelo vértice: iguais. Paralelas: correspondentes e alternos internos iguais.",
+    "reviewQuestion": "Uma transversal corta duas paralelas. Um ângulo mede 38°. Quanto mede seu colateral interno?",
+    "reviewAnswer": "O colateral interno suplementar mede 180°−38°=142°."
+  },
+  "MAT-19-002": {
+    "objective": "Classificar triângulos por lados e ângulos e verificar condições de existência e somas angulares.",
+    "concept": "Num triângulo euclidiano, A+B+C=180° e cada lado é menor que a soma dos outros dois.",
+    "explanation": "Triângulos podem ser equiláteros (três lados iguais), isósceles (pelo menos dois lados iguais) ou escalenos (todos diferentes). Quanto aos ângulos, podem ser acutângulos, retângulos ou obtusângulos. Para existir um triângulo não degenerado com lados positivos a, b e c, o maior lado deve ser estritamente menor que a soma dos outros dois; por isso 4, 5 e 10 não formam triângulo. A soma dos ângulos internos é 180°: se dois medem 48° e 67°, o terceiro mede 65°. Num isósceles, os ângulos opostos aos lados iguais são iguais; num equilátero, todos os ângulos medem 60°. Um ângulo externo formado pelo prolongamento de um lado mede a soma dos dois internos não adjacentes. Diferencie a soma de ângulos da desigualdade triangular: são condições de natureza distinta.",
+    "example": "Um triângulo possui lados 5, 5 e 6, e seu ângulo do vértice entre os lados iguais mede 80°. Cada ângulo da base mede (180−80)/2=50°.",
+    "examTip": "Use desigualdade triangular estrita; se a soma de dois lados for igual ao terceiro, não existe triângulo.",
+    "summary": "Triângulos: 180° nos ângulos internos, desigualdade triangular estrita e propriedades dos isósceles/equiláteros.",
+    "reviewQuestion": "Um triângulo tem dois ângulos de 42° e 71°. Determine o terceiro e diga se pode ser retângulo.",
+    "reviewAnswer": "O terceiro é 180−42−71=67°; nenhum ângulo é 90°, portanto não é retângulo."
+  },
+  "MAT-19-003": {
+    "objective": "Diferenciar congruência de semelhança e usar razão de semelhança para obter comprimentos.",
+    "concept": "Triângulos semelhantes têm ângulos correspondentes iguais e lados correspondentes proporcionais; congruentes possuem lados correspondentes iguais.",
+    "explanation": "A semelhança preserva ângulos, mas permite que comprimentos sejam ampliados ou reduzidos. Se um triângulo com lados 3,4,5 é semelhante a outro com razão de ampliação 2, os lados são 6,8,10. Um critério de semelhança é AA: igualdade de dois ângulos correspondentes, pois o terceiro fica determinado. Para congruência, todos os lados correspondentes têm o mesmo comprimento, verificável por LLL, LAL (ângulo compreendido) ou ALA. Somente conhecer os três ângulos não fixa escala. Em problemas, liste os vértices correspondentes antes de formar proporções; lado maior corresponde ao lado maior quando os ângulos estão alinhados corretamente. Perímetros escalam pelo fator k; áreas, pelo fator k². Não confunda duplicar comprimento com duplicar área.",
+    "example": "Triângulos semelhantes têm lados correspondentes 4 e 10, 6 e x. A razão é 10/4=2,5; logo x=6×2,5=15. A área do maior é 2,5²=6,25 vezes a do menor.",
+    "examTip": "Igualdade de ângulos caracteriza semelhança, não igualdade obrigatória de tamanhos.",
+    "summary": "Semelhança: mesma forma e razão k; congruência: mesma forma e medidas. Perímetro varia com k e área com k².",
+    "reviewQuestion": "Se dois triângulos semelhantes têm razões dos lados de 3 para 5, qual é a razão de suas áreas?",
+    "reviewAnswer": "A razão entre áreas é 3²:5²=9:25."
+  },
+  "MAT-19-004": {
+    "objective": "Calcular lados de triângulos retângulos, diagonais e distâncias pelo teorema de Pitágoras.",
+    "concept": "Em triângulo retângulo, hipotenusa²=cateto₁²+cateto₂²; a hipotenusa é o maior lado.",
+    "explanation": "Pitágoras relaciona os comprimentos apenas quando um ângulo mede 90°. Se os catetos valem 9 e 12, a hipotenusa mede √(81+144)=15. Para descobrir um cateto, subtraia quadrados: cateto=√(hipotenusa²−outro cateto²). É comum usar triplas pitagóricas 3-4-5, 5-12-13 e seus múltiplos. Em um retângulo, a diagonal forma triângulo retângulo com comprimento e largura. Exemplo: para lados 8 e 15, diagonal=√(64+225)=17. Não some diretamente 8+15 nem conclua que qualquer triângulo com três lados dados é retângulo. A recíproca permite verificar um triângulo: organize os lados do menor ao maior e compare a soma dos quadrados menores com o quadrado do maior.",
+    "example": "Uma rampa sobe 5 m na vertical e avança 12 m na horizontal. Seu comprimento é √(5²+12²)=√169=13 m. A rampa é a hipotenusa.",
+    "examTip": "Identifique primeiro o ângulo reto e o maior lado; nunca use Pitágoras indiscriminadamente.",
+    "summary": "Hipotenusa ao quadrado = soma dos quadrados dos catetos. Diagonais de retângulos também usam essa relação.",
+    "reviewQuestion": "Um retângulo tem lados 9 cm e 12 cm. Qual é a diagonal?",
+    "reviewAnswer": "Pelo teorema de Pitágoras, d=√(9²+12²)=√225=15 cm; a diagonal é a hipotenusa."
+  },
+  "MAT-19-005": {
+    "objective": "Resolver problemas de contorno, diagonais e percursos em figuras planas com unidades coerentes.",
+    "concept": "Perímetro é a soma das medidas do contorno; diagonal de retângulo liga vértices opostos e vale √(a²+b²).",
+    "explanation": "O perímetro representa comprimento, não superfície. Para retângulo com lados a e b, P=2(a+b); para quadrado de lado l, P=4l e a diagonal é l√2. Uma diagonal atravessa o interior da figura e não integra automaticamente o perímetro. Em uma cerca que circunda terreno de 12 m por 7 m, a metragem total é 2(12+7)=38 m; uma abertura para portão só é descontada se o enunciado a mencionar. Em polígonos compostos, é necessário somar apenas os segmentos externos, evitando somar divisórias internas. Se a questão fornecer medidas em centímetros e metros, converta previamente à mesma unidade. Por exemplo, 2 m e 150 cm correspondem a 2 m e 1,5 m, perímetro 7 m. Em trajetos que unem dois vértices opostos de retângulo, a distância em linha reta é a diagonal, calculada por Pitágoras.",
+    "example": "Uma placa quadrada tem lado 6 cm. Seu perímetro é 4×6=24 cm; sua diagonal vale 6√2 cm, pois d²=6²+6²=72.",
+    "examTip": "Perímetro soma o contorno. Diagonal não é aresta do contorno; para retângulo, usa Pitágoras.",
+    "summary": "P retângulo=2(a+b); P quadrado=4l; diagonal do retângulo=√(a²+b²).",
+    "reviewQuestion": "Uma placa retangular tem lados 5 m e 12 m. Qual é seu perímetro e sua diagonal?",
+    "reviewAnswer": "O perímetro é 2(5+12)=34 m; a diagonal é √(25+144)=13 m."
+  },
+  "MAT-20-001": {
+    "objective": "Classificar quadriláteros e calcular somas angulares de polígonos convexos.",
+    "concept": "A soma dos ângulos internos de polígono convexo de n lados é (n−2)×180°; paralelogramos têm lados opostos paralelos e iguais.",
+    "explanation": "Os polígonos são figuras planas delimitadas por segmentos. Para polígono convexo de n lados, traçando diagonais a partir de um vértice formam-se n−2 triângulos; por isso a soma interna vale (n−2)×180°. Assim, quadriláteros somam 360° e hexágonos somam 720°. Retângulos têm quatro ângulos retos e lados opostos iguais; quadrados são retângulos com os quatro lados iguais; losangos têm quatro lados iguais e não precisam ter ângulos retos. Paralelogramos têm dois pares de lados opostos paralelos. Em concursos, a classificação de trapézio pode variar por convenção inclusiva ou exclusiva; neste módulo, quando necessário, será explicitada a condição \"exatamente um par\" para evitar ambiguidade. Não generalize que todo losango é quadrado ou que todo retângulo é quadrado.",
+    "example": "Um hexágono convexo tem soma interna (6−2)×180°=720°. Um quadrilátero com ângulos 70°, 110° e 95° possui quarto ângulo 360−275=85°.",
+    "examTip": "Quando o enunciado menciona trapézio, confira a convenção adotada; para ângulos, identifique o número de lados.",
+    "summary": "Polígono convexo: soma interna (n−2)180°. Quadrado é também retângulo e losango; o contrário nem sempre vale.",
+    "reviewQuestion": "Qual é a soma dos ângulos internos de um heptágono convexo?",
+    "reviewAnswer": "Um heptágono tem n=7 lados; portanto S=(7−2)×180°=5×180°=900°."
+  },
+  "MAT-20-002": {
+    "objective": "Calcular perímetros e áreas de retângulos, quadrados e triângulos com unidades adequadas.",
+    "concept": "Retângulo: A=base×altura e P=2(base+altura). Triângulo: A=base×altura perpendicular/2.",
+    "explanation": "Área corresponde à medida da superfície, expressa em unidades quadradas; perímetro mede o contorno, em unidades lineares. Retângulo de base 10 m e altura 4 m tem área 40 m² e perímetro 28 m. A área de um triângulo é metade da área do paralelogramo ou do retângulo correspondente de mesma base e altura perpendicular: A=bh/2. A altura não precisa coincidir com um dos lados inclinados; em triângulos obtusângulos pode cair fora da figura. Para triângulo retângulo, os catetos podem funcionar como base e altura. Não confunda o resultado de 2(b+h), que mede perímetro do retângulo, com o produto bh. Sempre converta os comprimentos para uma única unidade antes de calcular e confira se a resposta pede m, m² ou outra grandeza.",
+    "example": "Um triângulo retângulo possui catetos 6 cm e 8 cm. Sua área vale 6×8/2=24 cm²; sua hipotenusa mede 10 cm e seu perímetro 6+8+10=24 cm.",
+    "examTip": "Triângulo usa altura perpendicular; não substitua pela medida de um lado oblíquo.",
+    "summary": "Área: retângulo bh e triângulo bh/2; perímetro soma os lados; unidades quadradas versus lineares.",
+    "reviewQuestion": "Um triângulo tem base 14 cm e altura perpendicular 5 cm. Qual sua área?",
+    "reviewAnswer": "A área triangular corresponde à metade do produto base vezes altura: A=14×5/2=35 cm²."
+  },
+  "MAT-20-003": {
+    "objective": "Aplicar as fórmulas de área de paralelogramo, losango e trapézio, distinguindo altura de lado inclinado.",
+    "concept": "Paralelogramo: A=b×h; trapézio: A=(B+b)h/2; losango: A=Dd/2 pelas diagonais.",
+    "explanation": "O paralelogramo pode ser recortado e recomposto como retângulo de mesma base e altura perpendicular, de modo que sua área é bh. A medida do lado inclinado não é, em geral, a altura: é necessário usar a distância perpendicular entre bases. Num trapézio com bases paralelas B e b e altura h, a área é a média das bases multiplicada pela altura, A=(B+b)h/2. Por exemplo, bases 10 e 6, altura 3 produzem área 24. Para losango cujas diagonais se cruzam perpendicularmente, A=Dd/2, valendo para qualquer losango. O perímetro de um trapézio exige os quatro lados; conhecer só bases e altura geralmente não basta para calculá-lo. Questões costumam dar uma lateral oblíqua para induzir substituição indevida na fórmula de área. Escreva sempre a fórmula adequada à figura e identifique a altura geométrica.",
+    "example": "Um trapézio tem bases de 14 e 8 m e altura de 5 m: A=(14+8)×5/2=55 m². Um losango de diagonais 12 e 6 cm tem A=12×6/2=36 cm².",
+    "examTip": "Lado oblíquo não é altura, a menos que seja perpendicular à base; atenção a essa armadilha.",
+    "summary": "A paralelogramo=bh; A trapézio=(B+b)h/2; A losango=Dd/2.",
+    "reviewQuestion": "Um trapézio tem bases 15 e 9 cm e altura 4 cm. Qual sua área?",
+    "reviewAnswer": "A área do trapézio é a média das bases vezes a altura: A=(15+9)×4/2=48 cm²."
+  },
+  "MAT-20-004": {
+    "objective": "Calcular comprimento de circunferência, área do círculo e setores proporcionais ao ângulo central.",
+    "concept": "C=2πr=πd; A=πr². Um setor de θ graus tem fração θ/360 da área do círculo.",
+    "explanation": "O raio liga centro à circunferência, e o diâmetro mede duas vezes o raio. O comprimento da circunferência é C=2πr e mede unidade linear; a área do círculo é A=πr² e mede unidade quadrada. Se o raio dobra, o comprimento dobra e a área quadruplica. Para setores circulares, a fração da área corresponde à fração do ângulo central em relação a 360°: A_setor=(θ/360)πr². Um semicírculo tem metade da área do círculo, mas seu perímetro não é metade da circunferência: inclui o diâmetro de fechamento, valendo πr+2r. Nos problemas, preserve π nas respostas exatas; quando solicitado valor aproximado, use o valor de π fornecido (3,14 ou outro). Cuidado para não confundir o comprimento do arco com a área do setor, que envolvem dimensões diferentes.",
+    "example": "Para raio 6 cm, comprimento C=12π cm e área A=36π cm². Um setor de 90° corresponde a 1/4 do círculo: área 9π cm².",
+    "examTip": "Círculo (região) versus circunferência (contorno): unidades, fórmulas e fatores de escala diferentes.",
+    "summary": "Circunferência: 2πr; círculo: πr²; setor: (θ/360)πr².",
+    "reviewQuestion": "Um setor de 60° pertence a círculo de raio 6 cm. Qual a área exata?",
+    "reviewAnswer": "O setor mede 60° de 360°, isto é, 1/6 do círculo: A=(60/360)×36π=6π cm²."
+  },
+  "MAT-20-005": {
+    "objective": "Decompor figuras planas em formas simples, calcular áreas sombreadas e evitar dupla contagem.",
+    "concept": "A região composta pode ser calculada pela soma de áreas não sobrepostas ou pela subtração da parte retirada de uma figura maior.",
+    "explanation": "Ao resolver área de figura composta, comece delimitando a região pedida. Há dois caminhos: dividir em retângulos, triângulos ou setores sem sobreposição, somando suas áreas; ou partir de uma figura envolvente e subtrair os vazios. Para um pátio retangular 12×9 m com jardim de 4×3 m, área pavimentada=108−12=96 m². Se duas áreas se sobrepõem, a soma simples conta duas vezes a interseção; use A(union)=A1+A2−A(interseção). Em figuras com partes circulares, pode ser necessário manter π como símbolo. Em figuras sombreadas, a localização da sombra deve vir descrita no enunciado caso não exista imagem. Área não é perímetro: retirar uma peça interna altera a área, mas pode manter o contorno externo. Confira unidades, divisões dos lados e regiões realmente excluídas.",
+    "example": "De uma placa quadrada de lado 10 cm retira-se um disco circular de raio 2 cm. Área restante=100−4π cm² (aproximadamente 87,44 cm² se π=3,14).",
+    "examTip": "Evite somar sobreposições duas vezes. Sem desenho, descreva o recorte e a região restante com clareza.",
+    "summary": "Área composta: decompor e somar áreas disjuntas, ou subtrair vazios de área maior; manter unidades ao quadrado.",
+    "reviewQuestion": "Um piso de 15×10 m tem uma área interna de 5×4 m sem revestimento. Quantos m² serão revestidos?",
+    "reviewAnswer": "Área total=150 m²; exclusão=20 m²; revestimento=130 m²."
+  }
 });
