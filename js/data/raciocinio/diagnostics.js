@@ -1,4 +1,4 @@
-/** Fases D13–D17 — um cartão de diagnóstico por subtópico RAC */
+/** Fases D13–D18 — um cartão de diagnóstico por subtópico RAC */
 export const RAC_DIAGNOSTICS = Object.freeze({
   "RAC-01": [
     {
@@ -268,6 +268,60 @@ export const RAC_DIAGNOSTICS = Object.freeze({
       "subtopicId": "RAC-10-005",
       "front": "Qual é a melhor forma de resolver associações com ordem, categorias e condições negativas juntas?",
       "back": "Separe as dimensões em tabelas, registre cada pista sem perda de informação e valide a combinação final contra todas elas."
+    }
+  ],
+"RAC-11": [
+    {
+      "subtopicId": "RAC-11-001",
+      "front": "Se duas pessoas têm hoje idades com diferença de 7 anos, o que acontece com essa diferença daqui a 10 anos?",
+      "back": "Permanece 7 anos. Somar o mesmo intervalo às duas idades muda a soma, mas não a diferença."
+    },
+    {
+      "subtopicId": "RAC-11-002",
+      "front": "Se x e y são inteiros positivos com x+y=12 e x−y=4, quais são os seus valores?",
+      "back": "x=8 e y=4. Some as equações para obter 2x=16 e então recupere y=4."
+    },
+    {
+      "subtopicId": "RAC-11-003",
+      "front": "Uma repartição de 84 em partes diretamente proporcionais a 2 e 5 gera quais duas parcelas?",
+      "back": "24 e 60: 2+5=7 partes, cada parte vale 84/7=12; logo 2×12 e 5×12. A soma das cotas deve resultar em 84."
+    },
+    {
+      "subtopicId": "RAC-11-004",
+      "front": "Se um número foi aumentado em 5, multiplicado por 4 e depois reduzido em 8, que operações desfazem o processo?",
+      "back": "Na ordem inversa: somar 8, dividir por 4 e subtrair 5; depois confira refazendo a sequência original."
+    },
+    {
+      "subtopicId": "RAC-11-005",
+      "front": "Um candidato satisfaz quatro regras de um problema, mas contradiz a quinta. Ele pode ser a resposta?",
+      "back": "Não. Uma única condição necessária violada já elimina a alternativa, ainda que ela atenda às demais."
+    }
+  ],
+  "RAC-12": [
+    {
+      "subtopicId": "RAC-12-001",
+      "front": "Três entradas e quatro sobremesas, escolhendo uma de cada: contam-se 3+4 ou 3×4 cardápios?",
+      "back": "São 3×4=12 combinações; as etapas são sucessivas e ambas precisam acontecer."
+    },
+    {
+      "subtopicId": "RAC-12-002",
+      "front": "Em um dado honesto, quais são os resultados favoráveis ao evento “número maior que 4”?",
+      "back": "São 5 e 6: dois resultados dentre os seis equiprováveis. O valor 4 não entra porque a desigualdade é estrita."
+    },
+    {
+      "subtopicId": "RAC-12-003",
+      "front": "Ao escolher duas pessoas dentre quatro, como distinguir uma dupla sem cargos de presidente e vice?",
+      "back": "Dupla sem cargos: 6 possibilidades. Presidente e vice: 12, pois trocar os cargos gera resultado diferente."
+    },
+    {
+      "subtopicId": "RAC-12-004",
+      "front": "Ao retirar duas bolas sem reposição, a composição da urna permanece igual depois da primeira retirada?",
+      "back": "Não. A primeira retirada reduz o total em uma bola e também a cor retirada, alterando a probabilidade da segunda."
+    },
+    {
+      "subtopicId": "RAC-12-005",
+      "front": "Em uma turma, 23 alunos estudam A, 19 estudam B e 8 estudam ambas. Quantos estudam ao menos uma?",
+      "back": "São 23+19−8=34. A interseção foi contada duas vezes e precisa ser subtraída uma vez."
     }
   ]
 });

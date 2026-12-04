@@ -1,4 +1,4 @@
-/** Fases D13–D17 — 200 questões autorais de Raciocínio Lógico */
+/** Fases D13–D18 — 240 questões autorais de Raciocínio Lógico */
 export const RAC_QUESTIONS = Object.freeze([
   {
     "id": "Q-RAC-01-001-01",
@@ -5797,6 +5797,1166 @@ export const RAC_QUESTIONS = Object.freeze([
     "challenge": "Se A trabalha na terça e B não trabalha na quarta, com dias distintos segunda, terça e quarta, que dia B ocupa?",
     "concept": "Um problema com várias categorias é uma satisfação de restrições: a solução deve atender a todas as regras.",
     "examTip": "Resolva primeiro as pistas diretas, depois faça eliminações na grade e confira todas as condições ao final.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+{
+    "id": "Q-RAC-11-001-01",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-001",
+    "topic": "Problemas de idades e relações entre quantidades",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Ana tem hoje cinco anos a mais que Bruno. Daqui a oito anos, a diferença de idade entre eles será de treze anos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A diferença de cinco anos é constante; os oito anos mudam a idade de ambos, não a diferença.",
+      "Correta: Oito anos são somados à idade de ambos. A diferença não aumenta: (B+5+8)−(B+8)=5 anos."
+    ],
+    "explanation": "Oito anos são somados à idade de ambos. A diferença não aumenta: (B+5+8)−(B+8)=5 anos.",
+    "trap": "Confundir passagem do tempo com aumento da diferença de idades.",
+    "newExample": "A soma das idades de Caio e Duda é 46; Caio tem oito anos a mais. Com Duda=x e Caio=x+8, temos 2x+8=46, de onde x=19 e Caio=27. Conferência: 19+27=46 e 27−19=8.",
+    "challenge": "Há quatro anos, Marta tinha o triplo da idade de Nina; hoje somam 44. Quais são as idades atuais?",
+    "concept": "Em problemas de idades, o tempo decorrido é adicionado ou subtraído igualmente de todas as idades; a diferença entre duas pessoas permanece constante.",
+    "examTip": "Monte primeiro uma pequena tabela “hoje / antes / depois”. Não misture idades de épocas diferentes na mesma equação.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-001-02",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-001",
+    "topic": "Problemas de idades e relações entre quantidades",
+    "type": "caso",
+    "difficulty": "media",
+    "stem": "Hoje, Caio e Duda somam 46 anos. Caio é oito anos mais velho que Duda. Quantos anos tem Duda?",
+    "options": [
+      "17 anos",
+      "19 anos",
+      "21 anos",
+      "23 anos"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 17 exigiria Caio=25 e soma 42.",
+      "Correta: Se Duda tem x, Caio tem x+8. Então 2x+8=46, x=19, e Caio tem 27. A soma e a diferença conferem.",
+      "Incorreta: 21 exigiria Caio=29 e soma 50.",
+      "Incorreta: 23 exigiria Caio=31 e soma 54."
+    ],
+    "explanation": "Se Duda tem x, Caio tem x+8. Então 2x+8=46, x=19, e Caio tem 27. A soma e a diferença conferem.",
+    "trap": "Subtrair a diferença apenas uma vez antes de dividir a soma por dois.",
+    "newExample": "A soma das idades de Caio e Duda é 46; Caio tem oito anos a mais. Com Duda=x e Caio=x+8, temos 2x+8=46, de onde x=19 e Caio=27. Conferência: 19+27=46 e 27−19=8.",
+    "challenge": "Há quatro anos, Marta tinha o triplo da idade de Nina; hoje somam 44. Quais são as idades atuais?",
+    "concept": "Em problemas de idades, o tempo decorrido é adicionado ou subtraído igualmente de todas as idades; a diferença entre duas pessoas permanece constante.",
+    "examTip": "Monte primeiro uma pequena tabela “hoje / antes / depois”. Não misture idades de épocas diferentes na mesma equação.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-001-03",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-001",
+    "topic": "Problemas de idades e relações entre quantidades",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Lia tem hoje o dobro da idade de Rui. Daqui a seis anos, a soma das idades será 57. Analise: I. Rui tem hoje 15 anos. II. Lia tem hoje 30 anos. III. Daqui a seis anos, a diferença entre as idades será de 15 anos.",
+    "options": [
+      "Somente I",
+      "Somente I e II",
+      "Somente II e III",
+      "I, II e III"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: A II e a III também decorrem de x=15.",
+      "Incorreta: A III também é verdadeira, pois a diferença é constante.",
+      "Incorreta: A I também é verdadeira, já que Rui tem 15 anos.",
+      "Correta: Com Rui=x e Lia=2x, daqui a seis anos 3x+12=57, logo x=15 e 2x=30. A diferença é e continuará 15."
+    ],
+    "explanation": "Com Rui=x e Lia=2x, daqui a seis anos 3x+12=57, logo x=15 e 2x=30. A diferença é e continuará 15.",
+    "trap": "Desprezar que ambas as pessoas envelhecem no mesmo intervalo de seis anos.",
+    "newExample": "A soma das idades de Caio e Duda é 46; Caio tem oito anos a mais. Com Duda=x e Caio=x+8, temos 2x+8=46, de onde x=19 e Caio=27. Conferência: 19+27=46 e 27−19=8.",
+    "challenge": "Há quatro anos, Marta tinha o triplo da idade de Nina; hoje somam 44. Quais são as idades atuais?",
+    "concept": "Em problemas de idades, o tempo decorrido é adicionado ou subtraído igualmente de todas as idades; a diferença entre duas pessoas permanece constante.",
+    "examTip": "Monte primeiro uma pequena tabela “hoje / antes / depois”. Não misture idades de épocas diferentes na mesma equação.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-001-04",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-001",
+    "topic": "Problemas de idades e relações entre quantidades",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Há quatro anos, Marta tinha o triplo da idade de Nina. Hoje as duas somam 44 anos. Qual é a idade atual de Marta?",
+    "options": [
+      "27 anos",
+      "29 anos",
+      "31 anos",
+      "33 anos"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 27 é a idade passada de Marta, não a atual.",
+      "Incorreta: 29 não satisfaz simultaneamente a soma e a relação há quatro anos.",
+      "Correta: M−4=3(N−4) implica M=3N−8. Como M+N=44, temos 4N=52, N=13 e M=31. Há quatro anos: 27 e 9.",
+      "Incorreta: 33 implicaria Nina=11; há quatro anos 29 não é o triplo de 7."
+    ],
+    "explanation": "M−4=3(N−4) implica M=3N−8. Como M+N=44, temos 4N=52, N=13 e M=31. Há quatro anos: 27 e 9.",
+    "trap": "Aplicar a relação de triplo às idades atuais, ignorando o instante “há quatro anos”.",
+    "newExample": "A soma das idades de Caio e Duda é 46; Caio tem oito anos a mais. Com Duda=x e Caio=x+8, temos 2x+8=46, de onde x=19 e Caio=27. Conferência: 19+27=46 e 27−19=8.",
+    "challenge": "Há quatro anos, Marta tinha o triplo da idade de Nina; hoje somam 44. Quais são as idades atuais?",
+    "concept": "Em problemas de idades, o tempo decorrido é adicionado ou subtraído igualmente de todas as idades; a diferença entre duas pessoas permanece constante.",
+    "examTip": "Monte primeiro uma pequena tabela “hoje / antes / depois”. Não misture idades de épocas diferentes na mesma equação.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-002-01",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-002",
+    "topic": "Sistemas simples de restrições e comparação",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Existe um número inteiro x que satisfaz simultaneamente x>6 e x<7.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Nenhum inteiro é estritamente maior que 6 e estritamente menor que 7.",
+      "Correta: O intervalo aberto entre 6 e 7 não contém nenhum número inteiro."
+    ],
+    "explanation": "O intervalo aberto entre 6 e 7 não contém nenhum número inteiro.",
+    "trap": "Ignorar que as desigualdades são estritas e que o domínio é inteiro.",
+    "newExample": "Se A+B=30, B+C=26 e A+C=32, somando todas obtemos 2(A+B+C)=88 e A+B+C=44. Logo A=44−26=18, B=44−32=12 e C=44−30=14.",
+    "challenge": "Por que conhecer apenas x+y=12 não basta para fixar x e y?",
+    "concept": "Uma solução de um sistema de restrições deve satisfazer todas as condições ao mesmo tempo: limites, integralidade, ordem e somas.",
+    "examTip": "Depois de resolver, faça uma checagem linha a linha. Não confunda “maior que” com “maior ou igual a”.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-002-02",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-002",
+    "topic": "Sistemas simples de restrições e comparação",
+    "type": "vfseq",
+    "difficulty": "media",
+    "stem": "Considere um inteiro x com 2<x<6. Julgue: I. x=3 é permitido. II. x=5 é permitido. III. x=6 é permitido. Assinale a sequência V/F.",
+    "options": [
+      "V, V, F",
+      "V, F, V",
+      "F, V, V",
+      "V, V, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Os inteiros que obedecem ao intervalo estrito são 3, 4 e 5. Logo as duas primeiras afirmações são V e a terceira é F.",
+      "Incorreta: A igualdade x=5 é permitida, mas x=6 não é.",
+      "Incorreta: x=3 é permitido e x=6 é excluído.",
+      "Incorreta: O limite superior 6 é estritamente excluído."
+    ],
+    "explanation": "Os inteiros que obedecem ao intervalo estrito são 3, 4 e 5. Logo as duas primeiras afirmações são V e a terceira é F.",
+    "trap": "Tratar x<6 como se incluísse x=6.",
+    "newExample": "Se A+B=30, B+C=26 e A+C=32, somando todas obtemos 2(A+B+C)=88 e A+B+C=44. Logo A=44−26=18, B=44−32=12 e C=44−30=14.",
+    "challenge": "Por que conhecer apenas x+y=12 não basta para fixar x e y?",
+    "concept": "Uma solução de um sistema de restrições deve satisfazer todas as condições ao mesmo tempo: limites, integralidade, ordem e somas.",
+    "examTip": "Depois de resolver, faça uma checagem linha a linha. Não confunda “maior que” com “maior ou igual a”.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-002-03",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-002",
+    "topic": "Sistemas simples de restrições e comparação",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe os sistemas: 1. x+y=12, x−y=4; 2. x+y=10, x−y=2; 3. x+y=14, x−y=6. Soluções: A. (8,4); B. (6,4); C. (10,4).",
+    "options": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-A, 3-C",
+      "1-A, 2-C, 3-B",
+      "1-C, 2-B, 3-A"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Somando as equações de cada sistema obtemos 2x=16,12 e20. Assim x=8,6,10 e, substituindo, y=4 em todos.",
+      "Incorreta: O sistema 1 tem x=8, não 6; o sistema 2 tem x=6.",
+      "Incorreta: O sistema 2 tem x=6 e o 3 tem x=10.",
+      "Incorreta: O sistema 1 tem x=8 e o 3 tem x=10, não o contrário."
+    ],
+    "explanation": "Somando as equações de cada sistema obtemos 2x=16,12 e20. Assim x=8,6,10 e, substituindo, y=4 em todos.",
+    "trap": "Trocar a soma pela diferença e perder a correspondência dos pares.",
+    "newExample": "Se A+B=30, B+C=26 e A+C=32, somando todas obtemos 2(A+B+C)=88 e A+B+C=44. Logo A=44−26=18, B=44−32=12 e C=44−30=14.",
+    "challenge": "Por que conhecer apenas x+y=12 não basta para fixar x e y?",
+    "concept": "Uma solução de um sistema de restrições deve satisfazer todas as condições ao mesmo tempo: limites, integralidade, ordem e somas.",
+    "examTip": "Depois de resolver, faça uma checagem linha a linha. Não confunda “maior que” com “maior ou igual a”.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-002-04",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-002",
+    "topic": "Sistemas simples de restrições e comparação",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Três caixas têm quantidades A, B e C de peças. Sabe-se que A+B=30, B+C=26 e A+C=32. Qual é a única distribuição possível?",
+    "options": [
+      "A=16, B=14, C=12",
+      "A=18, B=12, C=14",
+      "A=20, B=10, C=16",
+      "A=14, B=16, C=10"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A+C=28, mas o enunciado exige 32.",
+      "Correta: A soma das três relações vale 88=2(A+B+C), então A+B+C=44. Portanto A=44−26=18, B=44−32=12 e C=44−30=14.",
+      "Incorreta: A+B=30, mas B+C=26 e A+C=36 nessa opção.",
+      "Incorreta: A+C=24, contradizendo o valor 32."
+    ],
+    "explanation": "A soma das três relações vale 88=2(A+B+C), então A+B+C=44. Portanto A=44−26=18, B=44−32=12 e C=44−30=14.",
+    "trap": "Checar apenas uma das somas fornecidas e ignorar as outras duas.",
+    "newExample": "Se A+B=30, B+C=26 e A+C=32, somando todas obtemos 2(A+B+C)=88 e A+B+C=44. Logo A=44−26=18, B=44−32=12 e C=44−30=14.",
+    "challenge": "Por que conhecer apenas x+y=12 não basta para fixar x e y?",
+    "concept": "Uma solução de um sistema de restrições deve satisfazer todas as condições ao mesmo tempo: limites, integralidade, ordem e somas.",
+    "examTip": "Depois de resolver, faça uma checagem linha a linha. Não confunda “maior que” com “maior ou igual a”.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-003-01",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-003",
+    "topic": "Problemas de proporções e repartições",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A divisão de 84 unidades em duas partes diretamente proporcionais a 2 e 5 produz parcelas 24 e 60.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A soma dos pesos é 7; cada peso representa 84/7=12. As partes são 2×12=24 e 5×12=60.",
+      "Incorreta: As parcelas somam 84 e têm razão 24:60=2:5, portanto a afirmação é correta."
+    ],
+    "explanation": "A soma dos pesos é 7; cada peso representa 84/7=12. As partes são 2×12=24 e 5×12=60.",
+    "trap": "Usar os pesos 2 e 5 como se fossem as próprias parcelas.",
+    "newExample": "Dividir 240 inversamente aos tempos 2, 3 e 6 horas equivale aos pesos 1/2:1/3:1/6 = 3:2:1. São 6 pesos; a maior parte é 240×3/6=120, depois 80 e 40.",
+    "challenge": "Como dividir 180 na razão direta 1:2:3?",
+    "concept": "Na repartição direta, cada cota tem a mesma razão para seu peso; na inversa, os pesos são recíprocos das grandezas dadas.",
+    "examTip": "Escreva a soma dos pesos antes de calcular. Para proporcionalidade inversa, inverta primeiro os números.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-003-02",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-003",
+    "topic": "Problemas de proporções e repartições",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Uma verba de 180 unidades será repartida diretamente na razão 1:2:3. A segunda parcela corresponde a ____ unidades.",
+    "options": [
+      "30",
+      "45",
+      "60",
+      "90"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 30 corresponde à primeira parcela, de peso 1.",
+      "Incorreta: 45 resulta de dividir o total por 4, não pela soma 6 dos pesos.",
+      "Correta: Há seis pesos unitários, cada um valendo 180/6=30. A segunda parcela tem dois pesos: 60.",
+      "Incorreta: 90 corresponde à terceira parcela, de peso 3."
+    ],
+    "explanation": "Há seis pesos unitários, cada um valendo 180/6=30. A segunda parcela tem dois pesos: 60.",
+    "trap": "Esquecer que a soma dos pesos é 1+2+3=6.",
+    "newExample": "Dividir 240 inversamente aos tempos 2, 3 e 6 horas equivale aos pesos 1/2:1/3:1/6 = 3:2:1. São 6 pesos; a maior parte é 240×3/6=120, depois 80 e 40.",
+    "challenge": "Como dividir 180 na razão direta 1:2:3?",
+    "concept": "Na repartição direta, cada cota tem a mesma razão para seu peso; na inversa, os pesos são recíprocos das grandezas dadas.",
+    "examTip": "Escreva a soma dos pesos antes de calcular. Para proporcionalidade inversa, inverta primeiro os números.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-003-03",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-003",
+    "topic": "Problemas de proporções e repartições",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma gratificação de 240 unidades deve ser repartida de modo inversamente proporcional aos tempos de 2, 3 e 6 horas de três equipes. Qual é a maior parcela?",
+    "options": [
+      "40",
+      "80",
+      "100",
+      "120"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: 40 é a parcela da equipe que levou 6 horas.",
+      "Incorreta: 80 é a parcela da equipe que levou 3 horas.",
+      "Incorreta: 100 não corresponde a nenhum dos pesos inversos.",
+      "Correta: Os pesos inversos são 1/2:1/3:1/6 = 3:2:1. São seis pesos, de modo que a maior parcela é 240×3/6=120."
+    ],
+    "explanation": "Os pesos inversos são 1/2:1/3:1/6 = 3:2:1. São seis pesos, de modo que a maior parcela é 240×3/6=120.",
+    "trap": "Dividir diretamente pelos tempos em uma questão de proporcionalidade inversa.",
+    "newExample": "Dividir 240 inversamente aos tempos 2, 3 e 6 horas equivale aos pesos 1/2:1/3:1/6 = 3:2:1. São 6 pesos; a maior parte é 240×3/6=120, depois 80 e 40.",
+    "challenge": "Como dividir 180 na razão direta 1:2:3?",
+    "concept": "Na repartição direta, cada cota tem a mesma razão para seu peso; na inversa, os pesos são recíprocos das grandezas dadas.",
+    "examTip": "Escreva a soma dos pesos antes de calcular. Para proporcionalidade inversa, inverta primeiro os números.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-003-04",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-003",
+    "topic": "Problemas de proporções e repartições",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Dois setores consomem papel na razão inicial de 3 para 5. Após acrescentar 12 unidades ao primeiro e 4 ao segundo, os consumos se igualam. Qual era o consumo inicial conjunto?",
+    "options": [
+      "24 unidades",
+      "28 unidades",
+      "32 unidades",
+      "40 unidades"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 24 pressupõe k=3, mas os consumos finais seriam 21 e 19.",
+      "Incorreta: 28 pressupõe k=3,5, o que não satisfaz a igualdade.",
+      "Correta: Escreva os consumos como 3k e 5k. Como 3k+12=5k+4, segue 2k=8 e k=4. O consumo inicial conjunto era 8k=32.",
+      "Incorreta: 40 pressupõe k=5, produzindo consumos finais 27 e 29."
+    ],
+    "explanation": "Escreva os consumos como 3k e 5k. Como 3k+12=5k+4, segue 2k=8 e k=4. O consumo inicial conjunto era 8k=32.",
+    "trap": "Aplicar a razão após os acréscimos em vez de modelar os consumos iniciais.",
+    "newExample": "Dividir 240 inversamente aos tempos 2, 3 e 6 horas equivale aos pesos 1/2:1/3:1/6 = 3:2:1. São 6 pesos; a maior parte é 240×3/6=120, depois 80 e 40.",
+    "challenge": "Como dividir 180 na razão direta 1:2:3?",
+    "concept": "Na repartição direta, cada cota tem a mesma razão para seu peso; na inversa, os pesos são recíprocos das grandezas dadas.",
+    "examTip": "Escreva a soma dos pesos antes de calcular. Para proporcionalidade inversa, inverta primeiro os números.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-004-01",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-004",
+    "topic": "Raciocínio reverso e operações inversas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Ao dobrar um número e subtrair 6, obtém-se 18. O número inicial é 12.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: 2×12−6=18; desfazendo: (18+6)/2=12.",
+      "Incorreta: Somar 6 e dividir por 2 recupera o valor inicial 12; a afirmação está correta."
+    ],
+    "explanation": "2×12−6=18; desfazendo: (18+6)/2=12.",
+    "trap": "Esquecer de desfazer a subtração antes de desfazer a multiplicação.",
+    "newExample": "Pense em n: subtraia 3, divida por 2 e adicione 7, obtendo 16. Desfaça: 16−7=9, 9×2=18 e 18+3=21. Confira: (21−3)/2+7=16.",
+    "challenge": "De 4(x+5)−8=60, como recuperar x?",
+    "concept": "Raciocínio reverso recupera o valor inicial desfazendo a última operação primeiro.",
+    "examTip": "Use uma seta de ida e outra de volta. Parênteses e ordem das etapas são decisivos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-004-02",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-004",
+    "topic": "Raciocínio reverso e operações inversas",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Ao triplicar um número natural e somar 7, obtém-se 34. Qual é esse número?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "11"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 3×7+7=28, não 34.",
+      "Incorreta: 3×8+7=31, não 34.",
+      "Correta: Desfaça a última operação: 34−7=27. Depois divida por 3: 27/3=9.",
+      "Incorreta: 3×11+7=40, não 34."
+    ],
+    "explanation": "Desfaça a última operação: 34−7=27. Depois divida por 3: 27/3=9.",
+    "trap": "Dividir 34 por 3 antes de subtrair 7.",
+    "newExample": "Pense em n: subtraia 3, divida por 2 e adicione 7, obtendo 16. Desfaça: 16−7=9, 9×2=18 e 18+3=21. Confira: (21−3)/2+7=16.",
+    "challenge": "De 4(x+5)−8=60, como recuperar x?",
+    "concept": "Raciocínio reverso recupera o valor inicial desfazendo a última operação primeiro.",
+    "examTip": "Use uma seta de ida e outra de volta. Parênteses e ordem das etapas são decisivos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-004-03",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-004",
+    "topic": "Raciocínio reverso e operações inversas",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Um número x foi aumentado em 5, multiplicado por 4 e reduzido em 8, resultando em 60. Julgue: I. x=12. II. A sequência inversa é somar 8, dividir por 4 e subtrair 5. III. Multiplicar x por 4 antes de somar 5 produziria o mesmo resultado.",
+    "options": [
+      "V, V, F",
+      "V, F, V",
+      "F, V, F",
+      "V, V, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A expressão é 4(x+5)−8=60; logo x=12. A inversão proposta em II está correta; a ordem em III troca 4x+20 por 4x+5.",
+      "Incorreta: A ordem inversa da II está correta e a III é falsa.",
+      "Incorreta: x=12, portanto a I é verdadeira.",
+      "Incorreta: A distributividade mostra que 4(x+5) é diferente de 4x+5."
+    ],
+    "explanation": "A expressão é 4(x+5)−8=60; logo x=12. A inversão proposta em II está correta; a ordem em III troca 4x+20 por 4x+5.",
+    "trap": "Achar que adição e multiplicação podem trocar livremente de ordem.",
+    "newExample": "Pense em n: subtraia 3, divida por 2 e adicione 7, obtendo 16. Desfaça: 16−7=9, 9×2=18 e 18+3=21. Confira: (21−3)/2+7=16.",
+    "challenge": "De 4(x+5)−8=60, como recuperar x?",
+    "concept": "Raciocínio reverso recupera o valor inicial desfazendo a última operação primeiro.",
+    "examTip": "Use uma seta de ida e outra de volta. Parênteses e ordem das etapas são decisivos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-004-04",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-004",
+    "topic": "Raciocínio reverso e operações inversas",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma pessoa pensou em um número, subtraiu 3, dividiu o resultado por 2 e adicionou 7. O resultado final foi 16. Qual era o número inicial?",
+    "options": [
+      "19",
+      "21",
+      "23",
+      "25"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: (19−3)/2+7=15, não 16.",
+      "Correta: Parta de 16: subtraia 7, multiplique por 2 e some 3. Assim (16−7)×2+3=21.",
+      "Incorreta: (23−3)/2+7=17, não 16.",
+      "Incorreta: (25−3)/2+7=18, não 16."
+    ],
+    "explanation": "Parta de 16: subtraia 7, multiplique por 2 e some 3. Assim (16−7)×2+3=21.",
+    "trap": "Reverter as operações na mesma ordem da ida, em vez da ordem contrária.",
+    "newExample": "Pense em n: subtraia 3, divida por 2 e adicione 7, obtendo 16. Desfaça: 16−7=9, 9×2=18 e 18+3=21. Confira: (21−3)/2+7=16.",
+    "challenge": "De 4(x+5)−8=60, como recuperar x?",
+    "concept": "Raciocínio reverso recupera o valor inicial desfazendo a última operação primeiro.",
+    "examTip": "Use uma seta de ida e outra de volta. Parênteses e ordem das etapas são decisivos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-005-01",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-005",
+    "topic": "Estratégias de casos e eliminação de alternativas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Para descartar uma alternativa em um problema de dedução, basta demonstrar que ela contraria uma condição necessária informada no enunciado.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Uma resposta válida deve satisfazer todas as condições necessárias. A violação de uma delas exclui a alternativa.",
+      "Incorreta: Uma violação de requisito necessário é suficiente para eliminar o candidato; não é preciso testar as demais condições."
+    ],
+    "explanation": "Uma resposta válida deve satisfazer todas as condições necessárias. A violação de uma delas exclui a alternativa.",
+    "trap": "Confundir satisfação de algumas condições com satisfação de todas.",
+    "newExample": "Procure x inteiro com 4<x<15, múltiplo de 3, x+y=20, x>y e y par. Os candidatos de x são 6,9,12; x>10 exige 12, e y=8 satisfaz a paridade. A dupla (12,8) é a única válida.",
+    "challenge": "Qual a diferença entre “este caso é possível” e “este caso é o único possível”?",
+    "concept": "A busca exaustiva examina casos possíveis sem omissões nem repetições; a eliminação descarta candidatos incompatíveis com uma condição.",
+    "examTip": "Organize casos com uma tabela de pistas. Se houver duas soluções, confira se a pergunta admite conclusão parcial.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-005-02",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-005",
+    "topic": "Estratégias de casos e eliminação de alternativas",
+    "type": "afirmacoes",
+    "difficulty": "media",
+    "stem": "Considere um número inteiro par n com 2≤n≤5. Analise: I. n=2 é possível. II. n=4 é possível. III. n=5 é possível.",
+    "options": [
+      "Somente I",
+      "Somente I e II",
+      "Somente II e III",
+      "I, II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O valor 4 também satisfaz as condições, então II é verdadeira.",
+      "Correta: Os inteiros pares no intervalo fechado [2,5] são 2 e 4. O número 5 não é par.",
+      "Incorreta: I também é verdadeira e III é falsa.",
+      "Incorreta: III não é possível, pois 5 é ímpar."
+    ],
+    "explanation": "Os inteiros pares no intervalo fechado [2,5] são 2 e 4. O número 5 não é par.",
+    "trap": "Confundir estar no intervalo com satisfazer também a condição de paridade.",
+    "newExample": "Procure x inteiro com 4<x<15, múltiplo de 3, x+y=20, x>y e y par. Os candidatos de x são 6,9,12; x>10 exige 12, e y=8 satisfaz a paridade. A dupla (12,8) é a única válida.",
+    "challenge": "Qual a diferença entre “este caso é possível” e “este caso é o único possível”?",
+    "concept": "A busca exaustiva examina casos possíveis sem omissões nem repetições; a eliminação descarta candidatos incompatíveis com uma condição.",
+    "examTip": "Organize casos com uma tabela de pistas. Se houver duas soluções, confira se a pergunta admite conclusão parcial.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-005-03",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-005",
+    "topic": "Estratégias de casos e eliminação de alternativas",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe estratégias de dedução aos procedimentos: 1. Enumeração exaustiva; 2. Refutação por contradição; 3. Verificação final. A. Conferir cada pista sobre a resposta. B. Listar sistematicamente os candidatos. C. Exibir uma condição violada.",
+    "options": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Enumeração não é a verificação final de uma alternativa.",
+      "Correta: Enumerar é listar possibilidades (B); refutar é achar uma pista incompatível (C); verificar é conferir todas as pistas sobre a conclusão (A).",
+      "Incorreta: Uma contradição elimina uma alternativa, não a lista dos candidatos.",
+      "Incorreta: Refutação e conferência final foram trocadas: C corresponde a 2 e A a 3."
+    ],
+    "explanation": "Enumerar é listar possibilidades (B); refutar é achar uma pista incompatível (C); verificar é conferir todas as pistas sobre a conclusão (A).",
+    "trap": "Aplicar a verificação apenas antes de estabelecer a lista completa de casos.",
+    "newExample": "Procure x inteiro com 4<x<15, múltiplo de 3, x+y=20, x>y e y par. Os candidatos de x são 6,9,12; x>10 exige 12, e y=8 satisfaz a paridade. A dupla (12,8) é a única válida.",
+    "challenge": "Qual a diferença entre “este caso é possível” e “este caso é o único possível”?",
+    "concept": "A busca exaustiva examina casos possíveis sem omissões nem repetições; a eliminação descarta candidatos incompatíveis com uma condição.",
+    "examTip": "Organize casos com uma tabela de pistas. Se houver duas soluções, confira se a pergunta admite conclusão parcial.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-11-005-04",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-005",
+    "topic": "Estratégias de casos e eliminação de alternativas",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Dois inteiros positivos x e y somam 20. Sabe-se que x>y, x é múltiplo de 3, 4<x<15 e y é par. Qual é a dupla possível?",
+    "options": [
+      "x=9, y=11",
+      "x=12, y=8",
+      "x=6, y=14",
+      "x=15, y=5"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Embora a soma seja 20, x=9 não é maior que y=11.",
+      "Correta: De x+y=20 e x>y vem x>10. Entre 11 e 14, o único múltiplo de 3 é 12; y=8 é par. Todas as pistas valem.",
+      "Incorreta: x=6 não é maior que y=14.",
+      "Incorreta: x=15 viola o limite estrito x<15, além de y ser ímpar."
+    ],
+    "explanation": "De x+y=20 e x>y vem x>10. Entre 11 e 14, o único múltiplo de 3 é 12; y=8 é par. Todas as pistas valem.",
+    "trap": "Considerar uma opção válida por satisfazer só soma e divisibilidade.",
+    "newExample": "Procure x inteiro com 4<x<15, múltiplo de 3, x+y=20, x>y e y par. Os candidatos de x são 6,9,12; x>10 exige 12, e y=8 satisfaz a paridade. A dupla (12,8) é a única válida.",
+    "challenge": "Qual a diferença entre “este caso é possível” e “este caso é o único possível”?",
+    "concept": "A busca exaustiva examina casos possíveis sem omissões nem repetições; a eliminação descarta candidatos incompatíveis com uma condição.",
+    "examTip": "Organize casos com uma tabela de pistas. Se houver duas soluções, confira se a pergunta admite conclusão parcial.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-001-01",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-001",
+    "topic": "Contagem por etapas e princípio multiplicativo",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Ao escolher uma entre três entradas e uma entre quatro sobremesas, existem sete refeições possíveis.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A soma 3+4=7 contaria alternativas exclusivas, mas a refeição exige uma entrada E uma sobremesa.",
+      "Correta: São duas etapas cumulativas: 3 escolhas de entrada para cada uma das 4 sobremesas, totalizando 3×4=12 refeições."
+    ],
+    "explanation": "São duas etapas cumulativas: 3 escolhas de entrada para cada uma das 4 sobremesas, totalizando 3×4=12 refeições.",
+    "trap": "Somar quantidades de etapas independentes em vez de multiplicá-las.",
+    "newExample": "Uma senha usa duas letras distintas dentre A,B,C,D, seguidas de um número par entre 0,2,4. São 4×3×3=36 senhas, pois a segunda letra não pode repetir a primeira.",
+    "challenge": "Quantas sequências de três algarismos distintos de 1 a 5 começam com algarismo par?",
+    "concept": "Alternativas mutuamente exclusivas são somadas; escolhas realizadas em etapas independentes são multiplicadas.",
+    "examTip": "Identifique se são etapas simultaneamente exigidas (×) ou alternativas excludentes (+). Restrições entram antes do produto.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-001-02",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-001",
+    "topic": "Contagem por etapas e princípio multiplicativo",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Uma pessoa possui duas camisas, três calças e dois pares de sapatos. Escolhendo uma peça de cada categoria, pode formar ____ combinações.",
+    "options": [
+      "7",
+      "10",
+      "12",
+      "18"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 7 é a soma 2+3+2, mas as categorias são combinadas.",
+      "Incorreta: 10 corresponde a 2×(3+2), agrupamento indevido.",
+      "Correta: As três escolhas são realizadas em etapas: 2×3×2=12 combinações.",
+      "Incorreta: 18 corresponde a 3×3×2 e supõe uma terceira camisa inexistente."
+    ],
+    "explanation": "As três escolhas são realizadas em etapas: 2×3×2=12 combinações.",
+    "trap": "Somar as opções ou usar uma contagem errada em uma das etapas.",
+    "newExample": "Uma senha usa duas letras distintas dentre A,B,C,D, seguidas de um número par entre 0,2,4. São 4×3×3=36 senhas, pois a segunda letra não pode repetir a primeira.",
+    "challenge": "Quantas sequências de três algarismos distintos de 1 a 5 começam com algarismo par?",
+    "concept": "Alternativas mutuamente exclusivas são somadas; escolhas realizadas em etapas independentes são multiplicadas.",
+    "examTip": "Identifique se são etapas simultaneamente exigidas (×) ou alternativas excludentes (+). Restrições entram antes do produto.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-001-03",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-001",
+    "topic": "Contagem por etapas e princípio multiplicativo",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um código é formado por duas letras distintas, escolhidas entre A, B, C e D, seguidas de um algarismo par escolhido entre 0, 2 e 4. Quantos códigos são possíveis?",
+    "options": [
+      "24",
+      "30",
+      "36",
+      "48"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 24 ignora uma das três escolhas possíveis do algarismo par.",
+      "Incorreta: 30 não respeita o produto das escolhas 4×3×3.",
+      "Correta: Há 4 escolhas para a primeira letra, 3 para a segunda (sem repetição) e 3 para o dígito final. Total: 4×3×3=36.",
+      "Incorreta: 48 permite 4 escolhas para a segunda letra, contrariando a exigência de letras distintas."
+    ],
+    "explanation": "Há 4 escolhas para a primeira letra, 3 para a segunda (sem repetição) e 3 para o dígito final. Total: 4×3×3=36.",
+    "trap": "Esquecer de reduzir o número de letras disponíveis na segunda posição.",
+    "newExample": "Uma senha usa duas letras distintas dentre A,B,C,D, seguidas de um número par entre 0,2,4. São 4×3×3=36 senhas, pois a segunda letra não pode repetir a primeira.",
+    "challenge": "Quantas sequências de três algarismos distintos de 1 a 5 começam com algarismo par?",
+    "concept": "Alternativas mutuamente exclusivas são somadas; escolhas realizadas em etapas independentes são multiplicadas.",
+    "examTip": "Identifique se são etapas simultaneamente exigidas (×) ou alternativas excludentes (+). Restrições entram antes do produto.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-001-04",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-001",
+    "topic": "Contagem por etapas e princípio multiplicativo",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Uma senha contém três algarismos distintos escolhidos entre 1, 2, 3, 4 e 5. O primeiro deve ser par. Quantas senhas são possíveis?",
+    "options": [
+      "18",
+      "20",
+      "24",
+      "30"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 18 usa apenas três escolhas na segunda etapa, mas há quatro.",
+      "Incorreta: 20 ignora que o terceiro algarismo não pode repetir os anteriores.",
+      "Correta: O primeiro algarismo pode ser 2 ou 4 (2 opções); restam 4 opções para o segundo e 3 para o terceiro. Total 2×4×3=24.",
+      "Incorreta: 30 contaria indevidamente cinco opções na etapa final."
+    ],
+    "explanation": "O primeiro algarismo pode ser 2 ou 4 (2 opções); restam 4 opções para o segundo e 3 para o terceiro. Total 2×4×3=24.",
+    "trap": "Contar o primeiro algarismo como se qualquer um dos cinco fosse permitido.",
+    "newExample": "Uma senha usa duas letras distintas dentre A,B,C,D, seguidas de um número par entre 0,2,4. São 4×3×3=36 senhas, pois a segunda letra não pode repetir a primeira.",
+    "challenge": "Quantas sequências de três algarismos distintos de 1 a 5 começam com algarismo par?",
+    "concept": "Alternativas mutuamente exclusivas são somadas; escolhas realizadas em etapas independentes são multiplicadas.",
+    "examTip": "Identifique se são etapas simultaneamente exigidas (×) ou alternativas excludentes (+). Restrições entram antes do produto.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-002-01",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-002",
+    "topic": "Casos possíveis versus casos favoráveis",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Ao lançar um dado honesto, o evento “sair número maior que 4” possui três resultados favoráveis.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O número 4 não é maior que 4; contar {4,5,6} trocaria > por ≥.",
+      "Correta: Os únicos resultados superiores a 4 são 5 e 6, portanto há dois casos favoráveis."
+    ],
+    "explanation": "Os únicos resultados superiores a 4 são 5 e 6, portanto há dois casos favoráveis.",
+    "trap": "Confundir desigualdade estrita com inclusiva.",
+    "newExample": "Sorteie um inteiro de 1 a 20. Múltiplos de 3: 6; múltiplos de 5: 4; de ambos: 1 (15). A união contém 6+4−1=9 números, logo P(múltiplo de 3 ou de 5)=9/20.",
+    "challenge": "Entre 1 e 30, quantos números são divisíveis por 4 ou 6?",
+    "concept": "No modelo equiprovável, probabilidade de um evento é número de casos favoráveis dividido pelo número de casos possíveis.",
+    "examTip": "Liste casos favoráveis antes de dividir; em “ou” inclusivo, subtraia resultados contados duas vezes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-002-02",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-002",
+    "topic": "Casos possíveis versus casos favoráveis",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Uma urna contém três fichas azuis, cinco vermelhas e duas verdes. Em um único sorteio equiprovável, qual é a chance de sair vermelha ou verde?",
+    "options": [
+      "1/2",
+      "3/5",
+      "7/10",
+      "4/5"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 1/2 inclui apenas as cinco vermelhas e ignora as verdes.",
+      "Incorreta: 3/5 corresponderia a seis favoráveis em dez, mas há sete.",
+      "Correta: São cinco fichas vermelhas e duas verdes, totalizando sete casos favoráveis entre dez possíveis: 7/10.",
+      "Incorreta: 4/5 inclui oito em dez e conta uma ficha a mais do que as sete favoráveis."
+    ],
+    "explanation": "São cinco fichas vermelhas e duas verdes, totalizando sete casos favoráveis entre dez possíveis: 7/10.",
+    "trap": "Deixar de somar as duas cores favoráveis em um “ou” inclusivo.",
+    "newExample": "Sorteie um inteiro de 1 a 20. Múltiplos de 3: 6; múltiplos de 5: 4; de ambos: 1 (15). A união contém 6+4−1=9 números, logo P(múltiplo de 3 ou de 5)=9/20.",
+    "challenge": "Entre 1 e 30, quantos números são divisíveis por 4 ou 6?",
+    "concept": "No modelo equiprovável, probabilidade de um evento é número de casos favoráveis dividido pelo número de casos possíveis.",
+    "examTip": "Liste casos favoráveis antes de dividir; em “ou” inclusivo, subtraia resultados contados duas vezes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-002-03",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-002",
+    "topic": "Casos possíveis versus casos favoráveis",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Um número inteiro é sorteado uniformemente entre 1 e 20. Analise: I. Há seis múltiplos de 3. II. Há quatro múltiplos de 5. III. Há nove números múltiplos de 3 ou de 5.",
+    "options": [
+      "Somente I e II",
+      "Somente I e III",
+      "Somente II e III",
+      "I, II e III"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: A III também é correta após retirar a sobreposição no número 15.",
+      "Incorreta: A II também é correta: há quatro múltiplos de 5.",
+      "Incorreta: A I também é correta: há seis múltiplos de 3.",
+      "Correta: Múltiplos de 3: 3,6,9,12,15,18 (6); de 5: 5,10,15,20 (4); interseção {15} (1), união 6+4−1=9."
+    ],
+    "explanation": "Múltiplos de 3: 3,6,9,12,15,18 (6); de 5: 5,10,15,20 (4); interseção {15} (1), união 6+4−1=9.",
+    "trap": "Somar 6+4 sem subtrair o múltiplo comum 15.",
+    "newExample": "Sorteie um inteiro de 1 a 20. Múltiplos de 3: 6; múltiplos de 5: 4; de ambos: 1 (15). A união contém 6+4−1=9 números, logo P(múltiplo de 3 ou de 5)=9/20.",
+    "challenge": "Entre 1 e 30, quantos números são divisíveis por 4 ou 6?",
+    "concept": "No modelo equiprovável, probabilidade de um evento é número de casos favoráveis dividido pelo número de casos possíveis.",
+    "examTip": "Liste casos favoráveis antes de dividir; em “ou” inclusivo, subtraia resultados contados duas vezes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-002-04",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-002",
+    "topic": "Casos possíveis versus casos favoráveis",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Sorteia-se uniformemente um inteiro entre 1 e 30, inclusive. Qual é a probabilidade de ele ser divisível por 4 ou por 6?",
+    "options": [
+      "1/5",
+      "4/15",
+      "1/3",
+      "2/5"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 1/5 conta apenas seis dos dez resultados favoráveis.",
+      "Incorreta: 4/15 equivale a oito de 30, omitindo dois casos válidos.",
+      "Correta: Há 7 múltiplos de 4, 5 de 6 e 2 de ambos (12 e 24). Os favoráveis são 7+5−2=10 de 30, logo 1/3.",
+      "Incorreta: 2/5 equivale a doze de 30 e conta 12 e 24 duas vezes."
+    ],
+    "explanation": "Há 7 múltiplos de 4, 5 de 6 e 2 de ambos (12 e 24). Os favoráveis são 7+5−2=10 de 30, logo 1/3.",
+    "trap": "Contar os múltiplos comuns de 12 duas vezes.",
+    "newExample": "Sorteie um inteiro de 1 a 20. Múltiplos de 3: 6; múltiplos de 5: 4; de ambos: 1 (15). A união contém 6+4−1=9 números, logo P(múltiplo de 3 ou de 5)=9/20.",
+    "challenge": "Entre 1 e 30, quantos números são divisíveis por 4 ou 6?",
+    "concept": "No modelo equiprovável, probabilidade de um evento é número de casos favoráveis dividido pelo número de casos possíveis.",
+    "examTip": "Liste casos favoráveis antes de dividir; em “ou” inclusivo, subtraia resultados contados duas vezes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-003-01",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-003",
+    "topic": "Contagem sem duplicação de possibilidades",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Entre quatro alunos distintos, há seis maneiras de escolher presidente e vice-presidente quando ninguém pode acumular os dois cargos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Seis seria o número de duplas sem atribuição de cargos; presidente e vice geram doze pares ordenados.",
+      "Correta: São cargos diferentes: quatro escolhas para presidente e três para vice. Total 4×3=12, e a ordem importa."
+    ],
+    "explanation": "São cargos diferentes: quatro escolhas para presidente e três para vice. Total 4×3=12, e a ordem importa.",
+    "trap": "Tratar dois cargos diferentes como uma dupla sem ordem.",
+    "newExample": "Entre seis livros distintos, dois são de Matemática. Escolher três com pelo menos um desses dois: C(6,3)−C(4,3)=20−4=16 grupos, sem contar a ordem de escolha.",
+    "challenge": "Cinco pessoas formam uma fila; duas pessoas específicas precisam estar juntas. Quantas ordens existem?",
+    "concept": "Em seleção sem ordem, permutações dos mesmos escolhidos não criam novos resultados; em distribuição de cargos distintos, a ordem importa.",
+    "examTip": "Antes de aplicar fórmula, pergunte se a ordem muda o resultado. Para “pelo menos um”, tente o evento complementar.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-003-02",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-003",
+    "topic": "Contagem sem duplicação de possibilidades",
+    "type": "associacao",
+    "difficulty": "media",
+    "stem": "Associe as contagens com quatro pessoas distintas: 1. Escolher uma dupla sem cargos; 2. Escolher presidente e vice; 3. Colocar todos em uma fila. A. 24; B. 6; C. 12.",
+    "options": [
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A",
+      "1-A, 2-C, 3-B",
+      "1-B, 2-A, 3-C"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Dupla sem ordem: C(4,2)=6 (B). Cargos diferentes: 4×3=12 (C). Fila: 4!=24 (A).",
+      "Incorreta: Cargos exigem ordem, de modo que 2 corresponde a 12, não a 6.",
+      "Incorreta: Uma fila de quatro pessoas tem 24, não 6; duplas sem cargos são seis.",
+      "Incorreta: Presidente e vice geram 12, e a fila gera 24; os valores foram trocados."
+    ],
+    "explanation": "Dupla sem ordem: C(4,2)=6 (B). Cargos diferentes: 4×3=12 (C). Fila: 4!=24 (A).",
+    "trap": "Confundir combinação, arranjo e permutação.",
+    "newExample": "Entre seis livros distintos, dois são de Matemática. Escolher três com pelo menos um desses dois: C(6,3)−C(4,3)=20−4=16 grupos, sem contar a ordem de escolha.",
+    "challenge": "Cinco pessoas formam uma fila; duas pessoas específicas precisam estar juntas. Quantas ordens existem?",
+    "concept": "Em seleção sem ordem, permutações dos mesmos escolhidos não criam novos resultados; em distribuição de cargos distintos, a ordem importa.",
+    "examTip": "Antes de aplicar fórmula, pergunte se a ordem muda o resultado. Para “pelo menos um”, tente o evento complementar.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-003-03",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-003",
+    "topic": "Contagem sem duplicação de possibilidades",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma biblioteca possui seis livros distintos, dos quais dois são de Matemática. Escolhem-se três livros, sem considerar a ordem. Quantas seleções contêm pelo menos um livro de Matemática?",
+    "options": [
+      "12",
+      "15",
+      "16",
+      "20"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 12 omite algumas seleções com um ou dois livros de Matemática.",
+      "Incorreta: 15 é C(6,2), mas o problema pede três livros.",
+      "Correta: Total de trios: C(6,3)=20. Sem qualquer livro de Matemática: C(4,3)=4. Pelo menos um: 20−4=16.",
+      "Incorreta: 20 inclui também os quatro trios sem nenhum livro de Matemática."
+    ],
+    "explanation": "Total de trios: C(6,3)=20. Sem qualquer livro de Matemática: C(4,3)=4. Pelo menos um: 20−4=16.",
+    "trap": "Contar seleções com zero livro de Matemática como se fossem favoráveis.",
+    "newExample": "Entre seis livros distintos, dois são de Matemática. Escolher três com pelo menos um desses dois: C(6,3)−C(4,3)=20−4=16 grupos, sem contar a ordem de escolha.",
+    "challenge": "Cinco pessoas formam uma fila; duas pessoas específicas precisam estar juntas. Quantas ordens existem?",
+    "concept": "Em seleção sem ordem, permutações dos mesmos escolhidos não criam novos resultados; em distribuição de cargos distintos, a ordem importa.",
+    "examTip": "Antes de aplicar fórmula, pergunte se a ordem muda o resultado. Para “pelo menos um”, tente o evento complementar.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-003-04",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-003",
+    "topic": "Contagem sem duplicação de possibilidades",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Cinco pessoas distintas serão alinhadas em uma fila. Duas pessoas específicas precisam ficar juntas. Quantas filas podem ser formadas?",
+    "options": [
+      "24",
+      "36",
+      "48",
+      "60"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 24 ignora a inversão interna das duas pessoas no bloco.",
+      "Incorreta: 36 não corresponde à permutação de quatro unidades com duas ordens internas.",
+      "Correta: Trate a dupla como um bloco: são quatro unidades em 4!=24 ordens. As duas pessoas do bloco trocam de lugar em 2!=2 formas: 24×2=48.",
+      "Incorreta: 60 assume indevidamente que a dupla fica fixa em uma única posição."
+    ],
+    "explanation": "Trate a dupla como um bloco: são quatro unidades em 4!=24 ordens. As duas pessoas do bloco trocam de lugar em 2!=2 formas: 24×2=48.",
+    "trap": "Esquecer a ordem interna das duas pessoas que devem permanecer juntas.",
+    "newExample": "Entre seis livros distintos, dois são de Matemática. Escolher três com pelo menos um desses dois: C(6,3)−C(4,3)=20−4=16 grupos, sem contar a ordem de escolha.",
+    "challenge": "Cinco pessoas formam uma fila; duas pessoas específicas precisam estar juntas. Quantas ordens existem?",
+    "concept": "Em seleção sem ordem, permutações dos mesmos escolhidos não criam novos resultados; em distribuição de cargos distintos, a ordem importa.",
+    "examTip": "Antes de aplicar fórmula, pergunte se a ordem muda o resultado. Para “pelo menos um”, tente o evento complementar.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-004-01",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-004",
+    "topic": "Probabilidade em sorteios hipotéticos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "De uma urna com três bolas vermelhas e duas azuis, retiram-se duas sem reposição. A probabilidade de ambas serem vermelhas é 3/10.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: As probabilidades são 3/5 na primeira retirada e 2/4 na segunda. O produto 6/20 equivale a 3/10.",
+      "Incorreta: A segunda retirada fica com duas vermelhas entre quatro bolas; 3/5×2/4=3/10, confirmando a afirmação."
+    ],
+    "explanation": "As probabilidades são 3/5 na primeira retirada e 2/4 na segunda. O produto 6/20 equivale a 3/10.",
+    "trap": "Usar 3/5 também na segunda retirada, ignorando a ausência de reposição.",
+    "newExample": "Com cinco bolas azuis e três vermelhas, sem reposição, P(primeira azul e segunda vermelha)=(5/8)×(3/7)=15/56. Já P(segunda vermelha | primeira azul)=3/7.",
+    "challenge": "Com 3 vermelhas e 2 azuis, sem reposição, qual é P(duas vermelhas)?",
+    "concept": "Sem reposição, os eventos sucessivos dependem da primeira retirada; com reposição, a composição inicial é restabelecida.",
+    "examTip": "Desenhe uma árvore curta de eventos e atualize numerador e denominador a cada retirada quando não há reposição.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-004-02",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-004",
+    "topic": "Probabilidade em sorteios hipotéticos",
+    "type": "vfseq",
+    "difficulty": "media",
+    "stem": "Uma urna tem duas bolas brancas e três pretas. Fazem-se duas retiradas COM reposição. Julgue: I. P(duas pretas)=9/25. II. P(branca e depois preta)=6/25. III. P(duas pretas)=6/20.",
+    "options": [
+      "V, V, F",
+      "V, F, V",
+      "F, V, F",
+      "V, V, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Com reposição, P(preta)=3/5 em ambas as retiradas: 9/25. P(branca depois preta)=2/5×3/5=6/25. A III usa 6/20 indevidamente.",
+      "Incorreta: A II também é verdadeira, e a III é falsa.",
+      "Incorreta: A I também é verdadeira e a III é falsa.",
+      "Incorreta: A III só se pareceria com cálculo sem reposição, que não é o caso."
+    ],
+    "explanation": "Com reposição, P(preta)=3/5 em ambas as retiradas: 9/25. P(branca depois preta)=2/5×3/5=6/25. A III usa 6/20 indevidamente.",
+    "trap": "Diminuir o total de bolas na segunda retirada mesmo quando houve reposição.",
+    "newExample": "Com cinco bolas azuis e três vermelhas, sem reposição, P(primeira azul e segunda vermelha)=(5/8)×(3/7)=15/56. Já P(segunda vermelha | primeira azul)=3/7.",
+    "challenge": "Com 3 vermelhas e 2 azuis, sem reposição, qual é P(duas vermelhas)?",
+    "concept": "Sem reposição, os eventos sucessivos dependem da primeira retirada; com reposição, a composição inicial é restabelecida.",
+    "examTip": "Desenhe uma árvore curta de eventos e atualize numerador e denominador a cada retirada quando não há reposição.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-004-03",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-004",
+    "topic": "Probabilidade em sorteios hipotéticos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma urna contém três bolas verdes e quatro azuis. São retiradas duas bolas SEM reposição. Qual é a probabilidade de obter exatamente uma bola verde?",
+    "options": [
+      "2/7",
+      "3/7",
+      "4/7",
+      "5/7"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 2/7 conta apenas uma das duas ordens possíveis.",
+      "Incorreta: 3/7 é a probabilidade da primeira verde, não de exatamente uma verde nas duas.",
+      "Correta: Exatamente uma verde ocorre nas ordens verde-azul ou azul-verde. Cada ordem tem 3/7×4/6=2/7; as duas somam 4/7.",
+      "Incorreta: 5/7 inclui casos em que ambas as bolas são da mesma cor."
+    ],
+    "explanation": "Exatamente uma verde ocorre nas ordens verde-azul ou azul-verde. Cada ordem tem 3/7×4/6=2/7; as duas somam 4/7.",
+    "trap": "Desconsiderar a ordem azul-verde ao somar eventos exclusivos.",
+    "newExample": "Com cinco bolas azuis e três vermelhas, sem reposição, P(primeira azul e segunda vermelha)=(5/8)×(3/7)=15/56. Já P(segunda vermelha | primeira azul)=3/7.",
+    "challenge": "Com 3 vermelhas e 2 azuis, sem reposição, qual é P(duas vermelhas)?",
+    "concept": "Sem reposição, os eventos sucessivos dependem da primeira retirada; com reposição, a composição inicial é restabelecida.",
+    "examTip": "Desenhe uma árvore curta de eventos e atualize numerador e denominador a cada retirada quando não há reposição.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-004-04",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-004",
+    "topic": "Probabilidade em sorteios hipotéticos",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Em uma urna com cinco bolas azuis e três vermelhas, retiram-se duas sem reposição. Qual é a probabilidade de a primeira ser azul E a segunda ser vermelha?",
+    "options": [
+      "3/8",
+      "15/56",
+      "3/7",
+      "5/14"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 3/8 é a proporção inicial de vermelhas, não a probabilidade conjunta.",
+      "Correta: P(azul primeiro)=5/8; depois restam sete bolas, sendo três vermelhas, então P(vermelha segundo | azul primeiro)=3/7. Produto 15/56.",
+      "Incorreta: 3/7 é a probabilidade condicional da segunda vermelha, faltando a primeira azul.",
+      "Incorreta: 5/14 não representa o produto 5/8×3/7."
+    ],
+    "explanation": "P(azul primeiro)=5/8; depois restam sete bolas, sendo três vermelhas, então P(vermelha segundo | azul primeiro)=3/7. Produto 15/56.",
+    "trap": "Confundir probabilidade condicional com a probabilidade conjunta das duas etapas.",
+    "newExample": "Com cinco bolas azuis e três vermelhas, sem reposição, P(primeira azul e segunda vermelha)=(5/8)×(3/7)=15/56. Já P(segunda vermelha | primeira azul)=3/7.",
+    "challenge": "Com 3 vermelhas e 2 azuis, sem reposição, qual é P(duas vermelhas)?",
+    "concept": "Sem reposição, os eventos sucessivos dependem da primeira retirada; com reposição, a composição inicial é restabelecida.",
+    "examTip": "Desenhe uma árvore curta de eventos e atualize numerador e denominador a cada retirada quando não há reposição.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-005-01",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-005",
+    "topic": "Problemas integrados com diagramas e tabelas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em uma turma, 23 alunos estudam A, 19 estudam B e 8 estudam ambas as disciplinas. Então 34 alunos estudam ao menos uma das duas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Pela inclusão-exclusão, |A∪B|=23+19−8=34 alunos.",
+      "Incorreta: A região comum foi contada duas vezes ao somar 23+19 e precisa ser retirada uma vez: 34 alunos."
+    ],
+    "explanation": "Pela inclusão-exclusão, |A∪B|=23+19−8=34 alunos.",
+    "trap": "Somar os totais sem descontar a interseção.",
+    "newExample": "De 80 participantes, 47 preferem A, 38 preferem B e 12 não preferem nenhuma. A união tem 68; a interseção é 47+38−68=17. Apenas A são 47−17=30 pessoas.",
+    "challenge": "Em 50 alunos, 28 fazem A, 25 fazem B e 11 fazem ambos. Quantos não fazem nenhum?",
+    "concept": "Para dois conjuntos, |A∪B|=|A|+|B|−|A∩B|; o complementar contém os elementos fora da união.",
+    "examTip": "Preencha primeiro a interseção; some as regiões para conferir o total e calcule “nenhum” pelo complementar.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-005-02",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-005",
+    "topic": "Problemas integrados com diagramas e tabelas",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Em uma turma de 50 estudantes, 28 participam do grupo A, 25 do B e 11 de ambos. Quantos não participam de nenhum dos dois grupos?",
+    "options": [
+      "5",
+      "8",
+      "11",
+      "14"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 5 subtrai 45 de 50, mas a união correta tem 42.",
+      "Correta: A união tem 28+25−11=42 estudantes. Fora da união há 50−42=8 estudantes.",
+      "Incorreta: 11 é o número da interseção, não o de quem não participa.",
+      "Incorreta: 14 é o número exclusivo de B, pois 25−11=14."
+    ],
+    "explanation": "A união tem 28+25−11=42 estudantes. Fora da união há 50−42=8 estudantes.",
+    "trap": "Confundir a região fora de ambos com a interseção ou a parte exclusiva.",
+    "newExample": "De 80 participantes, 47 preferem A, 38 preferem B e 12 não preferem nenhuma. A união tem 68; a interseção é 47+38−68=17. Apenas A são 47−17=30 pessoas.",
+    "challenge": "Em 50 alunos, 28 fazem A, 25 fazem B e 11 fazem ambos. Quantos não fazem nenhum?",
+    "concept": "Para dois conjuntos, |A∪B|=|A|+|B|−|A∩B|; o complementar contém os elementos fora da união.",
+    "examTip": "Preencha primeiro a interseção; some as regiões para conferir o total e calcule “nenhum” pelo complementar.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-005-03",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-005",
+    "topic": "Problemas integrados com diagramas e tabelas",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Em uma pesquisa, |A|=35, |B|=29 e |A∩B|=14. Associe: 1. Apenas A; 2. Apenas B; 3. Ambos. A. 14; B. 21; C. 15.",
+    "options": [
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-A, 3-C",
+      "1-A, 2-C, 3-B"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Apenas A=35−14=21 (B); apenas B=29−14=15 (C); ambos=14 (A). A união contém 50 pessoas.",
+      "Incorreta: As regiões exclusivas são 21 em A e 15 em B, não o inverso.",
+      "Incorreta: Apenas B vale 15, não 14, que é a interseção.",
+      "Incorreta: 14 é a região comum, e 21 é a parte exclusiva de A."
+    ],
+    "explanation": "Apenas A=35−14=21 (B); apenas B=29−14=15 (C); ambos=14 (A). A união contém 50 pessoas.",
+    "trap": "Reutilizar o número de toda a região como se fosse a região exclusiva.",
+    "newExample": "De 80 participantes, 47 preferem A, 38 preferem B e 12 não preferem nenhuma. A união tem 68; a interseção é 47+38−68=17. Apenas A são 47−17=30 pessoas.",
+    "challenge": "Em 50 alunos, 28 fazem A, 25 fazem B e 11 fazem ambos. Quantos não fazem nenhum?",
+    "concept": "Para dois conjuntos, |A∪B|=|A|+|B|−|A∩B|; o complementar contém os elementos fora da união.",
+    "examTip": "Preencha primeiro a interseção; some as regiões para conferir o total e calcule “nenhum” pelo complementar.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-12-005-04",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-005",
+    "topic": "Problemas integrados com diagramas e tabelas",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Em uma pesquisa com 80 pessoas, 47 preferem A, 38 preferem B e 12 não preferem nenhuma das duas opções. Quantas preferem APENAS A?",
+    "options": [
+      "17",
+      "25",
+      "30",
+      "35"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 17 é a interseção, não a quantidade que prefere apenas A.",
+      "Incorreta: 25 resulta de descontar 22, mas a interseção correta é 17.",
+      "Correta: A união possui 80−12=68 pessoas. A interseção é 47+38−68=17. Preferem apenas A: 47−17=30.",
+      "Incorreta: 35 pressupõe uma interseção de 12, confundindo a região “nenhuma” com “ambas”."
+    ],
+    "explanation": "A união possui 80−12=68 pessoas. A interseção é 47+38−68=17. Preferem apenas A: 47−17=30.",
+    "trap": "Tomar “nenhuma” como interseção das preferências, em vez de complementar da união.",
+    "newExample": "De 80 participantes, 47 preferem A, 38 preferem B e 12 não preferem nenhuma. A união tem 68; a interseção é 47+38−68=17. Apenas A são 47−17=30 pessoas.",
+    "challenge": "Em 50 alunos, 28 fazem A, 25 fazem B e 11 fazem ambos. Quantos não fazem nenhum?",
+    "concept": "Para dois conjuntos, |A∪B|=|A|+|B|−|A∩B|; o complementar contém os elementos fora da união.",
+    "examTip": "Preencha primeiro a interseção; some as regiões para conferir o total e calcule “nenhum” pelo complementar.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }

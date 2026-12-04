@@ -1,0 +1,350 @@
+{
+  "fase": "D18",
+  "modulos": [
+    "RAC-11",
+    "RAC-12"
+  ],
+  "questoes": {
+    "RAC-11-001": [
+      {
+        "questaoId": "Q-RAC-11-001-01",
+        "tipo": "ce",
+        "dificuldade": "media",
+        "gabarito": "Errado",
+        "alternativaOriginal": 1,
+        "fundamento": "Oito anos são somados à idade de ambos. A diferença não aumenta: (B+5+8)−(B+8)=5 anos."
+      },
+      {
+        "questaoId": "Q-RAC-11-001-02",
+        "tipo": "caso",
+        "dificuldade": "media",
+        "gabarito": "19 anos",
+        "alternativaOriginal": 1,
+        "fundamento": "Se Duda tem x, Caio tem x+8. Então 2x+8=46, x=19, e Caio tem 27. A soma e a diferença conferem."
+      },
+      {
+        "questaoId": "Q-RAC-11-001-03",
+        "tipo": "afirmacoes",
+        "dificuldade": "dificil",
+        "gabarito": "I, II e III",
+        "alternativaOriginal": 3,
+        "fundamento": "Com Rui=x e Lia=2x, daqui a seis anos 3x+12=57, logo x=15 e 2x=30. A diferença é e continuará 15."
+      },
+      {
+        "questaoId": "Q-RAC-11-001-04",
+        "tipo": "classica",
+        "dificuldade": "dificil",
+        "gabarito": "31 anos",
+        "alternativaOriginal": 2,
+        "fundamento": "M−4=3(N−4) implica M=3N−8. Como M+N=44, temos 4N=52, N=13 e M=31. Há quatro anos: 27 e 9."
+      }
+    ],
+    "RAC-11-002": [
+      {
+        "questaoId": "Q-RAC-11-002-01",
+        "tipo": "ce",
+        "dificuldade": "media",
+        "gabarito": "Errado",
+        "alternativaOriginal": 1,
+        "fundamento": "O intervalo aberto entre 6 e 7 não contém nenhum número inteiro."
+      },
+      {
+        "questaoId": "Q-RAC-11-002-02",
+        "tipo": "vfseq",
+        "dificuldade": "media",
+        "gabarito": "V, V, F",
+        "alternativaOriginal": 0,
+        "fundamento": "Os inteiros que obedecem ao intervalo estrito são 3, 4 e 5. Logo as duas primeiras afirmações são V e a terceira é F."
+      },
+      {
+        "questaoId": "Q-RAC-11-002-03",
+        "tipo": "associacao",
+        "dificuldade": "dificil",
+        "gabarito": "1-A, 2-B, 3-C",
+        "alternativaOriginal": 0,
+        "fundamento": "Somando as equações de cada sistema obtemos 2x=16,12 e20. Assim x=8,6,10 e, substituindo, y=4 em todos."
+      },
+      {
+        "questaoId": "Q-RAC-11-002-04",
+        "tipo": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "A=18, B=12, C=14",
+        "alternativaOriginal": 1,
+        "fundamento": "A soma das três relações vale 88=2(A+B+C), então A+B+C=44. Portanto A=44−26=18, B=44−32=12 e C=44−30=14."
+      }
+    ],
+    "RAC-11-003": [
+      {
+        "questaoId": "Q-RAC-11-003-01",
+        "tipo": "ce",
+        "dificuldade": "media",
+        "gabarito": "Certo",
+        "alternativaOriginal": 0,
+        "fundamento": "A soma dos pesos é 7; cada peso representa 84/7=12. As partes são 2×12=24 e 5×12=60."
+      },
+      {
+        "questaoId": "Q-RAC-11-003-02",
+        "tipo": "lacunas",
+        "dificuldade": "media",
+        "gabarito": "60",
+        "alternativaOriginal": 2,
+        "fundamento": "Há seis pesos unitários, cada um valendo 180/6=30. A segunda parcela tem dois pesos: 60."
+      },
+      {
+        "questaoId": "Q-RAC-11-003-03",
+        "tipo": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "120",
+        "alternativaOriginal": 3,
+        "fundamento": "Os pesos inversos são 1/2:1/3:1/6 = 3:2:1. São seis pesos, de modo que a maior parcela é 240×3/6=120."
+      },
+      {
+        "questaoId": "Q-RAC-11-003-04",
+        "tipo": "classica",
+        "dificuldade": "dificil",
+        "gabarito": "32 unidades",
+        "alternativaOriginal": 2,
+        "fundamento": "Escreva os consumos como 3k e 5k. Como 3k+12=5k+4, segue 2k=8 e k=4. O consumo inicial conjunto era 8k=32."
+      }
+    ],
+    "RAC-11-004": [
+      {
+        "questaoId": "Q-RAC-11-004-01",
+        "tipo": "ce",
+        "dificuldade": "media",
+        "gabarito": "Certo",
+        "alternativaOriginal": 0,
+        "fundamento": "2×12−6=18; desfazendo: (18+6)/2=12."
+      },
+      {
+        "questaoId": "Q-RAC-11-004-02",
+        "tipo": "classica",
+        "dificuldade": "media",
+        "gabarito": "9",
+        "alternativaOriginal": 2,
+        "fundamento": "Desfaça a última operação: 34−7=27. Depois divida por 3: 27/3=9."
+      },
+      {
+        "questaoId": "Q-RAC-11-004-03",
+        "tipo": "vfseq",
+        "dificuldade": "dificil",
+        "gabarito": "V, V, F",
+        "alternativaOriginal": 0,
+        "fundamento": "A expressão é 4(x+5)−8=60; logo x=12. A inversão proposta em II está correta; a ordem em III troca 4x+20 por 4x+5."
+      },
+      {
+        "questaoId": "Q-RAC-11-004-04",
+        "tipo": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "21",
+        "alternativaOriginal": 1,
+        "fundamento": "Parta de 16: subtraia 7, multiplique por 2 e some 3. Assim (16−7)×2+3=21."
+      }
+    ],
+    "RAC-11-005": [
+      {
+        "questaoId": "Q-RAC-11-005-01",
+        "tipo": "ce",
+        "dificuldade": "media",
+        "gabarito": "Certo",
+        "alternativaOriginal": 0,
+        "fundamento": "Uma resposta válida deve satisfazer todas as condições necessárias. A violação de uma delas exclui a alternativa."
+      },
+      {
+        "questaoId": "Q-RAC-11-005-02",
+        "tipo": "afirmacoes",
+        "dificuldade": "media",
+        "gabarito": "Somente I e II",
+        "alternativaOriginal": 1,
+        "fundamento": "Os inteiros pares no intervalo fechado [2,5] são 2 e 4. O número 5 não é par."
+      },
+      {
+        "questaoId": "Q-RAC-11-005-03",
+        "tipo": "associacao",
+        "dificuldade": "dificil",
+        "gabarito": "1-B, 2-C, 3-A",
+        "alternativaOriginal": 1,
+        "fundamento": "Enumerar é listar possibilidades (B); refutar é achar uma pista incompatível (C); verificar é conferir todas as pistas sobre a conclusão (A)."
+      },
+      {
+        "questaoId": "Q-RAC-11-005-04",
+        "tipo": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "x=12, y=8",
+        "alternativaOriginal": 1,
+        "fundamento": "De x+y=20 e x>y vem x>10. Entre 11 e 14, o único múltiplo de 3 é 12; y=8 é par. Todas as pistas valem."
+      }
+    ],
+    "RAC-12-001": [
+      {
+        "questaoId": "Q-RAC-12-001-01",
+        "tipo": "ce",
+        "dificuldade": "media",
+        "gabarito": "Errado",
+        "alternativaOriginal": 1,
+        "fundamento": "São duas etapas cumulativas: 3 escolhas de entrada para cada uma das 4 sobremesas, totalizando 3×4=12 refeições."
+      },
+      {
+        "questaoId": "Q-RAC-12-001-02",
+        "tipo": "lacunas",
+        "dificuldade": "media",
+        "gabarito": "12",
+        "alternativaOriginal": 2,
+        "fundamento": "As três escolhas são realizadas em etapas: 2×3×2=12 combinações."
+      },
+      {
+        "questaoId": "Q-RAC-12-001-03",
+        "tipo": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "36",
+        "alternativaOriginal": 2,
+        "fundamento": "Há 4 escolhas para a primeira letra, 3 para a segunda (sem repetição) e 3 para o dígito final. Total: 4×3×3=36."
+      },
+      {
+        "questaoId": "Q-RAC-12-001-04",
+        "tipo": "classica",
+        "dificuldade": "dificil",
+        "gabarito": "24",
+        "alternativaOriginal": 2,
+        "fundamento": "O primeiro algarismo pode ser 2 ou 4 (2 opções); restam 4 opções para o segundo e 3 para o terceiro. Total 2×4×3=24."
+      }
+    ],
+    "RAC-12-002": [
+      {
+        "questaoId": "Q-RAC-12-002-01",
+        "tipo": "ce",
+        "dificuldade": "media",
+        "gabarito": "Errado",
+        "alternativaOriginal": 1,
+        "fundamento": "Os únicos resultados superiores a 4 são 5 e 6, portanto há dois casos favoráveis."
+      },
+      {
+        "questaoId": "Q-RAC-12-002-02",
+        "tipo": "classica",
+        "dificuldade": "media",
+        "gabarito": "7/10",
+        "alternativaOriginal": 2,
+        "fundamento": "São cinco fichas vermelhas e duas verdes, totalizando sete casos favoráveis entre dez possíveis: 7/10."
+      },
+      {
+        "questaoId": "Q-RAC-12-002-03",
+        "tipo": "afirmacoes",
+        "dificuldade": "dificil",
+        "gabarito": "I, II e III",
+        "alternativaOriginal": 3,
+        "fundamento": "Múltiplos de 3: 3,6,9,12,15,18 (6); de 5: 5,10,15,20 (4); interseção {15} (1), união 6+4−1=9."
+      },
+      {
+        "questaoId": "Q-RAC-12-002-04",
+        "tipo": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "1/3",
+        "alternativaOriginal": 2,
+        "fundamento": "Há 7 múltiplos de 4, 5 de 6 e 2 de ambos (12 e 24). Os favoráveis são 7+5−2=10 de 30, logo 1/3."
+      }
+    ],
+    "RAC-12-003": [
+      {
+        "questaoId": "Q-RAC-12-003-01",
+        "tipo": "ce",
+        "dificuldade": "media",
+        "gabarito": "Errado",
+        "alternativaOriginal": 1,
+        "fundamento": "São cargos diferentes: quatro escolhas para presidente e três para vice. Total 4×3=12, e a ordem importa."
+      },
+      {
+        "questaoId": "Q-RAC-12-003-02",
+        "tipo": "associacao",
+        "dificuldade": "media",
+        "gabarito": "1-B, 2-C, 3-A",
+        "alternativaOriginal": 0,
+        "fundamento": "Dupla sem ordem: C(4,2)=6 (B). Cargos diferentes: 4×3=12 (C). Fila: 4!=24 (A)."
+      },
+      {
+        "questaoId": "Q-RAC-12-003-03",
+        "tipo": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "16",
+        "alternativaOriginal": 2,
+        "fundamento": "Total de trios: C(6,3)=20. Sem qualquer livro de Matemática: C(4,3)=4. Pelo menos um: 20−4=16."
+      },
+      {
+        "questaoId": "Q-RAC-12-003-04",
+        "tipo": "classica",
+        "dificuldade": "dificil",
+        "gabarito": "48",
+        "alternativaOriginal": 2,
+        "fundamento": "Trate a dupla como um bloco: são quatro unidades em 4!=24 ordens. As duas pessoas do bloco trocam de lugar em 2!=2 formas: 24×2=48."
+      }
+    ],
+    "RAC-12-004": [
+      {
+        "questaoId": "Q-RAC-12-004-01",
+        "tipo": "ce",
+        "dificuldade": "media",
+        "gabarito": "Certo",
+        "alternativaOriginal": 0,
+        "fundamento": "As probabilidades são 3/5 na primeira retirada e 2/4 na segunda. O produto 6/20 equivale a 3/10."
+      },
+      {
+        "questaoId": "Q-RAC-12-004-02",
+        "tipo": "vfseq",
+        "dificuldade": "media",
+        "gabarito": "V, V, F",
+        "alternativaOriginal": 0,
+        "fundamento": "Com reposição, P(preta)=3/5 em ambas as retiradas: 9/25. P(branca depois preta)=2/5×3/5=6/25. A III usa 6/20 indevidamente."
+      },
+      {
+        "questaoId": "Q-RAC-12-004-03",
+        "tipo": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "4/7",
+        "alternativaOriginal": 2,
+        "fundamento": "Exatamente uma verde ocorre nas ordens verde-azul ou azul-verde. Cada ordem tem 3/7×4/6=2/7; as duas somam 4/7."
+      },
+      {
+        "questaoId": "Q-RAC-12-004-04",
+        "tipo": "classica",
+        "dificuldade": "dificil",
+        "gabarito": "15/56",
+        "alternativaOriginal": 1,
+        "fundamento": "P(azul primeiro)=5/8; depois restam sete bolas, sendo três vermelhas, então P(vermelha segundo | azul primeiro)=3/7. Produto 15/56."
+      }
+    ],
+    "RAC-12-005": [
+      {
+        "questaoId": "Q-RAC-12-005-01",
+        "tipo": "ce",
+        "dificuldade": "media",
+        "gabarito": "Certo",
+        "alternativaOriginal": 0,
+        "fundamento": "Pela inclusão-exclusão, |A∪B|=23+19−8=34 alunos."
+      },
+      {
+        "questaoId": "Q-RAC-12-005-02",
+        "tipo": "classica",
+        "dificuldade": "media",
+        "gabarito": "8",
+        "alternativaOriginal": 1,
+        "fundamento": "A união tem 28+25−11=42 estudantes. Fora da união há 50−42=8 estudantes."
+      },
+      {
+        "questaoId": "Q-RAC-12-005-03",
+        "tipo": "associacao",
+        "dificuldade": "dificil",
+        "gabarito": "1-B, 2-C, 3-A",
+        "alternativaOriginal": 0,
+        "fundamento": "Apenas A=35−14=21 (B); apenas B=29−14=15 (C); ambos=14 (A). A união contém 50 pessoas."
+      },
+      {
+        "questaoId": "Q-RAC-12-005-04",
+        "tipo": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "30",
+        "alternativaOriginal": 2,
+        "fundamento": "A união possui 80−12=68 pessoas. A interseção é 47+38−68=17. Preferem apenas A: 47−17=30."
+      }
+    ]
+  },
+  "nota": "A posição da alternativa correta é o índice no vetor original (zero-based); a interface embaralha a apresentação. C/E mantém a ordem."
+}

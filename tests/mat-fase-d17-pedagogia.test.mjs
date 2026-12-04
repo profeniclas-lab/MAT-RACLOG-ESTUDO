@@ -45,32 +45,32 @@ const expected={
 const permutations=a=>a.length===0?[[]]:a.flatMap((v,i)=>permutations([...a.slice(0,i),...a.slice(i+1)]).map(t=>[v,...t]));
 const positions=arr=>Object.fromEntries(arr.map((v,i)=>[v,i+1]));
 
-test('D17-01: 34 módulos publicados, RAC-11–RAC-14 pendentes',()=>{
+test('D17-01: 34 módulos publicados, RAC-13–RAC-14 pendentes',()=>{
  assert.deepEqual(validateCatalog(),[]);assert.equal(ALL_PLANNED_MODULES.length,38);
- assert.equal(MODULES.length,34);assert.equal(PENDING_MODULES.length,4);
- assert.equal(PUBLISHED_MODULE_COUNT,34);assert.equal(CURRICULUM_READY,true);
- assert.deepEqual(MODULES.slice(-10).map(m=>m.id),Array.from({length:10},(_,i)=>`RAC-${String(i+1).padStart(2,'0')}`));
- assert.ok(PENDING_MODULES.every(m=>/^RAC-1[1-4]$/.test(m.id)));
+ assert.equal(MODULES.length,36);assert.equal(PENDING_MODULES.length,2);
+ assert.equal(PUBLISHED_MODULE_COUNT,36);assert.equal(CURRICULUM_READY,true);
+ assert.deepEqual(MODULES.slice(-12).map(m=>m.id),Array.from({length:12},(_,i)=>`RAC-${String(i+1).padStart(2,'0')}`));
+ assert.ok(PENDING_MODULES.every(m=>/^RAC-1[3-4]$/.test(m.id)));
  assert.ok(mods.every(isPublishedModuleReady));
  assert.deepEqual(mods[0].prerequisites,['RAC-01']);
  assert.deepEqual(mods[1].prerequisites,['RAC-06','RAC-09']);
 });
 test('D17-02: dez cartões diagnósticos exclusivos e completos',()=>{
- assert.equal(subs.length,10);assert.equal(Object.keys(RAC_DIAGNOSTICS).length,10);
+ assert.equal(subs.length,10);assert.equal(Object.keys(RAC_DIAGNOSTICS).length,12);
  for(const m of mods){const cards=getDiagnosticCards(m);assert.equal(cards.length,5);
   assert.equal(new Set(cards.map(c=>c.subtopicId)).size,5);
   assert.ok(cards.every(c=>c.question.length>30&&c.answer.length>65));}
 });
 test('D17-03: dez aulas com oito campos e demonstrações desenvolvidas',()=>{
- assert.equal(Object.keys(RAC_LESSONS).length,50);
+ assert.equal(Object.keys(RAC_LESSONS).length,60);
  for(const s of subs){const l=getLesson(s.id);assert.ok(l,s.id);
   for(const k of ['objective','concept','explanation','example','examTip','summary','reviewQuestion','reviewAnswer'])
    assert.ok(typeof l[k]==='string'&&l[k].length>22,`${s.id}/${k}`);
   assert.ok(l.explanation.length>450&&l.example.length>90,s.id);}
 });
 test('D17-04: 40 questões — 2 médias, 2 difíceis por subtópico e 7 formatos',()=>{
- assert.equal(QUESTIONS.length,680);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,680);
- assert.equal(RAC_QUESTIONS.length,200);assert.equal(fresh.length,40);
+ assert.equal(QUESTIONS.length,720);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,720);
+ assert.equal(RAC_QUESTIONS.length,240);assert.equal(fresh.length,40);
  for(const m of mods){assert.equal(questionsForModule(m.id).length,20);
   for(const s of m.subtopics){const xs=questionsForModule(m.id).filter(q=>q.subtopicId===s.id);
    assert.equal(xs.length,4);assert.equal(count(xs,q=>q.difficulty==='media'&&q.type==='ce'),1);
@@ -177,7 +177,7 @@ test('D17-12: preservação SHA dos 640 anteriores, identidade e telas globais',
  assert.equal(THEME_KEY,'matRaclogEstudo.ui.theme');assert.equal(BACKUP_FORMAT,'mat-raclog-estudo-progress-backup');
  assert.ok(QUESTIONS.every(q=>/^(MAT|RAC)-/.test(q.moduleId)));
  const state=createInitialState();assert.equal(inspectProgressIdentity(state).ok,true);
- for(const [fn,pat] of [[renderQuestionBank,/680/],[renderFlashcards,/170/],[renderSimulados,/680/]]){
+ for(const [fn,pat] of [[renderQuestionBank,/720/],[renderFlashcards,/180/],[renderSimulados,/720/]]){
   const el=root();fn(el,state);assert.match(el.innerHTML,pat);}
  assert.equal(validateProgressBackup(backup(state)).valid,true);
  state.progress.modules['POR-01']={started:true};assert.equal(validateProgressBackup(backup(state)).valid,false);

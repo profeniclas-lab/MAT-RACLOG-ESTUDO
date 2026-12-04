@@ -1,4 +1,4 @@
-/** Fase D17 — RAC-01 a RAC-10 disponíveis; demais módulos planejados */
+/** Fase D18 — RAC-01 a RAC-12 disponíveis; demais módulos planejados */
 export const RAC_MODULES = Object.freeze([
   {
     "id": "RAC-01",
@@ -420,7 +420,7 @@ export const RAC_MODULES = Object.freeze([
         "priority": "alta"
       }
     ],
-    "status": "em_preparacao"
+    "status": "disponivel"
   },
   {
     "id": "RAC-12",
@@ -459,7 +459,7 @@ export const RAC_MODULES = Object.freeze([
         "priority": "media"
       }
     ],
-    "status": "em_preparacao"
+    "status": "disponivel"
   },
   {
     "id": "RAC-13",

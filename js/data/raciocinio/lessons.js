@@ -1,4 +1,4 @@
-/** Fases D13–D17 — aulas de RAC-01 a RAC-10 */
+/** Fases D13–D18 — aulas de RAC-01 a RAC-10 */
 export const RAC_LESSONS = Object.freeze({
   "RAC-01-001": {
     "objective": "Distinguir proposição, sentença aberta, comando, pergunta e expressão com referência indefinida.",
@@ -499,5 +499,105 @@ export const RAC_LESSONS = Object.freeze({
     "summary": "Combinar condições requer consistência global; uma associação não pode contrariar nem uma pista.",
     "reviewQuestion": "Se A trabalha na terça e B não trabalha na quarta, com dias distintos segunda, terça e quarta, que dia B ocupa?",
     "reviewAnswer": "B ocupa segunda: terça é de A e quarta foi excluída para B; C fica na quarta."
+  },
+"RAC-11-001": {
+    "objective": "Modelar idades atuais e futuras com uma variável e distinguir soma de diferença.",
+    "concept": "Em problemas de idades, o tempo decorrido é adicionado ou subtraído igualmente de todas as idades; a diferença entre duas pessoas permanece constante.",
+    "explanation": "Escolha uma variável para a idade de uma pessoa, como x, e represente a outra por x+7 se for sete anos mais velha. Daqui a t anos, terão x+t e x+7+t; a diferença continua 7. Já a soma cresce 2t, porque ambas envelhecem. Quando o enunciado diz “há quatro anos”, subtraia quatro de cada idade antes de construir a relação: a expressão “A tinha o triplo de B” fica A−4=3(B−4), não A=3B−4. Em uma equação, resolva a variável, substitua as idades encontradas nas condições originais e descarte soluções negativas ou impossíveis. A idade futura é um valor diferente da idade atual; mantenha as referências temporais explícitas ao longo do raciocínio.",
+    "example": "A soma das idades de Caio e Duda é 46; Caio tem oito anos a mais. Com Duda=x e Caio=x+8, temos 2x+8=46, de onde x=19 e Caio=27. Conferência: 19+27=46 e 27−19=8.",
+    "examTip": "Monte primeiro uma pequena tabela “hoje / antes / depois”. Não misture idades de épocas diferentes na mesma equação.",
+    "summary": "Diferença de idades é constante; a soma cresce duas unidades por ano para duas pessoas. Use equações com datas coerentes.",
+    "reviewQuestion": "Há quatro anos, Marta tinha o triplo da idade de Nina; hoje somam 44. Quais são as idades atuais?",
+    "reviewAnswer": "Marta=31 e Nina=13. Há quatro anos tinham 27 e 9 anos; 27 é o triplo de 9, e hoje 31+13=44."
+  },
+  "RAC-11-002": {
+    "objective": "Traduzir condições simultâneas em equações e inequações e testar a solução.",
+    "concept": "Uma solução de um sistema de restrições deve satisfazer todas as condições ao mesmo tempo: limites, integralidade, ordem e somas.",
+    "explanation": "Comece listando as restrições do problema: por exemplo, x e y inteiros positivos, x>y, x+y=12 e x−y=4. A solução pode ser obtida por soma das equações, mas também é possível enumerar candidatos quando o domínio é pequeno. Na enumeração, nunca se esqueça de testar TODAS as condições; uma dupla que atende à soma pode violar a diferença. Para desigualdades estritas, o limite não é permitido: x<7 não inclui 7. Para números inteiros, um intervalo aparentemente contínuo pode admitir poucos candidatos. Uma solução única exige que exatamente um caso satisfaça as pistas. Se mais de um caso permanecer, o enunciado só autoriza uma resposta sobre possibilidade ou indeterminação, não a escolha arbitrária de um valor.",
+    "example": "Se A+B=30, B+C=26 e A+C=32, somando todas obtemos 2(A+B+C)=88 e A+B+C=44. Logo A=44−26=18, B=44−32=12 e C=44−30=14.",
+    "examTip": "Depois de resolver, faça uma checagem linha a linha. Não confunda “maior que” com “maior ou igual a”.",
+    "summary": "Restrições são simultâneas; um candidato válido deve obedecer a cada limite, equação e exigência de integralidade.",
+    "reviewQuestion": "Por que conhecer apenas x+y=12 não basta para fixar x e y?",
+    "reviewAnswer": "Há muitas duplas possíveis, como (8,4) e (7,5). É necessária outra condição independente para obter uma única solução."
+  },
+  "RAC-11-003": {
+    "objective": "Resolver repartições diretas e inversas mediante pesos que totalizam o valor disponível.",
+    "concept": "Na repartição direta, cada cota tem a mesma razão para seu peso; na inversa, os pesos são recíprocos das grandezas dadas.",
+    "explanation": "Para repartir T diretamente em razão a:b:c, some os pesos W=a+b+c e calcule cada parcela como T×a/W, T×b/W e T×c/W. A soma deve ser exatamente T; essa é uma conferência indispensável. Quando a divisão é inversamente proporcional aos tempos t1,t2,t3, os pesos corretos são 1/t1, 1/t2 e 1/t3. Multiplique por um denominador comum para obter pesos inteiros equivalentes. Não confunda repartir em razão 2:5 com “dividir em 2 e depois em 5”; ambas as parcelas devem ter uma referência comum ao total. Em questões que alteram as cotas, monte uma equação com as novas parcelas e preserve a razão inicial. Antes de responder, verifique se as partes são não negativas e se a soma não mudou sem justificativa.",
+    "example": "Dividir 240 inversamente aos tempos 2, 3 e 6 horas equivale aos pesos 1/2:1/3:1/6 = 3:2:1. São 6 pesos; a maior parte é 240×3/6=120, depois 80 e 40.",
+    "examTip": "Escreva a soma dos pesos antes de calcular. Para proporcionalidade inversa, inverta primeiro os números.",
+    "summary": "Direta: peso original; inversa: peso recíproco. Cada cota é total vezes peso dividido pela soma dos pesos.",
+    "reviewQuestion": "Como dividir 180 na razão direta 1:2:3?",
+    "reviewAnswer": "As seis partes unitárias valem 30; as parcelas são 30, 60 e 90, somando 180."
+  },
+  "RAC-11-004": {
+    "objective": "Aplicar operações inversas na ordem inversa e identificar etapas não comutativas.",
+    "concept": "Raciocínio reverso recupera o valor inicial desfazendo a última operação primeiro.",
+    "explanation": "Anote a sequência das operações e faça a recuperação de trás para frente. Se a transformação foi “somar 5, multiplicar por 4, subtrair 8”, a expressão direta é 4(x+5)−8, com parênteses essenciais. Se o resultado foi 60, a sequência reversa é 60+8=68, depois 68/4=17, por fim 17−5=12. Trocar a ordem altera o resultado porque, em geral, 4(x+5) não é o mesmo que 4x+5. Desfazer uma multiplicação por número não nulo implica dividir por esse número; desfazer uma divisão implica multiplicar. Nos problemas de várias etapas, escreva estados intermediários em coluna para não perder informação. Quando houver arredondamentos ou funções não inversíveis, o resultado inicial pode não ser único; esse cuidado deve ser indicado no enunciado.",
+    "example": "Pense em n: subtraia 3, divida por 2 e adicione 7, obtendo 16. Desfaça: 16−7=9, 9×2=18 e 18+3=21. Confira: (21−3)/2+7=16.",
+    "examTip": "Use uma seta de ida e outra de volta. Parênteses e ordem das etapas são decisivos.",
+    "summary": "Operações inversas em ordem inversa: + desfaz −; × desfaz ÷. Confira aplicando novamente as operações diretas.",
+    "reviewQuestion": "De 4(x+5)−8=60, como recuperar x?",
+    "reviewAnswer": "Some 8, divida por 4 e subtraia 5: x=12. Substituição: 4(12+5)−8=60."
+  },
+  "RAC-11-005": {
+    "objective": "Resolver problemas por casos, usar exclusões e reconhecer quando uma conclusão não é única.",
+    "concept": "A busca exaustiva examina casos possíveis sem omissões nem repetições; a eliminação descarta candidatos incompatíveis com uma condição.",
+    "explanation": "A primeira etapa consiste em reescrever todas as pistas sem alterar conectivos e quantificadores. Quando as possibilidades são poucas, faça uma lista ordenada e marque o motivo de exclusão de cada caso. O fato de uma alternativa satisfazer três condições de quatro não basta: todas precisam valer. Use condições de paridade, divisibilidade e limites para encurtar a busca antes de testar somas e diferenças. Se duas opções obedecerem a tudo, não invente uma preferência; indique que a resposta não está determinada pelas pistas. Também é importante verificar se uma regra é necessária ou apenas suficiente: “se A, então B” elimina o caso A verdadeiro e B falso, mas não exige A quando B é verdadeiro. A conferência final deve reexecutar cada condição sobre o candidato escolhido.",
+    "example": "Procure x inteiro com 4<x<15, múltiplo de 3, x+y=20, x>y e y par. Os candidatos de x são 6,9,12; x>10 exige 12, e y=8 satisfaz a paridade. A dupla (12,8) é a única válida.",
+    "examTip": "Organize casos com uma tabela de pistas. Se houver duas soluções, confira se a pergunta admite conclusão parcial.",
+    "summary": "Elimine valores por condições necessárias e confira a unicidade; plausibilidade não equivale a dedução obrigatória.",
+    "reviewQuestion": "Qual a diferença entre “este caso é possível” e “este caso é o único possível”?",
+    "reviewAnswer": "Um caso possível satisfaz as pistas; um caso único exige provar que todos os demais casos foram eliminados."
+  },
+  "RAC-12-001": {
+    "objective": "Escolher entre os princípios aditivo e multiplicativo e aplicar restrições simples.",
+    "concept": "Alternativas mutuamente exclusivas são somadas; escolhas realizadas em etapas independentes são multiplicadas.",
+    "explanation": "Se uma tarefa pode ser feita pelo método A ou pelo método B, sem coincidência entre os casos, totalize por soma. Se é preciso executar uma escolha E depois outra F, conte por produto, desde que cada escolha de E permita o mesmo número de opções em F. Restrições alteram o número de possibilidades nas etapas: para selecionar três algarismos distintos dentre cinco, o primeiro admite cinco, o segundo quatro e o terceiro três, totalizando 60. Quando o primeiro deve ser par e os algarismos distintos vêm de {1,2,3,4,5}, existem duas escolhas para o primeiro, quatro para o segundo e três para o terceiro: 24 códigos. Não confunda lista de objetos com número de maneiras de usá-los. Se a ordem de escolha for irrelevante, a contagem bruta pode repetir cada grupo, o que deve ser corrigido mais adiante.",
+    "example": "Uma senha usa duas letras distintas dentre A,B,C,D, seguidas de um número par entre 0,2,4. São 4×3×3=36 senhas, pois a segunda letra não pode repetir a primeira.",
+    "examTip": "Identifique se são etapas simultaneamente exigidas (×) ou alternativas excludentes (+). Restrições entram antes do produto.",
+    "summary": "Contagem por etapas multiplica quantidades disponíveis em cada etapa; escolhas alternativas exclusivas são somadas.",
+    "reviewQuestion": "Quantas sequências de três algarismos distintos de 1 a 5 começam com algarismo par?",
+    "reviewAnswer": "São 2×4×3=24 sequências: a primeira escolha é 2 ou 4; as demais não podem repetir algarismos."
+  },
+  "RAC-12-002": {
+    "objective": "Determinar espaço amostral, evento favorável e probabilidade sem confundir contagens.",
+    "concept": "No modelo equiprovável, probabilidade de um evento é número de casos favoráveis dividido pelo número de casos possíveis.",
+    "explanation": "Defina primeiro o espaço amostral Ω: a lista de resultados possíveis em uma experiência. Depois descreva o evento A como subconjunto de Ω. Em um dado justo de seis faces, Ω={1,2,3,4,5,6} e “maior que 4” significa A={5,6}; P(A)=2/6=1/3. Se o enunciado fala em “divisível por 4 ou por 6”, é preciso retirar a duplicação da interseção ao contar os casos favoráveis. A divisão entre quantidades só fornece probabilidade pela regra clássica quando cada resultado elementar é equiprovável. Em outras situações, use os pesos informados em vez de contar possibilidades sem ponderação. Eventos impossíveis têm probabilidade zero; eventos certos têm probabilidade um. Escreva também o resultado em fração simplificada quando possível.",
+    "example": "Sorteie um inteiro de 1 a 20. Múltiplos de 3: 6; múltiplos de 5: 4; de ambos: 1 (15). A união contém 6+4−1=9 números, logo P(múltiplo de 3 ou de 5)=9/20.",
+    "examTip": "Liste casos favoráveis antes de dividir; em “ou” inclusivo, subtraia resultados contados duas vezes.",
+    "summary": "P(A)=favoráveis/possíveis, desde que os casos sejam equiprováveis. Contar uma união exige corrigir interseções.",
+    "reviewQuestion": "Entre 1 e 30, quantos números são divisíveis por 4 ou 6?",
+    "reviewAnswer": "São 7+5−2=10: sete múltiplos de 4, cinco de 6 e dois de 12. A probabilidade é 10/30=1/3."
+  },
+  "RAC-12-003": {
+    "objective": "Evitar duplicações e distinguir escolhas sem ordem de arranjos com ordem.",
+    "concept": "Em seleção sem ordem, permutações dos mesmos escolhidos não criam novos resultados; em distribuição de cargos distintos, a ordem importa.",
+    "explanation": "A pergunta central é: ao trocar dois elementos de posição, o resultado é considerado diferente? Na escolha de uma comissão de duas pessoas, {Ana, Bruno} e {Bruno, Ana} são o mesmo grupo; com quatro candidatos, há 4×3/2=6 duplas. Já para presidente e vice, Ana-presidente/Bruno-vice difere do inverso, totalizando 4×3=12 resultados. Para uma fila de cinco pessoas distintas, as 5!=120 ordens são diferentes. Quando duas pessoas devem ficar juntas, trate o par como um bloco: com cinco pessoas, o bloco e as outras três pessoas formam quatro unidades em 4! ordens; as duas pessoas do bloco podem trocar de posição em 2! maneiras, totalizando 48. Restrições como “pelo menos um especial” costumam ser resolvidas por complementar: total de escolhas menos escolhas sem especiais. Use essa contagem para evitar repetir um mesmo grupo sob ordens diferentes.",
+    "example": "Entre seis livros distintos, dois são de Matemática. Escolher três com pelo menos um desses dois: C(6,3)−C(4,3)=20−4=16 grupos, sem contar a ordem de escolha.",
+    "examTip": "Antes de aplicar fórmula, pergunte se a ordem muda o resultado. Para “pelo menos um”, tente o evento complementar.",
+    "summary": "Ordem relevante: arranjos e filas. Ordem irrelevante: grupos; remova repetições dividindo pelas permutações internas.",
+    "reviewQuestion": "Cinco pessoas formam uma fila; duas pessoas específicas precisam estar juntas. Quantas ordens existem?",
+    "reviewAnswer": "São 4!×2!=24×2=48: considere o par um bloco e depois inverta sua ordem interna."
+  },
+  "RAC-12-004": {
+    "objective": "Calcular probabilidades de retiradas com ou sem reposição e interpretar a ordem.",
+    "concept": "Sem reposição, os eventos sucessivos dependem da primeira retirada; com reposição, a composição inicial é restabelecida.",
+    "explanation": "Ao fazer sorteios sucessivos, identifique se o objeto volta à urna após cada extração. Com reposição, a composição permanece a mesma e, no modelo de retiradas independentes, multiplique as probabilidades constantes. Sem reposição, o total diminui após cada retirada; a contagem de cada cor também pode mudar. Para duas bolas vermelhas em uma urna com três vermelhas e duas azuis, a probabilidade é (3/5)×(2/4)=3/10. Para exatamente uma verde em duas retiradas de uma urna com três verdes e quatro azuis, há duas ordens: verde-azul e azul-verde; cada uma tem 3/7×4/6=2/7, somando 4/7. Probabilidade condicional é calculada após a informação do evento dado: se sabemos que a primeira bola foi azul, restam sete bolas, não oito. Não confunda “duas verdes” com “ao menos uma verde”.",
+    "example": "Com cinco bolas azuis e três vermelhas, sem reposição, P(primeira azul e segunda vermelha)=(5/8)×(3/7)=15/56. Já P(segunda vermelha | primeira azul)=3/7.",
+    "examTip": "Desenhe uma árvore curta de eventos e atualize numerador e denominador a cada retirada quando não há reposição.",
+    "summary": "Com reposição, as probabilidades por etapa permanecem iguais; sem reposição, atualize a urna após cada evento.",
+    "reviewQuestion": "Com 3 vermelhas e 2 azuis, sem reposição, qual é P(duas vermelhas)?",
+    "reviewAnswer": "3/5×2/4=6/20=3/10. Depois da primeira vermelha restam duas vermelhas entre quatro bolas."
+  },
+  "RAC-12-005": {
+    "objective": "Integrar diagramas de conjuntos, tabelas e contagem de casos em problemas de probabilidade.",
+    "concept": "Para dois conjuntos, |A∪B|=|A|+|B|−|A∩B|; o complementar contém os elementos fora da união.",
+    "explanation": "Comece preenchendo a região de interseção de um diagrama de Venn, depois as regiões exclusivas. Se A contém 23 alunos, B contém 19 e 8 pertencem aos dois, A somente tem 23−8=15, B somente tem 19−8=11, e a união é 15+8+11=34. Em uma turma de 40 alunos, seis não estudam nenhum dos dois. Use a fórmula |A∪B|=|A|+|B|−|A∩B| para validar a contagem e procure o complementar quando o problema informar “nenhum”. Em tabelas de frequências, cada indivíduo deve aparecer uma vez em cada classe apropriada e não deve ser contado duas vezes no total. Em problemas integrados com sorteios, o denominador da probabilidade é o número de pessoas elegíveis no espaço amostral indicado, não necessariamente o total que estudou ao menos uma disciplina.",
+    "example": "De 80 participantes, 47 preferem A, 38 preferem B e 12 não preferem nenhuma. A união tem 68; a interseção é 47+38−68=17. Apenas A são 47−17=30 pessoas.",
+    "examTip": "Preencha primeiro a interseção; some as regiões para conferir o total e calcule “nenhum” pelo complementar.",
+    "summary": "Em diagramas, conte a interseção uma única vez. Apenas A = A−interseção; nenhum = total−união.",
+    "reviewQuestion": "Em 50 alunos, 28 fazem A, 25 fazem B e 11 fazem ambos. Quantos não fazem nenhum?",
+    "reviewAnswer": "A união tem 28+25−11=42 alunos; logo 50−42=8 alunos não participam de nenhum dos dois."
   }
 });
