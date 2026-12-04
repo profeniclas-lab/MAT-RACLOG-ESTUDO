@@ -599,4 +599,59 @@ export const MAT_DIAGNOSTICS = Object.freeze({
       "back": "Não. Os 15 pendentes são estoque anterior, não entradas novas. É necessário distinguir fluxo de entrada, conclusão e saldo, evitando somar categorias ou períodos diferentes."
     }
   ]
+,
+  "MAT-23": [
+    {
+      "subtopicId": "MAT-23-001",
+      "front": "Em uma pesquisa com 800 servidores, apenas 100 responderam ao questionário. Quem é a população, quem é a amostra e o que é uma variável?",
+      "back": "População: os 800 servidores do universo definido; amostra: os 100 respondentes. Variável é a característica observada, como tempo de serviço, faixa de idade ou setor."
+    },
+    {
+      "subtopicId": "MAT-23-002",
+      "front": "As notas 6, 8 e 10 têm média 8. Se os pesos forem 1, 2 e 3, a média continua sendo 8?",
+      "back": "Não. Média simples=(6+8+10)/3=8; ponderada=(6×1+8×2+10×3)/(1+2+3)=52/6≈8,67."
+    },
+    {
+      "subtopicId": "MAT-23-003",
+      "front": "Na lista 3, 5, 5, 9, 20, qual é a mediana e qual é a moda? O 20 altera as duas da mesma maneira?",
+      "back": "Mediana é o valor central após ordenar: 5. Moda é o valor de maior frequência: 5. O valor extremo 20 pode elevar a média, mas não altera esses dois resultados."
+    },
+    {
+      "subtopicId": "MAT-23-004",
+      "front": "Duas séries têm médias iguais a 10: A=(9,10,11) e B=(2,10,18). Qual tem maior amplitude e por quê?",
+      "back": "A amplitude de A é 11−9=2; a de B é 18−2=16. B tem maior espalhamento, embora as médias sejam iguais."
+    },
+    {
+      "subtopicId": "MAT-23-005",
+      "front": "Uma unidade atende 10 pessoas em um dia e outra atende 90. A média simples dos tempos médios das unidades é uma média adequada para os 100 atendimentos?",
+      "back": "Não necessariamente. A média geral dos atendimentos deve ponderar os tempos médios de cada unidade pela quantidade atendida: 10 e 90."
+    }
+  ],
+  "MAT-24": [
+    {
+      "subtopicId": "MAT-24-001",
+      "front": "Um atendimento pode ser realizado presencialmente em 3 guichês ou virtualmente em 2 canais distintos. Quantas opções há? E quantos pares guichê×turno se há 4 turnos?",
+      "back": "Escolhas exclusivas: 3+2=5 opções. Etapas combinadas: 3×4=12 pares guichê-turno."
+    },
+    {
+      "subtopicId": "MAT-24-002",
+      "front": "Escolher 2 representantes entre 5 pessoas dá a mesma quantidade de possibilidades que distribuir presidente e vice entre as mesmas 5?",
+      "back": "Não. Escolha sem ordem: C(5,2)=10. Presidente e vice são funções diferentes: A(5,2)=5×4=20."
+    },
+    {
+      "subtopicId": "MAT-24-003",
+      "front": "Lançar um dado comum de seis faces produz qual espaço amostral? O evento “número par” tem quais resultados?",
+      "back": "S={1,2,3,4,5,6}. Evento par E={2,4,6}; é subconjunto de S e contém três resultados."
+    },
+    {
+      "subtopicId": "MAT-24-004",
+      "front": "Em um dado honesto, qual a probabilidade de sair número ímpar? Qual é a chance do evento complementar?",
+      "back": "Há três ímpares em seis faces: P(ímpar)=3/6=1/2. Complementar (par) também tem chance 1/2."
+    },
+    {
+      "subtopicId": "MAT-24-005",
+      "front": "Uma caixa tem 3 fichas azuis e 2 vermelhas. Ao retirar duas sem reposição, a probabilidade de ambas serem azuis é 3/5×3/5?",
+      "back": "Não. Sem reposição, após retirar uma azul restam 2 azuis entre 4 fichas: P=3/5×2/4=3/10."
+    }
+  ]
 });

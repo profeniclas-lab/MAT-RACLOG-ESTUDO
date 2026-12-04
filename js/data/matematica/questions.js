@@ -12771,4 +12771,1165 @@ export const MAT_QUESTIONS = Object.freeze([
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }
+,
+  {
+    "id": "Q-MAT-23-001-01",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-001",
+    "topic": "População, amostra e variáveis",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Numa pesquisa cujo universo é de 1.200 servidores, a seleção de 120 respondentes constitui a população estatística da pesquisa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A afirmação troca os conceitos: os 120 selecionados compõem a amostra e não o universo.",
+      "Correta: A população é constituída pelos 1.200 servidores; os 120 respondentes formam a amostra."
+    ],
+    "explanation": "A população é constituída pelos 1.200 servidores; os 120 respondentes formam a amostra.",
+    "trap": "Confundir número de pessoas entrevistadas com número total do universo de interesse.",
+    "newExample": "Se há 500 processos e apenas 25 são analisados, 500 é população e 25 é amostra.",
+    "challenge": "O que muda se todos os 1.200 servidores forem efetivamente pesquisados?",
+    "concept": "População é o conjunto-alvo; amostra é parte dele; variável quantitativa representa número e qualitativa representa categoria.",
+    "examTip": "Nas provas, identifique o universo definido antes de classificar população, amostra ou variável. Não confunda variável ordinal com quantitativa.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-001-02",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-001",
+    "topic": "População, amostra e variáveis",
+    "type": "associacao",
+    "difficulty": "media",
+    "stem": "Classifique as variáveis: 1. setor de lotação; 2. satisfação classificada em baixa, média ou alta; 3. número de atendimentos. Associe A) qualitativa nominal; B) qualitativa ordinal; C) quantitativa discreta.",
+    "options": [
+      "1-B, 2-A, 3-C",
+      "1-A, 2-C, 3-B",
+      "1-A, 2-B, 3-C",
+      "1-C, 2-B, 3-A"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Setor não possui ordem natural; satisfação é ordinal, não nominal.",
+      "Incorreta: Número de atendimentos é discreto, não ordinal; satisfação tem categorias ordenadas.",
+      "Correta: Setor é categoria sem ordem (A); satisfação tem ordem (B); número de atendimentos é contagem inteira (C).",
+      "Incorreta: Setor não é contagem; número de atendimentos não é categoria nominal."
+    ],
+    "explanation": "Setor é categoria sem ordem (A); satisfação tem ordem (B); número de atendimentos é contagem inteira (C).",
+    "trap": "Trocar a ordem de categorias por valores numéricos e confundir discretas com ordinais.",
+    "newExample": "Estado civil é qualitativa nominal; classificação em ruim, regular e bom é ordinal.",
+    "challenge": "Como você classificaria o tempo de atendimento medido em segundos?",
+    "concept": "População é o conjunto-alvo; amostra é parte dele; variável quantitativa representa número e qualitativa representa categoria.",
+    "examTip": "Nas provas, identifique o universo definido antes de classificar população, amostra ou variável. Não confunda variável ordinal com quantitativa.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-001-03",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-001",
+    "topic": "População, amostra e variáveis",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um órgão possui 2.000 atendimentos mensais. Um levantamento examina 180 atendimentos escolhidos apenas no turno da manhã. Qual conclusão estatística é mais defensável?",
+    "options": [
+      "A amostra corresponde a 9% da população, mas pode sofrer viés por excluir outros turnos.",
+      "Os 180 atendimentos formam a população mensal completa.",
+      "Uma amostra de 9% é necessariamente representativa de todos os turnos.",
+      "O número de atendimentos de outros turnos não integra o universo definido."
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: 180/2.000=0,09=9%. A seleção somente matutina pode sub-representar diferenças entre turnos.",
+      "Incorreta: Os 2.000 atendimentos são a população; 180 são observações amostrais.",
+      "Incorreta: Percentual amostral não elimina viés de seleção por horário.",
+      "Incorreta: Todos os turnos integram os 2.000 atendimentos mensais do universo."
+    ],
+    "explanation": "180/2.000=0,09=9%. A seleção somente matutina pode sub-representar diferenças entre turnos.",
+    "trap": "Tomar proporção amostral como prova automática de representatividade.",
+    "newExample": "Uma pesquisa com apenas atendimentos virtuais pode sub-representar usuários presenciais.",
+    "challenge": "Que procedimento ajudaria a representar todos os turnos da instituição?",
+    "concept": "População é o conjunto-alvo; amostra é parte dele; variável quantitativa representa número e qualitativa representa categoria.",
+    "examTip": "Nas provas, identifique o universo definido antes de classificar população, amostra ou variável. Não confunda variável ordinal com quantitativa.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-001-04",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-001",
+    "topic": "População, amostra e variáveis",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Uma pesquisa selecionou 60 de 600 solicitações para estudar o tempo de conclusão. I. A população tem 600 solicitações. II. Tempo de conclusão pode ser variável quantitativa contínua. III. Multiplicar por dez cada observação elimina qualquer viés de seleção. Julgue.",
+    "options": [
+      "Apenas I",
+      "Apenas I e II",
+      "Apenas II e III",
+      "I, II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: II também está correta, pois o tempo admite medidas fracionárias.",
+      "Correta: I e II são verdadeiras: universo de 600 e variável temporal mensurável. III é falsa: ponderação numérica não corrige seleção enviesada.",
+      "Incorreta: III é falsa: multiplicar medidas não restaura unidades excluídas do levantamento.",
+      "Incorreta: III é falsa; uma transformação de dados não garante representatividade."
+    ],
+    "explanation": "I e II são verdadeiras: universo de 600 e variável temporal mensurável. III é falsa: ponderação numérica não corrige seleção enviesada.",
+    "trap": "Confundir escala das observações com qualidade da seleção amostral.",
+    "newExample": "Escolher 30 pedidos só de um setor pode enviesar resultados mesmo se houver milhares de pedidos em outros setores.",
+    "challenge": "Que diferença há entre ampliar o tamanho da amostra e diversificar os grupos amostrados?",
+    "concept": "População é o conjunto-alvo; amostra é parte dele; variável quantitativa representa número e qualitativa representa categoria.",
+    "examTip": "Nas provas, identifique o universo definido antes de classificar população, amostra ou variável. Não confunda variável ordinal com quantitativa.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-002-01",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-002",
+    "topic": "Média aritmética simples e ponderada",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A média aritmética simples dos valores 4, 6, 8 e 10 é igual a 7.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A soma é 28; dividindo pelos quatro valores, 28/4=7.",
+      "Incorreta: A média correta é 7; o cálculo consiste em somar os quatro valores e dividir por quatro."
+    ],
+    "explanation": "A soma é 28; dividindo pelos quatro valores, 28/4=7.",
+    "trap": "Dividir a soma pela maior observação em vez de pela quantidade de observações.",
+    "newExample": "Para 2, 4 e 9, a média simples é 15/3=5.",
+    "challenge": "Se acrescentarmos o valor 12 aos quatro valores, qual será a nova média?",
+    "concept": "Média simples = soma dos valores / quantidade; ponderada = soma(valor×peso) / soma dos pesos.",
+    "examTip": "Se o enunciado fornece quantidades de observações por categoria, use a média ponderada: pesos não são valores adicionais.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-002-02",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-002",
+    "topic": "Média aritmética simples e ponderada",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Duas avaliações receberam notas 6 e 9, com pesos 2 e 3, respectivamente. Complete: a média ponderada é __ e a soma dos pesos é __.",
+    "options": [
+      "7,5 e 2",
+      "7,8 e 5",
+      "8,0 e 5",
+      "7,8 e 3"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 7,5 é média simples das duas notas e a soma dos pesos não é 2.",
+      "Correta: Média=(6×2+9×3)/(2+3)=(12+27)/5=39/5=7,8; a soma dos pesos vale 5.",
+      "Incorreta: 8,0 não corresponde a 39/5.",
+      "Incorreta: A média está correta, mas a soma dos pesos é 5, não 3."
+    ],
+    "explanation": "Média=(6×2+9×3)/(2+3)=(12+27)/5=39/5=7,8; a soma dos pesos vale 5.",
+    "trap": "Esquecer de multiplicar cada nota por seu peso ou dividir pela quantidade de notas.",
+    "newExample": "Notas 4 e 10 com pesos 1 e 2 têm média ponderada 24/3=8.",
+    "challenge": "Se o peso da nota 6 fosse 3 e o da nota 9 fosse 2, qual seria a média?",
+    "concept": "Média simples = soma dos valores / quantidade; ponderada = soma(valor×peso) / soma dos pesos.",
+    "examTip": "Se o enunciado fornece quantidades de observações por categoria, use a média ponderada: pesos não são valores adicionais.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-002-03",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-002",
+    "topic": "Média aritmética simples e ponderada",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um setor com 8 servidores produziu em média 12 relatórios por pessoa e outro com 12 servidores produziu em média 17. Qual a média conjunta por servidor?",
+    "options": [
+      "14 relatórios",
+      "15 relatórios",
+      "16 relatórios",
+      "17 relatórios"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 14 decorre da média simples 12 e 17 arredondada inadequadamente.",
+      "Correta: Produção total=8×12+12×17=96+204=300 relatórios para 20 servidores; média 300/20=15.",
+      "Incorreta: 16 não corresponde a 300/20; eleva indevidamente o resultado.",
+      "Incorreta: 17 é a média apenas do segundo setor, não a média conjunta."
+    ],
+    "explanation": "Produção total=8×12+12×17=96+204=300 relatórios para 20 servidores; média 300/20=15.",
+    "trap": "Ignorar o tamanho diferente de cada grupo na média global.",
+    "newExample": "Se 4 pessoas fazem 5 relatórios e 6 fazem 10, a média conjunta é (20+60)/10=8.",
+    "challenge": "Se mais 5 servidores produzirem 20 relatórios cada, qual será a nova média conjunta?",
+    "concept": "Média simples = soma dos valores / quantidade; ponderada = soma(valor×peso) / soma dos pesos.",
+    "examTip": "Se o enunciado fornece quantidades de observações por categoria, use a média ponderada: pesos não são valores adicionais.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-002-04",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-002",
+    "topic": "Média aritmética simples e ponderada",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "A média de cinco números é 12. Quatro deles são 8, 9, 10 e 13. Qual é o quinto número?",
+    "options": [
+      "15",
+      "18",
+      "20",
+      "22"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 15 produziria soma total 55 e média 11.",
+      "Incorreta: 18 produziria soma 58 e média 11,6.",
+      "Correta: Soma necessária=5×12=60. Soma conhecida=8+9+10+13=40. O quinto número deve ser 60−40=20.",
+      "Incorreta: 22 produziria soma 62 e média 12,4."
+    ],
+    "explanation": "Soma necessária=5×12=60. Soma conhecida=8+9+10+13=40. O quinto número deve ser 60−40=20.",
+    "trap": "Confundir média com total, sem reconstruir a soma dos valores.",
+    "newExample": "Três valores com média 10 somam 30; se dois são 7 e 8, o terceiro é 15.",
+    "challenge": "Se a média dos mesmos cinco valores fosse 13, qual deveria ser o quinto?",
+    "concept": "Média simples = soma dos valores / quantidade; ponderada = soma(valor×peso) / soma dos pesos.",
+    "examTip": "Se o enunciado fornece quantidades de observações por categoria, use a média ponderada: pesos não são valores adicionais.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-003-01",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-003",
+    "topic": "Mediana e moda",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A mediana dos valores ordenados 2, 3, 7 e 9 é igual a 7.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 7 é somente um dos valores centrais; a mediana correta é 5.",
+      "Correta: Com quatro observações, a mediana é a média dos dois termos centrais: (3+7)/2=5."
+    ],
+    "explanation": "Com quatro observações, a mediana é a média dos dois termos centrais: (3+7)/2=5.",
+    "trap": "Escolher o terceiro valor sem fazer média dos dois centrais em série par.",
+    "newExample": "Para 1, 2, 8, 10, mediana=(2+8)/2=5.",
+    "challenge": "Qual seria a mediana se o 9 fosse substituído por 11, mantendo a ordem?",
+    "concept": "Mediana é o centro da lista ordenada; com n par é a média dos dois centrais. Moda é o valor mais frequente.",
+    "examTip": "Ordene os dados antes de calcular mediana; uma mediana de conjunto par pode não ser um dos valores observados.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-003-02",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-003",
+    "topic": "Mediana e moda",
+    "type": "vfseq",
+    "difficulty": "media",
+    "stem": "Na lista ordenada 2, 4, 4, 6 e 10: I. A mediana é 4. II. A moda é 4. III. A média é 6. Indique a sequência V/F.",
+    "options": [
+      "V, V, F",
+      "V, F, V",
+      "F, V, F",
+      "V, V, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A mediana é o terceiro valor (4), e a moda é 4. A média vale 26/5=5,2, não 6.",
+      "Incorreta: A moda também é 4, pois se repete.",
+      "Incorreta: A mediana é 4, pois ocupa a posição central.",
+      "Incorreta: A terceira afirmação é falsa; a soma é 26 e não 30."
+    ],
+    "explanation": "A mediana é o terceiro valor (4), e a moda é 4. A média vale 26/5=5,2, não 6.",
+    "trap": "Usar o maior número como base da média ou ignorar a soma das cinco observações.",
+    "newExample": "Na lista 1,3,3,8, mediana=(3+3)/2=3, e moda=3.",
+    "challenge": "Se o último valor 10 virar 20, o que ocorre com mediana, moda e média?",
+    "concept": "Mediana é o centro da lista ordenada; com n par é a média dos dois centrais. Moda é o valor mais frequente.",
+    "examTip": "Ordene os dados antes de calcular mediana; uma mediana de conjunto par pode não ser um dos valores observados.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-003-03",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-003",
+    "topic": "Mediana e moda",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma série ordenada de tempos (em minutos) foi 3, 3, 5, 7, 9 e 50. Quais são, respectivamente, a mediana e a moda?",
+    "options": [
+      "5 e 3",
+      "6 e 3",
+      "7 e 3",
+      "6 e 7"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 5 é só um dos dois valores centrais; a mediana é 6.",
+      "Correta: A mediana resulta da média entre terceiro e quarto termos, (5+7)/2=6. A moda é 3, única observação repetida.",
+      "Incorreta: 7 é o quarto termo; com seis valores a mediana é a média dos centrais.",
+      "Incorreta: 7 não é moda, pois aparece somente uma vez."
+    ],
+    "explanation": "A mediana resulta da média entre terceiro e quarto termos, (5+7)/2=6. A moda é 3, única observação repetida.",
+    "trap": "Confundir moda com valor central ou não calcular a mediana quando n é par.",
+    "newExample": "Na lista 2,2,4,10, a mediana é 3, enquanto a moda é 2.",
+    "challenge": "Se o tempo extremo 50 passar para 80, como mudam mediana e moda?",
+    "concept": "Mediana é o centro da lista ordenada; com n par é a média dos dois centrais. Moda é o valor mais frequente.",
+    "examTip": "Ordene os dados antes de calcular mediana; uma mediana de conjunto par pode não ser um dos valores observados.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-003-04",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-003",
+    "topic": "Mediana e moda",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Considere a lista ordenada 2, 4, 4, 6, 8 e 10. I. A mediana é 5. II. A moda é 4. III. A mediana necessariamente pertence à lista como observação. Julgue.",
+    "options": [
+      "Apenas I e II",
+      "Apenas I e III",
+      "Apenas II e III",
+      "I, II e III"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Mediana=(4+6)/2=5, moda=4. O valor 5 não aparece na lista; logo III é falsa.",
+      "Incorreta: III é falsa: mediana de conjunto par pode não ser dado observado.",
+      "Incorreta: III é falsa, e a moda 4 é verdadeira, então não se pode excluir II.",
+      "Incorreta: III é falsa porque 5 é resultado de média de centrais, não um elemento da lista."
+    ],
+    "explanation": "Mediana=(4+6)/2=5, moda=4. O valor 5 não aparece na lista; logo III é falsa.",
+    "trap": "Achar que a mediana precisa coincidir com uma observação de uma série par.",
+    "newExample": "Para 1,3,7,9 a mediana é 5, embora nenhum valor da lista seja 5.",
+    "challenge": "Se o valor 10 for retirado, qual será a nova mediana?",
+    "concept": "Mediana é o centro da lista ordenada; com n par é a média dos dois centrais. Moda é o valor mais frequente.",
+    "examTip": "Ordene os dados antes de calcular mediana; uma mediana de conjunto par pode não ser um dos valores observados.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-004-01",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-004",
+    "topic": "Amplitude e noções de dispersão",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A amplitude dos dados 4, 7, 9 e 15 é igual a 11.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A maior observação é 15 e a menor é 4; amplitude=15−4=11.",
+      "Incorreta: A subtração máximo menos mínimo fornece 11, resultado informado."
+    ],
+    "explanation": "A maior observação é 15 e a menor é 4; amplitude=15−4=11.",
+    "trap": "Confundir amplitude com a soma de todas as diferenças consecutivas.",
+    "newExample": "Em 8, 10, 22, a amplitude é 22−8=14.",
+    "challenge": "Se o mínimo passar de 4 para 2, qual será a nova amplitude?",
+    "concept": "Amplitude = valor máximo − valor mínimo. Desvio padrão e variância avaliam afastamento dos dados em relação à média.",
+    "examTip": "Amplitude depende apenas do menor e maior elemento; séries com a mesma média podem ter dispersões bem diferentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-004-02",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-004",
+    "topic": "Amplitude e noções de dispersão",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Uma sequência contém os tempos 12, 12, 15, 25 e 30 minutos. Qual é a amplitude?",
+    "options": [
+      "12 minutos",
+      "15 minutos",
+      "18 minutos",
+      "30 minutos"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 12 é o menor tempo, não a amplitude.",
+      "Incorreta: 15 é um valor observado, não a diferença entre máximo e mínimo.",
+      "Correta: A amplitude é 30−12=18 minutos. Repetições não alteram mínimo e máximo.",
+      "Incorreta: 30 é o maior tempo isolado, não a amplitude."
+    ],
+    "explanation": "A amplitude é 30−12=18 minutos. Repetições não alteram mínimo e máximo.",
+    "trap": "Tomar o maior elemento ou a média como se fosse a amplitude.",
+    "newExample": "Nos valores 6,9,15, a amplitude é 15−6=9.",
+    "challenge": "Se o tempo máximo passasse a 36, quanto seria a amplitude?",
+    "concept": "Amplitude = valor máximo − valor mínimo. Desvio padrão e variância avaliam afastamento dos dados em relação à média.",
+    "examTip": "Amplitude depende apenas do menor e maior elemento; séries com a mesma média podem ter dispersões bem diferentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-004-03",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-004",
+    "topic": "Amplitude e noções de dispersão",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Considere A=(8,10,12) e B=(2,10,18). I. As médias são iguais a 10. II. A amplitude de B é 16 e é maior que a de A. III. A igualdade das médias implica mesma dispersão. Assinale a sequência V/F.",
+    "options": [
+      "V, F, F",
+      "V, V, V",
+      "F, V, F",
+      "V, V, F"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: II é verdadeira: 18−2=16 contra 12−8=4.",
+      "Incorreta: III é falsa: as amplitudes são diferentes.",
+      "Incorreta: I é verdadeira: (8+10+12)/3=(2+10+18)/3=10.",
+      "Correta: Ambas as médias são 10; amplitudes A=4 e B=16. A mesma média não implica dispersões iguais."
+    ],
+    "explanation": "Ambas as médias são 10; amplitudes A=4 e B=16. A mesma média não implica dispersões iguais.",
+    "trap": "Supor que média igual determina toda a distribuição dos dados.",
+    "newExample": "Séries 9,10,11 e 0,10,20 têm a mesma média e amplitudes 2 e 20.",
+    "challenge": "Quais seriam as amplitudes se somássemos 5 a cada valor das duas séries?",
+    "concept": "Amplitude = valor máximo − valor mínimo. Desvio padrão e variância avaliam afastamento dos dados em relação à média.",
+    "examTip": "Amplitude depende apenas do menor e maior elemento; séries com a mesma média podem ter dispersões bem diferentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-004-04",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-004",
+    "topic": "Amplitude e noções de dispersão",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Para os três números 2, 4 e 6, considere a variância POPULACIONAL (divisor n=3). Qual é seu valor?",
+    "options": [
+      "2",
+      "8/3",
+      "4",
+      "8"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 2 é a distância absoluta de cada extremo até a média, não a variância dos três valores.",
+      "Correta: A média é 4. Desvios ao quadrado: (2−4)²=4, 0 e (6−4)²=4; variância populacional=(4+0+4)/3=8/3.",
+      "Incorreta: 4 corresponde a um quadrado isolado do desvio, não à média dos quadrados.",
+      "Incorreta: 8 é a soma dos desvios quadráticos, sem dividir por n=3."
+    ],
+    "explanation": "A média é 4. Desvios ao quadrado: (2−4)²=4, 0 e (6−4)²=4; variância populacional=(4+0+4)/3=8/3.",
+    "trap": "Confundir soma de desvios quadráticos com variância e ignorar o divisor n.",
+    "newExample": "Na população 1,1,1 a variância é zero, já que cada observação é igual à média.",
+    "challenge": "Qual seria o desvio padrão populacional dos três números apresentados?",
+    "concept": "Amplitude = valor máximo − valor mínimo. Desvio padrão e variância avaliam afastamento dos dados em relação à média.",
+    "examTip": "Amplitude depende apenas do menor e maior elemento; séries com a mesma média podem ter dispersões bem diferentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-005-01",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-005",
+    "topic": "Leitura crítica de indicadores e médias",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A média conjunta de dois grupos é sempre a média aritmética simples de suas médias individuais, independentemente do tamanho dos grupos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A média simples das médias só coincide necessariamente com a média conjunta quando os grupos têm mesmo tamanho.",
+      "Correta: Quando os grupos têm tamanhos diferentes, suas médias devem ser ponderadas pelas respectivas quantidades de observações."
+    ],
+    "explanation": "Quando os grupos têm tamanhos diferentes, suas médias devem ser ponderadas pelas respectivas quantidades de observações.",
+    "trap": "Omitir frequências diferentes dos grupos ao combinar seus indicadores.",
+    "newExample": "Grupos com 10 casos a média 4 e 30 casos a média 8 têm média conjunta 7, não 6.",
+    "challenge": "Sob que condição o cálculo simples entre as duas médias seria adequado?",
+    "concept": "Para combinar médias de grupos, use os tamanhos dos grupos como pesos; índices e percentuais exigem denominadores compatíveis.",
+    "examTip": "Médias de médias exigem pesos. Pergunte sempre “quantas observações há em cada grupo?” antes de comparar indicadores.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-005-02",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-005",
+    "topic": "Leitura crítica de indicadores e médias",
+    "type": "caso",
+    "difficulty": "media",
+    "stem": "Dez atendimentos tiveram tempo médio de 8 minutos e outros trinta tiveram tempo médio de 12 minutos. Qual o tempo médio dos 40 atendimentos?",
+    "options": [
+      "9 minutos",
+      "10 minutos",
+      "11 minutos",
+      "12 minutos"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 9 dá peso excessivo ao grupo menor; não corresponde à soma ponderada.",
+      "Incorreta: 10 é a média simples de 8 e 12 e ignora tamanhos distintos.",
+      "Correta: Tempo total=10×8+30×12=80+360=440 minutos. Média dos 40=440/40=11 minutos.",
+      "Incorreta: 12 é a média apenas dos 30 últimos atendimentos."
+    ],
+    "explanation": "Tempo total=10×8+30×12=80+360=440 minutos. Média dos 40=440/40=11 minutos.",
+    "trap": "Fazer média das médias ignorando tamanhos diferentes.",
+    "newExample": "Para 5 observações com média 2 e 15 com média 6, a média global é (10+90)/20=5.",
+    "challenge": "Se o grupo maior tivesse média 16, qual seria a nova média dos 40 atendimentos?",
+    "concept": "Para combinar médias de grupos, use os tamanhos dos grupos como pesos; índices e percentuais exigem denominadores compatíveis.",
+    "examTip": "Médias de médias exigem pesos. Pergunte sempre “quantas observações há em cada grupo?” antes de comparar indicadores.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-005-03",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-005",
+    "topic": "Leitura crítica de indicadores e médias",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Duas unidades têm resultados: A concluiu 9 de 10 processos; B concluiu 45 de 90. Associe: 1. Total de processos concluídos; 2. Taxa conjunta de conclusão; 3. Média simples das duas taxas individuais. A) 70%; B) 54 processos; C) 54%.",
+    "options": [
+      "1-B, 2-C, 3-A",
+      "1-A, 2-C, 3-B",
+      "1-B, 2-A, 3-C",
+      "1-C, 2-B, 3-A"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Concluídos=9+45=54; taxa conjunta=54/(10+90)=54%; média simples das taxas (90%+50%)/2=70%.",
+      "Incorreta: 70% é uma média de percentuais, não uma contagem absoluta de conclusões.",
+      "Incorreta: A taxa conjunta é 54%, e não a média simples 70%.",
+      "Incorreta: 54 processos é contagem, e 54% é participação relativa sobre 100."
+    ],
+    "explanation": "Concluídos=9+45=54; taxa conjunta=54/(10+90)=54%; média simples das taxas (90%+50%)/2=70%.",
+    "trap": "Misturar contagens e percentuais de denominadores diferentes.",
+    "newExample": "Setores com 10/20 e 80/100 resolvidos têm taxa conjunta 90/120=75%, não 65%.",
+    "challenge": "Quantas conclusões adicionais B precisaria para a taxa conjunta chegar a 60%?",
+    "concept": "Para combinar médias de grupos, use os tamanhos dos grupos como pesos; índices e percentuais exigem denominadores compatíveis.",
+    "examTip": "Médias de médias exigem pesos. Pergunte sempre “quantas observações há em cada grupo?” antes de comparar indicadores.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-23-005-04",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-005",
+    "topic": "Leitura crítica de indicadores e médias",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "O setor A resolveu 30 dos 40 processos recebidos e o setor B resolveu 54 dos 60. Qual foi a taxa conjunta de conclusão nos 100 processos?",
+    "options": [
+      "75%",
+      "82,5%",
+      "84%",
+      "90%"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 75% corresponde apenas à taxa do setor A (30/40).",
+      "Incorreta: 82,5% é média simples indevida entre 75% e 90%.",
+      "Correta: Foram resolvidos 30+54=84 processos dentre 40+60=100. A taxa conjunta é 84/100=84%.",
+      "Incorreta: 90% corresponde apenas à taxa do setor B (54/60)."
+    ],
+    "explanation": "Foram resolvidos 30+54=84 processos dentre 40+60=100. A taxa conjunta é 84/100=84%.",
+    "trap": "Tomar média simples de percentuais com denominadores diferentes.",
+    "newExample": "Se A resolve 15/20 e B resolve 40/50, a taxa conjunta é 55/70≈78,57%.",
+    "challenge": "Quantos processos adicionais precisariam ser concluídos para obter 90% no conjunto?",
+    "concept": "Para combinar médias de grupos, use os tamanhos dos grupos como pesos; índices e percentuais exigem denominadores compatíveis.",
+    "examTip": "Médias de médias exigem pesos. Pergunte sempre “quantas observações há em cada grupo?” antes de comparar indicadores.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-001-01",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-001",
+    "topic": "Princípios aditivo e multiplicativo de contagem",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Três modelos de camisa e quatro cores disponíveis para cada modelo permitem formar 12 pares diferentes de modelo e cor.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: São duas etapas de escolha: 3 modelos × 4 cores = 12 pares distintos.",
+      "Incorreta: O princípio multiplicativo é aplicável porque cada modelo pode assumir qualquer uma das quatro cores."
+    ],
+    "explanation": "São duas etapas de escolha: 3 modelos × 4 cores = 12 pares distintos.",
+    "trap": "Somar quantidades de opções quando se precisa combinar decisões sucessivas.",
+    "newExample": "Duas massas e três molhos, podendo combinar qualquer par, dão 2×3=6 pratos.",
+    "challenge": "Se apenas duas cores servirem para um dos modelos, como contar corretamente os pares?",
+    "concept": "Alternativas mutuamente exclusivas: somar. Etapas sucessivas independentes da escolha: multiplicar as quantidades de opções.",
+    "examTip": "Antes de multiplicar, confira se as escolhas são etapas da mesma configuração; antes de somar, confirme que os casos são disjuntos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-001-02",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-001",
+    "topic": "Princípios aditivo e multiplicativo de contagem",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Um protocolo pode ser enviado por um dos 5 canais físicos ou por um dos 3 canais digitais, todos distintos, escolhendo-se exatamente um canal. Quantas opções existem?",
+    "options": [
+      "8 opções",
+      "15 opções",
+      "5 opções",
+      "3 opções"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: São alternativas exclusivas: 5 canais físicos OU 3 digitais; logo 5+3=8.",
+      "Incorreta: 15 seria o produto de duas escolhas, mas o protocolo usa apenas um canal.",
+      "Incorreta: 5 conta somente canais físicos e descarta os digitais.",
+      "Incorreta: 3 conta somente canais digitais e descarta os físicos."
+    ],
+    "explanation": "São alternativas exclusivas: 5 canais físicos OU 3 digitais; logo 5+3=8.",
+    "trap": "Multiplicar escolhas que são mutuamente exclusivas, não etapas sucessivas.",
+    "newExample": "Escolher uma das 4 portas ou uma das 2 janelas como saída única dá 4+2=6 opções.",
+    "challenge": "Se o usuário escolhesse um canal físico E um digital para etapas diferentes, quantos pares haveria?",
+    "concept": "Alternativas mutuamente exclusivas: somar. Etapas sucessivas independentes da escolha: multiplicar as quantidades de opções.",
+    "examTip": "Antes de multiplicar, confira se as escolhas são etapas da mesma configuração; antes de somar, confirme que os casos são disjuntos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-001-03",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-001",
+    "topic": "Princípios aditivo e multiplicativo de contagem",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma identificação terá duas letras distintas escolhidas dentre A, B e C, nessa ordem, seguidas de um dígito entre 0 e 4. Quantas identificações diferentes são possíveis?",
+    "options": [
+      "15",
+      "25",
+      "30",
+      "45"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 15 não considera corretamente as duas posições de letras distintas.",
+      "Incorreta: 25 corresponderia a cinco opções em duas etapas, não às restrições dadas.",
+      "Correta: Primeira letra: 3 opções; segunda distinta: 2; dígito de 0 a 4: 5. Total=3×2×5=30.",
+      "Incorreta: 45 contaria três possibilidades para a segunda letra, permitindo repetição indevida."
+    ],
+    "explanation": "Primeira letra: 3 opções; segunda distinta: 2; dígito de 0 a 4: 5. Total=3×2×5=30.",
+    "trap": "Não reduzir opções da segunda escolha após usar uma letra sem reposição.",
+    "newExample": "Duas letras distintas dentre X,Y,Z com dois dígitos possíveis dão 3×2×2=12 identificações.",
+    "challenge": "Se as duas letras pudessem se repetir, quantas identificações seriam possíveis?",
+    "concept": "Alternativas mutuamente exclusivas: somar. Etapas sucessivas independentes da escolha: multiplicar as quantidades de opções.",
+    "examTip": "Antes de multiplicar, confira se as escolhas são etapas da mesma configuração; antes de somar, confirme que os casos são disjuntos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-001-04",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-001",
+    "topic": "Princípios aditivo e multiplicativo de contagem",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue I. Com quatro camisas e três calças, há 12 conjuntos possíveis. II. Duas posições preenchidas por algarismos distintos de 0 a 9 admitem 90 códigos. III. Escolher uma de três alternativas exclusivas com 2, 3 e 4 opções resulta em 24 escolhas. Indique V/F.",
+    "options": [
+      "V, V, F",
+      "V, F, V",
+      "F, V, F",
+      "V, V, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: I: 4×3=12. II: 10×9=90. III: alternativas exclusivas somam 2+3+4=9, não 24.",
+      "Incorreta: II é verdadeira porque o segundo dígito tem apenas nove possibilidades.",
+      "Incorreta: I é verdadeira porque duas escolhas sucessivas devem ser multiplicadas.",
+      "Incorreta: III é falsa porque o enunciado fala em uma alternativa entre grupos exclusivos."
+    ],
+    "explanation": "I: 4×3=12. II: 10×9=90. III: alternativas exclusivas somam 2+3+4=9, não 24.",
+    "trap": "Aplicar produto a alternativas de escolha única, em vez de usar soma.",
+    "newExample": "Com 2 sabores, 3 tamanhos e 4 coberturas escolhidos simultaneamente, são 24 combinações de escolhas.",
+    "challenge": "Se III fosse sobre uma escolha em cada um dos três grupos, qual seria a contagem?",
+    "concept": "Alternativas mutuamente exclusivas: somar. Etapas sucessivas independentes da escolha: multiplicar as quantidades de opções.",
+    "examTip": "Antes de multiplicar, confira se as escolhas são etapas da mesma configuração; antes de somar, confirme que os casos são disjuntos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-002-01",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-002",
+    "topic": "Permutações, arranjos e combinações básicas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Uma comissão sem cargos, formada por duas pessoas escolhidas entre cinco, admite 20 comissões porque trocar a ordem dos escolhidos produz outra comissão.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Contar 20 corresponde a atribuir duas posições distintas, o que não existe na comissão descrita.",
+      "Correta: A ordem não importa numa comissão sem cargos; existem C(5,2)=5×4/2=10 comissões."
+    ],
+    "explanation": "A ordem não importa numa comissão sem cargos; existem C(5,2)=5×4/2=10 comissões.",
+    "trap": "Usar arranjo ordenado quando se pede grupo sem funções específicas.",
+    "newExample": "Com 4 pessoas, as duplas sem cargos são C(4,2)=6, não 4×3=12.",
+    "challenge": "Quantos pares seriam possíveis se cada dupla tivesse presidente e vice?",
+    "concept": "Permutação de n distintos: n!; arranjo A(n,p)=n!/(n−p)!; combinação C(n,p)=n!/[p!(n−p)!].",
+    "examTip": "Pergunte: trocar a ordem dos selecionados cria resultado diferente? Se não, normalmente combinação; se sim, arranjo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-002-02",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-002",
+    "topic": "Permutações, arranjos e combinações básicas",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Entre seis pessoas, a escolha de uma dupla sem cargos permite __ possibilidades; a atribuição de presidente e vice distintos permite __ possibilidades.",
+    "options": [
+      "15 e 30",
+      "30 e 15",
+      "12 e 36",
+      "20 e 30"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Comissão: C(6,2)=6×5/2=15. Dois cargos diferentes: 6×5=30.",
+      "Incorreta: Os números estão invertidos; atribuir cargos é mais restritivo quanto à ordem e conta 30 designações.",
+      "Incorreta: 12 não corresponde a C(6,2) e 36 permitiria repetir a mesma pessoa nos dois cargos.",
+      "Incorreta: 20 é C(6,3), não C(6,2)."
+    ],
+    "explanation": "Comissão: C(6,2)=6×5/2=15. Dois cargos diferentes: 6×5=30.",
+    "trap": "Confundir quantos escolhidos com quantas posições distintas existem.",
+    "newExample": "Entre 4 candidatos, pares sem cargos=6; presidente e vice=12.",
+    "challenge": "Quantas equipes de três pessoas, sem cargos, podem ser escolhidas entre seis?",
+    "concept": "Permutação de n distintos: n!; arranjo A(n,p)=n!/(n−p)!; combinação C(n,p)=n!/[p!(n−p)!].",
+    "examTip": "Pergunte: trocar a ordem dos selecionados cria resultado diferente? Se não, normalmente combinação; se sim, arranjo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-002-03",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-002",
+    "topic": "Permutações, arranjos e combinações básicas",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma comissão deve ter exatamente três dos sete servidores disponíveis, sem cargos ou hierarquia. Quantas comissões diferentes podem ser formadas?",
+    "options": [
+      "21",
+      "35",
+      "105",
+      "210"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 21 corresponde a C(7,2), não à escolha de três servidores.",
+      "Correta: A ordem não importa: C(7,3)=7×6×5/(3×2×1)=35 comissões.",
+      "Incorreta: 105 é três vezes a contagem correta, por divisão incompleta dos arranjos.",
+      "Incorreta: 210 é o arranjo A(7,3), que distingue a ordem sem necessidade."
+    ],
+    "explanation": "A ordem não importa: C(7,3)=7×6×5/(3×2×1)=35 comissões.",
+    "trap": "Contar cada permutação do mesmo grupo como se fosse comissão diferente.",
+    "newExample": "Entre 5 pessoas, escolher três sem cargos gera C(5,3)=10 equipes.",
+    "challenge": "Se houvesse três cargos distintos, quantas designações seriam possíveis?",
+    "concept": "Permutação de n distintos: n!; arranjo A(n,p)=n!/(n−p)!; combinação C(n,p)=n!/[p!(n−p)!].",
+    "examTip": "Pergunte: trocar a ordem dos selecionados cria resultado diferente? Se não, normalmente combinação; se sim, arranjo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-002-04",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-002",
+    "topic": "Permutações, arranjos e combinações básicas",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "I. Ordenar quatro pessoas distintas em fila produz 4!=24 ordens. II. Atribuir presidente e secretário a duas pessoas distintas de um grupo de cinco produz 5×4=20 arranjos. III. Escolher três de cinco pessoas sem cargos produz 60 comissões. Julgue.",
+    "options": [
+      "Apenas I",
+      "Apenas I e II",
+      "Apenas II e III",
+      "I, II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: II também é verdadeira, pois presidente e secretário são cargos diferentes.",
+      "Correta: I e II estão corretas; III é falsa porque C(5,3)=5×4×3/(3×2×1)=10 comissões.",
+      "Incorreta: III é falsa: 60 equivale a arranjo ordenado A(5,3), não a comissão.",
+      "Incorreta: III é falsa: grupos de três sem cargos são contados por combinação."
+    ],
+    "explanation": "I e II estão corretas; III é falsa porque C(5,3)=5×4×3/(3×2×1)=10 comissões.",
+    "trap": "Confundir permutar/atribuir cargos com escolher subconjunto sem ordem.",
+    "newExample": "Uma fila com três pessoas tem 3!=6 ordenações, mas a comissão dessas três pessoas é uma só.",
+    "challenge": "Que quantidade haveria se as cinco pessoas recebessem cinco cargos distintos?",
+    "concept": "Permutação de n distintos: n!; arranjo A(n,p)=n!/(n−p)!; combinação C(n,p)=n!/[p!(n−p)!].",
+    "examTip": "Pergunte: trocar a ordem dos selecionados cria resultado diferente? Se não, normalmente combinação; se sim, arranjo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-003-01",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-003",
+    "topic": "Espaço amostral e eventos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Todo evento de um experimento aleatório pode ser representado por um subconjunto de seu espaço amostral.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O evento reúne determinados resultados possíveis, ou seja, é subconjunto do espaço amostral.",
+      "Incorreta: Um evento pode inclusive ser vazio ou igual ao espaço amostral, ambos são subconjuntos."
+    ],
+    "explanation": "O evento reúne determinados resultados possíveis, ou seja, é subconjunto do espaço amostral.",
+    "trap": "Tratar um evento como resultado impossível de descrever por conjunto.",
+    "newExample": "No dado, o evento obter resultado par é {2,4,6}, subconjunto de {1,2,3,4,5,6}.",
+    "challenge": "Que evento corresponde a obter número maior que 6 em um dado comum?",
+    "concept": "Espaço amostral S reúne resultados possíveis; evento E é qualquer subconjunto de S; evento impossível é vazio.",
+    "examTip": "Em experimentos sucessivos, explicite os pares ordenados. Eventos podem se sobrepor e isso muda o cálculo da união.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-003-02",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-003",
+    "topic": "Espaço amostral e eventos",
+    "type": "associacao",
+    "difficulty": "media",
+    "stem": "No dado comum: A={2,4,6} (pares) e B={5,6} (maiores que 4). Associe 1. A∩B; 2. A∪B; 3. complementar de A. a) {6}; b) {1,3,5}; c) {2,4,5,6}.",
+    "options": [
+      "1-a, 2-c, 3-b",
+      "1-b, 2-c, 3-a",
+      "1-a, 2-b, 3-c",
+      "1-c, 2-a, 3-b"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Interseção={6}; união={2,4,5,6}; complemento dos pares={1,3,5}.",
+      "Incorreta: A interseção contém apenas 6, não os três ímpares.",
+      "Incorreta: A união contém todos os pares e o 5, não apenas os ímpares.",
+      "Incorreta: A interseção não é a união completa; o complementar não é o conjunto dos pares."
+    ],
+    "explanation": "Interseção={6}; união={2,4,5,6}; complemento dos pares={1,3,5}.",
+    "trap": "Trocar união por interseção ou esquecer o universo do complemento.",
+    "newExample": "Com C={1,2} e D={2,3}, C∩D={2}, C∪D={1,2,3}.",
+    "challenge": "Qual é o complementar de B no espaço amostral do dado?",
+    "concept": "Espaço amostral S reúne resultados possíveis; evento E é qualquer subconjunto de S; evento impossível é vazio.",
+    "examTip": "Em experimentos sucessivos, explicite os pares ordenados. Eventos podem se sobrepor e isso muda o cálculo da união.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-003-03",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-003",
+    "topic": "Espaço amostral e eventos",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Duas moedas são lançadas em sequência, registrando a ordem dos resultados. Quantos elementos há no evento “exatamente uma cara”?",
+    "options": [
+      "1 resultado",
+      "2 resultados",
+      "3 resultados",
+      "4 resultados"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 1 ignora que cara pode ocorrer na primeira ou segunda posição.",
+      "Correta: O espaço amostral tem CC, CK, KC, KK, com C=cara e K=coroa. Exatamente uma cara: CK e KC, dois resultados.",
+      "Incorreta: 3 inclui pelo menos um resultado com zero ou duas caras.",
+      "Incorreta: 4 é o espaço amostral completo, não o evento de exatamente uma cara."
+    ],
+    "explanation": "O espaço amostral tem CC, CK, KC, KK, com C=cara e K=coroa. Exatamente uma cara: CK e KC, dois resultados.",
+    "trap": "Desprezar a ordem em experimentos sucessivos com resultados registrados separadamente.",
+    "newExample": "Com três lançamentos, exatamente uma cara admite CKK, KCK e KKC: três resultados ordenados.",
+    "challenge": "Em dois lançamentos, quais resultados pertencem ao evento “pelo menos uma cara”?",
+    "concept": "Espaço amostral S reúne resultados possíveis; evento E é qualquer subconjunto de S; evento impossível é vazio.",
+    "examTip": "Em experimentos sucessivos, explicite os pares ordenados. Eventos podem se sobrepor e isso muda o cálculo da união.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-003-04",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-003",
+    "topic": "Espaço amostral e eventos",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "No dado comum, A={1,2,3} e B={3,4}. I. A∩B={3}. II. A∪B={1,2,3,4}. III. O complementar de A é {5,6}. Marque V/F.",
+    "options": [
+      "V, V, V",
+      "V, F, F",
+      "F, V, F",
+      "V, V, F"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: III é falsa: 4 também fica fora de A e integra seu complementar.",
+      "Incorreta: II é verdadeira: a união reúne os elementos de ambos os conjuntos.",
+      "Incorreta: I é verdadeira: 3 é o único elemento comum a A e B.",
+      "Correta: I e II estão corretas. O complementar de A inclui 4, 5 e 6, não apenas 5 e 6."
+    ],
+    "explanation": "I e II estão corretas. O complementar de A inclui 4, 5 e 6, não apenas 5 e 6.",
+    "trap": "Esquecer elementos de S que não pertencem a A na operação de complementar.",
+    "newExample": "Com A={1,3}, seu complemento no dado é {2,4,5,6}.",
+    "challenge": "Qual é a cardinalidade de A∪B e por que o elemento 3 não aparece duas vezes?",
+    "concept": "Espaço amostral S reúne resultados possíveis; evento E é qualquer subconjunto de S; evento impossível é vazio.",
+    "examTip": "Em experimentos sucessivos, explicite os pares ordenados. Eventos podem se sobrepor e isso muda o cálculo da união.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-004-01",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-004",
+    "topic": "Probabilidade clássica e evento complementar",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A probabilidade de um evento pode sempre ser calculada por número de resultados favoráveis dividido pelo número total de resultados, mesmo quando os resultados elementares não são equiprováveis.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Se os resultados têm probabilidades diferentes, a contagem simples pode dar resultado incorreto.",
+      "Correta: A regra favoráveis/possíveis exige equiprobabilidade dos resultados elementares; sem isso, deve-se somar as probabilidades individuais."
+    ],
+    "explanation": "A regra favoráveis/possíveis exige equiprobabilidade dos resultados elementares; sem isso, deve-se somar as probabilidades individuais.",
+    "trap": "Aplicar probabilidade clássica sem verificar a hipótese de equiprobabilidade.",
+    "newExample": "Uma moeda viciada com P(cara)=0,7 não tem P(cara)=1/2 apesar de possuir dois resultados possíveis.",
+    "challenge": "Em quais condições a razão favoráveis/possíveis é válida?",
+    "concept": "Se os casos elementares são equiprováveis, P(E)=favoráveis/possíveis; P(não E)=1−P(E).",
+    "examTip": "Antes de usar favoráveis/possíveis, certifique-se de que os casos elementares têm chances iguais.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-004-02",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-004",
+    "topic": "Probabilidade clássica e evento complementar",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Uma urna contém 3 fichas vermelhas e 7 azuis, indistinguíveis ao tato. Ao retirar uma aleatoriamente, qual é a chance de a ficha ser vermelha?",
+    "options": [
+      "3%",
+      "30%",
+      "70%",
+      "75%"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 3% confunde quantidade favorável com percentual.",
+      "Correta: Existem 3 fichas vermelhas em 10 totais: 3/10=0,30=30%.",
+      "Incorreta: 70% é a chance complementar de a ficha ser azul.",
+      "Incorreta: 75% usa base ou proporção incompatível com 3 de 10 fichas."
+    ],
+    "explanation": "Existem 3 fichas vermelhas em 10 totais: 3/10=0,30=30%.",
+    "trap": "Dividir pelos casos de cor em vez de pelo total de fichas equiprováveis.",
+    "newExample": "Quatro bolas brancas em oito totais correspondem a 4/8=50%.",
+    "challenge": "Se uma ficha azul for retirada da urna sem reposição, qual será a chance de tirar vermelha em seguida?",
+    "concept": "Se os casos elementares são equiprováveis, P(E)=favoráveis/possíveis; P(não E)=1−P(E).",
+    "examTip": "Antes de usar favoráveis/possíveis, certifique-se de que os casos elementares têm chances iguais.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-004-03",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-004",
+    "topic": "Probabilidade clássica e evento complementar",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Três moedas honestas são lançadas de maneira independente. Qual é a probabilidade de aparecer pelo menos uma cara?",
+    "options": [
+      "1/8",
+      "3/8",
+      "7/8",
+      "1/2"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 1/8 é a chance de nenhuma cara, o complemento do evento pedido.",
+      "Incorreta: 3/8 conta apenas resultados com exatamente uma cara, excluindo duas ou três caras.",
+      "Correta: Use o complementar: nenhuma cara significa três coroas, chance (1/2)³=1/8. Pelo menos uma cara=1−1/8=7/8.",
+      "Incorreta: 1/2 é a chance de cara em uma moeda, não de pelo menos uma em três."
+    ],
+    "explanation": "Use o complementar: nenhuma cara significa três coroas, chance (1/2)³=1/8. Pelo menos uma cara=1−1/8=7/8.",
+    "trap": "Confundir “pelo menos uma” com “exatamente uma” e esquecer o evento complementar.",
+    "newExample": "Em duas moedas honestas, P(pelo menos uma cara)=1−(1/2)²=3/4.",
+    "challenge": "Qual é a chance de exatamente duas caras em três lançamentos?",
+    "concept": "Se os casos elementares são equiprováveis, P(E)=favoráveis/possíveis; P(não E)=1−P(E).",
+    "examTip": "Antes de usar favoráveis/possíveis, certifique-se de que os casos elementares têm chances iguais.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-004-04",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-004",
+    "topic": "Probabilidade clássica e evento complementar",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Num dado honesto de seis faces: I. P(número par)=1/2. II. P(valor maior que 4)=1/3. III. P(número par E maior que 4)=1/6. Quais são verdadeiras?",
+    "options": [
+      "Apenas I e II",
+      "Apenas II e III",
+      "I, II e III",
+      "Apenas I"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: III também é verdadeira porque apenas 6 satisfaz ambas as condições.",
+      "Incorreta: I também é verdadeira: três das seis faces são pares.",
+      "Correta: P(par)=3/6; P(>4)=2/6; a interseção contém só a face 6, logo P=1/6.",
+      "Incorreta: II também é verdadeira: valores 5 e 6 representam dois dos seis resultados."
+    ],
+    "explanation": "P(par)=3/6; P(>4)=2/6; a interseção contém só a face 6, logo P=1/6.",
+    "trap": "Confundir a interseção de eventos com sua união.",
+    "newExample": "No mesmo dado, P(ímpar E maior que 4)=1/6, evento representado pela face 5.",
+    "challenge": "Qual seria P(par OU maior que 4)?",
+    "concept": "Se os casos elementares são equiprováveis, P(E)=favoráveis/possíveis; P(não E)=1−P(E).",
+    "examTip": "Antes de usar favoráveis/possíveis, certifique-se de que os casos elementares têm chances iguais.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-005-01",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-005",
+    "topic": "Probabilidade de eventos sucessivos simples",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em dois lançamentos independentes de uma moeda honesta, a chance de obter duas caras é igual a 1/4.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Cada cara tem probabilidade 1/2 e os lançamentos são independentes: (1/2)×(1/2)=1/4.",
+      "Incorreta: A probabilidade 1/4 decorre da multiplicação das chances dos dois eventos independentes."
+    ],
+    "explanation": "Cada cara tem probabilidade 1/2 e os lançamentos são independentes: (1/2)×(1/2)=1/4.",
+    "trap": "Somar probabilidades de duas ocorrências sucessivas em vez de multiplicá-las.",
+    "newExample": "Três caras em três lançamentos honestos têm probabilidade (1/2)³=1/8.",
+    "challenge": "Qual seria a probabilidade de duas coroas nos mesmos lançamentos?",
+    "concept": "P(A e B)=P(A)×P(B dado A); em eventos independentes, P(B dado A)=P(B).",
+    "examTip": "Sem reposição, total e quantidade favorável podem mudar. Para “exatamente um”, some ordens possíveis sem duplicar casos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-005-02",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-005",
+    "topic": "Probabilidade de eventos sucessivos simples",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Uma urna contém 3 bolas azuis e 2 vermelhas. Para duas retiradas, complete a probabilidade de obter duas azuis: sem reposição = __; com reposição = __.",
+    "options": [
+      "3/10 e 9/25",
+      "9/25 e 3/10",
+      "6/25 e 3/10",
+      "3/5 e 3/5"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Sem reposição: 3/5×2/4=6/20=3/10. Com reposição: 3/5×3/5=9/25.",
+      "Incorreta: Os valores estão invertidos: o reposicionamento mantém 3 de 5 na segunda retirada.",
+      "Incorreta: 6/25 usa denominadores incompatíveis com a retirada sem reposição.",
+      "Incorreta: 3/5 é só a probabilidade de uma primeira azul, não de duas sucessivas."
+    ],
+    "explanation": "Sem reposição: 3/5×2/4=6/20=3/10. Com reposição: 3/5×3/5=9/25.",
+    "trap": "Reutilizar o denominador 5 na segunda retirada quando não há reposição.",
+    "newExample": "Com 2 brancas em 4, duas brancas sem reposição têm chance 2/4×1/3=1/6.",
+    "challenge": "Qual seria a chance de duas vermelhas com reposição na urna original?",
+    "concept": "P(A e B)=P(A)×P(B dado A); em eventos independentes, P(B dado A)=P(B).",
+    "examTip": "Sem reposição, total e quantidade favorável podem mudar. Para “exatamente um”, some ordens possíveis sem duplicar casos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-005-03",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-005",
+    "topic": "Probabilidade de eventos sucessivos simples",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma urna com 4 bolas vermelhas e 2 azuis fornece duas bolas sucessivas, sem reposição. Qual a probabilidade de sair exatamente uma azul?",
+    "options": [
+      "4/15",
+      "8/15",
+      "2/3",
+      "1/3"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 4/15 conta apenas uma das duas ordens possíveis, esquecendo a outra.",
+      "Correta: Azul-vermelha: 2/6×4/5=4/15; vermelha-azul: 4/6×2/5=4/15. Os caminhos são exclusivos, somam 8/15.",
+      "Incorreta: 2/3 é a chance de vermelha na primeira retirada, não de exatamente uma azul.",
+      "Incorreta: 1/3 é a chance de azul na primeira retirada, não do evento de duas retiradas."
+    ],
+    "explanation": "Azul-vermelha: 2/6×4/5=4/15; vermelha-azul: 4/6×2/5=4/15. Os caminhos são exclusivos, somam 8/15.",
+    "trap": "Esquecer a segunda ordem possível para o evento “exatamente uma”.",
+    "newExample": "Com 3 pretas e 1 branca, P(exatamente uma branca em duas sem reposição)=1/4×3/3+3/4×1/3=1/2.",
+    "challenge": "Qual seria a probabilidade de duas vermelhas sem reposição na urna original?",
+    "concept": "P(A e B)=P(A)×P(B dado A); em eventos independentes, P(B dado A)=P(B).",
+    "examTip": "Sem reposição, total e quantidade favorável podem mudar. Para “exatamente um”, some ordens possíveis sem duplicar casos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-24-005-04",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-005",
+    "topic": "Probabilidade de eventos sucessivos simples",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Uma urna contém 3 bolas verdes e 2 amarelas. Retiram-se duas sem reposição. I. P(verde, verde)=3/10. II. P(amarela, depois verde)=3/10. III. P(pelo menos uma verde)=3/5. Quais afirmações estão corretas?",
+    "options": [
+      "Apenas I",
+      "Apenas I e II",
+      "Apenas II e III",
+      "I, II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: II também é correta: o caminho amarela-verde tem probabilidade 3/10.",
+      "Correta: I: 3/5×2/4=3/10. II: 2/5×3/4=3/10. III é falsa: P(pelo menos uma verde)=1−P(duas amarelas)=1−(2/5×1/4)=9/10.",
+      "Incorreta: III é falsa: 3/5 é a probabilidade de verde na primeira retirada, não de pelo menos uma em duas.",
+      "Incorreta: III é falsa: pelo menos uma verde tem probabilidade 9/10."
+    ],
+    "explanation": "I: 3/5×2/4=3/10. II: 2/5×3/4=3/10. III é falsa: P(pelo menos uma verde)=1−P(duas amarelas)=1−(2/5×1/4)=9/10.",
+    "trap": "Confundir probabilidade de sucesso na primeira retirada com ocorrência em pelo menos uma de duas.",
+    "newExample": "Com 4 azuis e 1 vermelha, duas sem reposição sempre contêm ao menos uma azul; a chance é 1.",
+    "challenge": "Qual a probabilidade de duas amarelas na urna original sem reposição?",
+    "concept": "P(A e B)=P(A)×P(B dado A); em eventos independentes, P(B dado A)=P(B).",
+    "examTip": "Sem reposição, total e quantidade favorável podem mudar. Para “exatamente um”, some ordens possíveis sem duplicar casos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  }
 ]);

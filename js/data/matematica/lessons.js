@@ -1105,4 +1105,105 @@ export const MAT_LESSONS = Object.freeze({
     "reviewQuestion": "Saldo inicial 40, entradas 75 e saídas 90. Qual o saldo final e por que não somar saídas ao saldo?",
     "reviewAnswer": "O saldo final é 40+75−90=25. Saídas reduzem o estoque; não representam novas entradas."
   }
+,
+  "MAT-23-001": {
+    "objective": "Distinguir população, amostra e tipos de variáveis, interpretando os limites de uma pesquisa.",
+    "concept": "População é o conjunto-alvo; amostra é parte dele; variável quantitativa representa número e qualitativa representa categoria.",
+    "explanation": "Uma pesquisa estatística precisa definir primeiro seu universo: todos os processos de um setor, todos os servidores de um órgão ou todos os atendimentos de um mês. A população abrange todas as unidades desse universo; a amostra é o conjunto efetivamente observado, que pode ou não representar bem a população. Se o universo possui 800 servidores e 100 respondem, não se deve tratar 100 como população. Setor de lotação é variável qualitativa nominal; nível de satisfação baixo, médio ou alto é qualitativa ordinal; número de filhos é quantitativa discreta; duração de atendimento medida em minutos pode ser quantitativa contínua. Uma amostra grande não corrige automaticamente o viés de seleção: entrevistar apenas quem compareceu de manhã pode distorcer resultados de um órgão com turnos diferentes. A representatividade depende da forma de seleção, não apenas da quantidade de pessoas.",
+    "example": "Em um município com 2.000 funcionários, sorteiam-se 200 para registrar o tempo de deslocamento. População: 2.000; amostra: 200; tempo de deslocamento: variável quantitativa contínua.",
+    "examTip": "Nas provas, identifique o universo definido antes de classificar população, amostra ou variável. Não confunda variável ordinal com quantitativa.",
+    "summary": "População = universo; amostra = subconjunto observado. Variáveis: qualitativas (nominal/ordinal) ou quantitativas (discreta/contínua).",
+    "reviewQuestion": "Se uma instituição seleciona 50 de 500 processos para medir seu tempo de tramitação, quais são população, amostra e tipo da variável?",
+    "reviewAnswer": "População: 500 processos; amostra: 50 selecionados; tempo de tramitação é quantitativo contínuo quando medido com precisão temporal."
+  },
+  "MAT-23-002": {
+    "objective": "Calcular médias simples e ponderadas, interpretando pesos, frequências e unidades.",
+    "concept": "Média simples = soma dos valores / quantidade; ponderada = soma(valor×peso) / soma dos pesos.",
+    "explanation": "A média resume o valor central por distribuição uniforme do total: se 4 setores realizaram 10, 15, 20 e 35 atendimentos, o total é 80 e a média simples é 20 atendimentos por setor. Quando as observações têm frequências ou pesos diferentes, cada valor deve ser multiplicado pelo peso respectivo e a soma dividida pelo total dos pesos. Por exemplo, notas 5 e 9 com pesos 2 e 3 geram (5×2+9×3)/5=37/5=7,4. Se duas unidades têm médias de 10 e 20, mas uma tem 10 funcionários e a outra 30, a média geral é (10×10+20×30)/40=17,5, e não a média simples 15. Não some percentuais calculados sobre bases diferentes nem arredonde resultados intermediários prematuramente. O peso pode representar número de pessoas, quantidade de registros ou importância definida no edital.",
+    "example": "Três turmas registram 5, 7 e 9 pontos por avaliação, com frequências 2, 1 e 3. Média ponderada=(5×2+7×1+9×3)/(2+1+3)=44/6≈7,33.",
+    "examTip": "Se o enunciado fornece quantidades de observações por categoria, use a média ponderada: pesos não são valores adicionais.",
+    "summary": "Média simples: Σx/n. Média ponderada: Σ(x×p)/Σp. Unifique unidades e confira o denominador.",
+    "reviewQuestion": "Um setor teve médias de 8 ocorrências em 10 dias e 12 ocorrências em 20 dias. Qual a média diária conjunta?",
+    "reviewAnswer": "(8×10+12×20)/30=320/30≈10,67 ocorrências por dia; não é simplesmente (8+12)/2."
+  },
+  "MAT-23-003": {
+    "objective": "Encontrar mediana e moda em amostras pares ou ímpares e distinguir ambas da média.",
+    "concept": "Mediana é o centro da lista ordenada; com n par é a média dos dois centrais. Moda é o valor mais frequente.",
+    "explanation": "Para achar a mediana, ordene primeiro os dados. Com n ímpar, escolha a posição (n+1)/2; com n par, calcule a média aritmética dos valores nas posições n/2 e n/2+1. Na lista 1, 3, 7, 9, a mediana é (3+7)/2=5, mesmo que 5 não apareça na lista. A moda é o valor mais frequente; uma distribuição pode não ter moda ou ter mais de uma moda. Em 2, 2, 4, 4, 7 há duas modas: 2 e 4. Valores extremos podem alterar fortemente a média, mas a mediana é resistente a alterações de magnitude dos valores extremos quando a ordem não muda. Uma mediana igual a 10 não significa que todas as observações sejam menores ou iguais a 10; indica centro de uma ordenação. Leia se o item pede mediana de pessoas, salários, atendimentos ou tempo em minutos.",
+    "example": "Na lista ordenada 2, 4, 6, 8, 100, 120, a mediana=(6+8)/2=7. As modas não existem, pois todos os valores ocorrem uma vez.",
+    "examTip": "Ordene os dados antes de calcular mediana; uma mediana de conjunto par pode não ser um dos valores observados.",
+    "summary": "Mediana: centro dos dados ordenados; moda: valor com maior frequência. Podem divergir da média.",
+    "reviewQuestion": "Na lista 1, 2, 2, 4, 7, 9, qual é a mediana? Há moda?",
+    "reviewAnswer": "Mediana=(2+4)/2=3, pois há seis valores. Moda=2, porque ocorre duas vezes e os demais aparecem uma vez."
+  },
+  "MAT-23-004": {
+    "objective": "Comparar dispersão por amplitude, interpretar variância e desvio padrão qualitativamente.",
+    "concept": "Amplitude = valor máximo − valor mínimo. Desvio padrão e variância avaliam afastamento dos dados em relação à média.",
+    "explanation": "Medidas de posição, como a média, não mostram sozinhas quanto os valores variam. A amplitude é a diferença entre máximo e mínimo, sendo fácil de calcular mas muito sensível a valores extremos. Considere A=(6,8,10), cuja média é 8 e amplitude 4, e B=(0,8,16), cuja média também é 8 e amplitude 16. A segunda série é mais dispersa. A variância considera os quadrados dos desvios em relação à média; o desvio padrão é a raiz quadrada dessa variância, voltando à unidade original do dado. Em prova de nível médio, observe se o enunciado adota divisão por n ou por n−1 ao tratar de variância populacional ou amostral: são convenções diferentes. Não é correto afirmar que uma amplitude baixa implica necessariamente desvio padrão nulo; desvio padrão zero só ocorre se todos os valores forem iguais. Também não existe amplitude negativa para dados reais.",
+    "example": "Com valores 4, 4, 4, 4, a média é 4, amplitude=0 e desvio padrão=0. Se substituirmos o último por 12, a amplitude torna-se 8 e a dispersão aumenta.",
+    "examTip": "Amplitude depende apenas do menor e maior elemento; séries com a mesma média podem ter dispersões bem diferentes.",
+    "summary": "Amplitude=máximo−mínimo. Variância e desvio padrão levam em conta os desvios de todos os dados em relação à média.",
+    "reviewQuestion": "As séries X=(3,5,7) e Y=(1,5,9) têm qual amplitude? Qual é mais dispersa segundo essa medida?",
+    "reviewAnswer": "Amplitude de X=7−3=4; amplitude de Y=9−1=8. Y apresenta maior dispersão segundo a amplitude."
+  },
+  "MAT-23-005": {
+    "objective": "Interpretar médias agrupadas, efeitos de valores extremos e conclusões estatísticas justificadas.",
+    "concept": "Para combinar médias de grupos, use os tamanhos dos grupos como pesos; índices e percentuais exigem denominadores compatíveis.",
+    "explanation": "Indicadores podem ser corretos isoladamente e enganosos se comparados sem contexto. Se o setor A atende 10 pessoas com duração média de 20 minutos e o setor B atende 90 com média de 10 minutos, a média geral é (10×20+90×10)/100=11 minutos, não 15. A média simples das duas médias só seria adequada se os grupos tivessem o mesmo tamanho. Valores extremos influenciam a média; por isso é útil comparar com mediana ou distribuição de frequências. Não se conclui que todos os valores estão próximos da média, nem que o desempenho melhorou apenas porque o total cresceu: a demanda atendida, a unidade, o período e a composição da amostra podem ter mudado. Quando um percentual é extraído de um conjunto de 30 e outro de 300, uma média aritmética simples entre os percentuais pode distorcer a taxa conjunta. Em dados administrativos, informe sempre a base da comparação.",
+    "example": "Departamento A resolveu 20 de 40 casos (50%); B resolveu 90 de 100 (90%). Taxa conjunta=(20+90)/(40+100)=110/140≈78,57%, não a média simples de 70%.",
+    "examTip": "Médias de médias exigem pesos. Pergunte sempre “quantas observações há em cada grupo?” antes de comparar indicadores.",
+    "summary": "Média global = Σ(média de grupo×tamanho do grupo)/Σ(tamanhos). Percentuais de bases diferentes não podem ser simplesmente somados.",
+    "reviewQuestion": "Uma equipe de 5 pessoas produziu em média 6 documentos e outra de 15 produziu em média 10. Qual a média global por pessoa?",
+    "reviewAnswer": "(5×6+15×10)/20=180/20=9 documentos por pessoa. A média simples entre 6 e 10 seria 8, inadequada."
+  },
+  "MAT-24-001": {
+    "objective": "Escolher entre os princípios aditivo e multiplicativo em procedimentos de contagem.",
+    "concept": "Alternativas mutuamente exclusivas: somar. Etapas sucessivas independentes da escolha: multiplicar as quantidades de opções.",
+    "explanation": "O princípio aditivo se aplica quando a realização pode ocorrer por uma alternativa OU outra sem sobreposição: se existem 3 rotas de um tipo e 4 de outro, são 7 rotas distintas. Se as categorias se sobrepõem, use inclusão e exclusão antes de somar. O princípio multiplicativo conta decisões em sequência: 3 opções para a primeira etapa e 4 para a segunda dão 12 pares possíveis. Com restrições, a quantidade de opções nas etapas seguintes pode diminuir. Uma senha com dois dígitos distintos tem 10 opções para o primeiro e 9 para o segundo, totalizando 90; sem a exigência de distintos haveria 100. Organize as etapas em tabela ou árvore quando houver dúvida. Na prova, palavras como “ou” podem indicar soma e “e”, produto, mas a interpretação do cenário é mais importante do que a palavra isolada.",
+    "example": "Um uniforme usa uma camisa escolhida entre 4 modelos e uma calça entre 3: há 4×3=12 conjuntos. Para escolher só uma das 4 camisas ou uma das 3 calças, são 4+3=7 itens distintos.",
+    "examTip": "Antes de multiplicar, confira se as escolhas são etapas da mesma configuração; antes de somar, confirme que os casos são disjuntos.",
+    "summary": "Princípio aditivo: casos exclusivos. Multiplicativo: escolhas sucessivas. Restrições podem reduzir as opções por etapa.",
+    "reviewQuestion": "Quantas senhas de dois algarismos distintos podem ser formadas com 0,1,2,3, sem restrição para o primeiro algarismo?",
+    "reviewAnswer": "Há quatro escolhas para o primeiro e três para o segundo, então 4×3=12 senhas possíveis."
+  },
+  "MAT-24-002": {
+    "objective": "Distinguir permutação, arranjo e combinação, usando a importância da ordem.",
+    "concept": "Permutação de n distintos: n!; arranjo A(n,p)=n!/(n−p)!; combinação C(n,p)=n!/[p!(n−p)!].",
+    "explanation": "A questão central da combinatória é decidir se a ordem altera o resultado. Para formar uma comissão de 3 entre 6 pessoas, Ana–Bruno–Caio é a mesma comissão em qualquer ordem, logo usamos combinação C(6,3)=20. Para atribuir três cargos distintos às mesmas seis pessoas, a ordem ou o papel importa: A(6,3)=6×5×4=120. Se vamos apenas ordenar todos os 6 participantes em fila, há 6!=720 permutações. O fatorial n! é o produto n×(n−1)×...×1; por convenção, 0!=1. Ao selecionar itens com repetição proibida, reduza as opções disponíveis; quando a repetição é permitida, a estrutura muda. A relação C(n,p)=A(n,p)/p! explica por que ordenar os escolhidos gera contagens adicionais. Não aplique uma fórmula por semelhança visual sem identificar primeiro se há funções ou posições distintas.",
+    "example": "Entre 7 funcionários, comissão de 2 tem C(7,2)=7×6/2=21 pares. Para presidente e secretário distintos, A(7,2)=7×6=42 designações.",
+    "examTip": "Pergunte: trocar a ordem dos selecionados cria resultado diferente? Se não, normalmente combinação; se sim, arranjo.",
+    "summary": "Permutação ordena todos; arranjo seleciona e ordena; combinação só seleciona. Fatorial e restrição de repetição importam.",
+    "reviewQuestion": "Em uma equipe com 6 pessoas, quantas duplas podem ser formadas sem funções diferentes?",
+    "reviewAnswer": "C(6,2)=6×5/2=15 duplas; a ordem dos membros não cria outra dupla."
+  },
+  "MAT-24-003": {
+    "objective": "Construir espaços amostrais e eventos, distinguindo possíveis resultados e casos favoráveis.",
+    "concept": "Espaço amostral S reúne resultados possíveis; evento E é qualquer subconjunto de S; evento impossível é vazio.",
+    "explanation": "Em um experimento aleatório, o espaço amostral precisa listar os resultados elementares possíveis em condições definidas. No lançamento de uma moeda equilibrada, S={cara,coroa}; em dois lançamentos, S={(cara,cara),(cara,coroa),(coroa,cara),(coroa,coroa)}. O evento “exatamente uma cara” contém dois desses quatro pares, e a ordem dos lançamentos importa. Um dado comum fornece resultados 1 a 6; o evento “múltiplo de 3” é {3,6}; o evento “valor maior que 6” é impossível. Eventos A e B podem ter resultados em comum; sua união contém resultados que pertencem a pelo menos um deles, e sua interseção, aos dois. Não pressuponha equiprobabilidade em qualquer espaço amostral: listar os resultados não garante que tenham a mesma chance. Ao contar casos, explicite se há reposição, se há ordem e se os resultados possíveis são igualmente prováveis.",
+    "example": "No lançamento de um dado, A={1,2,3} e B={2,4,6}; A∩B={2} e A∪B={1,2,3,4,6}.",
+    "examTip": "Em experimentos sucessivos, explicite os pares ordenados. Eventos podem se sobrepor e isso muda o cálculo da união.",
+    "summary": "Evento E⊆S. Interseção = resultados comuns; união = resultados em A ou em B; complementar = S menos E.",
+    "reviewQuestion": "No dado de seis faces, quais resultados pertencem ao evento “par e maior que 3”?",
+    "reviewAnswer": "E={4,6}. Os resultados devem satisfazer simultaneamente as duas condições."
+  },
+  "MAT-24-004": {
+    "objective": "Calcular probabilidades em espaços equiprováveis e usar o evento complementar corretamente.",
+    "concept": "Se os casos elementares são equiprováveis, P(E)=favoráveis/possíveis; P(não E)=1−P(E).",
+    "explanation": "Probabilidade quantifica a chance de um evento e assume valores de zero a um. Se um dado é honesto, seus seis resultados são equiprováveis; o evento obter resultado maior que 4 tem dois casos favoráveis, então P=2/6=1/3. O complemento desse evento é obter no máximo 4, com probabilidade 4/6=2/3. Uma urna com 3 bolas vermelhas e 7 azuis, retirando uma bola aleatoriamente, dá P(vermelha)=3/10 e P(não vermelha)=7/10. Em experiências não equiprováveis, dividir apenas a quantidade de rótulos favoráveis pela quantidade de rótulos possíveis pode estar errado: as probabilidades de cada resultado precisam ser consideradas. Para a união de eventos que se sobrepõem, P(A∪B)=P(A)+P(B)−P(A∩B). A soma de probabilidades de eventos complementares é exatamente 1, e “pelo menos um” pode ser resolvido mais facilmente subtraindo a probabilidade de nenhum.",
+    "example": "Duas moedas honestas lançadas: P(pelo menos uma cara)=1−P(duas coroas)=1−1/4=3/4.",
+    "examTip": "Antes de usar favoráveis/possíveis, certifique-se de que os casos elementares têm chances iguais.",
+    "summary": "Com equiprobabilidade: P(E)=|E|/|S|. Complementar: P(Eᶜ)=1−P(E). Probabilidades pertencem a [0,1].",
+    "reviewQuestion": "Uma urna possui 2 verdes e 8 amarelas. Ao retirar uma ao acaso, qual a probabilidade de não ser verde?",
+    "reviewAnswer": "8/10=4/5=80%. É o complementar de ser verde, cuja probabilidade é 2/10."
+  },
+  "MAT-24-005": {
+    "objective": "Calcular probabilidades sucessivas com ou sem reposição e reconhecer mudanças no espaço amostral.",
+    "concept": "P(A e B)=P(A)×P(B dado A); em eventos independentes, P(B dado A)=P(B).",
+    "explanation": "Eventos sucessivos pedem atenção à existência de reposição e à independência. Uma urna com 4 bolas brancas e 2 pretas: se há reposição, P(duas brancas)=4/6×4/6=4/9; sem reposição, P(duas brancas)=4/6×3/5=2/5. Na segunda situação, a primeira retirada altera o número de bolas disponíveis, logo não se repete automaticamente a probabilidade inicial. Para obter exatamente uma bola preta em duas retiradas sem reposição, some os caminhos distintos: preta-branca ou branca-preta. Em lançamentos independentes de uma moeda honesta, P(duas caras)=1/2×1/2=1/4. A regra geral P(A∩B)=P(A)×P(B|A) vale mesmo quando os eventos são dependentes. Use árvore de possibilidades quando houver diversos caminhos e confira se caminhos diferentes produzem eventos mutuamente exclusivos antes de somá-los.",
+    "example": "Urna com 3 vermelhas e 2 azuis: em duas retiradas sem reposição, P(exatamente uma azul)=2/5×3/4 + 3/5×2/4=3/10+3/10=3/5.",
+    "examTip": "Sem reposição, total e quantidade favorável podem mudar. Para “exatamente um”, some ordens possíveis sem duplicar casos.",
+    "summary": "Sucessivos: multiplique probabilidades condicionais. Com reposição, os totais se mantêm; sem, mudam.",
+    "reviewQuestion": "Em urna com 4 pretas e 1 branca, qual a probabilidade de retirar duas pretas sem reposição?",
+    "reviewAnswer": "Na primeira retirada P=4/5; depois ficam 3 pretas de 4 fichas: P=4/5×3/4=3/5."
+  }
 });

@@ -1,0 +1,311 @@
+{
+  "fase": "D12",
+  "modulos": [
+    "MAT-23",
+    "MAT-24"
+  ],
+  "questoesNovas": 40,
+  "observacao": "Índice correto inicia em zero no arquivo; alternativas são embaralhadas na interface (exceto C/E).",
+  "subtopicos": {
+    "MAT-23-001": [
+      {
+        "id": "Q-MAT-23-001-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Errado",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-23-001-02",
+        "formato": "associacao",
+        "dificuldade": "media",
+        "alternativaCorreta": "1-A, 2-B, 3-C",
+        "indiceGabaritoZeroBased": 2
+      },
+      {
+        "id": "Q-MAT-23-001-03",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "A amostra corresponde a 9% da população, mas pode sofrer viés por excluir outros turnos.",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-23-001-04",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "Apenas I e II",
+        "indiceGabaritoZeroBased": 1
+      }
+    ],
+    "MAT-23-002": [
+      {
+        "id": "Q-MAT-23-002-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Certo",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-23-002-02",
+        "formato": "lacunas",
+        "dificuldade": "media",
+        "alternativaCorreta": "7,8 e 5",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-23-002-03",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "15 relatórios",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-23-002-04",
+        "formato": "classica",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "20",
+        "indiceGabaritoZeroBased": 2
+      }
+    ],
+    "MAT-23-003": [
+      {
+        "id": "Q-MAT-23-003-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Errado",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-23-003-02",
+        "formato": "vfseq",
+        "dificuldade": "media",
+        "alternativaCorreta": "V, V, F",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-23-003-03",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "6 e 3",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-23-003-04",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "Apenas I e II",
+        "indiceGabaritoZeroBased": 0
+      }
+    ],
+    "MAT-23-004": [
+      {
+        "id": "Q-MAT-23-004-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Certo",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-23-004-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "alternativaCorreta": "18 minutos",
+        "indiceGabaritoZeroBased": 2
+      },
+      {
+        "id": "Q-MAT-23-004-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "V, V, F",
+        "indiceGabaritoZeroBased": 3
+      },
+      {
+        "id": "Q-MAT-23-004-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "8/3",
+        "indiceGabaritoZeroBased": 1
+      }
+    ],
+    "MAT-23-005": [
+      {
+        "id": "Q-MAT-23-005-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Errado",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-23-005-02",
+        "formato": "caso",
+        "dificuldade": "media",
+        "alternativaCorreta": "11 minutos",
+        "indiceGabaritoZeroBased": 2
+      },
+      {
+        "id": "Q-MAT-23-005-03",
+        "formato": "associacao",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "1-B, 2-C, 3-A",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-23-005-04",
+        "formato": "classica",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "84%",
+        "indiceGabaritoZeroBased": 2
+      }
+    ],
+    "MAT-24-001": [
+      {
+        "id": "Q-MAT-24-001-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Certo",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-24-001-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "alternativaCorreta": "8 opções",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-24-001-03",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "30",
+        "indiceGabaritoZeroBased": 2
+      },
+      {
+        "id": "Q-MAT-24-001-04",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "V, V, F",
+        "indiceGabaritoZeroBased": 0
+      }
+    ],
+    "MAT-24-002": [
+      {
+        "id": "Q-MAT-24-002-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Errado",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-24-002-02",
+        "formato": "lacunas",
+        "dificuldade": "media",
+        "alternativaCorreta": "15 e 30",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-24-002-03",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "35",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-24-002-04",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "Apenas I e II",
+        "indiceGabaritoZeroBased": 1
+      }
+    ],
+    "MAT-24-003": [
+      {
+        "id": "Q-MAT-24-003-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Certo",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-24-003-02",
+        "formato": "associacao",
+        "dificuldade": "media",
+        "alternativaCorreta": "1-a, 2-c, 3-b",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-24-003-03",
+        "formato": "classica",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "2 resultados",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-24-003-04",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "V, V, F",
+        "indiceGabaritoZeroBased": 3
+      }
+    ],
+    "MAT-24-004": [
+      {
+        "id": "Q-MAT-24-004-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Errado",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-24-004-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "alternativaCorreta": "30%",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-24-004-03",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "7/8",
+        "indiceGabaritoZeroBased": 2
+      },
+      {
+        "id": "Q-MAT-24-004-04",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "I, II e III",
+        "indiceGabaritoZeroBased": 2
+      }
+    ],
+    "MAT-24-005": [
+      {
+        "id": "Q-MAT-24-005-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Certo",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-24-005-02",
+        "formato": "lacunas",
+        "dificuldade": "media",
+        "alternativaCorreta": "3/10 e 9/25",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-24-005-03",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "8/15",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-24-005-04",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "Apenas I e II",
+        "indiceGabaritoZeroBased": 1
+      }
+    ]
+  }
+}

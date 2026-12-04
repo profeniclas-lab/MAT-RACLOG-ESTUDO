@@ -45,9 +45,9 @@ const expected={
 
 test('D04-01: doze módulos publicados e vinte e seis ainda planejados',()=>{
  assert.equal(ALL_PLANNED_MODULES.length,38);
- assert.equal(MODULES.length,22);
- assert.equal(PENDING_MODULES.length,16);
- assert.deepEqual(MODULES.map(m=>m.id),Array.from({length:22},(_,i)=>`MAT-${String(i+1).padStart(2,'0')}`));
+ assert.equal(MODULES.length,24);
+ assert.equal(PENDING_MODULES.length,14);
+ assert.deepEqual(MODULES.map(m=>m.id),Array.from({length:24},(_,i)=>`MAT-${String(i+1).padStart(2,'0')}`));
  assert.equal(CURRICULUM_READY,true);
  assert.ok(mods.every(isPublishedModuleReady));
 });
@@ -69,8 +69,8 @@ test('D04-03: dez aulas contêm os oito campos completos com explicação e reso
  }
 });
 test('D04-04: por subtópico 1 média C/E, 1 média variada, 2 difíceis e banco completo',()=>{
- assert.equal(QUESTIONS.length,440);
- assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,440);
+ assert.equal(QUESTIONS.length,480);
+ assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,480);
  assert.equal(newQ.length,40);
  for(const m of mods){assert.equal(questionsForModule(m.id).length,20);
   for(const sub of m.subtopics){const qs=questionsForModule(m.id).filter(q=>q.subtopicId===sub.id);
@@ -191,7 +191,7 @@ test('D04-10: os 120 itens, as 30 aulas e os 6 módulos de diagnóstico anterior
 });
 test('D04-11: interfaces globais mostram 240 questões e 60 cartões',()=>{
  const s=createInitialState();
- for(const [render,pattern] of [[renderQuestionBank,/440/],[renderFlashcards,/110/],[renderSimulados,/440/]]){
+ for(const [render,pattern] of [[renderQuestionBank,/480/],[renderFlashcards,/120/],[renderSimulados,/480/]]){
   const el=root();render(el,s);assert.match(el.innerHTML,pattern);
  }
 });
