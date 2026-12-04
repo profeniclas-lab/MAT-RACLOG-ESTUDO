@@ -1,0 +1,350 @@
+{
+  "fase": "D19",
+  "modulos": [
+    "RAC-13",
+    "RAC-14"
+  ],
+  "observacao": "Índice zero-based no vetor de origem; as alternativas não C/E podem ser embaralhadas visualmente.",
+  "subtopicos": {
+    "RAC-13-001": [
+      {
+        "questaoId": "Q-RAC-13-001-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "gabarito": "Errado",
+        "indiceAlternativaOriginal": 1,
+        "fundamentacao": "A regra é A→D. Receber despacho é condição necessária ao arquivamento, não suficiente; D pode ser verdadeiro mesmo quando A é falso."
+      },
+      {
+        "questaoId": "Q-RAC-13-001-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "gabarito": "Não houve autorização",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "A→R é equivalente à contrapositiva ¬R→¬A. Sem registro, não pode ter ocorrido autorização sob essa regra."
+      },
+      {
+        "questaoId": "Q-RAC-13-001-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "gabarito": "Apenas I e II",
+        "indiceAlternativaOriginal": 2,
+        "fundamentacao": "O encadeamento dá p→r. Assim p é suficiente para r, r é necessária para p, mas r não garante p."
+      },
+      {
+        "questaoId": "Q-RAC-13-001-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "Capacitação não concluída e credencial concedida",
+        "indiceAlternativaOriginal": 2,
+        "fundamentacao": "Se C é “credencial concedida” e T “capacitação concluída”, a obrigação é C→T. O único caso proibido é C verdadeiro e T falso."
+      }
+    ],
+    "RAC-13-002": [
+      {
+        "questaoId": "Q-RAC-13-002-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "gabarito": "Certo",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "De A e A→B inferimos B; de B e B→C inferimos C. É a transitividade da implicação."
+      },
+      {
+        "questaoId": "Q-RAC-13-002-02",
+        "formato": "lacunas",
+        "dificuldade": "media",
+        "gabarito": "conferida",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "Conferida→Encaminhada e Encaminhada→Protocolada implicam Conferida→Protocolada."
+      },
+      {
+        "questaoId": "Q-RAC-13-002-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "gabarito": "V, F, F",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "A regra é (V∧¬B)→P. Só em I o antecedente inteiro é verdadeiro; II tem B verdadeiro e III afirma indevidamente o consequente."
+      },
+      {
+        "questaoId": "Q-RAC-13-002-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "A=F, B=F, C=F",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "Da falsidade de D e da contrapositiva de C→D segue ¬C; de ¬C e B→C segue ¬B; de ¬B e A→B segue ¬A. Portanto os três são falsos."
+      }
+    ],
+    "RAC-13-003": [
+      {
+        "questaoId": "Q-RAC-13-003-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "gabarito": "Errado",
+        "indiceAlternativaOriginal": 1,
+        "fundamentacao": "Incompatibilidade impede que sejam ambas verdadeiras, mas ambas podem ser falsas se nenhuma ocorrer."
+      },
+      {
+        "questaoId": "Q-RAC-13-003-02",
+        "formato": "associacao",
+        "dificuldade": "media",
+        "gabarito": "1-X, 2-Y, 3-Z",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "Disjunção inclusiva admite V/V; a exclusiva exige valores opostos; “nenhum” é F/F."
+      },
+      {
+        "questaoId": "Q-RAC-13-003-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "gabarito": "Somente I e II",
+        "indiceAlternativaOriginal": 1,
+        "fundamentacao": "H1 exige A e H2 exige ¬A, por isso são incompatíveis. Com A=V e B=F, ambas são falsas. A III não decorre das premissas."
+      },
+      {
+        "questaoId": "Q-RAC-13-003-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "Não é possível determinar uma única caixa",
+        "indiceAlternativaOriginal": 3,
+        "fundamentacao": "Se o prêmio está em A: A verdadeira, B e C falsas (uma correta). Se está em B: B verdadeira, A e C falsas (uma correta). Se está em C: B e C verdadeiras (duas corretas). Assim A e B são possíveis; não há posição única."
+      }
+    ],
+    "RAC-13-004": [
+      {
+        "questaoId": "Q-RAC-13-004-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "gabarito": "Certo",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "X⊆Y e Y∩Z=∅ implicam X∩Z=∅. Qualquer elemento de X∩Z pertenceria a Y∩Z, contrariando a premissa."
+      },
+      {
+        "questaoId": "Q-RAC-13-004-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "gabarito": "Nenhum técnico do setor A entrou na sala C",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "Quem é de A possui crachá azul; ninguém de crachá azul entrou em C. Portanto nenhum integrante de A entrou em C."
+      },
+      {
+        "questaoId": "Q-RAC-13-004-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "gabarito": "F, V, V",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "A inclusão A⊆B e a exclusão B∩C=∅ impedem A∩C. A pode ser vazio, pois as universais não exigem existência."
+      },
+      {
+        "questaoId": "Q-RAC-13-004-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "Ela produz alguém simultaneamente em B e fora de B",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "O suposto elemento em A está em B; como está em C, e nenhum B é C, não pode estar em B. A suposição gera B∧¬B."
+      }
+    ],
+    "RAC-13-005": [
+      {
+        "questaoId": "Q-RAC-13-005-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "gabarito": "Errado",
+        "indiceAlternativaOriginal": 1,
+        "fundamentacao": "“Exatamente uma” significa que os valores são opostos. Se uma pessoa é verdadeira, a outra deve ser falsa."
+      },
+      {
+        "questaoId": "Q-RAC-13-005-02",
+        "formato": "afirmacoes",
+        "dificuldade": "media",
+        "gabarito": "Somente I e II",
+        "indiceAlternativaOriginal": 1,
+        "fundamentacao": "Exatamente uma verdadeira admite apenas (V,F) ou (F,V). Assim I e II procedem; III viola a condição."
+      },
+      {
+        "questaoId": "Q-RAC-13-005-03",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "Ana verdadeira e Beto mentiroso",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "Se Ana diz a verdade, Beto mente; a fala “ambos verdadeiros” de Beto é falsa. Se Beto fosse verdadeiro, ele teria de acertar sobre ambos, o que tornaria Ana verdadeira e contradiz a fala dela."
+      },
+      {
+        "questaoId": "Q-RAC-13-005-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "Exatamente um é verdadeiro, mas não se sabe qual",
+        "indiceAlternativaOriginal": 2,
+        "fundamentacao": "Se Clara diz a verdade, Davi mente e a fala de Davi é falsa. Se Clara mente, Davi diz a verdade e a fala de Davi é verdadeira. Ambas as configurações são coerentes."
+      }
+    ],
+    "RAC-14-001": [
+      {
+        "questaoId": "Q-RAC-14-001-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "gabarito": "Certo",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "A rotação horária percorre cima, direita, baixo e esquerda; mais um giro retorna a cima."
+      },
+      {
+        "questaoId": "Q-RAC-14-001-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "gabarito": "Superior esquerdo",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "Após completar os quatro cantos no sentido horário, o próximo passo retorna ao canto superior esquerdo."
+      },
+      {
+        "questaoId": "Q-RAC-14-001-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "gabarito": "V, V, V",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "↑→ (90° horário), →← (180°), ←↓ (90° anti-horário). O giro líquido é 90+180−90=180°, logo o destino é ↓. Após duas etapas, é ←."
+      },
+      {
+        "questaoId": "Q-RAC-14-001-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "Esquerda",
+        "indiceAlternativaOriginal": 2,
+        "fundamentacao": "Cada execução equivale a giro de 270° anti-horário, isto é, 90° horário. Duas execuções giram 180°: direita torna-se esquerda."
+      }
+    ],
+    "RAC-14-002": [
+      {
+        "questaoId": "Q-RAC-14-002-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "gabarito": "Errado",
+        "indiceAlternativaOriginal": 1,
+        "fundamentacao": "O espelho vertical troca o sinal de x e preserva y: (3,2)→(−3,2). (3,−2) seria reflexo no eixo horizontal."
+      },
+      {
+        "questaoId": "Q-RAC-14-002-02",
+        "formato": "lacunas",
+        "dificuldade": "media",
+        "gabarito": "(−4,−5)",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "No espelho horizontal, x é preservado e y troca de sinal: (−4,5)→(−4,−5)."
+      },
+      {
+        "questaoId": "Q-RAC-14-002-03",
+        "formato": "associacao",
+        "dificuldade": "dificil",
+        "gabarito": "1-C, 2-A, 3-B",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "Espelho vertical troca x; espelho horizontal troca y; giro de 180° troca ambos."
+      },
+      {
+        "questaoId": "Q-RAC-14-002-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "(2,5)",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "Reflexão no eixo vertical: (2,−5)→(−2,−5). Rotação de 180°: (−2,−5)→(2,5)."
+      }
+    ],
+    "RAC-14-003": [
+      {
+        "questaoId": "Q-RAC-14-003-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "gabarito": "Certo",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "O destino é (4,3), cuja distância à origem é √(4²+3²)=5; a soma dos trajetos feitos é 3+4=7."
+      },
+      {
+        "questaoId": "Q-RAC-14-003-02",
+        "formato": "caso",
+        "dificuldade": "media",
+        "gabarito": "(2,4)",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "Na horizontal, 5−3=2; na vertical, −2+6=4. Logo posição final (2,4)."
+      },
+      {
+        "questaoId": "Q-RAC-14-003-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "gabarito": "V, V, V",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "Direita desde norte aponta leste (+2,0); esquerda desde leste aponta norte (+0,3); meia-volta aponta sul (+0,−1). Resultado (2,2), direção sul, trajeto 2+3+1=6."
+      },
+      {
+        "questaoId": "Q-RAC-14-003-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "5 unidades",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "Posição final (6−2,4−1)=(4,3). A distância direta é √(4²+3²)=5 unidades."
+      }
+    ],
+    "RAC-14-004": [
+      {
+        "questaoId": "Q-RAC-14-004-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "gabarito": "Errado",
+        "indiceAlternativaOriginal": 1,
+        "fundamentacao": "Mover uma célula para baixo aumenta o índice da linha; a coluna permanece a mesma."
+      },
+      {
+        "questaoId": "Q-RAC-14-004-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "gabarito": "7",
+        "indiceAlternativaOriginal": 2,
+        "fundamentacao": "Substituindo os índices, a(2,3)=2×2+3=7."
+      },
+      {
+        "questaoId": "Q-RAC-14-004-03",
+        "formato": "associacao",
+        "dificuldade": "dificil",
+        "gabarito": "1-B, 2-C, 3-A",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "Abaixo de (1,2) é (2,2); esquerda de (3,3) é (3,2); acima de (2,1) é (1,1)."
+      },
+      {
+        "questaoId": "Q-RAC-14-004-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "15",
+        "indiceAlternativaOriginal": 2,
+        "fundamentacao": "a(2,3)=6−6=0, a(3,2)=9−4=5 e a(4,1)=12−2=10. A soma é 0+5+10=15."
+      }
+    ],
+    "RAC-14-005": [
+      {
+        "questaoId": "Q-RAC-14-005-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "gabarito": "Certo",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "O teste é estrito: 10>10 é falso; portanto segue-se o ramo negativo."
+      },
+      {
+        "questaoId": "Q-RAC-14-005-02",
+        "formato": "lacunas",
+        "dificuldade": "media",
+        "gabarito": "36",
+        "indiceAlternativaOriginal": 2,
+        "fundamentacao": "7 é ímpar: x passa a 12 pela soma de 5; na etapa final 12×3=36."
+      },
+      {
+        "questaoId": "Q-RAC-14-005-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "gabarito": "V, V, F",
+        "indiceAlternativaOriginal": 0,
+        "fundamentacao": "Como 8≥8, x=5. Sendo 5 ímpar, x=5+4=9. Logo I e II verdadeiras e III falsa."
+      },
+      {
+        "questaoId": "Q-RAC-14-005-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "gabarito": "23",
+        "indiceAlternativaOriginal": 3,
+        "fundamentacao": "Iterações: x=2→5→11→23. Como 23≥15, o laço termina e a saída é 23."
+      }
+    ]
+  }
+}

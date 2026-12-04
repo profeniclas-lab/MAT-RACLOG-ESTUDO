@@ -323,5 +323,59 @@ export const RAC_DIAGNOSTICS = Object.freeze({
       "front": "Em uma turma, 23 alunos estudam A, 19 estudam B e 8 estudam ambas. Quantos estudam ao menos uma?",
       "back": "São 23+19−8=34. A interseção foi contada duas vezes e precisa ser subtraída uma vez."
     }
+  ],
+"RAC-13": [
+    {
+      "subtopicId": "RAC-13-001",
+      "front": "Na regra “se o pedido foi deferido, então recebeu parecer”, o parecer é condição necessária ou suficiente para o deferimento?",
+      "back": "O parecer é necessário para o deferimento. O deferimento é suficiente para concluir que houve parecer, mas parecer não garante deferimento."
+    },
+    {
+      "subtopicId": "RAC-13-002",
+      "front": "Se A implica B e B implica C, qual conclusão é autorizada quando A ocorre?",
+      "back": "Conclui-se C por encadeamento: A → B, B → C e A permitem deduzir B e depois C."
+    },
+    {
+      "subtopicId": "RAC-13-003",
+      "front": "Se uma hipótese exige p verdadeiro e outra exige p falso no mesmo contexto, ambas podem valer?",
+      "back": "Não. p e ¬p são incompatíveis no mesmo contexto; podemos excluir pelo menos uma das hipóteses."
+    },
+    {
+      "subtopicId": "RAC-13-004",
+      "front": "Se assumir p conduz a uma contradição com premissas verdadeiras, o que se deduz sobre p?",
+      "back": "Deduz-se ¬p. A suposição p é rejeitada porque, com as premissas, gera um caso logicamente impossível."
+    },
+    {
+      "subtopicId": "RAC-13-005",
+      "front": "Se exatamente uma entre duas pessoas diz a verdade, por que não basta escolher o relato que parece plausível?",
+      "back": "Porque a plausibilidade não garante consistência: é preciso testar as duas atribuições possíveis e checar as falas."
+    }
+  ],
+  "RAC-14": [
+    {
+      "subtopicId": "RAC-14-001",
+      "front": "Na sequência de setas ↑, →, ↓, ←, qual símbolo vem a seguir se cada seta gira 90° no sentido horário?",
+      "back": "↑. Depois de ←, mais 90° no sentido horário retorna à seta voltada para cima."
+    },
+    {
+      "subtopicId": "RAC-14-002",
+      "front": "Uma figura com eixo de simetria vertical tem seu lado esquerdo refletido: o que ocorre à distância ao eixo?",
+      "back": "A distância ao eixo é preservada; um ponto a 2 unidades à esquerda aparece a 2 unidades à direita."
+    },
+    {
+      "subtopicId": "RAC-14-003",
+      "front": "Ao caminhar 3 quadras ao norte e 4 a leste, qual é o deslocamento direto desde a origem?",
+      "back": "A distância em linha reta é 5 quadras pelo teorema de Pitágoras; o percurso feito totaliza 7 quadras."
+    },
+    {
+      "subtopicId": "RAC-14-004",
+      "front": "Em uma matriz de 3 linhas e 4 colunas, a posição (2,3) indica qual célula se usamos (linha,coluna)?",
+      "back": "Indica a segunda linha e a terceira coluna. A ordem do par precisa ser definida antes de localizar o elemento."
+    },
+    {
+      "subtopicId": "RAC-14-005",
+      "front": "Em um fluxograma, um losango pergunta “valor > 10?”. Para valor igual a 10, qual ramo deve ser seguido?",
+      "back": "Segue-se o ramo “não”, pois 10 não é maior que 10. A igualdade não satisfaz uma comparação estrita."
+    }
   ]
 });

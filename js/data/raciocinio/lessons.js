@@ -599,5 +599,105 @@ export const RAC_LESSONS = Object.freeze({
     "summary": "Em diagramas, conte a interseção uma única vez. Apenas A = A−interseção; nenhum = total−união.",
     "reviewQuestion": "Em 50 alunos, 28 fazem A, 25 fazem B e 11 fazem ambos. Quantos não fazem nenhum?",
     "reviewAnswer": "A união tem 28+25−11=42 alunos; logo 50−42=8 alunos não participam de nenhum dos dois."
+  },
+"RAC-13-001": {
+    "objective": "Distinguir condição necessária de suficiente e converter hipóteses para a forma p → q.",
+    "concept": "Em p → q, p é condição suficiente para q; q é condição necessária para p. A condicional falha somente com p verdadeiro e q falso.",
+    "explanation": "Considere p como “o pedido foi deferido” e q como “houve parecer”. A regra p → q determina que todo deferimento é acompanhado de parecer. Assim, basta saber p para deduzir q: p é suficiente para q. Já q é necessário para p, pois p não pode ocorrer sem q. No entanto, de q não se deduz p; esse erro é chamado afirmação do consequente. A contrapositiva ¬q → ¬p é logicamente equivalente à regra original. Não confunda a condição necessária com uma garantia de resultado: ser maior de idade pode ser necessário para um ato, mas isoladamente não ser suficiente. Ao traduzir “somente se”, a expressão anterior ao termo é o antecedente: “p somente se q” torna-se p → q. Em qualquer questão, identifique qual ocorrência a regra garante e quais casos ela não resolve.",
+    "example": "“Um processo será arquivado somente se tiver despacho” representa A → D. Se não houve despacho, conclui-se que não foi arquivado (¬D → ¬A). O despacho, por si só, não demonstra arquivamento.",
+    "examTip": "Sublinhe “se” e “somente se”. Troque a frase por p → q e teste o caso proibido p=V, q=F.",
+    "summary": "p suficiente para q; q necessário para p. Contrapositiva ¬q→¬p é válida; conversão q→p pode não ser.",
+    "reviewQuestion": "A regra “Se A, então B” autoriza concluir A quando B é verdadeiro? E o que permite concluir se B é falso?",
+    "reviewAnswer": "Não autoriza concluir A a partir de B. Se B é falso, a contrapositiva permite concluir que A é falso."
+  },
+  "RAC-13-002": {
+    "objective": "Encadear condicionais e tratar exceções explícitas sem extrapolar a consequência.",
+    "concept": "A transitividade da implicação permite A→C a partir de A→B e B→C; exceções devem fazer parte da hipótese formal.",
+    "explanation": "Regras condicionais podem formar uma cadeia: se A então B, e se B então C, então A implica C. Esse raciocínio não equivale a C implicar A; o retorno precisaria ser dado separadamente. Analise regras com exceção identificando onde a exceção incide. Por exemplo, “se há credencial válida e não há bloqueio, o acesso é permitido” pode ser formalizada como (V∧¬B)→P. Saber apenas V não basta quando a ausência de bloqueio é uma condição adicional. Também é diferente dizer “o acesso somente se houver credencial”: nesse caso P→V. Se o enunciado afirma uma regra com exceção, não descarte o antecedente automaticamente; reescreva com as condições. Uma hipótese excepcional pode impedir que se aplique uma regra, mas não demonstra a falsidade do consequente por si só. Examine os conectivos e a direção de cada seta antes de encadear conclusões.",
+    "example": "Se o documento foi validado (V), ele entra na fila (F); se entra na fila, recebe protocolo (P). De V, deduz-se F e P. De P isoladamente não se prova V.",
+    "examTip": "Desenhe setas para a direção válida. Para exceções, construa um antecedente completo com todas as condições.",
+    "summary": "A→B e B→C implicam A→C. Falhar uma condição do antecedente impede uma dedução, mas não prova o contrário.",
+    "reviewQuestion": "Se R→S, S→T e R é verdadeiro, o que se conclui? E se souber apenas T?",
+    "reviewAnswer": "De R obtemos S e T. De T, isoladamente, não concluímos S nem R, pois a implicação inversa não foi dada."
+  },
+  "RAC-13-003": {
+    "objective": "Identificar hipóteses incompatíveis, enumerar casos e não deduzir unicidade sem prova.",
+    "concept": "Hipóteses são incompatíveis quando não podem ser simultaneamente satisfeitas; a eliminação requer checar todas as condições.",
+    "explanation": "Ao trabalhar com alternativas, represente cada hipótese por suas exigências concretas. A hipótese H1 pode exigir p∧q e H2 exigir ¬p∧r; não podem valer ao mesmo tempo, pois p e ¬p se opõem. Isso, contudo, não garante que exatamente uma delas seja verdadeira: ambas podem ser falsas se uma terceira condição impedir cada uma. Um enunciado que diz “exatamente uma é verdadeira” adiciona uma restrição independente, e ela deve ser usada. Para problemas pequenos, faça uma tabela com combinações possíveis e elimine as que violam pistas. Em lógica proposicional, use valores V e F para proposições atômicas e determine cada fórmula composta. Para encontrar uma solução única, é preciso demonstrar que todas as demais atribuições falham; encontrar uma atribuição consistente só prova possibilidade. Cuidado com “pelo menos uma” (uma ou mais) e “exatamente uma” (uma e não a outra).",
+    "example": "Considere H1: A∧B; H2: ¬A∧C. Se A=V, B=F e C=V, ambas as hipóteses são falsas. Portanto incompatibilidade não significa que uma delas necessariamente ocorra.",
+    "examTip": "Enumere valores V/F em uma tabela curta. Separe incompatibilidade, possibilidade e unicidade.",
+    "summary": "p e ¬p não podem ocorrer juntos; hipóteses mutuamente excludentes podem, ainda assim, ser todas falsas.",
+    "reviewQuestion": "Duas hipóteses incompatíveis bastam para afirmar que uma delas é verdadeira?",
+    "reviewAnswer": "Não. Incompatibilidade impede simultaneidade, mas para garantir que uma ocorra é necessária condição de exaustividade."
+  },
+  "RAC-13-004": {
+    "objective": "Aplicar prova por contradição e eliminação lógica sem confundir impossibilidade com mera improbabilidade.",
+    "concept": "Redução ao absurdo: suponha p; se as premissas e p levam a uma contradição, conclua ¬p.",
+    "explanation": "A prova por contradição começa supondo provisoriamente a negação do que se deseja demonstrar. Se a suposição, combinada com premissas aceitas, leva a q∧¬q, a suposição deve ser falsa. Em exercícios, a técnica também serve para eliminar alternativas: se uma opção exige A e não A ao mesmo tempo, ela é inconsistente. Não confunda contradição formal com informação surpreendente ou pouco provável; só existe contradição quando há incompatibilidade lógica no mesmo contexto. Outro cuidado é não inventar premissas externas ao texto. Se o enunciado diz “todo X é Y” e “nenhum Y é Z”, supor que um objeto seja X e Z obriga o objeto a ser Y e não Y. Daí se deduz que nenhum X é Z. Registre cada passo para identificar onde foi usada a premissa universal e onde surgiu a impossibilidade.",
+    "example": "Todo servidor do grupo A possui credencial B. Ninguém com credencial B pertence ao grupo C. Suponha que alguém esteja em A e C: então estaria em B e, ao mesmo tempo, não em B. Logo A∩C é vazio.",
+    "examTip": "A contradição deve ser explícita: duas condições incompatíveis, não apenas dois dados diferentes.",
+    "summary": "Suponha o oposto, combine com as premissas e procure q∧¬q. A impossibilidade rejeita a suposição.",
+    "reviewQuestion": "De “todo A é B” e “nenhum B é C”, podemos concluir que algum A pertence a C?",
+    "reviewAnswer": "Não. A conclusão correta é que nenhum A pertence a C; qualquer A em C geraria uma contradição."
+  },
+  "RAC-13-005": {
+    "objective": "Resolver problemas de verdadeiros e mentirosos testando todos os cenários autorizados.",
+    "concept": "Uma fala verdadeira corresponde a uma proposição V; uma fala falsa corresponde a F. “Exatamente um” exige V/F ou F/V.",
+    "explanation": "Problemas de testemunhos e personagens exigem separar a pessoa que fala da proposição afirmada. Se alguém afirma “Bruno mente”, avalie se a frase é verdadeira de acordo com a hipótese do tipo de Bruno. Quando há exatamente um verdadeiro, os únicos perfis possíveis são (V,F) e (F,V). Teste cada perfil: em cada cenário, a declaração atribuída a alguém verdadeiro deve ser V, e a de alguém falso deve ser F. Uma configuração só é válida se todas as declarações forem coerentes ao mesmo tempo. Se ambas as hipóteses falharem, o problema é inconsistente com as condições dadas; se ambas funcionarem, não há determinação única. Tome cuidado com frases “ambos mentimos”: elas podem tornar um cenário impossível. Não use intuições sobre honestidade ou caráter; a questão é estritamente formal e depende apenas do valor das frases fornecidas.",
+    "example": "Ana diz “Bruno mente”; Bruno diz “Nós dois dizemos a verdade”. Se Ana é verdadeira e Bruno falso, a fala de Ana é V e a de Bruno é F: cenário consistente. No cenário inverso, a fala de Ana seria falsa, o que indicaria Bruno verdadeiro, mas a fala de Bruno seria falsa porque Ana não é verdadeira; incoerente.",
+    "examTip": "Faça uma tabela pessoa/tipo/fala/valor da fala. Verifique todos os personagens depois de cada hipótese.",
+    "summary": "Teste V/F e F/V quando há exatamente um verdadeiro. Verifique a veracidade efetiva de cada fala.",
+    "reviewQuestion": "Duas pessoas dizem frases que permitem V/F e F/V sem contradição. É legítimo escolher um cenário?",
+    "reviewAnswer": "Não. Se os dois cenários satisfazem todas as falas e regras, a informação é insuficiente para determinar o verdadeiro."
+  },
+  "RAC-14-001": {
+    "objective": "Identificar transformações por regra explícita e distinguir rotação de troca aleatória de símbolos.",
+    "concept": "Padrões visuais podem ser descritos por transformações sucessivas: giro, translação, reflexão ou alternância de atributos.",
+    "explanation": "Em questões de figuras, observe separadamente forma, orientação, posição, cor e quantidade de elementos. Uma sequência de setas pode mudar apenas a orientação, girando 90° a cada passo: cima, direita, baixo, esquerda e novamente cima. Para um padrão geométrico, não conclua a regra a partir de um único par de termos quando várias regras seriam compatíveis; exija que a regra seja declarada ou dedutível sem ambiguidades do conjunto de figuras. Em representações textuais, considere a convenção fixada: o sentido horário segue cima→direita→baixo→esquerda. Uma translação desloca a figura sem girá-la; uma reflexão inverte a orientação de espelho. Em problemas com dois atributos, como forma e preenchimento, acompanhe cada atributo em uma tabela para evitar confusões.",
+    "example": "As posições de uma marca em quatro cantos seguem superior esquerdo, superior direito, inferior direito e inferior esquerdo. Se a marca avança um canto por vez no sentido horário, o quinto será superior esquerdo.",
+    "examTip": "Separe atributos da figura; priorize uma regra que explique todos os termos e não apenas o próximo.",
+    "summary": "Rotação muda a orientação; translação muda a posição; reflexão produz imagem especular. Verifique todos os passos.",
+    "reviewQuestion": "Uma seta aponta para a esquerda; após giro de 180°, para onde aponta?",
+    "reviewAnswer": "Para a direita. Um giro de meia-volta inverte a direção da seta sem mudar sua forma."
+  },
+  "RAC-14-002": {
+    "objective": "Reconhecer reflexões e rotações, determinando coordenadas com eixos especificados.",
+    "concept": "Reflexão em relação ao eixo vertical troca (x,y) por (−x,y); rotação de 180° na origem troca (x,y) por (−x,−y).",
+    "explanation": "Use um plano cartesiano com origem e eixos declarados. No espelhamento pelo eixo vertical, a abscissa troca de sinal enquanto a ordenada se mantém: (3,2) torna-se (−3,2). Pelo eixo horizontal, é a ordenada que troca de sinal: (3,2) torna-se (3,−2). Um giro de 180° em torno da origem muda ambos os sinais: (3,2) torna-se (−3,−2). Rotação de 90° no sentido anti-horário transforma (x,y) em (−y,x); no sentido horário, em (y,−x). Esses resultados pressupõem o sistema usual de eixos. A reflexão inverte a orientação de uma forma assimétrica; a rotação preserva sua orientação relativa no plano. Para decidir se existe eixo de simetria, teste se cada ponto da figura tem um correspondente à mesma distância do eixo.",
+    "example": "O ponto P=(4,−2), espelhado no eixo vertical, vai a (−4,−2). Girado 180° em torno da origem, vai a (−4,2). São transformações diferentes.",
+    "examTip": "Registre qual eixo e qual centro foram definidos: reflexões e rotações mudam conforme a referência.",
+    "summary": "Espelho vertical: x muda de sinal; horizontal: y muda de sinal. Giro de 180°: ambos mudam.",
+    "reviewQuestion": "Qual é a imagem de (2,−5) por reflexão no eixo horizontal?",
+    "reviewAnswer": "É (2,5), pois a reflexão horizontal preserva x e inverte o sinal de y."
+  },
+  "RAC-14-003": {
+    "objective": "Rastrear posição, direção e deslocamento em trajetórias orientadas com referência definida.",
+    "concept": "Deslocamentos no plano somam vetorialmente: leste +x, oeste −x, norte +y e sul −y.",
+    "explanation": "Adote uma referência fixa: leste aumenta x e norte aumenta y. Para acompanhar um percurso, comece em (0,0) e aplique cada etapa; mover 4 leste e 3 norte resulta em (4,3). A distância percorrida ao longo do trajeto pode ser 7, enquanto o deslocamento direto da origem ao destino tem módulo √(4²+3²)=5. A orientação do viajante também importa: se alguém está voltado para o norte, virar à direita aponta para o leste; se está voltado ao sul, virar à direita aponta para o oeste. Em questões de retornos, movimentos opostos se cancelam na coordenada, mesmo que adicionem distância percorrida. Para problemas em grade, diferencie “andar uma casa” de “mover uma quadra” conforme o enunciado. Esboce uma tabela de passos com posição atual e direção do olhar para evitar trocas.",
+    "example": "Saindo de (0,0), caminhe 5 leste, 2 sul, 3 oeste e 6 norte. Posição final: (5−3,−2+6)=(2,4). A distância percorrida foi 16 unidades.",
+    "examTip": "Calcule x e y separadamente. Perguntas de distância percorrida e deslocamento não são equivalentes.",
+    "summary": "Leste/oeste alteram x; norte/sul alteram y. Posição final é a soma algébrica dos passos.",
+    "reviewQuestion": "Saindo da origem, ande 2 oeste, 5 norte e 1 leste. Qual a posição final?",
+    "reviewAnswer": "A posição final é (−1,5). Na horizontal: −2+1=−1; na vertical: +5."
+  },
+  "RAC-14-004": {
+    "objective": "Localizar elementos em grades e identificar regras envolvendo índices de linhas e colunas.",
+    "concept": "Em grades, (i,j) indica linha i e coluna j quando essa é a convenção explícita; a posição não é o mesmo que o valor.",
+    "explanation": "Uma grade organizada em linhas e colunas permite localizar símbolos sem desenho, desde que o enunciado declare o tamanho, a numeração e a orientação. Em uma grade de três linhas e quatro colunas, com índices iniciados em 1, (2,3) fica na segunda linha e terceira coluna. Para regras numéricas, expresse o valor em função dos índices: se a(i,j)=2i+j, então a(2,3)=7. Não confunda a coordenada do elemento com seu conteúdo. Quando há deslocamentos, caminhar uma linha para baixo acrescenta 1 a i, enquanto uma coluna para a direita acrescenta 1 a j. Bordas limitam movimentos possíveis; não suponha que a grade seja circular, exceto se isso for declarado. Se a grade contém símbolos dispostos conforme uma regra de preenchimento, leia linha por linha ou coluna por coluna de acordo com a instrução para não inverter a sequência.",
+    "example": "Em uma matriz 3×3 com a(i,j)=10i+j, a posição (3,2) contém 32. Da posição (1,2), um movimento uma linha abaixo e uma coluna à direita chega a (2,3).",
+    "examTip": "Anote (linha,coluna) e a regra de índices. Diferencie mover para baixo de mover para a direita.",
+    "summary": "Linha primeiro, coluna depois quando indicado. O valor de uma célula é dado pela regra, não por seu endereço.",
+    "reviewQuestion": "Na regra a(i,j)=3i−j, qual é o valor na linha 2 e coluna 4?",
+    "reviewAnswer": "3×2−4=2. Os índices são i=2 e j=4, portanto a(2,4)=2."
+  },
+  "RAC-14-005": {
+    "objective": "Interpretar decisões e acompanhar variáveis em fluxogramas com entradas e saídas definidas.",
+    "concept": "Fluxogramas descrevem operações e decisões em ordem; cada condição determina qual ramo executar.",
+    "explanation": "Para interpretar um esquema de processamento, identifique o valor de entrada, as operações e o teste de decisão. Em um losango com “x>10?”, o ramo sim é seguido apenas por x maior que 10; para x=10 a condição é falsa. Uma atribuição altera o estado da variável: se a etapa diz “x ← x+3”, substitua o valor anterior pelo novo, não some novamente em outras etapas sem instrução. Quando existem bifurcações, acompanhe somente o caminho cujas condições são satisfeitas. Um laço repete etapas enquanto determinada condição vale; para resolvê-lo, registre uma tabela por iteração e verifique se há condição de parada. Não inverta o sentido de setas ou confunda “x recebe x+1” com igualdade matemática permanente. Em um quadro de instruções, diferencie operações sequenciais e testes que apenas direcionam o fluxo.",
+    "example": "Entrada x=7: se x é par, divida por 2; caso contrário, some 5. Depois multiplique por 3. Como 7 é ímpar, x passa a 12 e a saída é 36.",
+    "examTip": "Anote o valor atualizado ao lado de cada bloco. Atenção a > versus ≥ e ao ramo verdadeiro/falso.",
+    "summary": "Siga as setas, teste a condição com o valor atual e atualize variáveis em cada atribuição.",
+    "reviewQuestion": "Entrada 8; se x≥8, faça x←x−3; senão x←2x. Qual a saída?",
+    "reviewAnswer": "Como 8≥8, aplica-se o primeiro ramo: x=8−3=5. A saída é 5."
   }
 });

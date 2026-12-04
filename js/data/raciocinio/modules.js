@@ -1,4 +1,4 @@
-/** Fase D18 — RAC-01 a RAC-12 disponíveis; demais módulos planejados */
+/** Fase D19 — RAC-01 a RAC-14 disponíveis; currículo autoral concluído */
 export const RAC_MODULES = Object.freeze([
   {
     "id": "RAC-01",
@@ -498,7 +498,7 @@ export const RAC_MODULES = Object.freeze([
         "priority": "media"
       }
     ],
-    "status": "em_preparacao"
+    "status": "disponivel"
   },
   {
     "id": "RAC-14",
@@ -537,6 +537,6 @@ export const RAC_MODULES = Object.freeze([
         "priority": "media"
       }
     ],
-    "status": "em_preparacao"
+    "status": "disponivel"
   }
 ]);

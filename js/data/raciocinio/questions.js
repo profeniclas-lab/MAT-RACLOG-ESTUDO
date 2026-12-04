@@ -6959,5 +6959,1165 @@ export const RAC_QUESTIONS = Object.freeze([
     "examTip": "Preencha primeiro a interseção; some as regiões para conferir o total e calcule “nenhum” pelo complementar.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
+  },
+{
+    "id": "Q-RAC-13-001-01",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-001",
+    "topic": "Necessidade e suficiência",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Da regra “Se um processo foi arquivado, então recebeu despacho”, conclui-se que receber despacho é condição suficiente para o arquivamento.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Incorreta: a condição suficiente é o arquivamento para o despacho, e não o contrário.",
+      "Correta: A regra é A→D. Receber despacho é condição necessária ao arquivamento, não suficiente; D pode ser verdadeiro mesmo quando A é falso."
+    ],
+    "explanation": "A regra é A→D. Receber despacho é condição necessária ao arquivamento, não suficiente; D pode ser verdadeiro mesmo quando A é falso.",
+    "trap": "Inverter a direção da implicação, confundindo necessário com suficiente.",
+    "newExample": "“Um processo será arquivado somente se tiver despacho” representa A → D. Se não houve despacho, conclui-se que não foi arquivado (¬D → ¬A). O despacho, por si só, não demonstra arquivamento.",
+    "challenge": "A regra “Se A, então B” autoriza concluir A quando B é verdadeiro? E o que permite concluir se B é falso?",
+    "concept": "Em p → q, p é condição suficiente para q; q é condição necessária para p. A condicional falha somente com p verdadeiro e q falso.",
+    "examTip": "Sublinhe “se” e “somente se”. Troque a frase por p → q e teste o caso proibido p=V, q=F.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-001-02",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-001",
+    "topic": "Necessidade e suficiência",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Na regra “Se há autorização (A), então há registro (R)”, qual conclusão decorre necessariamente da ausência de registro?",
+    "options": [
+      "Não houve autorização",
+      "Houve autorização",
+      "Houve registro",
+      "A autorização está pendente"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A→R é equivalente à contrapositiva ¬R→¬A. Sem registro, não pode ter ocorrido autorização sob essa regra.",
+      "Incorreta: Ausência de registro é incompatível com autorização sob a regra.",
+      "Incorreta: A alternativa repete algo que a hipótese já diz ser falso.",
+      "Incorreta: A regra não fornece categoria “pendente”; apenas impede A sem R."
+    ],
+    "explanation": "A→R é equivalente à contrapositiva ¬R→¬A. Sem registro, não pode ter ocorrido autorização sob essa regra.",
+    "trap": "Confundir contrapositiva válida com a conversão indevida R→A.",
+    "newExample": "“Um processo será arquivado somente se tiver despacho” representa A → D. Se não houve despacho, conclui-se que não foi arquivado (¬D → ¬A). O despacho, por si só, não demonstra arquivamento.",
+    "challenge": "A regra “Se A, então B” autoriza concluir A quando B é verdadeiro? E o que permite concluir se B é falso?",
+    "concept": "Em p → q, p é condição suficiente para q; q é condição necessária para p. A condicional falha somente com p verdadeiro e q falso.",
+    "examTip": "Sublinhe “se” e “somente se”. Troque a frase por p → q e teste o caso proibido p=V, q=F.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-001-03",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-001",
+    "topic": "Necessidade e suficiência",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Considere p→q e q→r. Avalie: I. p é suficiente para r. II. r é necessária para p. III. r é suficiente para p.",
+    "options": [
+      "Apenas I",
+      "Apenas II",
+      "Apenas I e II",
+      "I, II e III"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: II também decorre de p→r.",
+      "Incorreta: I também decorre de p→r.",
+      "Correta: O encadeamento dá p→r. Assim p é suficiente para r, r é necessária para p, mas r não garante p.",
+      "Incorreta: III é falsa: r pode ocorrer sem que p ocorra."
+    ],
+    "explanation": "O encadeamento dá p→r. Assim p é suficiente para r, r é necessária para p, mas r não garante p.",
+    "trap": "Tratar o consequente do encadeamento como garantia do antecedente.",
+    "newExample": "“Um processo será arquivado somente se tiver despacho” representa A → D. Se não houve despacho, conclui-se que não foi arquivado (¬D → ¬A). O despacho, por si só, não demonstra arquivamento.",
+    "challenge": "A regra “Se A, então B” autoriza concluir A quando B é verdadeiro? E o que permite concluir se B é falso?",
+    "concept": "Em p → q, p é condição suficiente para q; q é condição necessária para p. A condicional falha somente com p verdadeiro e q falso.",
+    "examTip": "Sublinhe “se” e “somente se”. Troque a frase por p → q e teste o caso proibido p=V, q=F.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-001-04",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-001",
+    "topic": "Necessidade e suficiência",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um edital diz: “Para receber a credencial é obrigatório ter concluído a capacitação.” Qual situação é incompatível com essa regra?",
+    "options": [
+      "Capacitação concluída e credencial concedida",
+      "Capacitação concluída e credencial não concedida",
+      "Capacitação não concluída e credencial concedida",
+      "Capacitação não concluída e credencial não concedida"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: O cumprimento da condição necessária é compatível com a credencial.",
+      "Incorreta: Capacitação é necessária, mas pode não ser suficiente para a concessão.",
+      "Correta: Se C é “credencial concedida” e T “capacitação concluída”, a obrigação é C→T. O único caso proibido é C verdadeiro e T falso.",
+      "Incorreta: Não conceder a credencial quando falta capacitação é compatível com a regra."
+    ],
+    "explanation": "Se C é “credencial concedida” e T “capacitação concluída”, a obrigação é C→T. O único caso proibido é C verdadeiro e T falso.",
+    "trap": "Ler “obrigatório” como se concluir a capacitação garantisse automaticamente a credencial.",
+    "newExample": "“Um processo será arquivado somente se tiver despacho” representa A → D. Se não houve despacho, conclui-se que não foi arquivado (¬D → ¬A). O despacho, por si só, não demonstra arquivamento.",
+    "challenge": "A regra “Se A, então B” autoriza concluir A quando B é verdadeiro? E o que permite concluir se B é falso?",
+    "concept": "Em p → q, p é condição suficiente para q; q é condição necessária para p. A condicional falha somente com p verdadeiro e q falso.",
+    "examTip": "Sublinhe “se” e “somente se”. Troque a frase por p → q e teste o caso proibido p=V, q=F.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-002-01",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-002",
+    "topic": "Condições encadeadas e exceções",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Das regras “Se A, então B” e “Se B, então C”, sabendo que A é verdadeiro, segue-se necessariamente C.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: De A e A→B inferimos B; de B e B→C inferimos C. É a transitividade da implicação.",
+      "Incorreta: Incorreta: o encadeamento das duas regras, junto de A, força B e depois C."
+    ],
+    "explanation": "De A e A→B inferimos B; de B e B→C inferimos C. É a transitividade da implicação.",
+    "trap": "Ignorar a segunda etapa da cadeia por analisar cada condicional isoladamente.",
+    "newExample": "Se o documento foi validado (V), ele entra na fila (F); se entra na fila, recebe protocolo (P). De V, deduz-se F e P. De P isoladamente não se prova V.",
+    "challenge": "Se R→S, S→T e R é verdadeiro, o que se conclui? E se souber apenas T?",
+    "concept": "A transitividade da implicação permite A→C a partir de A→B e B→C; exceções devem fazer parte da hipótese formal.",
+    "examTip": "Desenhe setas para a direção válida. Para exceções, construa um antecedente completo com todas as condições.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-002-02",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-002",
+    "topic": "Condições encadeadas e exceções",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Complete: “Se uma tarefa foi conferida, ela é encaminhada; se é encaminhada, recebe protocolo. Toda tarefa ______ recebe protocolo.”",
+    "options": [
+      "conferida",
+      "protocolada",
+      "não conferida",
+      "pendente"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Conferida→Encaminhada e Encaminhada→Protocolada implicam Conferida→Protocolada.",
+      "Incorreta: A conclusão torna-se tautológica e não identifica o antecedente da cadeia.",
+      "Incorreta: Uma tarefa não conferida pode ou não receber protocolo; a regra não decide.",
+      "Incorreta: Não foi dada nenhuma relação formal entre pendência e protocolo."
+    ],
+    "explanation": "Conferida→Encaminhada e Encaminhada→Protocolada implicam Conferida→Protocolada.",
+    "trap": "Inverter a condição de partida do encadeamento.",
+    "newExample": "Se o documento foi validado (V), ele entra na fila (F); se entra na fila, recebe protocolo (P). De V, deduz-se F e P. De P isoladamente não se prova V.",
+    "challenge": "Se R→S, S→T e R é verdadeiro, o que se conclui? E se souber apenas T?",
+    "concept": "A transitividade da implicação permite A→C a partir de A→B e B→C; exceções devem fazer parte da hipótese formal.",
+    "examTip": "Desenhe setas para a direção válida. Para exceções, construa um antecedente completo com todas as condições.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-002-03",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-002",
+    "topic": "Condições encadeadas e exceções",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Uma regra determina: “Se a senha é válida E o usuário não está bloqueado, o acesso é permitido.” Avalie: I. Senha válida, sem bloqueio, permite concluir acesso. II. Senha válida, com bloqueio, permite concluir acesso. III. Acesso permitido permite concluir que a senha é válida.",
+    "options": [
+      "V, F, F",
+      "V, V, F",
+      "F, F, V",
+      "V, F, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A regra é (V∧¬B)→P. Só em I o antecedente inteiro é verdadeiro; II tem B verdadeiro e III afirma indevidamente o consequente.",
+      "Incorreta: II ignora a exigência de ausência de bloqueio.",
+      "Incorreta: I é verdadeira porque satisfaz as duas condições.",
+      "Incorreta: III converte P no antecedente sem premissa que autorize essa inversão."
+    ],
+    "explanation": "A regra é (V∧¬B)→P. Só em I o antecedente inteiro é verdadeiro; II tem B verdadeiro e III afirma indevidamente o consequente.",
+    "trap": "Esquecer uma condição em antecedentes formados por conjunção.",
+    "newExample": "Se o documento foi validado (V), ele entra na fila (F); se entra na fila, recebe protocolo (P). De V, deduz-se F e P. De P isoladamente não se prova V.",
+    "challenge": "Se R→S, S→T e R é verdadeiro, o que se conclui? E se souber apenas T?",
+    "concept": "A transitividade da implicação permite A→C a partir de A→B e B→C; exceções devem fazer parte da hipótese formal.",
+    "examTip": "Desenhe setas para a direção válida. Para exceções, construa um antecedente completo com todas as condições.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-002-04",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-002",
+    "topic": "Condições encadeadas e exceções",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Regras: A→B, B→C e C→D. Sabe-se que D é falso. Qual é a única combinação possível dos valores de A, B e C?",
+    "options": [
+      "A=F, B=F, C=F",
+      "A=F, B=V, C=F",
+      "A=V, B=F, C=F",
+      "A=F, B=F, C=V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Da falsidade de D e da contrapositiva de C→D segue ¬C; de ¬C e B→C segue ¬B; de ¬B e A→B segue ¬A. Portanto os três são falsos.",
+      "Incorreta: B=V obrigaria C=V, violando B→C.",
+      "Incorreta: A=V obrigaria B=V, violando A→B.",
+      "Incorreta: C=V obrigaria D=V, violando C→D."
+    ],
+    "explanation": "Da falsidade de D e da contrapositiva de C→D segue ¬C; de ¬C e B→C segue ¬B; de ¬B e A→B segue ¬A. Portanto os três são falsos.",
+    "trap": "Não aplicar a contrapositiva a todas as etapas da cadeia.",
+    "newExample": "Se o documento foi validado (V), ele entra na fila (F); se entra na fila, recebe protocolo (P). De V, deduz-se F e P. De P isoladamente não se prova V.",
+    "challenge": "Se R→S, S→T e R é verdadeiro, o que se conclui? E se souber apenas T?",
+    "concept": "A transitividade da implicação permite A→C a partir de A→B e B→C; exceções devem fazer parte da hipótese formal.",
+    "examTip": "Desenhe setas para a direção válida. Para exceções, construa um antecedente completo com todas as condições.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-003-01",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-003",
+    "topic": "Hipóteses incompatíveis e casos possíveis",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Duas hipóteses incompatíveis não podem ser simultaneamente falsas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Incorreta: é possível que nenhuma das hipóteses ocorra; incompatibilidade não significa exaustividade.",
+      "Correta: Incompatibilidade impede que sejam ambas verdadeiras, mas ambas podem ser falsas se nenhuma ocorrer."
+    ],
+    "explanation": "Incompatibilidade impede que sejam ambas verdadeiras, mas ambas podem ser falsas se nenhuma ocorrer.",
+    "trap": "Confundir exclusão mútua com exaustividade.",
+    "newExample": "Considere H1: A∧B; H2: ¬A∧C. Se A=V, B=F e C=V, ambas as hipóteses são falsas. Portanto incompatibilidade não significa que uma delas necessariamente ocorra.",
+    "challenge": "Duas hipóteses incompatíveis bastam para afirmar que uma delas é verdadeira?",
+    "concept": "Hipóteses são incompatíveis quando não podem ser simultaneamente satisfeitas; a eliminação requer checar todas as condições.",
+    "examTip": "Enumere valores V/F em uma tabela curta. Separe incompatibilidade, possibilidade e unicidade.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-003-02",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-003",
+    "topic": "Hipóteses incompatíveis e casos possíveis",
+    "type": "associacao",
+    "difficulty": "media",
+    "stem": "Associe as condições: 1. A ou B, ou ambos. 2. Exatamente um entre A e B. 3. Nem A nem B. Termos: X. disjunção inclusiva; Y. disjunção exclusiva; Z. nenhuma hipótese.",
+    "options": [
+      "1-X, 2-Y, 3-Z",
+      "1-Y, 2-X, 3-Z",
+      "1-X, 2-Z, 3-Y",
+      "1-Z, 2-Y, 3-X"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Disjunção inclusiva admite V/V; a exclusiva exige valores opostos; “nenhum” é F/F.",
+      "Incorreta: Troca inclusão por exclusão, que são condições distintas.",
+      "Incorreta: Exatamente um não corresponde ao cenário nenhum.",
+      "Incorreta: A opção “A ou B, ou ambos” não representa nenhuma hipótese."
+    ],
+    "explanation": "Disjunção inclusiva admite V/V; a exclusiva exige valores opostos; “nenhum” é F/F.",
+    "trap": "Desconsiderar a palavra “ambos” ao interpretar a disjunção.",
+    "newExample": "Considere H1: A∧B; H2: ¬A∧C. Se A=V, B=F e C=V, ambas as hipóteses são falsas. Portanto incompatibilidade não significa que uma delas necessariamente ocorra.",
+    "challenge": "Duas hipóteses incompatíveis bastam para afirmar que uma delas é verdadeira?",
+    "concept": "Hipóteses são incompatíveis quando não podem ser simultaneamente satisfeitas; a eliminação requer checar todas as condições.",
+    "examTip": "Enumere valores V/F em uma tabela curta. Separe incompatibilidade, possibilidade e unicidade.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-003-03",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-003",
+    "topic": "Hipóteses incompatíveis e casos possíveis",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Se H1 exige A∧B e H2 exige ¬A∧C, analise: I. H1 e H2 não podem ser simultaneamente verdadeiras. II. É possível que ambas sejam falsas. III. Exatamente uma é necessariamente verdadeira.",
+    "options": [
+      "Somente I",
+      "Somente I e II",
+      "Somente II e III",
+      "I, II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: II é possível quando B é falso e A verdadeiro.",
+      "Correta: H1 exige A e H2 exige ¬A, por isso são incompatíveis. Com A=V e B=F, ambas são falsas. A III não decorre das premissas.",
+      "Incorreta: I também é verdadeira, já que A e ¬A se excluem.",
+      "Incorreta: III exige exaustividade, não fornecida."
+    ],
+    "explanation": "H1 exige A e H2 exige ¬A, por isso são incompatíveis. Com A=V e B=F, ambas são falsas. A III não decorre das premissas.",
+    "trap": "Tratar as hipóteses incompatíveis como necessariamente exaustivas.",
+    "newExample": "Considere H1: A∧B; H2: ¬A∧C. Se A=V, B=F e C=V, ambas as hipóteses são falsas. Portanto incompatibilidade não significa que uma delas necessariamente ocorra.",
+    "challenge": "Duas hipóteses incompatíveis bastam para afirmar que uma delas é verdadeira?",
+    "concept": "Hipóteses são incompatíveis quando não podem ser simultaneamente satisfeitas; a eliminação requer checar todas as condições.",
+    "examTip": "Enumere valores V/F em uma tabela curta. Separe incompatibilidade, possibilidade e unicidade.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-003-04",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-003",
+    "topic": "Hipóteses incompatíveis e casos possíveis",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Três caixas A, B e C têm exatamente uma etiqueta correta. Etiquetas: A: “O prêmio está em A”; B: “O prêmio não está em A”; C: “O prêmio está em C”. Em qual caixa está o prêmio?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "Não é possível determinar uma única caixa"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: A é possível, mas B também satisfaz a exigência de uma etiqueta correta.",
+      "Incorreta: B é possível, mas A também satisfaz a exigência de uma etiqueta correta.",
+      "Incorreta: Com o prêmio em C, as etiquetas B e C seriam verdadeiras; seriam duas corretas.",
+      "Correta: Se o prêmio está em A: A verdadeira, B e C falsas (uma correta). Se está em B: B verdadeira, A e C falsas (uma correta). Se está em C: B e C verdadeiras (duas corretas). Assim A e B são possíveis; não há posição única."
+    ],
+    "explanation": "Se o prêmio está em A: A verdadeira, B e C falsas (uma correta). Se está em B: B verdadeira, A e C falsas (uma correta). Se está em C: B e C verdadeiras (duas corretas). Assim A e B são possíveis; não há posição única.",
+    "trap": "Assumir que “exatamente uma etiqueta correta” obriga uma localização única.",
+    "newExample": "Considere H1: A∧B; H2: ¬A∧C. Se A=V, B=F e C=V, ambas as hipóteses são falsas. Portanto incompatibilidade não significa que uma delas necessariamente ocorra.",
+    "challenge": "Duas hipóteses incompatíveis bastam para afirmar que uma delas é verdadeira?",
+    "concept": "Hipóteses são incompatíveis quando não podem ser simultaneamente satisfeitas; a eliminação requer checar todas as condições.",
+    "examTip": "Enumere valores V/F em uma tabela curta. Separe incompatibilidade, possibilidade e unicidade.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-004-01",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-004",
+    "topic": "Contradição e exclusão lógica",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Se todos os integrantes de X pertencem a Y e nenhum integrante de Y pertence a Z, então X e Z não possuem elementos em comum.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: X⊆Y e Y∩Z=∅ implicam X∩Z=∅. Qualquer elemento de X∩Z pertenceria a Y∩Z, contrariando a premissa.",
+      "Incorreta: Incorreta: a conclusão é uma aplicação válida de inclusão e disjunção entre conjuntos."
+    ],
+    "explanation": "X⊆Y e Y∩Z=∅ implicam X∩Z=∅. Qualquer elemento de X∩Z pertenceria a Y∩Z, contrariando a premissa.",
+    "trap": "Desconsiderar que X está inteiramente contido no conjunto Y.",
+    "newExample": "Todo servidor do grupo A possui credencial B. Ninguém com credencial B pertence ao grupo C. Suponha que alguém esteja em A e C: então estaria em B e, ao mesmo tempo, não em B. Logo A∩C é vazio.",
+    "challenge": "De “todo A é B” e “nenhum B é C”, podemos concluir que algum A pertence a C?",
+    "concept": "Redução ao absurdo: suponha p; se as premissas e p levam a uma contradição, conclua ¬p.",
+    "examTip": "A contradição deve ser explícita: duas condições incompatíveis, não apenas dois dados diferentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-004-02",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-004",
+    "topic": "Contradição e exclusão lógica",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Premissas: todos os técnicos do setor A usam crachá azul; ninguém com crachá azul entrou na sala C. O que é necessariamente verdadeiro?",
+    "options": [
+      "Nenhum técnico do setor A entrou na sala C",
+      "Algum técnico do setor A entrou na sala C",
+      "Todos os técnicos da empresa usam crachá azul",
+      "Todos os visitantes da sala C são técnicos do setor A"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Quem é de A possui crachá azul; ninguém de crachá azul entrou em C. Portanto nenhum integrante de A entrou em C.",
+      "Incorreta: Contraria a conclusão que decorre das duas premissas.",
+      "Incorreta: A regra só trata do setor A, não de toda a empresa.",
+      "Incorreta: Os visitantes de C não foram caracterizados como técnicos de A."
+    ],
+    "explanation": "Quem é de A possui crachá azul; ninguém de crachá azul entrou em C. Portanto nenhum integrante de A entrou em C.",
+    "trap": "Universalizar a premissa para pessoas ou grupos não mencionados.",
+    "newExample": "Todo servidor do grupo A possui credencial B. Ninguém com credencial B pertence ao grupo C. Suponha que alguém esteja em A e C: então estaria em B e, ao mesmo tempo, não em B. Logo A∩C é vazio.",
+    "challenge": "De “todo A é B” e “nenhum B é C”, podemos concluir que algum A pertence a C?",
+    "concept": "Redução ao absurdo: suponha p; se as premissas e p levam a uma contradição, conclua ¬p.",
+    "examTip": "A contradição deve ser explícita: duas condições incompatíveis, não apenas dois dados diferentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-004-03",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-004",
+    "topic": "Contradição e exclusão lógica",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Premissas: “Todo A é B” e “Nenhum B é C”. Analise: I. Algum A pode ser C sem violar as premissas. II. Se x está em A, x não está em C. III. A pode ser vazio.",
+    "options": [
+      "F, V, V",
+      "V, V, F",
+      "F, F, V",
+      "F, V, F"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A inclusão A⊆B e a exclusão B∩C=∅ impedem A∩C. A pode ser vazio, pois as universais não exigem existência.",
+      "Incorreta: I violaria a regra “nenhum B é C”.",
+      "Incorreta: II é verdadeira para todo x pertencente a A.",
+      "Incorreta: III é possível porque a premissa universal não afirma existência."
+    ],
+    "explanation": "A inclusão A⊆B e a exclusão B∩C=∅ impedem A∩C. A pode ser vazio, pois as universais não exigem existência.",
+    "trap": "Achar que uma frase universal obriga o conjunto mencionado a ter elementos.",
+    "newExample": "Todo servidor do grupo A possui credencial B. Ninguém com credencial B pertence ao grupo C. Suponha que alguém esteja em A e C: então estaria em B e, ao mesmo tempo, não em B. Logo A∩C é vazio.",
+    "challenge": "De “todo A é B” e “nenhum B é C”, podemos concluir que algum A pertence a C?",
+    "concept": "Redução ao absurdo: suponha p; se as premissas e p levam a uma contradição, conclua ¬p.",
+    "examTip": "A contradição deve ser explícita: duas condições incompatíveis, não apenas dois dados diferentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-004-04",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-004",
+    "topic": "Contradição e exclusão lógica",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um candidato afirma: “Existe alguém em A e C”. Sabe-se que todo A é B e nenhum B é C. Qual é o erro formal nessa afirmação?",
+    "options": [
+      "Ela produz alguém simultaneamente em B e fora de B",
+      "Ela prova que A é vazio",
+      "Ela mostra que todo C é A",
+      "Ela não contraria as premissas"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O suposto elemento em A está em B; como está em C, e nenhum B é C, não pode estar em B. A suposição gera B∧¬B.",
+      "Incorreta: Não se prova que A seja vazio; só que A∩C é vazio.",
+      "Incorreta: Nada permite concluir que C seja subconjunto de A.",
+      "Incorreta: O candidato viola a exclusão de B com C."
+    ],
+    "explanation": "O suposto elemento em A está em B; como está em C, e nenhum B é C, não pode estar em B. A suposição gera B∧¬B.",
+    "trap": "Confundir impossibilidade da interseção A∩C com impossibilidade de existir qualquer A.",
+    "newExample": "Todo servidor do grupo A possui credencial B. Ninguém com credencial B pertence ao grupo C. Suponha que alguém esteja em A e C: então estaria em B e, ao mesmo tempo, não em B. Logo A∩C é vazio.",
+    "challenge": "De “todo A é B” e “nenhum B é C”, podemos concluir que algum A pertence a C?",
+    "concept": "Redução ao absurdo: suponha p; se as premissas e p levam a uma contradição, conclua ¬p.",
+    "examTip": "A contradição deve ser explícita: duas condições incompatíveis, não apenas dois dados diferentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-005-01",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-005",
+    "topic": "Problemas de verdadeiros e falsos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Se exatamente uma entre duas pessoas diz a verdade, basta verificar que a declaração de uma delas é verdadeira para concluir que a outra também é verdadeira.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Incorreta: com exatamente uma verdadeira, a outra precisa mentir.",
+      "Correta: “Exatamente uma” significa que os valores são opostos. Se uma pessoa é verdadeira, a outra deve ser falsa."
+    ],
+    "explanation": "“Exatamente uma” significa que os valores são opostos. Se uma pessoa é verdadeira, a outra deve ser falsa.",
+    "trap": "Desconsiderar a exclusividade imposta pelo enunciado.",
+    "newExample": "Ana diz “Bruno mente”; Bruno diz “Nós dois dizemos a verdade”. Se Ana é verdadeira e Bruno falso, a fala de Ana é V e a de Bruno é F: cenário consistente. No cenário inverso, a fala de Ana seria falsa, o que indicaria Bruno verdadeiro, mas a fala de Bruno seria falsa porque Ana não é verdadeira; incoerente.",
+    "challenge": "Duas pessoas dizem frases que permitem V/F e F/V sem contradição. É legítimo escolher um cenário?",
+    "concept": "Uma fala verdadeira corresponde a uma proposição V; uma fala falsa corresponde a F. “Exatamente um” exige V/F ou F/V.",
+    "examTip": "Faça uma tabela pessoa/tipo/fala/valor da fala. Verifique todos os personagens depois de cada hipótese.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-005-02",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-005",
+    "topic": "Problemas de verdadeiros e falsos",
+    "type": "afirmacoes",
+    "difficulty": "media",
+    "stem": "Exatamente uma das pessoas Ana e Beto diz a verdade. Avalie: I. Se Ana é verdadeira, Beto é falso. II. Se Beto é falso, Ana é verdadeira. III. Ambos podem ser falsos.",
+    "options": [
+      "Somente I",
+      "Somente I e II",
+      "Somente II e III",
+      "I, II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: II também é consequência da exclusividade.",
+      "Correta: Exatamente uma verdadeira admite apenas (V,F) ou (F,V). Assim I e II procedem; III viola a condição.",
+      "Incorreta: I também decorre da condição “exatamente uma”.",
+      "Incorreta: III corresponderia a (F,F), que não é permitido."
+    ],
+    "explanation": "Exatamente uma verdadeira admite apenas (V,F) ou (F,V). Assim I e II procedem; III viola a condição.",
+    "trap": "Confundir “pelo menos uma” com “exatamente uma” ou “no máximo uma”.",
+    "newExample": "Ana diz “Bruno mente”; Bruno diz “Nós dois dizemos a verdade”. Se Ana é verdadeira e Bruno falso, a fala de Ana é V e a de Bruno é F: cenário consistente. No cenário inverso, a fala de Ana seria falsa, o que indicaria Bruno verdadeiro, mas a fala de Bruno seria falsa porque Ana não é verdadeira; incoerente.",
+    "challenge": "Duas pessoas dizem frases que permitem V/F e F/V sem contradição. É legítimo escolher um cenário?",
+    "concept": "Uma fala verdadeira corresponde a uma proposição V; uma fala falsa corresponde a F. “Exatamente um” exige V/F ou F/V.",
+    "examTip": "Faça uma tabela pessoa/tipo/fala/valor da fala. Verifique todos os personagens depois de cada hipótese.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-005-03",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-005",
+    "topic": "Problemas de verdadeiros e falsos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Ana diz: “Beto mente”. Beto diz: “Nós dois dizemos a verdade”. Qual configuração é coerente com essas falas se cada pessoa sempre diz a verdade ou sempre mente?",
+    "options": [
+      "Ana verdadeira e Beto mentiroso",
+      "Ana mentirosa e Beto verdadeiro",
+      "Ambos verdadeiros",
+      "Ambos mentirosos"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Se Ana diz a verdade, Beto mente; a fala “ambos verdadeiros” de Beto é falsa. Se Beto fosse verdadeiro, ele teria de acertar sobre ambos, o que tornaria Ana verdadeira e contradiz a fala dela.",
+      "Incorreta: Se Beto fosse verdadeiro, sua declaração exigiria Ana verdadeira, que por sua vez diria que Beto mente.",
+      "Incorreta: Ana diria falsamente que Beto mente se ambos fossem verdadeiros.",
+      "Incorreta: Se ambos mentem, a fala de Ana “Beto mente” seria verdadeira, uma contradição."
+    ],
+    "explanation": "Se Ana diz a verdade, Beto mente; a fala “ambos verdadeiros” de Beto é falsa. Se Beto fosse verdadeiro, ele teria de acertar sobre ambos, o que tornaria Ana verdadeira e contradiz a fala dela.",
+    "trap": "Avaliar apenas uma fala e ignorar se a outra é consistente com o perfil atribuído.",
+    "newExample": "Ana diz “Bruno mente”; Bruno diz “Nós dois dizemos a verdade”. Se Ana é verdadeira e Bruno falso, a fala de Ana é V e a de Bruno é F: cenário consistente. No cenário inverso, a fala de Ana seria falsa, o que indicaria Bruno verdadeiro, mas a fala de Bruno seria falsa porque Ana não é verdadeira; incoerente.",
+    "challenge": "Duas pessoas dizem frases que permitem V/F e F/V sem contradição. É legítimo escolher um cenário?",
+    "concept": "Uma fala verdadeira corresponde a uma proposição V; uma fala falsa corresponde a F. “Exatamente um” exige V/F ou F/V.",
+    "examTip": "Faça uma tabela pessoa/tipo/fala/valor da fala. Verifique todos os personagens depois de cada hipótese.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-13-005-04",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-005",
+    "topic": "Problemas de verdadeiros e falsos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Clara afirma “Davi mente”. Davi afirma “Clara mente”. Admitindo que cada um sempre diz a verdade ou sempre mente, o que as duas falas permitem concluir?",
+    "options": [
+      "Somente Clara é verdadeira",
+      "Somente Davi é verdadeiro",
+      "Exatamente um é verdadeiro, mas não se sabe qual",
+      "Ambos são verdadeiros"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Davi verdadeiro também satisfaz ambas as falas.",
+      "Incorreta: Clara verdadeira também satisfaz ambas as falas.",
+      "Correta: Se Clara diz a verdade, Davi mente e a fala de Davi é falsa. Se Clara mente, Davi diz a verdade e a fala de Davi é verdadeira. Ambas as configurações são coerentes.",
+      "Incorreta: Se ambos fossem verdadeiros, as duas frases “o outro mente” seriam falsas."
+    ],
+    "explanation": "Se Clara diz a verdade, Davi mente e a fala de Davi é falsa. Se Clara mente, Davi diz a verdade e a fala de Davi é verdadeira. Ambas as configurações são coerentes.",
+    "trap": "Confundir prova de exclusividade com prova da identidade do verdadeiro.",
+    "newExample": "Ana diz “Bruno mente”; Bruno diz “Nós dois dizemos a verdade”. Se Ana é verdadeira e Bruno falso, a fala de Ana é V e a de Bruno é F: cenário consistente. No cenário inverso, a fala de Ana seria falsa, o que indicaria Bruno verdadeiro, mas a fala de Bruno seria falsa porque Ana não é verdadeira; incoerente.",
+    "challenge": "Duas pessoas dizem frases que permitem V/F e F/V sem contradição. É legítimo escolher um cenário?",
+    "concept": "Uma fala verdadeira corresponde a uma proposição V; uma fala falsa corresponde a F. “Exatamente um” exige V/F ou F/V.",
+    "examTip": "Faça uma tabela pessoa/tipo/fala/valor da fala. Verifique todos os personagens depois de cada hipótese.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-001-01",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-001",
+    "topic": "Padrões em figuras e transformações",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Na sequência de setas ↑, →, ↓, ←, em que cada figura gira 90° no sentido horário, o próximo símbolo é ↑.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A rotação horária percorre cima, direita, baixo e esquerda; mais um giro retorna a cima.",
+      "Incorreta: Incorreta: a sequência dá uma volta completa em quatro passos."
+    ],
+    "explanation": "A rotação horária percorre cima, direita, baixo e esquerda; mais um giro retorna a cima.",
+    "trap": "Misturar giro horário e anti-horário ao visualizar a sequência.",
+    "newExample": "As posições de uma marca em quatro cantos seguem superior esquerdo, superior direito, inferior direito e inferior esquerdo. Se a marca avança um canto por vez no sentido horário, o quinto será superior esquerdo.",
+    "challenge": "Uma seta aponta para a esquerda; após giro de 180°, para onde aponta?",
+    "concept": "Padrões visuais podem ser descritos por transformações sucessivas: giro, translação, reflexão ou alternância de atributos.",
+    "examTip": "Separe atributos da figura; priorize uma regra que explique todos os termos e não apenas o próximo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-001-02",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-001",
+    "topic": "Padrões em figuras e transformações",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Uma marca passa pelos cantos de um quadrado na ordem superior esquerdo → superior direito → inferior direito → inferior esquerdo. Repetindo o mesmo movimento, qual é o próximo canto?",
+    "options": [
+      "Superior esquerdo",
+      "Superior direito",
+      "Inferior direito",
+      "Inferior esquerdo"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Após completar os quatro cantos no sentido horário, o próximo passo retorna ao canto superior esquerdo.",
+      "Incorreta: Esse é o segundo canto da sequência, não o quinto.",
+      "Incorreta: Esse é o terceiro canto da sequência.",
+      "Incorreta: Esse é o quarto canto, já ocupado imediatamente antes."
+    ],
+    "explanation": "Após completar os quatro cantos no sentido horário, o próximo passo retorna ao canto superior esquerdo.",
+    "trap": "Confundir o último termo exibido com a posição seguinte do ciclo.",
+    "newExample": "As posições de uma marca em quatro cantos seguem superior esquerdo, superior direito, inferior direito e inferior esquerdo. Se a marca avança um canto por vez no sentido horário, o quinto será superior esquerdo.",
+    "challenge": "Uma seta aponta para a esquerda; após giro de 180°, para onde aponta?",
+    "concept": "Padrões visuais podem ser descritos por transformações sucessivas: giro, translação, reflexão ou alternância de atributos.",
+    "examTip": "Separe atributos da figura; priorize uma regra que explique todos os termos e não apenas o próximo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-001-03",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-001",
+    "topic": "Padrões em figuras e transformações",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Uma seta inicialmente aponta ↑. Ela recebe, na ordem, giro de 90° horário, giro de 180° e giro de 90° anti-horário. Julgue: I. A direção final é ↓. II. O efeito líquido é um giro de 180°. III. Se apenas as duas primeiras etapas fossem realizadas, ela apontaria ←.",
+    "options": [
+      "V, V, V",
+      "V, F, V",
+      "F, V, V",
+      "V, V, F"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: ↑→ (90° horário), →← (180°), ←↓ (90° anti-horário). O giro líquido é 90+180−90=180°, logo o destino é ↓. Após duas etapas, é ←.",
+      "Incorreta: O efeito líquido também é 180°; a II é verdadeira.",
+      "Incorreta: I é verdadeira: o giro final resulta em ↓.",
+      "Incorreta: A III é verdadeira porque a seta aponta ← após as duas primeiras etapas."
+    ],
+    "explanation": "↑→ (90° horário), →← (180°), ←↓ (90° anti-horário). O giro líquido é 90+180−90=180°, logo o destino é ↓. Após duas etapas, é ←.",
+    "trap": "Somar rotações sem considerar que o último giro ocorre no sentido contrário.",
+    "newExample": "As posições de uma marca em quatro cantos seguem superior esquerdo, superior direito, inferior direito e inferior esquerdo. Se a marca avança um canto por vez no sentido horário, o quinto será superior esquerdo.",
+    "challenge": "Uma seta aponta para a esquerda; após giro de 180°, para onde aponta?",
+    "concept": "Padrões visuais podem ser descritos por transformações sucessivas: giro, translação, reflexão ou alternância de atributos.",
+    "examTip": "Separe atributos da figura; priorize uma regra que explique todos os termos e não apenas o próximo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-001-04",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-001",
+    "topic": "Padrões em figuras e transformações",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma seta aponta inicialmente para a direita. A regra repetida é: girar 90° no sentido anti-horário e depois 180°. Depois de executar a regra duas vezes, para onde apontará?",
+    "options": [
+      "Direita",
+      "Cima",
+      "Esquerda",
+      "Baixo"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Duas execuções não somam uma volta completa.",
+      "Incorreta: Cima seria o resultado de um único giro anti-horário de 90°, não da regra inteira duas vezes.",
+      "Correta: Cada execução equivale a giro de 270° anti-horário, isto é, 90° horário. Duas execuções giram 180°: direita torna-se esquerda.",
+      "Incorreta: Baixo corresponde a giro de 90° horário apenas uma vez."
+    ],
+    "explanation": "Cada execução equivale a giro de 270° anti-horário, isto é, 90° horário. Duas execuções giram 180°: direita torna-se esquerda.",
+    "trap": "Aplicar apenas a primeira operação de cada repetição e ignorar o giro de 180°.",
+    "newExample": "As posições de uma marca em quatro cantos seguem superior esquerdo, superior direito, inferior direito e inferior esquerdo. Se a marca avança um canto por vez no sentido horário, o quinto será superior esquerdo.",
+    "challenge": "Uma seta aponta para a esquerda; após giro de 180°, para onde aponta?",
+    "concept": "Padrões visuais podem ser descritos por transformações sucessivas: giro, translação, reflexão ou alternância de atributos.",
+    "examTip": "Separe atributos da figura; priorize uma regra que explique todos os termos e não apenas o próximo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-002-01",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-002",
+    "topic": "Simetria, rotação e reflexão básicas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Ao refletir o ponto (3,2) no eixo vertical de um plano cartesiano usual, obtém-se o ponto (3,−2).",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Incorreta: a reflexão vertical inverte a abscissa, não a ordenada.",
+      "Correta: O espelho vertical troca o sinal de x e preserva y: (3,2)→(−3,2). (3,−2) seria reflexo no eixo horizontal."
+    ],
+    "explanation": "O espelho vertical troca o sinal de x e preserva y: (3,2)→(−3,2). (3,−2) seria reflexo no eixo horizontal.",
+    "trap": "Trocar o eixo de simetria vertical pelo horizontal.",
+    "newExample": "O ponto P=(4,−2), espelhado no eixo vertical, vai a (−4,−2). Girado 180° em torno da origem, vai a (−4,2). São transformações diferentes.",
+    "challenge": "Qual é a imagem de (2,−5) por reflexão no eixo horizontal?",
+    "concept": "Reflexão em relação ao eixo vertical troca (x,y) por (−x,y); rotação de 180° na origem troca (x,y) por (−x,−y).",
+    "examTip": "Registre qual eixo e qual centro foram definidos: reflexões e rotações mudam conforme a referência.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-002-02",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-002",
+    "topic": "Simetria, rotação e reflexão básicas",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Complete: a reflexão do ponto (−4,5) no eixo horizontal produz ______.",
+    "options": [
+      "(−4,−5)",
+      "(4,5)",
+      "(4,−5)",
+      "(−5,−4)"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: No espelho horizontal, x é preservado e y troca de sinal: (−4,5)→(−4,−5).",
+      "Incorreta: (4,5) é reflexo no eixo vertical.",
+      "Incorreta: (4,−5) muda ambos os sinais, como uma meia-volta em torno da origem.",
+      "Incorreta: Trocar a ordem das coordenadas não é uma reflexão no eixo horizontal."
+    ],
+    "explanation": "No espelho horizontal, x é preservado e y troca de sinal: (−4,5)→(−4,−5).",
+    "trap": "Inverter a coordenada errada ao calcular o espelhamento.",
+    "newExample": "O ponto P=(4,−2), espelhado no eixo vertical, vai a (−4,−2). Girado 180° em torno da origem, vai a (−4,2). São transformações diferentes.",
+    "challenge": "Qual é a imagem de (2,−5) por reflexão no eixo horizontal?",
+    "concept": "Reflexão em relação ao eixo vertical troca (x,y) por (−x,y); rotação de 180° na origem troca (x,y) por (−x,−y).",
+    "examTip": "Registre qual eixo e qual centro foram definidos: reflexões e rotações mudam conforme a referência.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-002-03",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-002",
+    "topic": "Simetria, rotação e reflexão básicas",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe as transformações do ponto P=(2,3): 1. Reflexão no eixo vertical. 2. Reflexão no eixo horizontal. 3. Rotação de 180° na origem. Resultados: A. (2,−3); B. (−2,−3); C. (−2,3).",
+    "options": [
+      "1-C, 2-A, 3-B",
+      "1-A, 2-C, 3-B",
+      "1-B, 2-A, 3-C",
+      "1-C, 2-B, 3-A"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Espelho vertical troca x; espelho horizontal troca y; giro de 180° troca ambos.",
+      "Incorreta: Espelho vertical não preserva x nem troca apenas y.",
+      "Incorreta: Giro de 180° troca ambos os sinais, não apenas x.",
+      "Incorreta: Reflexão horizontal troca apenas y; trocar ambos seria giro de 180°."
+    ],
+    "explanation": "Espelho vertical troca x; espelho horizontal troca y; giro de 180° troca ambos.",
+    "trap": "Confundir os efeitos das duas reflexões com a rotação de meia-volta.",
+    "newExample": "O ponto P=(4,−2), espelhado no eixo vertical, vai a (−4,−2). Girado 180° em torno da origem, vai a (−4,2). São transformações diferentes.",
+    "challenge": "Qual é a imagem de (2,−5) por reflexão no eixo horizontal?",
+    "concept": "Reflexão em relação ao eixo vertical troca (x,y) por (−x,y); rotação de 180° na origem troca (x,y) por (−x,−y).",
+    "examTip": "Registre qual eixo e qual centro foram definidos: reflexões e rotações mudam conforme a referência.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-002-04",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-002",
+    "topic": "Simetria, rotação e reflexão básicas",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um ponto P=(2,−5) é refletido no eixo vertical e, em seguida, girado 180° em torno da origem. Qual é sua posição final?",
+    "options": [
+      "(2,5)",
+      "(−2,5)",
+      "(2,−5)",
+      "(−2,−5)"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Reflexão no eixo vertical: (2,−5)→(−2,−5). Rotação de 180°: (−2,−5)→(2,5).",
+      "Incorreta: (−2,5) seria reflexão somente no eixo horizontal da posição inicial.",
+      "Incorreta: (2,−5) é a posição de partida, sem efeito final.",
+      "Incorreta: (−2,−5) é a posição intermediária, antes do giro."
+    ],
+    "explanation": "Reflexão no eixo vertical: (2,−5)→(−2,−5). Rotação de 180°: (−2,−5)→(2,5).",
+    "trap": "Parar na transformação intermediária e esquecer a rotação final.",
+    "newExample": "O ponto P=(4,−2), espelhado no eixo vertical, vai a (−4,−2). Girado 180° em torno da origem, vai a (−4,2). São transformações diferentes.",
+    "challenge": "Qual é a imagem de (2,−5) por reflexão no eixo horizontal?",
+    "concept": "Reflexão em relação ao eixo vertical troca (x,y) por (−x,y); rotação de 180° na origem troca (x,y) por (−x,−y).",
+    "examTip": "Registre qual eixo e qual centro foram definidos: reflexões e rotações mudam conforme a referência.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-003-01",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-003",
+    "topic": "Orientação espacial e trajetórias",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Um percurso de 3 unidades ao norte e 4 ao leste termina a 5 unidades em linha reta da origem, embora a distância percorrida seja 7.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O destino é (4,3), cuja distância à origem é √(4²+3²)=5; a soma dos trajetos feitos é 3+4=7.",
+      "Incorreta: Incorreta: deslocamento direto e comprimento da rota são quantidades distintas."
+    ],
+    "explanation": "O destino é (4,3), cuja distância à origem é √(4²+3²)=5; a soma dos trajetos feitos é 3+4=7.",
+    "trap": "Confundir a distância em linha reta com o comprimento da trajetória percorrida.",
+    "newExample": "Saindo de (0,0), caminhe 5 leste, 2 sul, 3 oeste e 6 norte. Posição final: (5−3,−2+6)=(2,4). A distância percorrida foi 16 unidades.",
+    "challenge": "Saindo da origem, ande 2 oeste, 5 norte e 1 leste. Qual a posição final?",
+    "concept": "Deslocamentos no plano somam vetorialmente: leste +x, oeste −x, norte +y e sul −y.",
+    "examTip": "Calcule x e y separadamente. Perguntas de distância percorrida e deslocamento não são equivalentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-003-02",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-003",
+    "topic": "Orientação espacial e trajetórias",
+    "type": "caso",
+    "difficulty": "media",
+    "stem": "Uma pessoa parte da origem, anda 5 unidades a leste, 2 ao sul, 3 a oeste e 6 ao norte. Qual a posição final, com leste +x e norte +y?",
+    "options": [
+      "(2,4)",
+      "(8,4)",
+      "(2,−4)",
+      "(−2,4)"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Na horizontal, 5−3=2; na vertical, −2+6=4. Logo posição final (2,4).",
+      "Incorreta: Somou leste com oeste em vez de subtrair.",
+      "Incorreta: Considerou deslocamento norte como negativo.",
+      "Incorreta: Inverteu o sinal do deslocamento horizontal."
+    ],
+    "explanation": "Na horizontal, 5−3=2; na vertical, −2+6=4. Logo posição final (2,4).",
+    "trap": "Não fixar os sinais das direções antes de somar os movimentos.",
+    "newExample": "Saindo de (0,0), caminhe 5 leste, 2 sul, 3 oeste e 6 norte. Posição final: (5−3,−2+6)=(2,4). A distância percorrida foi 16 unidades.",
+    "challenge": "Saindo da origem, ande 2 oeste, 5 norte e 1 leste. Qual a posição final?",
+    "concept": "Deslocamentos no plano somam vetorialmente: leste +x, oeste −x, norte +y e sul −y.",
+    "examTip": "Calcule x e y separadamente. Perguntas de distância percorrida e deslocamento não são equivalentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-003-03",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-003",
+    "topic": "Orientação espacial e trajetórias",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Uma pessoa está voltada para o norte. Vira 90° à direita, anda 2 unidades; vira 90° à esquerda, anda 3; vira 180°, anda 1. Analise: I. Termina em (2,2). II. A direção final é sul. III. Percorreu 6 unidades.",
+    "options": [
+      "V, V, V",
+      "V, F, V",
+      "F, V, V",
+      "V, V, F"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Direita desde norte aponta leste (+2,0); esquerda desde leste aponta norte (+0,3); meia-volta aponta sul (+0,−1). Resultado (2,2), direção sul, trajeto 2+3+1=6.",
+      "Incorreta: A direção final é sul: a II também é verdadeira.",
+      "Incorreta: A posição final é (2,2), então I é verdadeira.",
+      "Incorreta: A III é verdadeira porque foram percorridas 2+3+1 unidades."
+    ],
+    "explanation": "Direita desde norte aponta leste (+2,0); esquerda desde leste aponta norte (+0,3); meia-volta aponta sul (+0,−1). Resultado (2,2), direção sul, trajeto 2+3+1=6.",
+    "trap": "Interpretar direita/esquerda sempre em relação ao mapa, e não à direção atual da pessoa.",
+    "newExample": "Saindo de (0,0), caminhe 5 leste, 2 sul, 3 oeste e 6 norte. Posição final: (5−3,−2+6)=(2,4). A distância percorrida foi 16 unidades.",
+    "challenge": "Saindo da origem, ande 2 oeste, 5 norte e 1 leste. Qual a posição final?",
+    "concept": "Deslocamentos no plano somam vetorialmente: leste +x, oeste −x, norte +y e sul −y.",
+    "examTip": "Calcule x e y separadamente. Perguntas de distância percorrida e deslocamento não são equivalentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-003-04",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-003",
+    "topic": "Orientação espacial e trajetórias",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Em uma malha, uma pessoa parte de (0,0), move-se 6 a leste, 4 ao norte, 2 a oeste e 1 ao sul. Qual é a distância em linha reta da posição final à origem?",
+    "options": [
+      "5 unidades",
+      "7 unidades",
+      "9 unidades",
+      "13 unidades"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Posição final (6−2,4−1)=(4,3). A distância direta é √(4²+3²)=5 unidades.",
+      "Incorreta: 7 não é a hipotenusa do triângulo 3-4-5.",
+      "Incorreta: 9 é a soma das coordenadas 4 e 3 acrescida de 2, não distância direta.",
+      "Incorreta: 13 é a distância percorrida 6+4+2+1, não o deslocamento direto."
+    ],
+    "explanation": "Posição final (6−2,4−1)=(4,3). A distância direta é √(4²+3²)=5 unidades.",
+    "trap": "Usar o percurso total como se fosse a distância direta ao ponto inicial.",
+    "newExample": "Saindo de (0,0), caminhe 5 leste, 2 sul, 3 oeste e 6 norte. Posição final: (5−3,−2+6)=(2,4). A distância percorrida foi 16 unidades.",
+    "challenge": "Saindo da origem, ande 2 oeste, 5 norte e 1 leste. Qual a posição final?",
+    "concept": "Deslocamentos no plano somam vetorialmente: leste +x, oeste −x, norte +y e sul −y.",
+    "examTip": "Calcule x e y separadamente. Perguntas de distância percorrida e deslocamento não são equivalentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-004-01",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-004",
+    "topic": "Grades, matrizes e posições",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em uma grade indexada por (linha,coluna), mover uma célula para baixo altera o índice da coluna, mas não o da linha.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Incorreta: a posição (i,j) muda para (i+1,j) ao descer uma linha.",
+      "Correta: Mover uma célula para baixo aumenta o índice da linha; a coluna permanece a mesma."
+    ],
+    "explanation": "Mover uma célula para baixo aumenta o índice da linha; a coluna permanece a mesma.",
+    "trap": "Trocar os papéis dos índices de linha e coluna.",
+    "newExample": "Em uma matriz 3×3 com a(i,j)=10i+j, a posição (3,2) contém 32. Da posição (1,2), um movimento uma linha abaixo e uma coluna à direita chega a (2,3).",
+    "challenge": "Na regra a(i,j)=3i−j, qual é o valor na linha 2 e coluna 4?",
+    "concept": "Em grades, (i,j) indica linha i e coluna j quando essa é a convenção explícita; a posição não é o mesmo que o valor.",
+    "examTip": "Anote (linha,coluna) e a regra de índices. Diferencie mover para baixo de mover para a direita.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-004-02",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-004",
+    "topic": "Grades, matrizes e posições",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Em uma matriz de três linhas e quatro colunas, o elemento na linha 2 e coluna 3 segue a regra a(i,j)=2i+j. Qual é seu valor?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 5 corresponde a somar 2+3 sem multiplicar i por 2.",
+      "Incorreta: 6 corresponde a multiplicar os índices 2×3.",
+      "Correta: Substituindo os índices, a(2,3)=2×2+3=7.",
+      "Incorreta: 8 não resulta da expressão 2i+j com i=2 e j=3."
+    ],
+    "explanation": "Substituindo os índices, a(2,3)=2×2+3=7.",
+    "trap": "Confundir endereço (2,3) com conteúdo a(2,3) da célula.",
+    "newExample": "Em uma matriz 3×3 com a(i,j)=10i+j, a posição (3,2) contém 32. Da posição (1,2), um movimento uma linha abaixo e uma coluna à direita chega a (2,3).",
+    "challenge": "Na regra a(i,j)=3i−j, qual é o valor na linha 2 e coluna 4?",
+    "concept": "Em grades, (i,j) indica linha i e coluna j quando essa é a convenção explícita; a posição não é o mesmo que o valor.",
+    "examTip": "Anote (linha,coluna) e a regra de índices. Diferencie mover para baixo de mover para a direita.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-004-03",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-004",
+    "topic": "Grades, matrizes e posições",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Numa matriz 3×3, associe: 1. célula um passo abaixo de (1,2); 2. célula uma coluna à esquerda de (3,3); 3. célula uma linha acima de (2,1). Resultados: A. (1,1); B. (2,2); C. (3,2).",
+    "options": [
+      "1-B, 2-C, 3-A",
+      "1-A, 2-C, 3-B",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-A, 3-C"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Abaixo de (1,2) é (2,2); esquerda de (3,3) é (3,2); acima de (2,1) é (1,1).",
+      "Incorreta: O movimento abaixo não reduz o índice da linha.",
+      "Incorreta: Esquerda altera a coluna, não a linha.",
+      "Incorreta: Acima de (2,1) resulta em (1,1), e não (3,2)."
+    ],
+    "explanation": "Abaixo de (1,2) é (2,2); esquerda de (3,3) é (3,2); acima de (2,1) é (1,1).",
+    "trap": "Trocar linha com coluna em movimentos relativos.",
+    "newExample": "Em uma matriz 3×3 com a(i,j)=10i+j, a posição (3,2) contém 32. Da posição (1,2), um movimento uma linha abaixo e uma coluna à direita chega a (2,3).",
+    "challenge": "Na regra a(i,j)=3i−j, qual é o valor na linha 2 e coluna 4?",
+    "concept": "Em grades, (i,j) indica linha i e coluna j quando essa é a convenção explícita; a posição não é o mesmo que o valor.",
+    "examTip": "Anote (linha,coluna) e a regra de índices. Diferencie mover para baixo de mover para a direita.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-004-04",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-004",
+    "topic": "Grades, matrizes e posições",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma tabela 4×4 tem regra a(i,j)=3i−2j. Qual é a soma dos valores nas posições (2,3), (3,2) e (4,1)?",
+    "options": [
+      "10",
+      "12",
+      "15",
+      "16"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 10 omite as duas primeiras células.",
+      "Incorreta: 12 não soma 0+5+10 corretamente.",
+      "Correta: a(2,3)=6−6=0, a(3,2)=9−4=5 e a(4,1)=12−2=10. A soma é 0+5+10=15.",
+      "Incorreta: 16 excede a soma correta em uma unidade."
+    ],
+    "explanation": "a(2,3)=6−6=0, a(3,2)=9−4=5 e a(4,1)=12−2=10. A soma é 0+5+10=15.",
+    "trap": "Aplicar a expressão por índice sem conferir a soma final.",
+    "newExample": "Em uma matriz 3×3 com a(i,j)=10i+j, a posição (3,2) contém 32. Da posição (1,2), um movimento uma linha abaixo e uma coluna à direita chega a (2,3).",
+    "challenge": "Na regra a(i,j)=3i−j, qual é o valor na linha 2 e coluna 4?",
+    "concept": "Em grades, (i,j) indica linha i e coluna j quando essa é a convenção explícita; a posição não é o mesmo que o valor.",
+    "examTip": "Anote (linha,coluna) e a regra de índices. Diferencie mover para baixo de mover para a direita.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-005-01",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-005",
+    "topic": "Interpretação de esquemas e fluxogramas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em um teste lógico “x>10?”, a entrada x=10 deve seguir o ramo “não”.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O teste é estrito: 10>10 é falso; portanto segue-se o ramo negativo.",
+      "Incorreta: Incorreta: o sinal > não inclui igualdade, ao contrário de ≥."
+    ],
+    "explanation": "O teste é estrito: 10>10 é falso; portanto segue-se o ramo negativo.",
+    "trap": "Tratar maior que como maior ou igual.",
+    "newExample": "Entrada x=7: se x é par, divida por 2; caso contrário, some 5. Depois multiplique por 3. Como 7 é ímpar, x passa a 12 e a saída é 36.",
+    "challenge": "Entrada 8; se x≥8, faça x←x−3; senão x←2x. Qual a saída?",
+    "concept": "Fluxogramas descrevem operações e decisões em ordem; cada condição determina qual ramo executar.",
+    "examTip": "Anote o valor atualizado ao lado de cada bloco. Atenção a > versus ≥ e ao ramo verdadeiro/falso.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-005-02",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-005",
+    "topic": "Interpretação de esquemas e fluxogramas",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Um fluxograma recebe x=7; se x for par, divide por 2; caso contrário, soma 5; depois multiplica por 3. A saída é ______.",
+    "options": [
+      "21",
+      "27",
+      "36",
+      "42"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 21 é 7×3, ignorando o ramo de decisão.",
+      "Incorreta: 27 não segue a soma e a multiplicação previstas.",
+      "Correta: 7 é ímpar: x passa a 12 pela soma de 5; na etapa final 12×3=36.",
+      "Incorreta: 42 corresponderia a 14×3, não ao caminho aplicável ao 7."
+    ],
+    "explanation": "7 é ímpar: x passa a 12 pela soma de 5; na etapa final 12×3=36.",
+    "trap": "Executar a saída antes de processar o ramo condicional.",
+    "newExample": "Entrada x=7: se x é par, divida por 2; caso contrário, some 5. Depois multiplique por 3. Como 7 é ímpar, x passa a 12 e a saída é 36.",
+    "challenge": "Entrada 8; se x≥8, faça x←x−3; senão x←2x. Qual a saída?",
+    "concept": "Fluxogramas descrevem operações e decisões em ordem; cada condição determina qual ramo executar.",
+    "examTip": "Anote o valor atualizado ao lado de cada bloco. Atenção a > versus ≥ e ao ramo verdadeiro/falso.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-005-03",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-005",
+    "topic": "Interpretação de esquemas e fluxogramas",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Fluxograma: entrada x=8. Se x≥8, faça x←x−3; senão, x←2x. Depois, se x é ímpar, faça x←x+4; senão, x←x/2. Analise: I. Após o primeiro teste, x=5. II. Após o segundo, x=9. III. A saída é 4.",
+    "options": [
+      "V, V, F",
+      "V, F, V",
+      "F, V, F",
+      "V, V, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Como 8≥8, x=5. Sendo 5 ímpar, x=5+4=9. Logo I e II verdadeiras e III falsa.",
+      "Incorreta: II é verdadeira, pois 5 é ímpar e recebe acréscimo 4.",
+      "Incorreta: I é verdadeira, pois x começa em 8 e subtrai 3.",
+      "Incorreta: A saída não é 4, e sim 9."
+    ],
+    "explanation": "Como 8≥8, x=5. Sendo 5 ímpar, x=5+4=9. Logo I e II verdadeiras e III falsa.",
+    "trap": "Não usar o valor atualizado no segundo teste.",
+    "newExample": "Entrada x=7: se x é par, divida por 2; caso contrário, some 5. Depois multiplique por 3. Como 7 é ímpar, x passa a 12 e a saída é 36.",
+    "challenge": "Entrada 8; se x≥8, faça x←x−3; senão x←2x. Qual a saída?",
+    "concept": "Fluxogramas descrevem operações e decisões em ordem; cada condição determina qual ramo executar.",
+    "examTip": "Anote o valor atualizado ao lado de cada bloco. Atenção a > versus ≥ e ao ramo verdadeiro/falso.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-14-005-04",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-005",
+    "topic": "Interpretação de esquemas e fluxogramas",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Algoritmo: x começa em 2. Enquanto x<15, substitua x por 2x+1. Quando sair do laço, qual será o valor de x?",
+    "options": [
+      "11",
+      "15",
+      "21",
+      "23"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: 11 ainda satisfaz x<15, logo o laço não termina nele.",
+      "Incorreta: 15 nunca aparece na sequência gerada por 2x+1.",
+      "Incorreta: 21 não é obtido ao aplicar 2×11+1.",
+      "Correta: Iterações: x=2→5→11→23. Como 23≥15, o laço termina e a saída é 23."
+    ],
+    "explanation": "Iterações: x=2→5→11→23. Como 23≥15, o laço termina e a saída é 23.",
+    "trap": "Parar antes de reavaliar a condição do laço após uma atualização.",
+    "newExample": "Entrada x=7: se x é par, divida por 2; caso contrário, some 5. Depois multiplique por 3. Como 7 é ímpar, x passa a 12 e a saída é 36.",
+    "challenge": "Entrada 8; se x≥8, faça x←x−3; senão x←2x. Qual a saída?",
+    "concept": "Fluxogramas descrevem operações e decisões em ordem; cada condição determina qual ramo executar.",
+    "examTip": "Anote o valor atualizado ao lado de cada bloco. Atenção a > versus ≥ e ao ramo verdadeiro/falso.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
   }
 ]);

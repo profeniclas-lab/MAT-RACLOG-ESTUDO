@@ -42,10 +42,10 @@ const answers={
 };
 test('D12-01: 24 módulos de Matemática publicados e 14 RAC em preparação',()=>{
  assert.deepEqual(validateCatalog(),[]);assert.equal(ALL_PLANNED_MODULES.length,38);
- assert.equal(MODULES.length,36);assert.equal(PENDING_MODULES.length,2);
- assert.deepEqual(MODULES.map(m=>m.id),[...Array.from({length:24},(_,i)=>`MAT-${String(i+1).padStart(2,'0')}`),'RAC-01','RAC-02','RAC-03','RAC-04','RAC-05','RAC-06','RAC-07','RAC-08','RAC-09','RAC-10','RAC-11','RAC-12']);
+ assert.equal(MODULES.length,38);assert.equal(PENDING_MODULES.length,0);
+ assert.deepEqual(MODULES.map(m=>m.id),[...Array.from({length:24},(_,i)=>`MAT-${String(i+1).padStart(2,'0')}`),'RAC-01','RAC-02','RAC-03','RAC-04','RAC-05','RAC-06','RAC-07','RAC-08','RAC-09','RAC-10','RAC-11','RAC-12','RAC-13','RAC-14']);
  assert.ok(PENDING_MODULES.every(m=>m.id.startsWith('RAC-')));
- assert.equal(PUBLISHED_MODULE_COUNT,36);assert.equal(CURRICULUM_READY,true);
+ assert.equal(PUBLISHED_MODULE_COUNT,38);assert.equal(CURRICULUM_READY,true);
  assert.ok(mods.every(isPublishedModuleReady));
 });
 test('D12-02: um flashcard diagnóstico por subtópico, sem duplicações',()=>{
@@ -61,7 +61,7 @@ test('D12-03: dez aulas com explicação desenvolvida e campos pedagógicos comp
   assert.ok(l.explanation.length>=400&&l.example.length>=60,sub.id);}
 });
 test('D12-04: quarenta questões, quatro por subtópico e sete formatos',()=>{
- assert.equal(QUESTIONS.length,720);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,720);
+ assert.equal(QUESTIONS.length,760);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,760);
  assert.equal(fresh.length,40);
  for(const m of mods){assert.equal(questionsForModule(m.id).length,20);
   for(const st of m.subtopics){const arr=questionsForModule(m.id).filter(q=>q.subtopicId===st.id);
@@ -163,7 +163,7 @@ test('D12-12: banco, flashcards, simulados e identidade MAT/RAC',()=>{
  assert.equal(THEME_KEY,'matRaclogEstudo.ui.theme');assert.equal(BACKUP_FORMAT,'mat-raclog-estudo-progress-backup');
  assert.ok(QUESTIONS.every(q=>/^(MAT|RAC)-/.test(q.moduleId)));
  const state=createInitialState();assert.equal(inspectProgressIdentity(state).ok,true);
- for(const [fn,re] of [[renderQuestionBank,/720/],[renderFlashcards,/180/],[renderSimulados,/720/]]){
+ for(const [fn,re] of [[renderQuestionBank,/760/],[renderFlashcards,/190/],[renderSimulados,/760/]]){
   const el=root();fn(el,state);assert.match(el.innerHTML,re);}
  assert.equal(validateProgressBackup(backup(state)).valid,true);
  state.progress.modules['POR-01']={started:true};assert.equal(validateProgressBackup(backup(state)).valid,false);
