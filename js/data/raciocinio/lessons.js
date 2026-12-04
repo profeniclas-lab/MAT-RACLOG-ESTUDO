@@ -1,4 +1,4 @@
-/** Fase D13 — aulas completas RAC-01 e RAC-02. */
+/** Fases D13/D14 — aulas RAC-01 a RAC-04 */
 export const RAC_LESSONS = Object.freeze({
   "RAC-01-001": {
     "objective": "Distinguir proposição, sentença aberta, comando, pergunta e expressão com referência indefinida.",
@@ -99,5 +99,105 @@ export const RAC_LESSONS = Object.freeze({
     "summary": "A se B: B→A. A somente se B: A→B. A sse B: A↔B. Nem A nem B: ¬A∧¬B.",
     "reviewQuestion": "Se p é condição necessária para q, qual o símbolo correto?",
     "reviewAnswer": "q→p, pois q exige p para ocorrer; p é necessário, não necessariamente suficiente."
+  },
+  "RAC-03-001": {
+    "objective": "Montar tabelas de duas variáveis, incluindo colunas intermediárias e a ordem das linhas.",
+    "concept": "Para n proposições independentes existem 2^n atribuições de V/F; duas variáveis geram quatro linhas.",
+    "explanation": "Monte primeiro as colunas de p e q, por exemplo (V,V), (V,F), (F,V), (F,F). A seguir, crie uma coluna para cada subexpressão antes da fórmula principal. Na linha (V,F), p∧q é F porque a conjunção exige dois V; a implicação p→q é F porque antecedente V e consequente F a refutam. Em (F,V) a implicação é V; não se deve confundir implicação material com relação de causa. A ordem das quatro linhas pode variar, contanto que todas as atribuições apareçam exatamente uma vez. Usar essa ordem organizada evita omitir casos e facilita conferir alternativas de concurso.",
+    "example": "Tabela de p∨¬q: nas linhas (V,V), (V,F), (F,V), (F,F), ¬q vale F,V,F,V; logo p∨¬q vale V,V,F,V. A terceira linha é a única falsa.",
+    "examTip": "Calcule primeiro as negações, depois os conectivos; confira se todas as quatro combinações foram listadas.",
+    "summary": "Duas variáveis geram quatro linhas. Cada coluna representa uma operação lógica já avaliada.",
+    "reviewQuestion": "Complete p∧¬q para (V,V), (V,F), (F,V), (F,F) e explique a única linha verdadeira.",
+    "reviewAnswer": "A sequência é F, V, F, F. Somente com p=V e q=F temos simultaneamente p verdadeira e ¬q verdadeira."
+  },
+  "RAC-03-002": {
+    "objective": "Construir oito linhas para três variáveis e calcular fórmulas com colunas auxiliares.",
+    "concept": "Se n proposições distintas forem independentes, a tabela-verdade completa contém 2^n linhas.",
+    "explanation": "Para três variáveis, mantenha p fixo por quatro linhas, q por dois blocos de duas e alterne r em cada linha; assim obtenha VVV, VVF, VFV, VFF, FVV, FVF, FFV, FFF. O número de linhas segue o princípio multiplicativo: duas possibilidades para p, duas para q, duas para r, portanto 2×2×2=8. Para avaliar (p∨q)∧r, calcule p∨q primeiro, depois compare com a coluna r. A expressão é V exatamente quando r=V e ao menos uma entre p e q é V, resultando em três linhas verdadeiras. Não conte variáveis repetidas como distintas: p∨p ainda depende de uma só variável.",
+    "example": "Para (p∨q)∧r, as linhas verdadeiras são (V,V,V), (V,F,V) e (F,V,V); (F,F,V) falha porque p∨q é F.",
+    "examTip": "Faça a tabela completa em ordem padronizada e confira a quantidade de V/F da coluna final.",
+    "summary": "Três proposições distintas: oito atribuições; quatro: dezesseis. Repetição de letra não cria variável nova.",
+    "reviewQuestion": "Em uma tabela de p,q,r, quantas linhas tornam p∧(q∨r) verdadeira?",
+    "reviewAnswer": "Três linhas: p deve ser V; dentre as quatro combinações q,r, apenas (F,F) torna q∨r falsa, restando três."
+  },
+  "RAC-03-003": {
+    "objective": "Classificar fórmulas pelo conjunto de resultados da coluna final, não por impressão semântica.",
+    "concept": "Tautologia apresenta apenas V; contradição apresenta apenas F; contingência apresenta ao menos um V e um F.",
+    "explanation": "A classificação lógica exige olhar todas as atribuições possíveis. O terceiro excluído p∨¬p é V tanto com p=V como com p=F; é tautologia. A conjunção p∧¬p nunca pode valer V; é contradição. A fórmula p→q é falsa somente em (V,F) e verdadeira nas outras três linhas; por isso, contingente. Observe que uma proposição pode estar de fato verdadeira no mundo e ainda ser contingente: a classificação é sobre a estrutura formal e os valores possíveis, não sobre um exemplo ocorrido. Se uma coluna tem seis V e dois F em oito linhas, isso basta para ser contingência.",
+    "example": "A fórmula (p∧q)∨¬(p∧q) é tautologia por ter forma A∨¬A. Já (p∨q)∧¬(p∨q) é contradição por ter forma A∧¬A.",
+    "examTip": "Uma única linha F derruba a hipótese de tautologia; uma única linha V derruba a de contradição.",
+    "summary": "Todos V: tautologia. Todos F: contradição. V e F: contingência. Classifique pela coluna final.",
+    "reviewQuestion": "Uma fórmula com oito linhas, das quais sete são V e uma é F, recebe qual classificação?",
+    "reviewAnswer": "É contingência, pois combina pelo menos um resultado verdadeiro com pelo menos um falso; não é tautologia."
+  },
+  "RAC-03-004": {
+    "objective": "Identificar conectivo principal e usar parênteses em fórmulas com negação, conjunção e disjunção.",
+    "concept": "Parênteses delimitam o escopo; uma negação de subexpressão não equivale necessariamente à negação de um único termo.",
+    "explanation": "Na expressão ¬(p∧q), a negação incide sobre o bloco inteiro. Em (¬p)∧q, a negação incide apenas em p e a conjunção exige q. A ordem usual de operações na lógica proposicional, quando explicitada, costuma pôr ¬ antes de ∧, depois ∨, depois → e ↔, mas não se deve depender de uma convenção editorial ambígua em provas: parênteses resolvem o escopo. Monte colunas auxiliares para ¬p, p∧q, ¬(p∧q) e (¬p)∧q. Compare as linhas (F,F): a primeira fórmula vale V, e a segunda F; logo não são equivalentes mesmo que coincidam em outras linhas. Quando uma questão mistura mais de dois conectivos sem parênteses, identifique a convenção declarada pela banca.",
+    "example": "Com p=F, q=F, temos p∧q=F e ¬(p∧q)=V; já ¬p∧q=V∧F=F, demonstrando a diferença do escopo, mesmo com a negação presente em ambas.",
+    "examTip": "Leia de dentro para fora; reescreva a fórmula com parênteses completos antes de montar a tabela.",
+    "summary": "Parênteses determinam o agrupamento. Negar uma conjunção não é negar só a primeira parcela.",
+    "reviewQuestion": "Compare p∨(q∧r) e (p∨q)∧r quando p=V, q=F, r=F.",
+    "reviewAnswer": "p∨(q∧r)=V∨F=V, mas (p∨q)∧r=(V∨F)∧F=F. Os parênteses mudam a estrutura."
+  },
+  "RAC-03-005": {
+    "objective": "Resolver questões por identificação de linhas admissíveis, eliminando alternativas incorretas.",
+    "concept": "Uma conjunção é verdadeira somente se cada fator for verdadeiro; use restrições para reduzir as linhas candidatas.",
+    "explanation": "Em um problema que afirma (p→q)∧p=V, o segundo fator obriga p=V. Para p→q também ser V nessa condição, q deve ser V. Essa técnica é mais rápida do que preencher a tabela inteira, mas funciona porque aplica exatamente as regras dos conectivos. Em problemas com três variáveis, comece pelas informações mais restritivas: um fator de conjunção verdadeiro fixa valores, enquanto uma disjunção falsa exige que todas as parcelas sejam falsas. Para verificar uma alternativa, substitua os valores na fórmula original; não aceite conclusões por mera plausibilidade do texto. Cuidado: de p→q e q não se conclui necessariamente p; isso é a falácia da afirmação do consequente.",
+    "example": "Se [(p∨q)∧¬p] é V, então p=F e p∨q=V; consequentemente q=V. A checagem direta na fórmula original dá (F∨V)∧V=V, sem linhas omitidas.",
+    "examTip": "Elimine linhas impossíveis começando pelos conectivos mais restritivos e valide a combinação restante.",
+    "summary": "Resolução por restrições é uma tabela-verdade abreviada: use a definição de cada operador.",
+    "reviewQuestion": "Se ¬(p∨q) é verdadeira, qual valor p e q devem assumir?",
+    "reviewAnswer": "Ambas devem ser falsas. A disjunção p∨q só é F em (F,F); sua negação é então verdadeira."
+  },
+  "RAC-04-001": {
+    "objective": "Empregar dupla negação e as leis de De Morgan com escopo correto.",
+    "concept": "Dupla negação: ¬¬p≡p. De Morgan: ¬(p∧q)≡¬p∨¬q e ¬(p∨q)≡¬p∧¬q.",
+    "explanation": "Negar uma negação devolve o valor original: se p=V, ¬p=F e ¬¬p=V; se p=F, o resultado é F. As leis de De Morgan mudam o conectivo ao distribuir a negação sobre uma expressão composta. A negação de “p e q” exige “não p ou não q”, pois basta falhar uma condição. A negação de “p ou q” exige “não p e não q”, porque nenhuma pode ocorrer. Ao aplicar a lei em três fatores, ¬(p∧q∧r)=¬p∨¬q∨¬r. Evite distribuir a negação sem trocar o operador ou remover parênteses fora de hora: ¬(p∨q) não equivale a ¬p∨¬q. Uma tabela completa confirma a equivalência para todas as atribuições.",
+    "example": "Para p=V,q=F, ¬(p∧q)=V e ¬p∨¬q=F∨V=V. Para p=V,q=V, as duas fórmulas valem F, confirmando a equivalência em linhas distintas.",
+    "examTip": "Ao negar um bloco com E, troque por OU; ao negar um bloco com OU, troque por E.",
+    "summary": "¬¬p=p; ¬(p∧q)=¬p∨¬q; ¬(p∨q)=¬p∧¬q.",
+    "reviewQuestion": "Negue corretamente a expressão (p∧q)∨r usando apenas negações simples.",
+    "reviewAnswer": "¬[(p∧q)∨r]=¬(p∧q)∧¬r=(¬p∨¬q)∧¬r. Primeiro negamos o OU externo, depois o E interno."
+  },
+  "RAC-04-002": {
+    "objective": "Transformar implicação material em disjunção e localizar a sua única linha falsa.",
+    "concept": "A condicional material é equivalente à disjunção ¬p∨q e à negação ¬(p∧¬q).",
+    "explanation": "A implicação “se p, então q” só é falsa quando p=V e q=F. A expressão ¬p∨q tem precisamente a mesma tabela: quando p é verdadeira, ¬p é falsa e o resultado depende de q; quando p é falsa, ¬p é verdadeira e toda a disjunção é verdadeira. Outra forma é ¬(p∧¬q): a condicional nega a ocorrência simultânea de antecedente verdadeiro e consequente falso. Não confunda p→q com p∨q nem com q→p, porque as tabelas divergem. Esse fato também explica por que a condicional com antecedente falso é considerada verdadeira na lógica proposicional material. Em concurso, teste sempre a linha (V,F), a única refutadora.",
+    "example": "Com p=V e q=F: p→q=F; ¬p∨q=F∨F=F; ¬(p∧¬q)=¬(V∧V)=F. As três expressões coincidem nesta linha e em todas as demais da tabela-verdade.",
+    "examTip": "Uma implicação pode ser reescrita em OU: negue o antecedente e mantenha o consequente.",
+    "summary": "p→q ≡ ¬p∨q ≡ ¬(p∧¬q). Essas três formas têm a mesma tabela-verdade.",
+    "reviewQuestion": "Reescreva a condição “Se o processo foi recebido, então houve protocolo” usando OU.",
+    "reviewAnswer": "Definindo p=“processo recebido” e q=“houve protocolo”, a condição equivale a “não p ou q”."
+  },
+  "RAC-04-003": {
+    "objective": "Reconhecer contrapositiva, recíproca e inversa por suas tabelas-verdade.",
+    "concept": "A contrapositiva de p→q é ¬q→¬p; recíproca q→p; inversa ¬p→¬q.",
+    "explanation": "Comece distinguindo as transformações: a recíproca troca antecedente e consequente (q→p); a inversa nega ambos (¬p→¬q); a contrapositiva troca a ordem e nega ambos (¬q→¬p). Somente a contrapositiva preserva sempre a tabela da implicação original. Demonstre usando a forma disjuntiva: ¬q→¬p equivale a ¬(¬q)∨¬p, isto é q∨¬p, que por comutatividade é ¬p∨q. A recíproca pode divergir: com p=V,q=F, p→q=F, mas q→p=V. Curiosamente recíproca e inversa são equivalentes entre si, mas não necessariamente à original. A banca costuma confundir essas três expressões.",
+    "example": "Se “se aprovado, então inscrito” é p→q, a contrapositiva é “se não inscrito, então não aprovado”. Não é “se inscrito, aprovado”.",
+    "examTip": "A contrapositiva troca e nega os dois termos; trocar apenas é recíproca e negar apenas é inversa.",
+    "summary": "p→q ≡ ¬q→¬p. A recíproca q→p e a inversa ¬p→¬q não preservam a original em geral.",
+    "reviewQuestion": "Para p=F e q=V, compare p→q com q→p e a contrapositiva ¬q→¬p.",
+    "reviewAnswer": "p→q é V; q→p é F; ¬q→¬p é V, confirmando a equivalência da contrapositiva e a diferença da recíproca."
+  },
+  "RAC-04-004": {
+    "objective": "Transformar bicondicional em dupla implicação ou em conjunção de concordâncias.",
+    "concept": "p↔q equivale a (p→q)∧(q→p) e a (p∧q)∨(¬p∧¬q).",
+    "explanation": "Uma bicondicional exige ida e volta: p deve implicar q e q deve implicar p. Por isso, a expressão (p→q)∧(q→p) reproduz sua tabela. Quando p e q são ambas verdadeiras, a bicondicional é verdadeira; quando ambas são falsas, também é verdadeira. A fórmula (p∧q)∨(¬p∧¬q) descreve exatamente esses dois cenários. A negação da bicondicional é o OU exclusivo: (p∧¬q)∨(¬p∧q), pois deve haver discordância de valores. Não substitua bicondicional por uma única implicação. Para demonstrar equivalência, avalie as quatro linhas V,V; V,F; F,V; F,F ou simplifique com as leis booleanas.",
+    "example": "Com p=F,q=F, p↔q=V; p→q e q→p também valem V. Já p∧q=F, porém ¬p∧¬q=V, mantendo a equivalência.",
+    "examTip": "Sempre confira a linha F,F; é nela que muitos candidatos confundem bicondicional com conjunção.",
+    "summary": "Bicondicional: dois valores iguais. Dupla implicação: (p→q)∧(q→p). Também equivale a concordância.",
+    "reviewQuestion": "Qual é a negação de p↔q usando apenas E, OU e NÃO?",
+    "reviewAnswer": "(p∧¬q)∨(¬p∧q): a negação é verdadeira quando apenas uma das proposições é verdadeira."
+  },
+  "RAC-04-005": {
+    "objective": "Simplificar expressões por absorção, distributividade, identidade e idempotência.",
+    "concept": "Leis úteis: p∨(p∧q)≡p; p∧(p∨q)≡p; p∨p≡p; p∧V≡p; p∨F≡p.",
+    "explanation": "As leis de álgebra booleana reduzem fórmulas sem mudar seus valores de verdade. A absorção p∨(p∧q)=p vale porque o segundo termo nunca acrescenta uma possibilidade verdadeira quando p já é falsa. A dual p∧(p∨q)=p também vale. A distributividade permite p∧(q∨r)≡(p∧q)∨(p∧r); comutações e associações reorganizam operadores iguais. A lei do complemento afirma p∨¬p=V e p∧¬p=F; a identidade afirma p∧V=p e p∨F=p. Cuidado: p∨(q∧r) não equivale, em geral, a (p∨q)∧r. Uma simplificação está correta apenas quando a tabela final coincide em todas as linhas.",
+    "example": "Simplifique (p∧q)∨(p∧¬q)=p∧(q∨¬q)=p∧V=p. A expressão independe de q porque q∨¬q é tautologia.",
+    "examTip": "Use uma lei por etapa e, em caso de dúvida, compare as tabelas-verdade das fórmulas originais e reduzidas.",
+    "summary": "Absorção reduz redundâncias; distributividade fatoriza; complemento gera V ou F constantes.",
+    "reviewQuestion": "Simplifique (p∨q)∧(p∨¬q) e justifique pela distributividade.",
+    "reviewAnswer": "(p∨q)∧(p∨¬q)=p∨(q∧¬q)=p∨F=p, pois q∧¬q é sempre falso."
   }
 });

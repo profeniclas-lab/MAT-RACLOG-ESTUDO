@@ -1,4 +1,4 @@
-/** MAT-RACLOG-ESTUDO — 14 módulos de Raciocínio Lógico. Fase C: planejamento, não conteúdo liberado. */
+/** Fase D14 — 4 módulos RAC disponíveis, 10 em preparação */
 export const RAC_MODULES = Object.freeze([
   {
     "id": "RAC-01",
@@ -110,7 +110,7 @@ export const RAC_MODULES = Object.freeze([
         "priority": "alta"
       }
     ],
-    "status": "em_preparacao"
+    "status": "disponivel"
   },
   {
     "id": "RAC-04",
@@ -149,7 +149,7 @@ export const RAC_MODULES = Object.freeze([
         "priority": "alta"
       }
     ],
-    "status": "em_preparacao"
+    "status": "disponivel"
   },
   {
     "id": "RAC-05",

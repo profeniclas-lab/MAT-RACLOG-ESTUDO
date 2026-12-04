@@ -1,4 +1,4 @@
-/** Fase D13 — diagnósticos RAC (um cartão para cada subtópico publicado). */
+/** Fases D13/D14 — flashcards por subtópico RAC */
 export const RAC_DIAGNOSTICS = Object.freeze({
   "RAC-01": [
     {
@@ -52,6 +52,60 @@ export const RAC_DIAGNOSTICS = Object.freeze({
       "subtopicId": "RAC-02-005",
       "front": "Se p=“o cadastro está regular” e q=“o pagamento foi efetuado”, o que simboliza “pagamento somente se cadastro regular”?",
       "back": "q→p. Em “A somente se B”, B é condição necessária de A: A→B. A posição de “se” define a direção da implicação."
+    }
+  ],
+  "RAC-03": [
+    {
+      "subtopicId": "RAC-03-001",
+      "front": "Quantas linhas há na tabela de p e q? Quando p∧q e p→q são falsas?",
+      "back": "Há 2²=4 linhas. p∧q só é V em V,V; p→q só é F quando p=V e q=F."
+    },
+    {
+      "subtopicId": "RAC-03-002",
+      "front": "Quantas linhas há para p,q,r? Por que não são apenas seis?",
+      "back": "O total é 2³=8 linhas: cada uma das três proposições admite duas atribuições independentes, que se multiplicam."
+    },
+    {
+      "subtopicId": "RAC-03-003",
+      "front": "Como classificar p∨¬p, p∧¬p e p→q ao comparar todas as linhas?",
+      "back": "p∨¬p é tautologia (sempre V); p∧¬p é contradição (sempre F); p→q é contingência (tem V e F)."
+    },
+    {
+      "subtopicId": "RAC-03-004",
+      "front": "Com p=F e q=V, ¬(p∧q) tem o mesmo valor de ¬p∧q? Justifique.",
+      "back": "Ambas são V nessa atribuição, mas não são equivalentes em geral; para p=F,q=F, a primeira é V e a segunda é F."
+    },
+    {
+      "subtopicId": "RAC-03-005",
+      "front": "Se (p→q)∧p é verdadeira, o que se pode concluir sobre q?",
+      "back": "q é verdadeira: p=V pela conjunção, e a condicional só permanece verdadeira com q=V."
+    }
+  ],
+  "RAC-04": [
+    {
+      "subtopicId": "RAC-04-001",
+      "front": "Qual é a equivalência de ¬¬p? Como negar corretamente a fórmula p∨q?",
+      "back": "¬¬p equivale a p. A negação de p∨q é ¬p∧¬q: ambas precisam ser falsas."
+    },
+    {
+      "subtopicId": "RAC-04-002",
+      "front": "Qual fórmula com OU equivale a p→q? Por que p∨q não serve?",
+      "back": "p→q equivale a ¬p∨q; p∨q falha, por exemplo, quando p=V e q=F."
+    },
+    {
+      "subtopicId": "RAC-04-003",
+      "front": "Qual condicional é equivalente a p→q: q→p, ¬p→¬q ou ¬q→¬p?",
+      "back": "A equivalente é ¬q→¬p, chamada contrapositiva; a recíproca e a inversa não são equivalentes em geral."
+    },
+    {
+      "subtopicId": "RAC-04-004",
+      "front": "Quais duas condicionais equivalem, juntas, à bicondicional p↔q?",
+      "back": "A bicondicional equivale a (p→q)∧(q→p) e é verdadeira exatamente quando os valores de p e q coincidem."
+    },
+    {
+      "subtopicId": "RAC-04-005",
+      "front": "Por que p∨(p∧q) pode ser simplificada para p? A resposta depende de q?",
+      "back": "Pela absorção, p∨(p∧q)≡p; se p é V, toda a expressão é V; se p é F, ambos os termos são F."
     }
   ]
 });

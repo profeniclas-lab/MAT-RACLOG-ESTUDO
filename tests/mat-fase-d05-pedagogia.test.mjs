@@ -47,8 +47,8 @@ const expected={
 // Quantidades e publicação
  test('D05-01: 38 módulos planejados, MAT-01 a MAT-12 publicados e 26 pendentes',()=>{
   assert.equal(ALL_PLANNED_MODULES.length,38);
-  assert.equal(MODULES.length,26);assert.equal(PENDING_MODULES.length,12);
-  assert.deepEqual(MODULES.map(x=>x.id),[...Array.from({length:24},(_,i)=>`MAT-${String(i+1).padStart(2,'0')}`),'RAC-01','RAC-02']);
+  assert.equal(MODULES.length,28);assert.equal(PENDING_MODULES.length,10);
+  assert.deepEqual(MODULES.map(x=>x.id),[...Array.from({length:24},(_,i)=>`MAT-${String(i+1).padStart(2,'0')}`),'RAC-01','RAC-02','RAC-03','RAC-04']);
   assert.equal(CURRICULUM_READY,true);
   for(const m of mods)assert.equal(isPublishedModuleReady(m),true);
  });
@@ -66,7 +66,7 @@ const expected={
   }
  });
  test('D05-04: 40 questões novas; 2 médias (uma C/E) + 2 difíceis por subtópico',()=>{
-  assert.equal(QUESTIONS.length,520);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,520);
+  assert.equal(QUESTIONS.length,560);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,560);
   assert.equal(added.length,40);
   for(const m of mods){assert.equal(questionsForModule(m.id).length,20);
    for(const t of m.subtopics){const qs=questionsForModule(m.id).filter(q=>q.subtopicId===t.id);
@@ -176,7 +176,7 @@ const expected={
   assert.equal(hash(Object.fromEntries(Object.entries(MAT_LESSONS).filter(([k])=>k<'MAT-09'))),'0166b3bd247de9334b67f795501acf709c7cfe4e77490faa64b34e90d4308a8c');
   assert.equal(hash(Object.fromEntries(Object.entries(MAT_DIAGNOSTICS).filter(([k])=>k<'MAT-09'))),'112605231c1385dee22f62e4c5d274cd22a304b8c30c6ecb4626455c76265c87');
   const s=createInitialState();
-  for(const [fn,re] of [[renderQuestionBank,/520/],[renderFlashcards,/130/],[renderSimulados,/520/]]){
+  for(const [fn,re] of [[renderQuestionBank,/560/],[renderFlashcards,/140/],[renderSimulados,/560/]]){
    const r=root();fn(r,s);assert.match(r.innerHTML,re);
   }
  });
