@@ -47,9 +47,9 @@ const answers={
 test('D08-01: catálogo íntegro, 16 módulos MAT publicados, 22 pendentes',()=>{
  assert.deepEqual(validateCatalog(),[]);
  assert.equal(ALL_PLANNED_MODULES.length,38);
- assert.equal(MODULES.length,24);assert.equal(PENDING_MODULES.length,14);
- assert.deepEqual(MODULES.map(m=>m.id),Array.from({length:24},(_,i)=>`MAT-${String(i+1).padStart(2,'0')}`));
- assert.equal(PUBLISHED_MODULE_COUNT,24);assert.equal(CURRICULUM_READY,true);
+ assert.equal(MODULES.length,26);assert.equal(PENDING_MODULES.length,12);
+ assert.deepEqual(MODULES.map(m=>m.id),[...Array.from({length:24},(_,i)=>`MAT-${String(i+1).padStart(2,'0')}`),'RAC-01','RAC-02']);
+ assert.equal(PUBLISHED_MODULE_COUNT,26);assert.equal(CURRICULUM_READY,true);
  assert.ok(mods.every(isPublishedModuleReady));
 });
 test('D08-02: 10 flashcards diagnósticos independentes e legíveis',()=>{
@@ -67,7 +67,7 @@ test('D08-03: 10 aulas com campos pedagógicos e resolução passo a passo',()=>
  }
 });
 test('D08-04: quatro questões inéditas por subtópico e sete formatos contemplados',()=>{
- assert.equal(QUESTIONS.length,480);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,480);
+ assert.equal(QUESTIONS.length,520);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,520);
  assert.equal(fresh.length,40);
  for(const m of mods){assert.equal(questionsForModule(m.id).length,20);
   for(const t of m.subtopics){const arr=questionsForModule(m.id).filter(q=>q.subtopicId===t.id);
@@ -182,7 +182,7 @@ test('D08-12: telas globais, identidade própria e backup MAT/RAC preservados',(
  assert.equal(THEME_KEY,'matRaclogEstudo.ui.theme');assert.equal(BACKUP_FORMAT,'mat-raclog-estudo-progress-backup');
  assert.ok(QUESTIONS.every(q=>/^(MAT|RAC)-/.test(q.moduleId)));
  const s=createInitialState();assert.equal(inspectProgressIdentity(s).ok,true);
- for(const [fn,re] of [[renderQuestionBank,/480/],[renderFlashcards,/120/],[renderSimulados,/480/]]){
+ for(const [fn,re] of [[renderQuestionBank,/520/],[renderFlashcards,/130/],[renderSimulados,/520/]]){
   const r=root();fn(r,s);assert.match(r.innerHTML,re);
  }
  assert.equal(validateProgressBackup(backup(s)).valid,true);

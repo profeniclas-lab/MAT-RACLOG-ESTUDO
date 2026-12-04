@@ -1,0 +1,311 @@
+{
+  "fase": "D13",
+  "modulos": [
+    "RAC-01",
+    "RAC-02"
+  ],
+  "questoesNovas": 40,
+  "observacao": "O índice correto começa em zero; alternativas são embaralhadas na interface (exceto C/E).",
+  "subtopicos": {
+    "RAC-01-001": [
+      {
+        "id": "Q-RAC-01-001-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Errado",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-01-001-02",
+        "formato": "associacao",
+        "dificuldade": "media",
+        "alternativaCorreta": "1-C, 2-A, 3-B",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-01-001-03",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "Uma",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-01-001-04",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "Apenas I e II",
+        "indiceGabaritoZeroBased": 1
+      }
+    ],
+    "RAC-01-002": [
+      {
+        "id": "Q-RAC-01-002-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Errado",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-01-002-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "alternativaCorreta": "p∧q",
+        "indiceGabaritoZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-01-002-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "V, V, F",
+        "indiceGabaritoZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-01-002-04",
+        "formato": "lacunas",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "negação; conjunção",
+        "indiceGabaritoZeroBased": 1
+      }
+    ],
+    "RAC-01-003": [
+      {
+        "id": "Q-RAC-01-003-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Certo",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-01-003-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "alternativaCorreta": "V e V",
+        "indiceGabaritoZeroBased": 3
+      },
+      {
+        "id": "Q-RAC-01-003-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "Apenas I e II",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-01-003-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "Não saber seu valor não altera o modelo: p terá V ou F no contexto definido.",
+        "indiceGabaritoZeroBased": 2
+      }
+    ],
+    "RAC-01-004": [
+      {
+        "id": "Q-RAC-01-004-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Errado",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-01-004-02",
+        "formato": "lacunas",
+        "dificuldade": "media",
+        "alternativaCorreta": "¬p∧q",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-01-004-03",
+        "formato": "associacao",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "1-C, 2-A, 3-B",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-01-004-04",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "V, V, V",
+        "indiceGabaritoZeroBased": 1
+      }
+    ],
+    "RAC-01-005": [
+      {
+        "id": "Q-RAC-01-005-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Certo",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-01-005-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "alternativaCorreta": "¬p∧¬q",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-01-005-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "Apenas I e III",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-01-005-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "p∧¬q, com p=V e q=F",
+        "indiceGabaritoZeroBased": 0
+      }
+    ],
+    "RAC-02-001": [
+      {
+        "id": "Q-RAC-02-001-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Errado",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-02-001-02",
+        "formato": "vfseq",
+        "dificuldade": "media",
+        "alternativaCorreta": "V, V, V",
+        "indiceGabaritoZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-02-001-03",
+        "formato": "associacao",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "1-B, 2-C, 3-A",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-02-001-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "O protocolo não foi recebido ou a autenticação não foi validada.",
+        "indiceGabaritoZeroBased": 1
+      }
+    ],
+    "RAC-02-002": [
+      {
+        "id": "Q-RAC-02-002-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Certo",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-02-002-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "alternativaCorreta": "F, porque a exclusiva exige valores diferentes.",
+        "indiceGabaritoZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-02-002-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "V, V, V",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-02-002-04",
+        "formato": "lacunas",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "(p∨q)∧¬(p∧q); F",
+        "indiceGabaritoZeroBased": 1
+      }
+    ],
+    "RAC-02-003": [
+      {
+        "id": "Q-RAC-02-003-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Certo",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-02-003-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "alternativaCorreta": "p=V, q=F",
+        "indiceGabaritoZeroBased": 3
+      },
+      {
+        "id": "Q-RAC-02-003-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "Apenas I e II",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-02-003-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "Cadastro aprovado, documentação incompleta.",
+        "indiceGabaritoZeroBased": 3
+      }
+    ],
+    "RAC-02-004": [
+      {
+        "id": "Q-RAC-02-004-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Certo",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-02-004-02",
+        "formato": "lacunas",
+        "dificuldade": "media",
+        "alternativaCorreta": "iguais; (p→q)∧(q→p)",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-02-004-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "V, V, V",
+        "indiceGabaritoZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-02-004-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "(p→q)∧(q→p)",
+        "indiceGabaritoZeroBased": 2
+      }
+    ],
+    "RAC-02-005": [
+      {
+        "id": "Q-RAC-02-005-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Errado",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-02-005-02",
+        "formato": "associacao",
+        "dificuldade": "media",
+        "alternativaCorreta": "1-C, 2-B, 3-A",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-02-005-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "Apenas I e III",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-02-005-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "p→q",
+        "indiceGabaritoZeroBased": 2
+      }
+    ]
+  }
+}

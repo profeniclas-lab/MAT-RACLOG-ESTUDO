@@ -71,8 +71,8 @@ const expected={
 };
 
 test('D02-01: 38 módulos planejados, 12 publicados, 26 pendentes',()=>{
- assert.deepEqual(MODULES.map(m=>m.id),['MAT-01','MAT-02','MAT-03','MAT-04','MAT-05','MAT-06','MAT-07','MAT-08','MAT-09','MAT-10','MAT-11','MAT-12','MAT-13','MAT-14','MAT-15','MAT-16','MAT-17','MAT-18','MAT-19','MAT-20','MAT-21','MAT-22','MAT-23','MAT-24']);
- assert.equal(PENDING_MODULES.length,14);
+ assert.deepEqual(MODULES.map(m=>m.id),['MAT-01','MAT-02','MAT-03','MAT-04','MAT-05','MAT-06','MAT-07','MAT-08','MAT-09','MAT-10','MAT-11','MAT-12','MAT-13','MAT-14','MAT-15','MAT-16','MAT-17','MAT-18','MAT-19','MAT-20','MAT-21','MAT-22','MAT-23','MAT-24','RAC-01','RAC-02']);
+ assert.equal(PENDING_MODULES.length,12);
  assert.equal(ALL_PLANNED_MODULES.length,38);
  assert.equal(CURRICULUM_READY,true);
  for(const id of targetIds)assert.equal(isPublishedModuleReady(MODULES.find(m=>m.id===id)),true);
@@ -107,8 +107,8 @@ test('D02-03: quatro questões por subtópico com 2 médias (C/E e variada) + 2 
    assert.ok(pool.every(q=>q.tipo==='AUTORAL'&&q.origem==='AUTORAL_INEDITA'));
   }
  }
- assert.equal(QUESTIONS.length,480);
- assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,480);
+ assert.equal(QUESTIONS.length,520);
+ assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,520);
  assert.deepEqual(new Set(QUESTIONS.filter(q=>targetIds.includes(q.moduleId)).map(q=>q.type)),
     new Set(['ce','classica','caso','lacunas','associacao','vfseq','afirmacoes']));
 });
@@ -216,9 +216,9 @@ test('D02-08: sessão MAT-04 inteira registra correção e autoavaliação',()=>
 
 test('D02-09: telas globais mostram 240 questões e 60 cartões, com simulado MAT',()=>{
  const state=createInitialState();
- const bank=root();renderQuestionBank(bank,state); assert.match(bank.innerHTML,/480/);
- const cards=root();renderFlashcards(cards,state); assert.match(cards.innerHTML,/120/);
- const sim=root();renderSimulados(sim,state); assert.match(sim.innerHTML,/480/);
+ const bank=root();renderQuestionBank(bank,state); assert.match(bank.innerHTML,/520/);
+ const cards=root();renderFlashcards(cards,state); assert.match(cards.innerHTML,/130/);
+ const sim=root();renderSimulados(sim,state); assert.match(sim.innerHTML,/520/);
  const started=startSimulado(state,'MAT',20);assert.equal(started.ok,true,started.message);
  assert.equal(state.progress.simulados.active.ids.length,20);
 });
