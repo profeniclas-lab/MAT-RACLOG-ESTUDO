@@ -4455,7 +4455,7 @@ export const RAC_QUESTIONS = Object.freeze([
       "Correta: Aplicando c=5×(3+1), temos c=5×4=20.",
       "Incorreta: Vinte e cinco resultaria de usar b+2 em vez de b+1."
     ],
-    "explanation": "Aplicando c=5×(3+1), temos c=5×4=20.",
+    "explanation": "A regra do quadro é c=a×(b+1). Na linha indicada, substitua a por 5 e b por 3: c=5×(3+1)=5×4=20. Primeiro resolvemos a soma entre parênteses; só depois multiplicamos pelo valor de a.",
     "trap": "Aplicar uma regra não fornecida ou ignorar parênteses.",
     "newExample": "Quadro: linha 1 (2,3,8), linha 2 (4,2,12), linha 3 (5,4,?). A regra terceiro = primeiro×(segundo+1) dá 2×4=8, 4×3=12 e 5×5=25. Assim, o termo faltante é 25.",
     "challenge": "Se cada linha (a,b,c) satisfaz c=a×(b+1), calcule c para (6,3,c).",
@@ -6165,7 +6165,7 @@ export const RAC_QUESTIONS = Object.freeze([
       "Correta: 2×12−6=18; desfazendo: (18+6)/2=12.",
       "Incorreta: Somar 6 e dividir por 2 recupera o valor inicial 12; a afirmação está correta."
     ],
-    "explanation": "2×12−6=18; desfazendo: (18+6)/2=12.",
+    "explanation": "Se x é o número inicial, o enunciado descreve a equação 2x−6=18. Somando 6 a ambos os lados, temos 2x=24; dividindo por 2, x=12. A conferência dá 2×12−6=18, confirmando que a afirmação é verdadeira.",
     "trap": "Esquecer de desfazer a subtração antes de desfazer a multiplicação.",
     "newExample": "Pense em n: subtraia 3, divida por 2 e adicione 7, obtendo 16. Desfaça: 16−7=9, 9×2=18 e 18+3=21. Confira: (21−3)/2+7=16.",
     "challenge": "De 4(x+5)−8=60, como recuperar x?",

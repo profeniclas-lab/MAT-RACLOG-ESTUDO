@@ -174,10 +174,10 @@ test('D19-11: 100 sessões, 10 médias + 6 difíceis; fluxo completo, erro e rev
 });
 test('D19-12: integridade dos 720 itens anteriores, isolamento, telas e backup',()=>{
  assert.equal(MAT_QUESTIONS.length,480);
- assert.equal(hash(MAT_QUESTIONS),'4a4ee83d2d833cf1cb38eb458bd9238aa5af29760eceaea1cf828ee541d46a53');
+ assert.equal(hash(MAT_QUESTIONS),'ebf197ba94f5fa646c3271d390cbdea9b06cb8881ba35eebd44d8bef895fef55');
  assert.equal(hash(MAT_LESSONS),'5e378a7b379b378ebcb035515694230baeadb2c9f103a235b1ad6c9d2bb71771');
  assert.equal(hash(MAT_DIAGNOSTICS),'e9724048c28a3010ace58e275e011292dd46eecc7d6db5db7162e1fcf0048db2');
- assert.equal(hash(RAC_QUESTIONS.slice(0,240)),'89ad73b7e915e566ca20fed7974bc998423a515dfce81dc9b33bd90690d52443');
+ assert.equal(hash(RAC_QUESTIONS.slice(0,240)),'25d4325fd6127fc06cdbd284c998a8a958392121dc31d1e45e269cd8cf8437d6');
  assert.equal(hash(Object.fromEntries(Object.entries(RAC_LESSONS).filter(([id])=>id<'RAC-13'))),'a7e87c1db0bcd061cb1bfddcc865dd601e217a8db824a2f94bcb8f8355ee9427');
  assert.equal(hash(Object.fromEntries(Object.entries(RAC_DIAGNOSTICS).filter(([id])=>id<'RAC-13'))),'f8c609d068f8287a5f83a4edc9332e5b360d27f79961825e777e668e5d9f99b8');
  assert.equal(APP_ID,'mat-raclog-estudo');assert.equal(STORAGE_KEY,'matRaclogEstudo.v1.state');

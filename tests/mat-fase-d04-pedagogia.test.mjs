@@ -185,7 +185,7 @@ test('D04-09: correção, classificação de erro, feedback e revisão de MAT-08
  assert.equal(validateProgressBackup(backup(s)).valid,true);
 });
 test('D04-10: os 120 itens, as 30 aulas e os 6 módulos de diagnóstico anteriores permanecem byte a byte em conteúdo',()=>{
- assert.equal(hash(MAT_QUESTIONS.slice(0,120)),'ae301b6c24eb70157cf19b267ae6af9a70a9fa13295aefc685901a6f1edae903');
+ assert.equal(hash(MAT_QUESTIONS.slice(0,120)),'0c23379192430f94a6cfc832d881fc77b87bc16d26c17704c0a2d23b9be832a8');
  assert.equal(hash(Object.fromEntries(Object.entries(MAT_LESSONS).filter(([k])=>k<'MAT-07'))),'28ce16bce00c9d52909077ddf40b0f765ed19ee5e29317c60779770ac9b0d15d');
  assert.equal(hash(Object.fromEntries(Object.entries(MAT_DIAGNOSTICS).filter(([k])=>k<'MAT-07'))),'adc68dc683506a90cde5e864835e212f8729a0cbfc89f6dea9d581b2d2beb313');
 });

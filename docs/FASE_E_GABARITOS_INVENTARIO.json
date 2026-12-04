@@ -1,0 +1,6842 @@
+[
+  {
+    "id": "Q-MAT-01-001-01",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-01-001-02",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-001",
+    "type": "afirmacoes",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Somente I e II."
+  },
+  {
+    "id": "Q-MAT-01-001-03",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "3"
+  },
+  {
+    "id": "Q-MAT-01-001-04",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-001",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-MAT-01-002-01",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-01-002-02",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-002",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "> e >"
+  },
+  {
+    "id": "Q-MAT-01-002-03",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Maior: −6/5; menor: −1,3."
+  },
+  {
+    "id": "Q-MAT-01-002-04",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-002",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-MAT-01-003-01",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-01-003-02",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "−3"
+  },
+  {
+    "id": "Q-MAT-01-003-03",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "R$ 5"
+  },
+  {
+    "id": "Q-MAT-01-003-04",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-003",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "I e II apenas."
+  },
+  {
+    "id": "Q-MAT-01-004-01",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-01-004-02",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-004",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "−6, 6, −12"
+  },
+  {
+    "id": "Q-MAT-01-004-03",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-01-004-04",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "−30"
+  },
+  {
+    "id": "Q-MAT-01-005-01",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-01-005-02",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-005",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "18"
+  },
+  {
+    "id": "Q-MAT-01-005-03",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "R$ 40"
+  },
+  {
+    "id": "Q-MAT-01-005-04",
+    "moduleId": "MAT-01",
+    "subtopicId": "MAT-01-005",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Somente I e II."
+  },
+  {
+    "id": "Q-MAT-02-001-01",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-02-001-02",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "2/3"
+  },
+  {
+    "id": "Q-MAT-02-001-03",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-001",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "1-b, 2-c, 3-a"
+  },
+  {
+    "id": "Q-MAT-02-001-04",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "As taxas são iguais e equivalem a 3/5."
+  },
+  {
+    "id": "Q-MAT-02-002-01",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-02-002-02",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-002",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "2/3"
+  },
+  {
+    "id": "Q-MAT-02-002-03",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-002",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "7; 3"
+  },
+  {
+    "id": "Q-MAT-02-002-04",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "6"
+  },
+  {
+    "id": "Q-MAT-02-003-01",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-02-003-02",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-003",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "0,07 e 0,004"
+  },
+  {
+    "id": "Q-MAT-02-003-03",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "24,735"
+  },
+  {
+    "id": "Q-MAT-02-003-04",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-003",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-MAT-02-004-01",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-02-004-02",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "1/8"
+  },
+  {
+    "id": "Q-MAT-02-004-03",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-004",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Apenas I e II."
+  },
+  {
+    "id": "Q-MAT-02-004-04",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "5/11"
+  },
+  {
+    "id": "Q-MAT-02-005-01",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-02-005-02",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-005",
+    "type": "caso",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "30"
+  },
+  {
+    "id": "Q-MAT-02-005-03",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "60"
+  },
+  {
+    "id": "Q-MAT-02-005-04",
+    "moduleId": "MAT-02",
+    "subtopicId": "MAT-02-005",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-03-001-01",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-03-001-02",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-001",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "8 e 1"
+  },
+  {
+    "id": "Q-MAT-03-001-03",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-001",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "Somente I e III."
+  },
+  {
+    "id": "Q-MAT-03-001-04",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "12"
+  },
+  {
+    "id": "Q-MAT-03-002-01",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-03-002-02",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-002",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "4"
+  },
+  {
+    "id": "Q-MAT-03-002-03",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-002",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-MAT-03-002-04",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-002",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "5 e 6"
+  },
+  {
+    "id": "Q-MAT-03-003-01",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-03-003-02",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-003",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "7.200.000 e 0,0051"
+  },
+  {
+    "id": "Q-MAT-03-003-03",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-003",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "1-b, 2-c, 3-a"
+  },
+  {
+    "id": "Q-MAT-03-003-04",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "6×10⁷"
+  },
+  {
+    "id": "Q-MAT-03-004-01",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-03-004-02",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "17/5"
+  },
+  {
+    "id": "Q-MAT-03-004-03",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-004",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Somente I e III."
+  },
+  {
+    "id": "Q-MAT-03-004-04",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "4"
+  },
+  {
+    "id": "Q-MAT-03-005-01",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-03-005-02",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-005",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "1,2×10⁶"
+  },
+  {
+    "id": "Q-MAT-03-005-03",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "7,44×10⁴"
+  },
+  {
+    "id": "Q-MAT-03-005-04",
+    "moduleId": "MAT-03",
+    "subtopicId": "MAT-03-005",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-MAT-04-001-01",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-04-001-02",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-001",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "72 e 18"
+  },
+  {
+    "id": "Q-MAT-04-001-03",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-001",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Somente I e III."
+  },
+  {
+    "id": "Q-MAT-04-001-04",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "8"
+  },
+  {
+    "id": "Q-MAT-04-002-01",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-04-002-02",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-002",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "1-b, 2-c, 3-a"
+  },
+  {
+    "id": "Q-MAT-04-002-03",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "24"
+  },
+  {
+    "id": "Q-MAT-04-002-04",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-002",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-04-003-01",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-04-003-02",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "120"
+  },
+  {
+    "id": "Q-MAT-04-003-03",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "180"
+  },
+  {
+    "id": "Q-MAT-04-003-04",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-003",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "48 e 9h58"
+  },
+  {
+    "id": "Q-MAT-04-004-01",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-04-004-02",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-004",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "24 e 24"
+  },
+  {
+    "id": "Q-MAT-04-004-03",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "18 kits com 5 pastas e 7 envelopes cada."
+  },
+  {
+    "id": "Q-MAT-04-004-04",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-004",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "Somente I e II."
+  },
+  {
+    "id": "Q-MAT-04-005-01",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-04-005-02",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-005",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "9h00"
+  },
+  {
+    "id": "Q-MAT-04-005-03",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "42 kits, com 2 lápis e 3 canetas cada."
+  },
+  {
+    "id": "Q-MAT-04-005-04",
+    "moduleId": "MAT-04",
+    "subtopicId": "MAT-04-005",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "V, V, V"
+  },
+  {
+    "id": "Q-MAT-05-001-01",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-05-001-02",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "4"
+  },
+  {
+    "id": "Q-MAT-05-001-03",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-001",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-05-001-04",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "102"
+  },
+  {
+    "id": "Q-MAT-05-002-01",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-05-002-02",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-002",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "7 e 10"
+  },
+  {
+    "id": "Q-MAT-05-002-03",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-002",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Somente I e III"
+  },
+  {
+    "id": "Q-MAT-05-002-04",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "−5"
+  },
+  {
+    "id": "Q-MAT-05-003-01",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-05-003-02",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "R$ 1.000"
+  },
+  {
+    "id": "Q-MAT-05-003-03",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-003",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-MAT-05-003-04",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "O valor deveria ficar perto de 10.000 folhas."
+  },
+  {
+    "id": "Q-MAT-05-004-01",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-05-004-02",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-004",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "3n−5 e 16"
+  },
+  {
+    "id": "Q-MAT-05-004-03",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-004",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Somente I e III"
+  },
+  {
+    "id": "Q-MAT-05-004-04",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "20"
+  },
+  {
+    "id": "Q-MAT-05-005-01",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-05-005-02",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-005",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "160 pastas"
+  },
+  {
+    "id": "Q-MAT-05-005-03",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-005",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-c, 2-a, 3-b"
+  },
+  {
+    "id": "Q-MAT-05-005-04",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "28"
+  },
+  {
+    "id": "Q-MAT-06-001-01",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-06-001-02",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "50 km/h"
+  },
+  {
+    "id": "Q-MAT-06-001-03",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-001",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "1-b, 2-a, 3-c"
+  },
+  {
+    "id": "Q-MAT-06-001-04",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "72"
+  },
+  {
+    "id": "Q-MAT-06-002-01",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-06-002-02",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-002",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "15 e 15"
+  },
+  {
+    "id": "Q-MAT-06-002-03",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-002",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-06-002-04",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "60"
+  },
+  {
+    "id": "Q-MAT-06-003-01",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-06-003-02",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "R$ 49"
+  },
+  {
+    "id": "Q-MAT-06-003-03",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-003",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Somente I e III"
+  },
+  {
+    "id": "Q-MAT-06-003-04",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "8 h 45 min"
+  },
+  {
+    "id": "Q-MAT-06-004-01",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-06-004-02",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "8"
+  },
+  {
+    "id": "Q-MAT-06-004-03",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-MAT-06-004-04",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "10 h"
+  },
+  {
+    "id": "Q-MAT-06-005-01",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-06-005-02",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-005",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "R$ 450"
+  },
+  {
+    "id": "Q-MAT-06-005-03",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-005",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "I, II e III"
+  },
+  {
+    "id": "Q-MAT-06-005-04",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "R$ 1.000 e R$ 600"
+  },
+  {
+    "id": "Q-MAT-07-001-01",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-07-001-02",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "R$ 54,00"
+  },
+  {
+    "id": "Q-MAT-07-001-03",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "R$ 65,00"
+  },
+  {
+    "id": "Q-MAT-07-001-04",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-001",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-MAT-07-002-01",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-07-002-02",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-002",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "4 horas"
+  },
+  {
+    "id": "Q-MAT-07-002-03",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "12 dias"
+  },
+  {
+    "id": "Q-MAT-07-002-04",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-002",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Somente I e III"
+  },
+  {
+    "id": "Q-MAT-07-003-01",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-07-003-02",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "300 documentos"
+  },
+  {
+    "id": "Q-MAT-07-003-03",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "6 horas"
+  },
+  {
+    "id": "Q-MAT-07-003-04",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-003",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-07-004-01",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-07-004-02",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 3,
+    "answerText": "9 metros"
+  },
+  {
+    "id": "Q-MAT-07-004-03",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "150 m²"
+  },
+  {
+    "id": "Q-MAT-07-004-04",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-004",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "1-b, 2-c, 3-a"
+  },
+  {
+    "id": "Q-MAT-07-005-01",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-07-005-02",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-005",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "150 e 300"
+  },
+  {
+    "id": "Q-MAT-07-005-03",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "48 km/h"
+  },
+  {
+    "id": "Q-MAT-07-005-04",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-005",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "5 litros"
+  },
+  {
+    "id": "Q-MAT-08-001-01",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-08-001-02",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "24"
+  },
+  {
+    "id": "Q-MAT-08-001-03",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-001",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-08-001-04",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "25%"
+  },
+  {
+    "id": "Q-MAT-08-002-01",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-08-002-02",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-002",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "300 e 90"
+  },
+  {
+    "id": "Q-MAT-08-002-03",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "82 formulários"
+  },
+  {
+    "id": "Q-MAT-08-002-04",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-002",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Somente I e II"
+  },
+  {
+    "id": "Q-MAT-08-003-01",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-08-003-02",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 3,
+    "answerText": "R$ 322,00"
+  },
+  {
+    "id": "Q-MAT-08-003-03",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "R$ 450,00"
+  },
+  {
+    "id": "Q-MAT-08-003-04",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-003",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "1-c, 2-b, 3-a"
+  },
+  {
+    "id": "Q-MAT-08-004-01",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-08-004-02",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "R$ 216,00"
+  },
+  {
+    "id": "Q-MAT-08-004-03",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-MAT-08-004-04",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "R$ 484,00"
+  },
+  {
+    "id": "Q-MAT-08-005-01",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-08-005-02",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-005",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "20%"
+  },
+  {
+    "id": "Q-MAT-08-005-03",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "R$ 180,00"
+  },
+  {
+    "id": "Q-MAT-08-005-04",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-005",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-c, 2-a, 3-b"
+  },
+  {
+    "id": "Q-MAT-09-001-01",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-09-001-02",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "R$ 2.120,00"
+  },
+  {
+    "id": "Q-MAT-09-001-03",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-001",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "Somente I e II"
+  },
+  {
+    "id": "Q-MAT-09-001-04",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "R$ 160,00"
+  },
+  {
+    "id": "Q-MAT-09-002-01",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-09-002-02",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-002",
+    "type": "vfseq",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-MAT-09-002-03",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-002",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "6 meses"
+  },
+  {
+    "id": "Q-MAT-09-002-04",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "R$ 4.000,00"
+  },
+  {
+    "id": "Q-MAT-09-003-01",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-09-003-02",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-003",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "12% e R$ 240"
+  },
+  {
+    "id": "Q-MAT-09-003-03",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "R$ 900,00"
+  },
+  {
+    "id": "Q-MAT-09-003-04",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-003",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "Somente I e III"
+  },
+  {
+    "id": "Q-MAT-09-004-01",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-09-004-02",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 3,
+    "answerText": "R$ 1.880,00"
+  },
+  {
+    "id": "Q-MAT-09-004-03",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "R$ 4.660,00"
+  },
+  {
+    "id": "Q-MAT-09-004-04",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-004",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-b, 2-c, 3-a"
+  },
+  {
+    "id": "Q-MAT-09-005-01",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-09-005-02",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-005",
+    "type": "caso",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "R$ 100,00"
+  },
+  {
+    "id": "Q-MAT-09-005-03",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-005",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "R$ 2.016,00"
+  },
+  {
+    "id": "Q-MAT-09-005-04",
+    "moduleId": "MAT-09",
+    "subtopicId": "MAT-09-005",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-10-001-01",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-10-001-02",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "R$ 10,00"
+  },
+  {
+    "id": "Q-MAT-10-001-03",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-001",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "Somente I e II"
+  },
+  {
+    "id": "Q-MAT-10-001-04",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "R$ 15,25"
+  },
+  {
+    "id": "Q-MAT-10-002-01",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-10-002-02",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-002",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "R$ 1.815 e 1,21"
+  },
+  {
+    "id": "Q-MAT-10-002-03",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-002",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "R$ 2.000,00"
+  },
+  {
+    "id": "Q-MAT-10-002-04",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "R$ 1.389,15"
+  },
+  {
+    "id": "Q-MAT-10-003-01",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-10-003-02",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-003",
+    "type": "vfseq",
+    "difficulty": "media",
+    "answerIndex": 3,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-MAT-10-003-03",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-003",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "R$ 1.944,81"
+  },
+  {
+    "id": "Q-MAT-10-003-04",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "R$ 306,04"
+  },
+  {
+    "id": "Q-MAT-10-004-01",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-10-004-02",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "10,25%"
+  },
+  {
+    "id": "Q-MAT-10-004-03",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-004",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "1-c, 2-a, 3-b"
+  },
+  {
+    "id": "Q-MAT-10-004-04",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "20%"
+  },
+  {
+    "id": "Q-MAT-10-005-01",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-10-005-02",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-005",
+    "type": "caso",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "R$ 2.205,00"
+  },
+  {
+    "id": "Q-MAT-10-005-03",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-005",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "Somente I e II"
+  },
+  {
+    "id": "Q-MAT-10-005-04",
+    "moduleId": "MAT-10",
+    "subtopicId": "MAT-10-005",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "R$ 2.000,00"
+  },
+  {
+    "id": "Q-MAT-11-001-01",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-11-001-02",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "R$ 1.000,00"
+  },
+  {
+    "id": "Q-MAT-11-001-03",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-001",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "divisão por 1,21; R$ 2.000"
+  },
+  {
+    "id": "Q-MAT-11-001-04",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "R$ 4.410,00"
+  },
+  {
+    "id": "Q-MAT-11-002-01",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-11-002-02",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-002",
+    "type": "vfseq",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-MAT-11-002-03",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-002",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "R$ 950,00"
+  },
+  {
+    "id": "Q-MAT-11-002-04",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "R$ 1.880,00"
+  },
+  {
+    "id": "Q-MAT-11-003-01",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-11-003-02",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "R$ 200,00"
+  },
+  {
+    "id": "Q-MAT-11-003-03",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-003",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "Somente I e II"
+  },
+  {
+    "id": "Q-MAT-11-003-04",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "R$ 286,36"
+  },
+  {
+    "id": "Q-MAT-11-004-01",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-11-004-02",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-004",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 3,
+    "answerText": "valor presente líquido (VPL); zero"
+  },
+  {
+    "id": "Q-MAT-11-004-03",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-004",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "10%"
+  },
+  {
+    "id": "Q-MAT-11-004-04",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-MAT-11-005-01",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-11-005-02",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-005",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "R$ 900,00"
+  },
+  {
+    "id": "Q-MAT-11-005-03",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-005",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-b, 2-c, 3-a"
+  },
+  {
+    "id": "Q-MAT-11-005-04",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "R$ 300,00"
+  },
+  {
+    "id": "Q-MAT-12-001-01",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-12-001-02",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 3,
+    "answerText": "3x+7"
+  },
+  {
+    "id": "Q-MAT-12-001-03",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-001",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "4x+6; R$ 34"
+  },
+  {
+    "id": "Q-MAT-12-001-04",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "5x−5"
+  },
+  {
+    "id": "Q-MAT-12-002-01",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-12-002-02",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-002",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "5x+4"
+  },
+  {
+    "id": "Q-MAT-12-002-03",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-002",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-12-002-04",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "x²+2x+8"
+  },
+  {
+    "id": "Q-MAT-12-003-01",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-12-003-02",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "−5x+12"
+  },
+  {
+    "id": "Q-MAT-12-003-03",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-003",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "1-b, 2-c, 3-a"
+  },
+  {
+    "id": "Q-MAT-12-003-04",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-003",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "6x(2x−3); 12x²−18x"
+  },
+  {
+    "id": "Q-MAT-12-004-01",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-12-004-02",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "4x²−12x+9"
+  },
+  {
+    "id": "Q-MAT-12-004-03",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-12-004-04",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "x²+6x+9"
+  },
+  {
+    "id": "Q-MAT-12-005-01",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-12-005-02",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-005",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 3,
+    "answerText": "x+4"
+  },
+  {
+    "id": "Q-MAT-12-005-03",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-005",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "1-c, 2-b, 3-a"
+  },
+  {
+    "id": "Q-MAT-12-005-04",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "17"
+  },
+  {
+    "id": "Q-MAT-13-001-01",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-13-001-02",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "5"
+  },
+  {
+    "id": "Q-MAT-13-001-03",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-001",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-MAT-13-001-04",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "a≠0"
+  },
+  {
+    "id": "Q-MAT-13-002-01",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-13-002-02",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-002",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "9"
+  },
+  {
+    "id": "Q-MAT-13-002-03",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-002",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-MAT-13-002-04",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-002",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "31/5"
+  },
+  {
+    "id": "Q-MAT-13-003-01",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-13-003-02",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-003",
+    "type": "caso",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "R$ 18"
+  },
+  {
+    "id": "Q-MAT-13-003-03",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-003",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-C, 2-A, 3-B"
+  },
+  {
+    "id": "Q-MAT-13-003-04",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-003",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "27 anos"
+  },
+  {
+    "id": "Q-MAT-13-004-01",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-13-004-02",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "x≤6"
+  },
+  {
+    "id": "Q-MAT-13-004-03",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-13-004-04",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "8"
+  },
+  {
+    "id": "Q-MAT-13-005-01",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-13-005-02",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-005",
+    "type": "afirmacoes",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "Somente I e II"
+  },
+  {
+    "id": "Q-MAT-13-005-03",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-005",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "Não existe valor admissível"
+  },
+  {
+    "id": "Q-MAT-13-005-04",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Não existe quantidade inteira de caixas que produza exatamente 41 pacotes."
+  },
+  {
+    "id": "Q-MAT-14-001-01",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-14-001-02",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-001",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "1-C, 2-A, 3-B"
+  },
+  {
+    "id": "Q-MAT-14-001-03",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "2"
+  },
+  {
+    "id": "Q-MAT-14-001-04",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-001",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "2x+3y=31 e x+y=12; x=5 e y=7"
+  },
+  {
+    "id": "Q-MAT-14-002-01",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-14-002-02",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-002",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "(4,6)"
+  },
+  {
+    "id": "Q-MAT-14-002-03",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-002",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-14-002-04",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "7"
+  },
+  {
+    "id": "Q-MAT-14-003-01",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-14-003-02",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-003",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "3x=18; 6"
+  },
+  {
+    "id": "Q-MAT-14-003-03",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-003",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "(4,3)"
+  },
+  {
+    "id": "Q-MAT-14-003-04",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-003",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "1-C, 2-B, 3-A"
+  },
+  {
+    "id": "Q-MAT-14-004-01",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-14-004-02",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-004",
+    "type": "afirmacoes",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Somente I e II"
+  },
+  {
+    "id": "Q-MAT-14-004-03",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, V"
+  },
+  {
+    "id": "Q-MAT-14-004-04",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "k=12"
+  },
+  {
+    "id": "Q-MAT-14-005-01",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-14-005-02",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-005",
+    "type": "caso",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "R$ 2"
+  },
+  {
+    "id": "Q-MAT-14-005-03",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-005",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "R$ 8"
+  },
+  {
+    "id": "Q-MAT-14-005-04",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-005",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-C, 2-A, 3-B"
+  },
+  {
+    "id": "Q-MAT-15-001-01",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-15-001-02",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "{0, 7}"
+  },
+  {
+    "id": "Q-MAT-15-001-03",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-001",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-15-001-04",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "7"
+  },
+  {
+    "id": "Q-MAT-15-002-01",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-15-002-02",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-002",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "0"
+  },
+  {
+    "id": "Q-MAT-15-002-03",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-002",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-MAT-15-002-04",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-002",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "1/2 e 3"
+  },
+  {
+    "id": "Q-MAT-15-003-01",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-15-003-02",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "{5, −1}"
+  },
+  {
+    "id": "Q-MAT-15-003-03",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-003",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-15-003-04",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "{3, −1/2}"
+  },
+  {
+    "id": "Q-MAT-15-004-01",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-15-004-02",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-004",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "1-C, 2-A, 3-B"
+  },
+  {
+    "id": "Q-MAT-15-004-03",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-004",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "−3; −10"
+  },
+  {
+    "id": "Q-MAT-15-004-04",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-004",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-MAT-15-005-01",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-15-005-02",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-005",
+    "type": "caso",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "36 m²"
+  },
+  {
+    "id": "Q-MAT-15-005-03",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-005",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "32"
+  },
+  {
+    "id": "Q-MAT-15-005-04",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-005",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-MAT-16-001-01",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-16-001-02",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "{1, 2, 5}"
+  },
+  {
+    "id": "Q-MAT-16-001-03",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-001",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-C, 2-B, 3-A"
+  },
+  {
+    "id": "Q-MAT-16-001-04",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "n=3; R$ 25"
+  },
+  {
+    "id": "Q-MAT-16-002-01",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-16-002-02",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-002",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "R$ 12; R$ 4"
+  },
+  {
+    "id": "Q-MAT-16-002-03",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-002",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-16-002-04",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-002",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "19"
+  },
+  {
+    "id": "Q-MAT-16-003-01",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-16-003-02",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "3"
+  },
+  {
+    "id": "Q-MAT-16-003-03",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "6"
+  },
+  {
+    "id": "Q-MAT-16-003-04",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-003",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-MAT-16-004-01",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-16-004-02",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "(2, −1)"
+  },
+  {
+    "id": "Q-MAT-16-004-03",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-004",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-MAT-16-004-04",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "F, V, V"
+  },
+  {
+    "id": "Q-MAT-16-005-01",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-16-005-02",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-005",
+    "type": "caso",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "R$ 55"
+  },
+  {
+    "id": "Q-MAT-16-005-03",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-005",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "3; 5; 23"
+  },
+  {
+    "id": "Q-MAT-16-005-04",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "R$ 37"
+  },
+  {
+    "id": "Q-MAT-17-001-01",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-17-001-02",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-001",
+    "type": "vfseq",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "V, V, V"
+  },
+  {
+    "id": "Q-MAT-17-001-03",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "59"
+  },
+  {
+    "id": "Q-MAT-17-001-04",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-001",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "I e II, somente"
+  },
+  {
+    "id": "Q-MAT-17-002-01",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-17-002-02",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-002",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "34"
+  },
+  {
+    "id": "Q-MAT-17-002-03",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-002",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-MAT-17-002-04",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "57"
+  },
+  {
+    "id": "Q-MAT-17-003-01",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-17-003-02",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-003",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "100"
+  },
+  {
+    "id": "Q-MAT-17-003-03",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-003",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "336"
+  },
+  {
+    "id": "Q-MAT-17-003-04",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "204"
+  },
+  {
+    "id": "Q-MAT-17-004-01",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-17-004-02",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "162"
+  },
+  {
+    "id": "Q-MAT-17-004-03",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-MAT-17-004-04",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "8"
+  },
+  {
+    "id": "Q-MAT-17-005-01",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-17-005-02",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-005",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "2; 45"
+  },
+  {
+    "id": "Q-MAT-17-005-03",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "155"
+  },
+  {
+    "id": "Q-MAT-17-005-04",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-005",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-MAT-18-001-01",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-18-001-02",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 3,
+    "answerText": "35 m"
+  },
+  {
+    "id": "Q-MAT-18-001-03",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-001",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-18-001-04",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "3,75 m"
+  },
+  {
+    "id": "Q-MAT-18-002-01",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-18-002-02",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-002",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 3,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-MAT-18-002-03",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-002",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "120 L"
+  },
+  {
+    "id": "Q-MAT-18-002-04",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-002",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "I e II, somente"
+  },
+  {
+    "id": "Q-MAT-18-003-01",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-18-003-02",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "165 min"
+  },
+  {
+    "id": "Q-MAT-18-003-03",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "105 min"
+  },
+  {
+    "id": "Q-MAT-18-003-04",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-003",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-18-004-01",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-18-004-02",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-004",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "5.000; 20.000"
+  },
+  {
+    "id": "Q-MAT-18-004-03",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-004",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "7,5 m²"
+  },
+  {
+    "id": "Q-MAT-18-004-04",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "5 caixas"
+  },
+  {
+    "id": "Q-MAT-18-005-01",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-18-005-02",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-005",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "48 km/h"
+  },
+  {
+    "id": "Q-MAT-18-005-03",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-005",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-MAT-18-005-04",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "40 km/h"
+  },
+  {
+    "id": "Q-MAT-19-001-01",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-19-001-02",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-001",
+    "type": "vfseq",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "V, V, V"
+  },
+  {
+    "id": "Q-MAT-19-001-03",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "30"
+  },
+  {
+    "id": "Q-MAT-19-001-04",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-001",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "I, II e III"
+  },
+  {
+    "id": "Q-MAT-19-002-01",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-19-002-02",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-002",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "70°"
+  },
+  {
+    "id": "Q-MAT-19-002-03",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-002",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-19-002-04",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "80°"
+  },
+  {
+    "id": "Q-MAT-19-003-01",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-19-003-02",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-003",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "12"
+  },
+  {
+    "id": "Q-MAT-19-003-03",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-003",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "150 cm²"
+  },
+  {
+    "id": "Q-MAT-19-003-04",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-003",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-MAT-19-004-01",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-19-004-02",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "12 cm"
+  },
+  {
+    "id": "Q-MAT-19-004-03",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "8 m"
+  },
+  {
+    "id": "Q-MAT-19-004-04",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-19-005-01",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-19-005-02",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-005",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "1-C, 2-A, 3-B"
+  },
+  {
+    "id": "Q-MAT-19-005-03",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-005",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "√277 cm"
+  },
+  {
+    "id": "Q-MAT-19-005-04",
+    "moduleId": "MAT-19",
+    "subtopicId": "MAT-19-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "57 m"
+  },
+  {
+    "id": "Q-MAT-20-001-01",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-20-001-02",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-001",
+    "type": "afirmacoes",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-MAT-20-001-03",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-001",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-MAT-20-001-04",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1.260°"
+  },
+  {
+    "id": "Q-MAT-20-002-01",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-20-002-02",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-002",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "36 m²"
+  },
+  {
+    "id": "Q-MAT-20-002-03",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-002",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "V, V, V"
+  },
+  {
+    "id": "Q-MAT-20-002-04",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "96 m²"
+  },
+  {
+    "id": "Q-MAT-20-003-01",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-20-003-02",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-003",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "55"
+  },
+  {
+    "id": "Q-MAT-20-003-03",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-003",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-MAT-20-003-04",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "84 m²"
+  },
+  {
+    "id": "Q-MAT-20-004-01",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-20-004-02",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-004",
+    "type": "vfseq",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-20-004-03",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-004",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "12π cm²"
+  },
+  {
+    "id": "Q-MAT-20-004-04",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "4π+8 m"
+  },
+  {
+    "id": "Q-MAT-20-005-01",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-20-005-02",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-005",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "138 m²"
+  },
+  {
+    "id": "Q-MAT-20-005-03",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-005",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-MAT-20-005-04",
+    "moduleId": "MAT-20",
+    "subtopicId": "MAT-20-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "80−4π m²"
+  },
+  {
+    "id": "Q-MAT-21-001-01",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-21-001-02",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "120 cm³"
+  },
+  {
+    "id": "Q-MAT-21-001-03",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "1.920 L"
+  },
+  {
+    "id": "Q-MAT-21-001-04",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-001",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-MAT-21-002-01",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-21-002-02",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-002",
+    "type": "vfseq",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-21-002-03",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-002",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "200π cm³"
+  },
+  {
+    "id": "Q-MAT-21-002-04",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-002",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "8 e 9"
+  },
+  {
+    "id": "Q-MAT-21-003-01",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-21-003-02",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-003",
+    "type": "afirmacoes",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-MAT-21-003-03",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "24π cm³"
+  },
+  {
+    "id": "Q-MAT-21-003-04",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-003",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-C, 2-B, 3-A"
+  },
+  {
+    "id": "Q-MAT-21-004-01",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-21-004-02",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-004",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "1-C, 2-A, 3-B"
+  },
+  {
+    "id": "Q-MAT-21-004-03",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-21-004-04",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-004",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "33π cm²"
+  },
+  {
+    "id": "Q-MAT-21-005-01",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-21-005-02",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-005",
+    "type": "caso",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "1.500 L"
+  },
+  {
+    "id": "Q-MAT-21-005-03",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-005",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "420 L e 780 L"
+  },
+  {
+    "id": "Q-MAT-21-005-04",
+    "moduleId": "MAT-21",
+    "subtopicId": "MAT-21-005",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-MAT-22-001-01",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-22-001-02",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-001",
+    "type": "vfseq",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-22-001-03",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "80%"
+  },
+  {
+    "id": "Q-MAT-22-001-04",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-001",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "20 pontos percentuais"
+  },
+  {
+    "id": "Q-MAT-22-002-01",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-22-002-02",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-002",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "1-A, 2-B, 3-C"
+  },
+  {
+    "id": "Q-MAT-22-002-03",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-002",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "I, II e III"
+  },
+  {
+    "id": "Q-MAT-22-002-04",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-002",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "85 e 5"
+  },
+  {
+    "id": "Q-MAT-22-003-01",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-22-003-02",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-003",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "40% e 60"
+  },
+  {
+    "id": "Q-MAT-22-003-03",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "144"
+  },
+  {
+    "id": "Q-MAT-22-003-04",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-003",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-22-004-01",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-22-004-02",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "15%"
+  },
+  {
+    "id": "Q-MAT-22-004-03",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-004",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-MAT-22-004-04",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-004",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "1-A, 2-C, 3-B"
+  },
+  {
+    "id": "Q-MAT-22-005-01",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-22-005-02",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-005",
+    "type": "caso",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "30"
+  },
+  {
+    "id": "Q-MAT-22-005-03",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-005",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "60 processos"
+  },
+  {
+    "id": "Q-MAT-22-005-04",
+    "moduleId": "MAT-22",
+    "subtopicId": "MAT-22-005",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-23-001-01",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-23-001-02",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-001",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "1-A, 2-B, 3-C"
+  },
+  {
+    "id": "Q-MAT-23-001-03",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "A amostra corresponde a 9% da população, mas pode sofrer viés por excluir outros turnos."
+  },
+  {
+    "id": "Q-MAT-23-001-04",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-001",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-MAT-23-002-01",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-23-002-02",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-002",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "7,8 e 5"
+  },
+  {
+    "id": "Q-MAT-23-002-03",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "15 relatórios"
+  },
+  {
+    "id": "Q-MAT-23-002-04",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-002",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "20"
+  },
+  {
+    "id": "Q-MAT-23-003-01",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-23-003-02",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-003",
+    "type": "vfseq",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-23-003-03",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "6 e 3"
+  },
+  {
+    "id": "Q-MAT-23-003-04",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-003",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-MAT-23-004-01",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-23-004-02",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "18 minutos"
+  },
+  {
+    "id": "Q-MAT-23-004-03",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-23-004-04",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "8/3"
+  },
+  {
+    "id": "Q-MAT-23-005-01",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-23-005-02",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-005",
+    "type": "caso",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "11 minutos"
+  },
+  {
+    "id": "Q-MAT-23-005-03",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-005",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-MAT-23-005-04",
+    "moduleId": "MAT-23",
+    "subtopicId": "MAT-23-005",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "84%"
+  },
+  {
+    "id": "Q-MAT-24-001-01",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-24-001-02",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "8 opções"
+  },
+  {
+    "id": "Q-MAT-24-001-03",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "30"
+  },
+  {
+    "id": "Q-MAT-24-001-04",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-001",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-24-002-01",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-24-002-02",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-002",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "15 e 30"
+  },
+  {
+    "id": "Q-MAT-24-002-03",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "35"
+  },
+  {
+    "id": "Q-MAT-24-002-04",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-002",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-MAT-24-003-01",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-24-003-02",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-003",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "1-a, 2-c, 3-b"
+  },
+  {
+    "id": "Q-MAT-24-003-03",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-003",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "2 resultados"
+  },
+  {
+    "id": "Q-MAT-24-003-04",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-003",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-MAT-24-004-01",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-MAT-24-004-02",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "30%"
+  },
+  {
+    "id": "Q-MAT-24-004-03",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "7/8"
+  },
+  {
+    "id": "Q-MAT-24-004-04",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-004",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "I, II e III"
+  },
+  {
+    "id": "Q-MAT-24-005-01",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-MAT-24-005-02",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-005",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "3/10 e 9/25"
+  },
+  {
+    "id": "Q-MAT-24-005-03",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "8/15"
+  },
+  {
+    "id": "Q-MAT-24-005-04",
+    "moduleId": "MAT-24",
+    "subtopicId": "MAT-24-005",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-RAC-01-001-01",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-01-001-02",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-001",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "1-C, 2-A, 3-B"
+  },
+  {
+    "id": "Q-RAC-01-001-03",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Uma"
+  },
+  {
+    "id": "Q-RAC-01-001-04",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-001",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-RAC-01-002-01",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-01-002-02",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-002",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "p∧q"
+  },
+  {
+    "id": "Q-RAC-01-002-03",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-002",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-01-002-04",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-002",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "negação; conjunção"
+  },
+  {
+    "id": "Q-RAC-01-003-01",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-01-003-02",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 3,
+    "answerText": "V e V"
+  },
+  {
+    "id": "Q-RAC-01-003-03",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-003",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-RAC-01-003-04",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Não saber seu valor não altera o modelo: p terá V ou F no contexto definido."
+  },
+  {
+    "id": "Q-RAC-01-004-01",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-01-004-02",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-004",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "¬p∧q"
+  },
+  {
+    "id": "Q-RAC-01-004-03",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-004",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-C, 2-A, 3-B"
+  },
+  {
+    "id": "Q-RAC-01-004-04",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "V, V, V"
+  },
+  {
+    "id": "Q-RAC-01-005-01",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-01-005-02",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-005",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "¬p∧¬q"
+  },
+  {
+    "id": "Q-RAC-01-005-03",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-005",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Apenas I e III"
+  },
+  {
+    "id": "Q-RAC-01-005-04",
+    "moduleId": "RAC-01",
+    "subtopicId": "RAC-01-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "p∧¬q, com p=V e q=F"
+  },
+  {
+    "id": "Q-RAC-02-001-01",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-02-001-02",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-001",
+    "type": "vfseq",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "V, V, V"
+  },
+  {
+    "id": "Q-RAC-02-001-03",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-001",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-RAC-02-001-04",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "O protocolo não foi recebido ou a autenticação não foi validada."
+  },
+  {
+    "id": "Q-RAC-02-002-01",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-02-002-02",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-002",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "F, porque a exclusiva exige valores diferentes."
+  },
+  {
+    "id": "Q-RAC-02-002-03",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-002",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "V, V, V"
+  },
+  {
+    "id": "Q-RAC-02-002-04",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-002",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "(p∨q)∧¬(p∧q); F"
+  },
+  {
+    "id": "Q-RAC-02-003-01",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-02-003-02",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 3,
+    "answerText": "p=V, q=F"
+  },
+  {
+    "id": "Q-RAC-02-003-03",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-003",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-RAC-02-003-04",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "Cadastro aprovado, documentação incompleta."
+  },
+  {
+    "id": "Q-RAC-02-004-01",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-02-004-02",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-004",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "iguais; (p→q)∧(q→p)"
+  },
+  {
+    "id": "Q-RAC-02-004-03",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "V, V, V"
+  },
+  {
+    "id": "Q-RAC-02-004-04",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "(p→q)∧(q→p)"
+  },
+  {
+    "id": "Q-RAC-02-005-01",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-02-005-02",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-005",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "1-C, 2-B, 3-A"
+  },
+  {
+    "id": "Q-RAC-02-005-03",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-005",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Apenas I e III"
+  },
+  {
+    "id": "Q-RAC-02-005-04",
+    "moduleId": "RAC-02",
+    "subtopicId": "RAC-02-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "p→q"
+  },
+  {
+    "id": "Q-RAC-03-001-01",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-03-001-02",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-001",
+    "type": "vfseq",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-03-001-03",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-001",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "1-A, 2-B, 3-C"
+  },
+  {
+    "id": "Q-RAC-03-001-04",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "(V,F) e (F,V)"
+  },
+  {
+    "id": "Q-RAC-03-002-01",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-03-002-02",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-002",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "16 linhas"
+  },
+  {
+    "id": "Q-RAC-03-002-03",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-002",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-03-002-04",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Três"
+  },
+  {
+    "id": "Q-RAC-03-003-01",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-03-003-02",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-003",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "tautologia; contradição; contingência"
+  },
+  {
+    "id": "Q-RAC-03-003-03",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-003",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-RAC-03-003-04",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-003",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-C, 2-A, 3-B"
+  },
+  {
+    "id": "Q-RAC-03-004-01",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-03-004-02",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "V e F"
+  },
+  {
+    "id": "Q-RAC-03-004-03",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-03-004-04",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-004",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "(¬p∨¬q)∨r; F"
+  },
+  {
+    "id": "Q-RAC-03-005-01",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-03-005-02",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-005",
+    "type": "caso",
+    "difficulty": "media",
+    "answerIndex": 3,
+    "answerText": "p=F, q=V"
+  },
+  {
+    "id": "Q-RAC-03-005-03",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-005",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-RAC-03-005-04",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-005",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-B, 2-A, 3-C"
+  },
+  {
+    "id": "Q-RAC-04-001-01",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-04-001-02",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-001",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "¬p∨¬q; ¬p∧¬q"
+  },
+  {
+    "id": "Q-RAC-04-001-03",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-001",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-04-001-04",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-001",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "(¬p∨¬q)∧¬r"
+  },
+  {
+    "id": "Q-RAC-04-002-01",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-04-002-02",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-002",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "O sistema não foi aberto ou houve servidor presente."
+  },
+  {
+    "id": "Q-RAC-04-002-03",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-002",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "Apenas I"
+  },
+  {
+    "id": "Q-RAC-04-002-04",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-002",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-04-003-01",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-04-003-02",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-003",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-RAC-04-003-03",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Se o cadastro não está regular, então não houve autorização."
+  },
+  {
+    "id": "Q-RAC-04-003-04",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-003",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-04-004-01",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-04-004-02",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-004",
+    "type": "vfseq",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-04-004-03",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-004",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "(p∧¬q)∨(¬p∧q)"
+  },
+  {
+    "id": "Q-RAC-04-004-04",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-004",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "iguais; diferentes"
+  },
+  {
+    "id": "Q-RAC-04-005-01",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-04-005-02",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-005",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "p"
+  },
+  {
+    "id": "Q-RAC-04-005-03",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-005",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-C, 2-A, 3-B"
+  },
+  {
+    "id": "Q-RAC-04-005-04",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "p∧r"
+  },
+  {
+    "id": "Q-RAC-05-001-01",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-05-001-02",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "O documento não foi enviado E não foi recebido."
+  },
+  {
+    "id": "Q-RAC-05-001-03",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-001",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-05-001-04",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Cadastro inativo ou assinatura inválida, admitindo que ambas falhem."
+  },
+  {
+    "id": "Q-RAC-05-002-01",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-05-002-02",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-002",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "p∧¬q; diferentes"
+  },
+  {
+    "id": "Q-RAC-05-002-03",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-002",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Somente I e II"
+  },
+  {
+    "id": "Q-RAC-05-002-04",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Cadastro liberado e documentação inválida."
+  },
+  {
+    "id": "Q-RAC-05-003-01",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-05-003-02",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "∀x∈D, x é par"
+  },
+  {
+    "id": "Q-RAC-05-003-03",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-003",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-RAC-05-003-04",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-003",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-05-004-01",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-05-004-02",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Pelo menos um formulário não foi assinado."
+  },
+  {
+    "id": "Q-RAC-05-004-03",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-004",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "∃x ¬P(x); ∀x ¬P(x)"
+  },
+  {
+    "id": "Q-RAC-05-004-04",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "A existência de um único pedido aprovado."
+  },
+  {
+    "id": "Q-RAC-05-005-01",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-05-005-02",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-005",
+    "type": "vfseq",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-RAC-05-005-03",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-005",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Somente I e II"
+  },
+  {
+    "id": "Q-RAC-05-005-04",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Existe contrato que não foi assinado e não foi arquivado."
+  },
+  {
+    "id": "Q-RAC-06-001-01",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-06-001-02",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "Há registro."
+  },
+  {
+    "id": "Q-RAC-06-001-03",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-001",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-C, 2-A, 3-B"
+  },
+  {
+    "id": "Q-RAC-06-001-04",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "As premissas são “documentação completa” e “norma determina o deferimento”; a conclusão é “pedido deve ser deferido”."
+  },
+  {
+    "id": "Q-RAC-06-002-01",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-06-002-02",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-002",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "válido; sólido"
+  },
+  {
+    "id": "Q-RAC-06-002-03",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-002",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-RAC-06-002-04",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Válido na forma, mas não sólido se a primeira premissa for falsa."
+  },
+  {
+    "id": "Q-RAC-06-003-01",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-06-003-02",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "p→q e p"
+  },
+  {
+    "id": "Q-RAC-06-003-03",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-003",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-06-003-04",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "O sistema não foi acessado."
+  },
+  {
+    "id": "Q-RAC-06-004-01",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-06-004-02",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-004",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-RAC-06-004-03",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-004",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Somente III"
+  },
+  {
+    "id": "Q-RAC-06-004-04",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "É inválido por afirmação do consequente: parecer favorável pode existir sem deferimento."
+  },
+  {
+    "id": "Q-RAC-06-005-01",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-06-005-02",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-005",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "p=F, q=V"
+  },
+  {
+    "id": "Q-RAC-06-005-03",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-005",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-RAC-06-005-04",
+    "moduleId": "RAC-06",
+    "subtopicId": "RAC-06-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Válido: não existe atribuição com ambas as premissas V e q falsa."
+  },
+  {
+    "id": "Q-RAC-07-001-01",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-07-001-02",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "{2}∈A"
+  },
+  {
+    "id": "Q-RAC-07-001-03",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-001",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Somente I e II"
+  },
+  {
+    "id": "Q-RAC-07-001-04",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "A⊆B, mas B não é subconjunto de A."
+  },
+  {
+    "id": "Q-RAC-07-002-01",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-07-002-02",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-002",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "{2,4}; {1}"
+  },
+  {
+    "id": "Q-RAC-07-002-03",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-002",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-07-002-04",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-002",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-C, 2-B, 3-A"
+  },
+  {
+    "id": "Q-RAC-07-003-01",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-07-003-02",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "{b,d}"
+  },
+  {
+    "id": "Q-RAC-07-003-03",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-003",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Somente I e II"
+  },
+  {
+    "id": "Q-RAC-07-003-04",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "{5,7}"
+  },
+  {
+    "id": "Q-RAC-07-004-01",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-07-004-02",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "12"
+  },
+  {
+    "id": "Q-RAC-07-004-03",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-004",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "I, II e III"
+  },
+  {
+    "id": "Q-RAC-07-004-04",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "6"
+  },
+  {
+    "id": "Q-RAC-07-005-01",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-07-005-02",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-005",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "18"
+  },
+  {
+    "id": "Q-RAC-07-005-03",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-005",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "22; 37"
+  },
+  {
+    "id": "Q-RAC-07-005-04",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "59"
+  },
+  {
+    "id": "Q-RAC-08-001-01",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-08-001-02",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "12"
+  },
+  {
+    "id": "Q-RAC-08-001-03",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-001",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-08-001-04",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "25,50"
+  },
+  {
+    "id": "Q-RAC-08-002-01",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-08-002-02",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-002",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "243"
+  },
+  {
+    "id": "Q-RAC-08-002-03",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-002",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "36; 49"
+  },
+  {
+    "id": "Q-RAC-08-002-04",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "30"
+  },
+  {
+    "id": "Q-RAC-08-003-01",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-08-003-02",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "U"
+  },
+  {
+    "id": "Q-RAC-08-003-03",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-003",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-RAC-08-003-04",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "R"
+  },
+  {
+    "id": "Q-RAC-08-004-01",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-08-004-02",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "20"
+  },
+  {
+    "id": "Q-RAC-08-004-03",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-004",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "10; 11; 16"
+  },
+  {
+    "id": "Q-RAC-08-004-04",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "28"
+  },
+  {
+    "id": "Q-RAC-08-005-01",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-08-005-02",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-005",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "40"
+  },
+  {
+    "id": "Q-RAC-08-005-03",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-005",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, V"
+  },
+  {
+    "id": "Q-RAC-08-005-04",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "34"
+  },
+  {
+    "id": "Q-RAC-09-001-01",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-09-001-02",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "A, B, D, C"
+  },
+  {
+    "id": "Q-RAC-09-001-03",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-001",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Somente I e II"
+  },
+  {
+    "id": "Q-RAC-09-001-04",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "Paulo, Marta, Joana, Rita"
+  },
+  {
+    "id": "Q-RAC-09-002-01",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-09-002-02",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-002",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "2 e 4"
+  },
+  {
+    "id": "Q-RAC-09-002-03",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-002",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "V, F, V"
+  },
+  {
+    "id": "Q-RAC-09-002-04",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-002",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "1-Y, 2-Z, 3-X"
+  },
+  {
+    "id": "Q-RAC-09-003-01",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-09-003-02",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-003",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "(3,2)"
+  },
+  {
+    "id": "Q-RAC-09-003-03",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "(3,3), oeste"
+  },
+  {
+    "id": "Q-RAC-09-003-04",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-003",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "Somente I e II"
+  },
+  {
+    "id": "Q-RAC-09-004-01",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-09-004-02",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-004",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "1-C, 2-B, 3-A"
+  },
+  {
+    "id": "Q-RAC-09-004-03",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-09-004-04",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "6"
+  },
+  {
+    "id": "Q-RAC-09-005-01",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-09-005-02",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-005",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "2 e 4"
+  },
+  {
+    "id": "Q-RAC-09-005-03",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-005",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Somente I e II"
+  },
+  {
+    "id": "Q-RAC-09-005-04",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "A, D, C, E, B"
+  },
+  {
+    "id": "Q-RAC-10-001-01",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-10-001-02",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-001",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "1-Y, 2-Z, 3-X"
+  },
+  {
+    "id": "Q-RAC-10-001-03",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-001",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Arquivo"
+  },
+  {
+    "id": "Q-RAC-10-001-04",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "D"
+  },
+  {
+    "id": "Q-RAC-10-002-01",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-10-002-02",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-002",
+    "type": "vfseq",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-10-002-03",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-002",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Quarta"
+  },
+  {
+    "id": "Q-RAC-10-002-04",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "3"
+  },
+  {
+    "id": "Q-RAC-10-003-01",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-10-003-02",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-003",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "azul; verde"
+  },
+  {
+    "id": "Q-RAC-10-003-03",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-003",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Somente I e III"
+  },
+  {
+    "id": "Q-RAC-10-003-04",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "Quinta"
+  },
+  {
+    "id": "Q-RAC-10-004-01",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-10-004-02",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "R é verdadeira."
+  },
+  {
+    "id": "Q-RAC-10-004-03",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-004",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-RAC-10-004-04",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-10-005-01",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-10-005-02",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-005",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "Quarta"
+  },
+  {
+    "id": "Q-RAC-10-005-03",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-005",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Somente I e III"
+  },
+  {
+    "id": "Q-RAC-10-005-04",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "A terça, B quarta, C segunda, D quinta"
+  },
+  {
+    "id": "Q-RAC-11-001-01",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-11-001-02",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-001",
+    "type": "caso",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "19 anos"
+  },
+  {
+    "id": "Q-RAC-11-001-03",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-001",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "I, II e III"
+  },
+  {
+    "id": "Q-RAC-11-001-04",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-001",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "31 anos"
+  },
+  {
+    "id": "Q-RAC-11-002-01",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-11-002-02",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-002",
+    "type": "vfseq",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-11-002-03",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-002",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "1-A, 2-B, 3-C"
+  },
+  {
+    "id": "Q-RAC-11-002-04",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "A=18, B=12, C=14"
+  },
+  {
+    "id": "Q-RAC-11-003-01",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-11-003-02",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-003",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "60"
+  },
+  {
+    "id": "Q-RAC-11-003-03",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "120"
+  },
+  {
+    "id": "Q-RAC-11-003-04",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-003",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "32 unidades"
+  },
+  {
+    "id": "Q-RAC-11-004-01",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-11-004-02",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "9"
+  },
+  {
+    "id": "Q-RAC-11-004-03",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-11-004-04",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "21"
+  },
+  {
+    "id": "Q-RAC-11-005-01",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-11-005-02",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-005",
+    "type": "afirmacoes",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Somente I e II"
+  },
+  {
+    "id": "Q-RAC-11-005-03",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-005",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-RAC-11-005-04",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "x=12, y=8"
+  },
+  {
+    "id": "Q-RAC-12-001-01",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-12-001-02",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-001",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "12"
+  },
+  {
+    "id": "Q-RAC-12-001-03",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "36"
+  },
+  {
+    "id": "Q-RAC-12-001-04",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-001",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "24"
+  },
+  {
+    "id": "Q-RAC-12-002-01",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-12-002-02",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-002",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "7/10"
+  },
+  {
+    "id": "Q-RAC-12-002-03",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-002",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "I, II e III"
+  },
+  {
+    "id": "Q-RAC-12-002-04",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "1/3"
+  },
+  {
+    "id": "Q-RAC-12-003-01",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-12-003-02",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-003",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-RAC-12-003-03",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "16"
+  },
+  {
+    "id": "Q-RAC-12-003-04",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-003",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "48"
+  },
+  {
+    "id": "Q-RAC-12-004-01",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-12-004-02",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-004",
+    "type": "vfseq",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-12-004-03",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "4/7"
+  },
+  {
+    "id": "Q-RAC-12-004-04",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-004",
+    "type": "classica",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "15/56"
+  },
+  {
+    "id": "Q-RAC-12-005-01",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-12-005-02",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-005",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "8"
+  },
+  {
+    "id": "Q-RAC-12-005-03",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-005",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-RAC-12-005-04",
+    "moduleId": "RAC-12",
+    "subtopicId": "RAC-12-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "30"
+  },
+  {
+    "id": "Q-RAC-13-001-01",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-13-001-02",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Não houve autorização"
+  },
+  {
+    "id": "Q-RAC-13-001-03",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-001",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Apenas I e II"
+  },
+  {
+    "id": "Q-RAC-13-001-04",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Capacitação não concluída e credencial concedida"
+  },
+  {
+    "id": "Q-RAC-13-002-01",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-13-002-02",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-002",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "conferida"
+  },
+  {
+    "id": "Q-RAC-13-002-03",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-002",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, F, F"
+  },
+  {
+    "id": "Q-RAC-13-002-04",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "A=F, B=F, C=F"
+  },
+  {
+    "id": "Q-RAC-13-003-01",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-13-003-02",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-003",
+    "type": "associacao",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "1-X, 2-Y, 3-Z"
+  },
+  {
+    "id": "Q-RAC-13-003-03",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-003",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "answerIndex": 1,
+    "answerText": "Somente I e II"
+  },
+  {
+    "id": "Q-RAC-13-003-04",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "Não é possível determinar uma única caixa"
+  },
+  {
+    "id": "Q-RAC-13-004-01",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-13-004-02",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Nenhum técnico do setor A entrou na sala C"
+  },
+  {
+    "id": "Q-RAC-13-004-03",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-004",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "F, V, V"
+  },
+  {
+    "id": "Q-RAC-13-004-04",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "Ela produz alguém simultaneamente em B e fora de B"
+  },
+  {
+    "id": "Q-RAC-13-005-01",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-13-005-02",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-005",
+    "type": "afirmacoes",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Somente I e II"
+  },
+  {
+    "id": "Q-RAC-13-005-03",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "Ana verdadeira e Beto mentiroso"
+  },
+  {
+    "id": "Q-RAC-13-005-04",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Exatamente um é verdadeiro, mas não se sabe qual"
+  },
+  {
+    "id": "Q-RAC-14-001-01",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-001",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-14-001-02",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-001",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Superior esquerdo"
+  },
+  {
+    "id": "Q-RAC-14-001-03",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-001",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, V"
+  },
+  {
+    "id": "Q-RAC-14-001-04",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-001",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "Esquerda"
+  },
+  {
+    "id": "Q-RAC-14-002-01",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-002",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-14-002-02",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-002",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "(−4,−5)"
+  },
+  {
+    "id": "Q-RAC-14-002-03",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-002",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "1-C, 2-A, 3-B"
+  },
+  {
+    "id": "Q-RAC-14-002-04",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-002",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "(2,5)"
+  },
+  {
+    "id": "Q-RAC-14-003-01",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-003",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-14-003-02",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-003",
+    "type": "caso",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "(2,4)"
+  },
+  {
+    "id": "Q-RAC-14-003-03",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-003",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, V"
+  },
+  {
+    "id": "Q-RAC-14-003-04",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-003",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "5 unidades"
+  },
+  {
+    "id": "Q-RAC-14-004-01",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-004",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 1,
+    "answerText": "Errado"
+  },
+  {
+    "id": "Q-RAC-14-004-02",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-004",
+    "type": "classica",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "7"
+  },
+  {
+    "id": "Q-RAC-14-004-03",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-004",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "1-B, 2-C, 3-A"
+  },
+  {
+    "id": "Q-RAC-14-004-04",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-004",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 2,
+    "answerText": "15"
+  },
+  {
+    "id": "Q-RAC-14-005-01",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-005",
+    "type": "ce",
+    "difficulty": "media",
+    "answerIndex": 0,
+    "answerText": "Certo"
+  },
+  {
+    "id": "Q-RAC-14-005-02",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-005",
+    "type": "lacunas",
+    "difficulty": "media",
+    "answerIndex": 2,
+    "answerText": "36"
+  },
+  {
+    "id": "Q-RAC-14-005-03",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-005",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "answerIndex": 0,
+    "answerText": "V, V, F"
+  },
+  {
+    "id": "Q-RAC-14-005-04",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-005",
+    "type": "caso",
+    "difficulty": "dificil",
+    "answerIndex": 3,
+    "answerText": "23"
+  }
+]

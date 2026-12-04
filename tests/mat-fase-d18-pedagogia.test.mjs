@@ -181,10 +181,10 @@ test('D18-11: diagnóstico, aula, sessão completa, erro, autoavaliação, backu
 });
 
 test('D18-12: preservar 680 anteriores, MAT integral, identidades e UI global',()=>{
- assert.equal(MAT_QUESTIONS.length,480);assert.equal(hash(MAT_QUESTIONS),'4a4ee83d2d833cf1cb38eb458bd9238aa5af29760eceaea1cf828ee541d46a53');
+ assert.equal(MAT_QUESTIONS.length,480);assert.equal(hash(MAT_QUESTIONS),'ebf197ba94f5fa646c3271d390cbdea9b06cb8881ba35eebd44d8bef895fef55');
  assert.equal(Object.keys(MAT_LESSONS).length,120);assert.equal(hash(MAT_LESSONS),'5e378a7b379b378ebcb035515694230baeadb2c9f103a235b1ad6c9d2bb71771');
  assert.equal(Object.keys(MAT_DIAGNOSTICS).length,24);assert.equal(hash(MAT_DIAGNOSTICS),'e9724048c28a3010ace58e275e011292dd46eecc7d6db5db7162e1fcf0048db2');
- assert.equal(hash(RAC_QUESTIONS.slice(0,200)),'e4a4eb28b544f483f3e38481d5693c870d1f86b69c780a0d208ab29cf7a4aeef');
+ assert.equal(hash(RAC_QUESTIONS.slice(0,200)),'cae9f65b7cbb447b16b6937d620be23abd2468e279b22c66098c6d208499f921');
  assert.equal(hash(Object.fromEntries(Object.entries(RAC_LESSONS).filter(([id])=>id<'RAC-11'))),'1d5c0c322513a135079e3f956923fd28bb9d053be88ea407d2749f0a010ed5e8');
  assert.equal(hash(Object.fromEntries(Object.entries(RAC_DIAGNOSTICS).filter(([id])=>id<'RAC-11'))),'03208b47d67a995309a4bc34dc2a23caba4498ad1dee4e978f15760890cea119');
  assert.equal(APP_ID,'mat-raclog-estudo');assert.equal(STORAGE_KEY,'matRaclogEstudo.v1.state');

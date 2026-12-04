@@ -173,7 +173,7 @@ test('D08-10: correção, classificação de desempenho e agenda de revisão',()
  assert.equal(validateProgressBackup(backup(s)).valid,true);
 });
 test('D08-11: hash dos dados MAT-01 a MAT-14 idêntico à publicação D07',()=>{
- assert.equal(hash(MAT_QUESTIONS.slice(0,280)),'b3b7d134a28c52b608991500a9c6a474328142490f354a33bf54ec528a3b9d8c');
+ assert.equal(hash(MAT_QUESTIONS.slice(0,280)),'bdf3d124cfc08e88dd9c1d2711649e9903502771921167a77ae7d387084eb60f');
  assert.equal(hash(Object.fromEntries(Object.entries(MAT_LESSONS).filter(([k])=>k<'MAT-15'))),'0ae614c4d6782fb6b6ba00e417ed93f0ee76ce628ba4a374833bae06669620c3');
  assert.equal(hash(Object.fromEntries(Object.entries(MAT_DIAGNOSTICS).filter(([k])=>k<'MAT-15'))),'dd65bfa72d9697cb0419f2d8f6a45707884edaf261d35d2b388228fbb3538586');
 });

@@ -163,7 +163,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "A segunda comparação está invertida.",
       "As duas comparações estão invertidas."
     ],
-    "explanation": "−3/4 vale −0,75; 1/3 vale 0,333... .",
+    "explanation": "Converta as representações para a mesma forma antes de comparar. Temos −3/4 = −0,75; na reta numérica, −0,7 fica à direita de −0,75, portanto −0,7 > −3/4. Além disso, 1/3 = 0,333... é maior que 0,30. As duas lacunas recebem o sinal >.",
     "concept": "a > b quando a se encontra à direita de b na reta real; o sinal e a distância ao zero têm papéis distintos.",
     "trap": "Trocar o sentido da desigualdade ao comparar negativos.",
     "examTip": "Questões misturam números negativos, decimais e frações; padronize as representações antes de ordenar.",
@@ -246,10 +246,10 @@ export const MAT_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: −9 + 4 = −5.",
+      "Correta: subtrair −4 significa somar seu oposto, +4; logo −9−(−4)=−9+4=−5, exatamente como na afirmação.",
       "Incorreta: subtrair −4 é somar 4."
     ],
-    "explanation": "A subtração vira soma do oposto.",
+    "explanation": "Ao subtrair um número negativo, somamos seu oposto: −9 − (−4) = −9 + 4. Como 9 tem módulo maior que 4, o resultado permanece negativo e vale −5. Por isso, a afirmação é verdadeira.",
     "concept": "a − b = a + (−b); na soma de inteiros de sinais opostos, subtraia os módulos e use o sinal do maior módulo.",
     "trap": "Somar dois negativos por engano.",
     "examTip": "Leia verbos como perdeu, recebeu, devolveu e descontou antes de montar a expressão; sinal é parte do número.",
@@ -279,7 +279,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "3 resulta de erro no sinal da diferença.",
       "9 ignora parte do débito de 18."
     ],
-    "explanation": "12 − 18 + 3 = −3.",
+    "explanation": "Transforme a subtração do número negativo em adição do oposto: 12 + (−18) − (−3) = 12 − 18 + 3. Primeiro, 12 − 18 = −6; depois, −6 + 3 = −3. Não confunda o sinal do número com a operação de subtração.",
     "concept": "a − b = a + (−b); na soma de inteiros de sinais opostos, subtraia os módulos e use o sinal do maior módulo.",
     "trap": "Esquecer que menos com menos na subtração vira mais.",
     "examTip": "Leia verbos como perdeu, recebeu, devolveu e descontou antes de montar a expressão; sinal é parte do número.",
@@ -390,7 +390,7 @@ export const MAT_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: −6, +6, −12.",
+      "Correta: (−18)÷3=−6; (−18)÷(−3)=+6; e (−3)×4=−12. A ordem dos resultados é −6, 6, −12.",
       "Troca os sinais dos dois quocientes.",
       "Inverte o sinal do segundo quociente e do produto.",
       "Todos os sinais estão invertidos."
@@ -481,7 +481,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: agrupamentos vêm antes da multiplicação e da subtração.",
       "Incorreta: (2+2) é resolvido primeiro."
     ],
-    "explanation": "16−3×4 = 4, após calcular o parêntese.",
+    "explanation": "Na ordem das operações, resolvemos os agrupamentos antes de produtos e somas. Assim, 2 + 2 = 4; em seguida, 3 × 4 = 12; finalmente, 16 − 12 = 4. Portanto, é correto afirmar que o primeiro cálculo é o do parêntese.",
     "concept": "Prioridade: (1) agrupamentos; (2) potências e raízes, quando presentes; (3) multiplicação/divisão, na ordem; (4) adição/subtração, na ordem.",
     "trap": "Fazer a subtração antes da multiplicação.",
     "examTip": "É comum aparecerem expressões com duas operações de mesma prioridade e parênteses cujo valor muda o gabarito.",
@@ -597,7 +597,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: dividir ambos os termos de 12/18 por 6 dá 2/3.",
       "Incorreta: ambas representam o mesmo número racional."
     ],
-    "explanation": "12÷6 = 2 e 18÷6 = 3.",
+    "explanation": "Frações equivalentes representam a mesma razão. Dividindo o numerador e o denominador de 12/18 pelo mesmo fator não nulo, 6, obtemos 12 ÷ 6 = 2 e 18 ÷ 6 = 3. Portanto, 12/18 = 2/3 e a afirmação está correta.",
     "concept": "a/b = (a×k)/(b×k), para b ≠ 0 e k ≠ 0. Simplificar é dividir ambos os termos por um divisor comum.",
     "trap": "Achar que numerador e denominador devem ser iguais aos da outra fração.",
     "examTip": "Frações com números grandes costumam ser equivalentes a valores simples; calcule o MDC dos termos ou compare produtos cruzados.",
@@ -657,7 +657,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "27/45 não vale 2/5, nem 16/40 vale 3/5.",
       "14/21 não vale 2/5 e 16/40 não vale 2/3."
     ],
-    "explanation": "Simplifique cada razão por seu MDC.",
+    "explanation": "Simplifique as três frações separadamente: 14/21 = 2/3 (divida por 7), que corresponde a b; 27/45 = 3/5 (divida por 9), que corresponde a c; e 16/40 = 2/5 (divida por 8), que corresponde a a. A associação é 1-b, 2-c, 3-a.",
     "concept": "a/b = (a×k)/(b×k), para b ≠ 0 e k ≠ 0. Simplificar é dividir ambos os termos por um divisor comum.",
     "trap": "Confundir equivalência com mera proximidade dos termos.",
     "examTip": "Frações com números grandes costumam ser equivalentes a valores simples; calcule o MDC dos termos ou compare produtos cruzados.",
@@ -687,7 +687,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: ambas simplificam para 3/5.",
       "Ambas valem 3/5, não 2/3."
     ],
-    "explanation": "18/30 ÷6/6 = 3/5; 42/70 ÷14/14 = 3/5.",
+    "explanation": "As duas taxas são frações equivalentes: simplificando 18/30 por 6, obtemos 3/5; simplificando 42/70 por 14, obtemos novamente 3/5. Como representam o mesmo valor, a alternativa correta afirma que as taxas são iguais e equivalem a 3/5.",
     "concept": "a/b = (a×k)/(b×k), para b ≠ 0 e k ≠ 0. Simplificar é dividir ambos os termos por um divisor comum.",
     "trap": "Comparar numeradores sem considerar denominadores.",
     "examTip": "Frações com números grandes costumam ser equivalentes a valores simples; calcule o MDC dos termos ou compare produtos cruzados.",
@@ -713,7 +713,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreto: não se somam denominadores; a soma correta é 5/6.",
       "Correta: MMC(2,3)=6; 3/6+2/6=5/6."
     ],
-    "explanation": "1/2+1/3 = 3/6+2/6 = 5/6.",
+    "explanation": "Não se somam diretamente os numeradores e denominadores de frações com denominadores distintos. Use o MMC de 2 e 3, que é 6: 1/2 = 3/6 e 1/3 = 2/6. A soma correta é 5/6, e não 2/5. Logo, a afirmação é falsa.",
     "concept": "Adição/subtração exigem denominador comum; multiplicação usa produtos dos termos; divisão multiplica pelo recíproco do divisor.",
     "trap": "Somar numerador com numerador e denominador com denominador.",
     "examTip": "Atenção ao sinal de divisão e à conversão de números mistos; nunca some numeradores e denominadores separadamente.",
@@ -738,12 +738,12 @@ export const MAT_QUESTIONS = Object.freeze([
     ],
     "answer": 0,
     "optionComments": [
-      "Correta: 30/45 = 2/3.",
+      "Correta: multiplicando numeradores e denominadores, (3×10)/(5×9)=30/45; a simplificação por 15 fornece 2/3.",
       "É o inverso do resultado correto.",
       "Soma indevida dos numeradores e denominadores.",
       "Denominador incorreto: 5×9=45, não 14."
     ],
-    "explanation": "(3×10)/(5×9) = 30/45 = 2/3.",
+    "explanation": "Na multiplicação de frações, multiplicamos numeradores e denominadores: (3/5) × (10/9) = (3×10)/(5×9) = 30/45. Simplificando ambos os termos por 15, obtemos 2/3. Não se deve somar os denominadores.",
     "concept": "Adição/subtração exigem denominador comum; multiplicação usa produtos dos termos; divisão multiplica pelo recíproco do divisor.",
     "trap": "Confundir multiplicação com adição.",
     "examTip": "Atenção ao sinal de divisão e à conversão de números mistos; nunca some numeradores e denominadores separadamente.",
@@ -945,7 +945,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: a dízima 0,777... vale 7/9.",
       "Incorreta: periodicidade permite uma fração geratriz."
     ],
-    "explanation": "x=0,777...; 10x−x=7, então x=7/9.",
+    "explanation": "Uma dízima periódica é racional porque admite representação fracionária. Seja x = 0,777...; multiplicando por 10, temos 10x = 7,777.... Subtraindo as igualdades, 9x = 7; logo, x = 7/9. Por isso, a afirmação é verdadeira.",
     "concept": "Decimais finitos correspondem a frações com denominador potência de 10; dízimas periódicas também são racionais.",
     "trap": "Achar que todo decimal infinito é irracional.",
     "examTip": "Bancas pedem reconhecimento de periodicidade e fração geratriz; nunca suponha que todo decimal infinito é irracional.",
@@ -1031,7 +1031,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "answer": 1,
     "optionComments": [
       "9/20 = 0,45 exato, sem repetição indefinida.",
-      "Correta: 45/99 = 5/11.",
+      "Correta: se x=0,454545..., então 100x−x=45; assim, x=45/99=5/11, fração irredutível.",
       "45/100 = 0,45 exato e não é igual à dízima.",
       "4/9 = 0,444..., período 4."
     ],
@@ -1061,7 +1061,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: arquivados 60; restam 100−60=40.",
       "Incorreta: 2/5 de 100 = 40."
     ],
-    "explanation": "3/5×100=60; portanto restam 40.",
+    "explanation": "A parcela arquivada é 3/5 de 100 = (3×100)/5 = 60 documentos. O restante corresponde a 100 − 60 = 40 documentos, ou, de forma equivalente, a 2/5 do total. Portanto, a afirmação está correta.",
     "concept": "A fração a/b de um total T é (a/b)×T; o restante é T menos a parte. Frações sucessivas têm bases diferentes.",
     "trap": "Responder a parte realizada quando se pede a restante.",
     "examTip": "Concurso costuma distinguir “do total”, “do restante”, “dos que sobraram” e “uma fração da parte anterior”.",
@@ -1087,11 +1087,11 @@ export const MAT_QUESTIONS = Object.freeze([
     "answer": 1,
     "optionComments": [
       "2/9 do total é 20, mas a parte restante é 1/3.",
-      "Correta: 1/3 de 90 = 30.",
+      "Correta: dos 90 pedidos, foram concluídos (2/3)×90=60; os 30 restantes são os pendentes.",
       "Metade de 90 não corresponde ao restante.",
       "60 é a parte concluída, não a pendente."
     ],
-    "explanation": "Concluídos = 60; pendentes = 30.",
+    "explanation": "O setor concluiu 2/3 dos 90 pedidos: (2×90)/3 = 60. A parte pendente é a diferença entre o total e o concluído: 90 − 60 = 30 pedidos. Alternativamente, faltou 1/3 de 90, que também é 30.",
     "concept": "A fração a/b de um total T é (a/b)×T; o restante é T menos a parte. Frações sucessivas têm bases diferentes.",
     "trap": "Trocar quantidade concluída por quantidade pendente.",
     "examTip": "Concurso costuma distinguir “do total”, “do restante”, “dos que sobraram” e “uma fração da parte anterior”.",
@@ -1989,7 +1989,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: 12×3=36 e 18×2=36; nenhum múltiplo comum positivo menor existe.",
       "Incorreta: 36 é o menor múltiplo comum positivo de 12 e 18."
     ],
-    "explanation": "12=2²×3 e 18=2×3²; MMC=2²×3²=36.",
+    "explanation": "Fatore os dois números: 12 = 2²×3 e 18 = 2×3². No mínimo múltiplo comum, escolha os maiores expoentes de cada fator primo: MMC(12,18) = 2²×3² = 36. Esse número é divisível tanto por 12 quanto por 18.",
     "concept": "O MMC(a,b) é o menor inteiro positivo divisível por ambos; obtém-se, na fatoração, escolhendo os maiores expoentes de cada primo.",
     "trap": "Trocar MMC por MDC, cujo valor seria 6.",
     "examTip": "Reconheça palavras como “voltam a coincidir”, “juntos novamente” e “menor tempo comum”. Se houver três intervalos, use os três no MMC.",
@@ -9103,7 +9103,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 3 é a interceptação vertical f(0), não a ordenada do vértice.",
       "Incorreta: O ponto (1,3) nem pertence à parábola, pois f(1)=0."
     ],
-    "explanation": "xᵥ=−(−4)/(2×1)=2 e yᵥ=f(2)=4−8+3=−1.",
+    "explanation": "Para a função f(x)=x²−4x+3, os coeficientes são a=1 e b=−4. A abscissa do vértice é xᵥ=−b/(2a)=4/2=2. Substituindo na função, yᵥ=f(2)=4−8+3=−1. Assim, o vértice é o ponto (2, −1).",
     "trap": "Confundir o termo independente c com a ordenada do vértice.",
     "newExample": "Em x²−6x+8, xᵥ=3 e f(3)=−1; vértice (3,−1).",
     "challenge": "Determine o vértice da parábola y=x²−8x+12.",
@@ -9422,7 +9422,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: −3 seria o sexto termo, pois 12+5(−3)=−3.",
       "Correta: a₅=12+(5−1)(−3)=12−12=0, e não −3."
     ],
-    "explanation": "a₅=12+(5−1)(−3)=12−12=0, e não −3.",
+    "explanation": "Em uma progressão aritmética, aₙ = a₁ + (n−1)r. Substituindo a₁=12, r=−3 e n=5, temos a₅ = 12 + 4×(−3) = 12 − 12 = 0. Portanto, o quinto termo não é −3 e o julgamento correto é Errado.",
     "trap": "Contar cinco passos entre a primeira e a quinta posições.",
     "newExample": "Uma PA com a₁=15 e razão −2 tem a₄=15−6=9.",
     "challenge": "Encontre o sétimo termo da PA 10, 8, 6, ... .",
@@ -9452,7 +9452,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 30 corresponde ao sétimo termo: 6+6×4.",
       "Incorreta: 26 corresponde ao sexto termo, não ao oitavo."
     ],
-    "explanation": "a₈=6+(8−1)×4=6+28=34.",
+    "explanation": "O oitavo termo de uma PA está a sete intervalos de distância do primeiro. Assim, a₈ = a₁ + (8−1)r = 6 + 7×4 = 6 + 28 = 34. O fator é 7, e não 8, porque o primeiro termo corresponde a zero avanços.",
     "trap": "Esquecer a distinção entre número de termos e intervalos.",
     "newExample": "PA a₁=9, r=2 tem a₆=9+5×2=19.",
     "challenge": "Calcule a₁₀ quando a₁=−3 e r=5.",
@@ -9684,7 +9684,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: a₅=2×3^(5−1)=2×81=162.",
       "Incorreta: 486 aplica potência 3⁵, um passo a mais que o necessário."
     ],
-    "explanation": "a₅=2×3^(5−1)=2×81=162.",
+    "explanation": "Em uma progressão geométrica, cada termo é o anterior multiplicado pela razão. Do primeiro ao quinto ocorrem quatro multiplicações por 3. Logo, a₅ = a₁×q⁴ = 2×3⁴ = 2×81 = 162.",
     "trap": "Elevar a razão a n em vez de n−1.",
     "newExample": "Se a₁=5 e q=2, o quinto termo é 5×16=80.",
     "challenge": "Calcule o quarto termo da PG com a₁=−3 e q=2.",
@@ -10294,7 +10294,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 75 resulta de converter 250 cm em 25 m, e não 2,5 m.",
       "Incorreta: 5,5 é a soma dos lados em metros, não o produto para obter área."
     ],
-    "explanation": "250 cm=2,5 m. A área é 3×2,5=7,5 m².",
+    "explanation": "Antes de calcular a área, converta todas as medidas para a mesma unidade: 250 cm = 2,5 m. Como a sala é retangular, A = largura × comprimento = 3 m × 2,5 m = 7,5 m². O resultado deve estar em unidades quadradas.",
     "trap": "Multiplicar comprimentos em unidades incompatíveis e apresentar m².",
     "newExample": "Uma sala 4 m×150 cm tem área 4×1,5=6 m².",
     "challenge": "Calcule área de um piso 2,4 m por 180 cm.",
@@ -10613,7 +10613,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: A soma interna é 180°: 180−45−65=70°.",
       "Incorreta: 80° geraria total de 190°, acima de 180°."
     ],
-    "explanation": "A soma interna é 180°: 180−45−65=70°.",
+    "explanation": "A soma dos três ângulos internos de qualquer triângulo plano é 180°. Subtraindo os dois conhecidos, o terceiro vale 180° − (45° + 65°) = 180° − 110° = 70°. Não se deve confundir a soma interna com a medida de um ângulo externo.",
     "trap": "Achar que a soma interna vale 360° como a de um quadrilátero.",
     "newExample": "Se dois ângulos medem 40° e 80°, o terceiro é 60°.",
     "challenge": "Classifique um triângulo cujos ângulos são 45°, 65° e 70°.",
@@ -11163,7 +11163,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: A=base×altura/2=12×5/2=30 cm².",
       "Incorreta: Dividir o produto base×altura por dois produz 30 cm², portanto a afirmação é correta."
     ],
-    "explanation": "A=base×altura/2=12×5/2=30 cm².",
+    "explanation": "A área de um triângulo é metade do produto da base pela altura perpendicular correspondente: A = (b×h)/2. Substituindo b=12 cm e h=5 cm, obtemos A = (12×5)/2 = 60/2 = 30 cm². A afirmação é correta.",
     "trap": "Deixar de dividir por dois no cálculo da área triangular.",
     "newExample": "Base 8 e altura 3 dão área 8×3/2=12 unidades quadradas.",
     "challenge": "Qual altura deve ter triângulo de área 36 cm² e base 12 cm?",
@@ -11309,7 +11309,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 65 seria área de trapézio com bases somando 26, não 22.",
       "Incorreta: 110 ignora a divisão por dois da média das bases."
     ],
-    "explanation": "A=(B+b)×h/2=(14+8)×5/2=22×2,5=55 cm².",
+    "explanation": "Para o trapézio, a área é a média das bases paralelas multiplicada pela altura perpendicular: A = (B+b)×h/2. Com B=14 cm, b=8 cm e h=5 cm, A=(14+8)×5/2=22×2,5=55 cm².",
     "trap": "Esquecer média das bases ou confundir altura com o lado oblíquo.",
     "newExample": "Com bases 10 e 6 e altura 3, A=(10+6)3/2=24.",
     "challenge": "Qual seria a área se a altura aumentasse de 5 para 8?",
@@ -11369,7 +11369,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: A=(18+10)×6/2=28×3=84 m².",
       "Incorreta: 168 é o dobro da área, pois ignora a divisão por 2."
     ],
-    "explanation": "A=(18+10)×6/2=28×3=84 m².",
+    "explanation": "A área do trapézio é dada por A = (B+b)×h/2, em que B e b são as bases paralelas e h é a altura perpendicular. Substituindo B=18 m, b=10 m e h=6 m, obtemos A=(18+10)×6/2=84 m².",
     "trap": "Tratar trapézio como retângulo de base maior, ignorando a média das bases.",
     "newExample": "Bases 12 e 8, altura 5: A=(12+8)×5/2=50 m².",
     "challenge": "Se a altura passasse a 9 m, qual seria a área?",

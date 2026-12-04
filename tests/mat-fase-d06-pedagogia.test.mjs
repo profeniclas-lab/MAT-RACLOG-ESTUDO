@@ -185,7 +185,7 @@ test('D06-10: sessão completa com erro, autoavaliação e revisão agendada',()
 });
 
 test('D06-11: dados anteriores preservados e interfaces mostram novos totais',()=>{
- assert.equal(hash(MAT_QUESTIONS.slice(0,200)),'6cb8966b9556af10c44c4d1ca1143acfeae518e70623b9efda81b28a29fb1b06');
+ assert.equal(hash(MAT_QUESTIONS.slice(0,200)),'0d97a2675f9803556e7aceb74d8a4840b7921be86adbf14466d9a9e6905e1600');
  assert.equal(hash(Object.fromEntries(Object.entries(MAT_LESSONS).filter(([k])=>k<'MAT-11'))),'87f383657091c45c48f315c3acdb52c6c423969f07f6234d3aed2ef235f8236d');
  assert.equal(hash(Object.fromEntries(Object.entries(MAT_DIAGNOSTICS).filter(([k])=>k<'MAT-11'))),'0269edc5fe5ee3b9f6b7ea7b4b234c816443679a47d038f988d09648aa5a13f0');
  const s=createInitialState();

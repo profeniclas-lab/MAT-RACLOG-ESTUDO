@@ -170,7 +170,7 @@ test('D07-10: correção imediata, desempenho registrado e revisão adaptativa',
  assert.equal(validateProgressBackup(backup(s)).valid,true);
 });
 test('D07-11: hashes do conteúdo MAT-01 a MAT-12 idênticos aos do ZIP D06',()=>{
- assert.equal(hash(MAT_QUESTIONS.slice(0,240)),'9741ae25d6abd32fd80c4565e033be2bdf02b84287a04f4d069724a0cf8a7bdd');
+ assert.equal(hash(MAT_QUESTIONS.slice(0,240)),'8d2d30fbe1f86c329ecdc84182b6fcc0db7af062bcdeb02aec3ae04324c2224d');
  assert.equal(hash(Object.fromEntries(Object.entries(MAT_LESSONS).filter(([k])=>k<'MAT-13'))),'ba4a38fa0f8a29f2b102777f793de0ee880269930bba411597464f7ff41b259b');
  assert.equal(hash(Object.fromEntries(Object.entries(MAT_DIAGNOSTICS).filter(([k])=>k<'MAT-13'))),'585f1d99808363fff095e27a3f893584906cb70795b4f92a350ec7b7756e9757');
 });

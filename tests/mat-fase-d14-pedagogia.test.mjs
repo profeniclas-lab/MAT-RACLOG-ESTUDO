@@ -180,7 +180,7 @@ test('D14-11: correção, desempenho, erro e revisão em sessão completa',()=>{
  assert.equal(validateProgressBackup(backup(state)).valid,true);
 });
 test('D14-12: SHA dos conteúdos anteriores, bancos globais e isolamento intactos',()=>{
- assert.equal(MAT_QUESTIONS.length,480);assert.equal(hash(MAT_QUESTIONS),'4a4ee83d2d833cf1cb38eb458bd9238aa5af29760eceaea1cf828ee541d46a53');
+ assert.equal(MAT_QUESTIONS.length,480);assert.equal(hash(MAT_QUESTIONS),'ebf197ba94f5fa646c3271d390cbdea9b06cb8881ba35eebd44d8bef895fef55');
  assert.equal(Object.keys(MAT_LESSONS).length,120);assert.equal(hash(MAT_LESSONS),'5e378a7b379b378ebcb035515694230baeadb2c9f103a235b1ad6c9d2bb71771');
  assert.equal(Object.keys(MAT_DIAGNOSTICS).length,24);assert.equal(hash(MAT_DIAGNOSTICS),'e9724048c28a3010ace58e275e011292dd46eecc7d6db5db7162e1fcf0048db2');
  assert.equal(hash(RAC_QUESTIONS.slice(0,40)),'347f60ff00d6168abf98725de5307ce9e49ddb14b5cf7e964e738c36bfb71218');

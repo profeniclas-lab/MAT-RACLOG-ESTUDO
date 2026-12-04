@@ -1,0 +1,1390 @@
+{
+  "fase": "E",
+  "repo": "profeniclas-lab/MAT-RACLOG-ESTUDO",
+  "branch": "nova-arquitetura",
+  "base_commit": "0ae8d5300c6483e18e963030473a0290938163a9",
+  "escopo": "Verificação programática de todos os módulos, cartões, aulas, questões, contratos e consistência textual dos comentários; não constitui prova independente de mérito matemático de cada uma das 760 respostas.",
+  "resumo": {
+    "modulos": 38,
+    "subtopicos": 190,
+    "cartoes_diagnostico": 190,
+    "aulas": 1520,
+    "questoes": 760,
+    "questoes_matematica": 480,
+    "questoes_raciocinio_logico": 280,
+    "medias": 380,
+    "dificeis": 380,
+    "tipos": {
+      "afirmacoes": 68,
+      "associacao": 60,
+      "caso": 166,
+      "ce": 190,
+      "classica": 132,
+      "lacunas": 62,
+      "vfseq": 82
+    },
+    "enunciados_duplicados_exatos": 0,
+    "questoes_com_indice_gabarito_invalido": 0,
+    "questoes_com_mais_de_um_comentario_correto": 0,
+    "questoes_com_comentario_correto_na_posicao_errada": 0,
+    "explicacoes_menores_40_antes": 24,
+    "explicacoes_menores_40_depois": 0,
+    "explicacoes_menores_60_depois": 74,
+    "comentarios_corretos_menores_25_antes": 5,
+    "comentarios_corretos_menores_25_depois": 0,
+    "subtopicos_com_exemplo_repetido": 100,
+    "subtopicos_com_desafio_repetido": 70,
+    "questoes_com_exemplo_curto_inferior_30": 59,
+    "correcoes_explicacao": 24,
+    "correcoes_comentario_gabarito": 5,
+    "testes_automatizados_anteriores": 245,
+    "testes_transversais_novos": 9,
+    "testes_totais_aprovados": 254
+  },
+  "por_modulo": [
+    {
+      "id": "MAT-01",
+      "titulo": "Conjuntos numéricos e operações fundamentais",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-02",
+      "titulo": "Frações, decimais e dízimas",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-03",
+      "titulo": "Potenciação, radiciação e notação científica",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-04",
+      "titulo": "Divisibilidade, números primos, MMC e MDC",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-05",
+      "titulo": "Expressões numéricas e resolução de problemas",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-06",
+      "titulo": "Razão, proporção e divisão proporcional",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-07",
+      "titulo": "Regra de três, escalas e grandezas",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-08",
+      "titulo": "Porcentagem e variação percentual",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-09",
+      "titulo": "Juros simples e descontos",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-10",
+      "titulo": "Juros compostos e capitalização",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-11",
+      "titulo": "Matemática financeira aplicada à gestão",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-12",
+      "titulo": "Expressões algébricas e produtos notáveis",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-13",
+      "titulo": "Equações e inequações do primeiro grau",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-14",
+      "titulo": "Sistemas de equações lineares",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-15",
+      "titulo": "Equações e funções quadráticas",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-16",
+      "titulo": "Funções, relações e interpretação de gráficos",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-17",
+      "titulo": "Sequências numéricas, PA e PG",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-18",
+      "titulo": "Grandezas, unidades e conversões",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-19",
+      "titulo": "Ângulos, triângulos e relações geométricas",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-20",
+      "titulo": "Geometria plana: perímetros e áreas",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-21",
+      "titulo": "Geometria espacial: áreas e volumes",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-22",
+      "titulo": "Leitura de tabelas, gráficos e indicadores",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-23",
+      "titulo": "Estatística descritiva",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "MAT-24",
+      "titulo": "Contagem, combinatória e probabilidade",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "RAC-01",
+      "titulo": "Proposições, sentenças e valores lógicos",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "RAC-02",
+      "titulo": "Conectivos e linguagem simbólica",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "RAC-03",
+      "titulo": "Tabelas-verdade e proposições compostas",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "RAC-04",
+      "titulo": "Equivalências lógicas fundamentais",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "RAC-05",
+      "titulo": "Negações de frases e quantificadores",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "RAC-06",
+      "titulo": "Argumentação lógica e validade",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "RAC-07",
+      "titulo": "Conjuntos e diagramas lógicos",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "RAC-08",
+      "titulo": "Sequências, padrões e regularidades",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "RAC-09",
+      "titulo": "Ordenação, posições e relações",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "RAC-10",
+      "titulo": "Associação de informações e dedução",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "RAC-11",
+      "titulo": "Raciocínio lógico-matemático aplicado",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "RAC-12",
+      "titulo": "Princípios de contagem e probabilidade lógica",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "RAC-13",
+      "titulo": "Condicionais e raciocínio por hipóteses",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    },
+    {
+      "id": "RAC-14",
+      "titulo": "Raciocínio visual, espacial e interpretação",
+      "subtopicos": 5,
+      "questoes": 20,
+      "medias": 10,
+      "dificeis": 10,
+      "card_diagnostico": 5,
+      "aulas": 5
+    }
+  ],
+  "correcoes_editoriais": [
+    {
+      "question_id": "Q-MAT-01-002-02",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "−3/4 vale −0,75; 1/3 vale 0,333... .",
+      "new_explanation": "Converta as representações para a mesma forma antes de comparar. Temos −3/4 = −0,75; na reta numérica, −0,7 fica à direita de −0,75, portanto −0,7 > −3/4. Além disso, 1/3 = 0,333... é maior que 0,30. As duas lacunas recebem o sinal >."
+    },
+    {
+      "question_id": "Q-MAT-01-003-01",
+      "changed_fields": [
+        "optionComments",
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "A subtração vira soma do oposto.",
+      "new_explanation": "Ao subtrair um número negativo, somamos seu oposto: −9 − (−4) = −9 + 4. Como 9 tem módulo maior que 4, o resultado permanece negativo e vale −5. Por isso, a afirmação é verdadeira.",
+      "old_correct_comment": "Correta: −9 + 4 = −5.",
+      "new_correct_comment": "Correta: subtrair −4 significa somar seu oposto, +4; logo −9−(−4)=−9+4=−5, exatamente como na afirmação."
+    },
+    {
+      "question_id": "Q-MAT-01-003-02",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "12 − 18 + 3 = −3.",
+      "new_explanation": "Transforme a subtração do número negativo em adição do oposto: 12 + (−18) − (−3) = 12 − 18 + 3. Primeiro, 12 − 18 = −6; depois, −6 + 3 = −3. Não confunda o sinal do número com a operação de subtração."
+    },
+    {
+      "question_id": "Q-MAT-01-004-02",
+      "changed_fields": [
+        "optionComments"
+      ],
+      "gabarito_inalterado": true,
+      "old_correct_comment": "Correta: −6, +6, −12.",
+      "new_correct_comment": "Correta: (−18)÷3=−6; (−18)÷(−3)=+6; e (−3)×4=−12. A ordem dos resultados é −6, 6, −12."
+    },
+    {
+      "question_id": "Q-MAT-01-005-01",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "16−3×4 = 4, após calcular o parêntese.",
+      "new_explanation": "Na ordem das operações, resolvemos os agrupamentos antes de produtos e somas. Assim, 2 + 2 = 4; em seguida, 3 × 4 = 12; finalmente, 16 − 12 = 4. Portanto, é correto afirmar que o primeiro cálculo é o do parêntese."
+    },
+    {
+      "question_id": "Q-MAT-02-001-01",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "12÷6 = 2 e 18÷6 = 3.",
+      "new_explanation": "Frações equivalentes representam a mesma razão. Dividindo o numerador e o denominador de 12/18 pelo mesmo fator não nulo, 6, obtemos 12 ÷ 6 = 2 e 18 ÷ 6 = 3. Portanto, 12/18 = 2/3 e a afirmação está correta."
+    },
+    {
+      "question_id": "Q-MAT-02-001-03",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "Simplifique cada razão por seu MDC.",
+      "new_explanation": "Simplifique as três frações separadamente: 14/21 = 2/3 (divida por 7), que corresponde a b; 27/45 = 3/5 (divida por 9), que corresponde a c; e 16/40 = 2/5 (divida por 8), que corresponde a a. A associação é 1-b, 2-c, 3-a."
+    },
+    {
+      "question_id": "Q-MAT-02-001-04",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "18/30 ÷6/6 = 3/5; 42/70 ÷14/14 = 3/5.",
+      "new_explanation": "As duas taxas são frações equivalentes: simplificando 18/30 por 6, obtemos 3/5; simplificando 42/70 por 14, obtemos novamente 3/5. Como representam o mesmo valor, a alternativa correta afirma que as taxas são iguais e equivalem a 3/5."
+    },
+    {
+      "question_id": "Q-MAT-02-002-01",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "1/2+1/3 = 3/6+2/6 = 5/6.",
+      "new_explanation": "Não se somam diretamente os numeradores e denominadores de frações com denominadores distintos. Use o MMC de 2 e 3, que é 6: 1/2 = 3/6 e 1/3 = 2/6. A soma correta é 5/6, e não 2/5. Logo, a afirmação é falsa."
+    },
+    {
+      "question_id": "Q-MAT-02-002-02",
+      "changed_fields": [
+        "optionComments",
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "(3×10)/(5×9) = 30/45 = 2/3.",
+      "new_explanation": "Na multiplicação de frações, multiplicamos numeradores e denominadores: (3/5) × (10/9) = (3×10)/(5×9) = 30/45. Simplificando ambos os termos por 15, obtemos 2/3. Não se deve somar os denominadores.",
+      "old_correct_comment": "Correta: 30/45 = 2/3.",
+      "new_correct_comment": "Correta: multiplicando numeradores e denominadores, (3×10)/(5×9)=30/45; a simplificação por 15 fornece 2/3."
+    },
+    {
+      "question_id": "Q-MAT-02-004-01",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "x=0,777...; 10x−x=7, então x=7/9.",
+      "new_explanation": "Uma dízima periódica é racional porque admite representação fracionária. Seja x = 0,777...; multiplicando por 10, temos 10x = 7,777.... Subtraindo as igualdades, 9x = 7; logo, x = 7/9. Por isso, a afirmação é verdadeira."
+    },
+    {
+      "question_id": "Q-MAT-02-004-04",
+      "changed_fields": [
+        "optionComments"
+      ],
+      "gabarito_inalterado": true,
+      "old_correct_comment": "Correta: 45/99 = 5/11.",
+      "new_correct_comment": "Correta: se x=0,454545..., então 100x−x=45; assim, x=45/99=5/11, fração irredutível."
+    },
+    {
+      "question_id": "Q-MAT-02-005-01",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "3/5×100=60; portanto restam 40.",
+      "new_explanation": "A parcela arquivada é 3/5 de 100 = (3×100)/5 = 60 documentos. O restante corresponde a 100 − 60 = 40 documentos, ou, de forma equivalente, a 2/5 do total. Portanto, a afirmação está correta."
+    },
+    {
+      "question_id": "Q-MAT-02-005-02",
+      "changed_fields": [
+        "optionComments",
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "Concluídos = 60; pendentes = 30.",
+      "new_explanation": "O setor concluiu 2/3 dos 90 pedidos: (2×90)/3 = 60. A parte pendente é a diferença entre o total e o concluído: 90 − 60 = 30 pedidos. Alternativamente, faltou 1/3 de 90, que também é 30.",
+      "old_correct_comment": "Correta: 1/3 de 90 = 30.",
+      "new_correct_comment": "Correta: dos 90 pedidos, foram concluídos (2/3)×90=60; os 30 restantes são os pendentes."
+    },
+    {
+      "question_id": "Q-MAT-04-003-01",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "12=2²×3 e 18=2×3²; MMC=2²×3²=36.",
+      "new_explanation": "Fatore os dois números: 12 = 2²×3 e 18 = 2×3². No mínimo múltiplo comum, escolha os maiores expoentes de cada fator primo: MMC(12,18) = 2²×3² = 36. Esse número é divisível tanto por 12 quanto por 18."
+    },
+    {
+      "question_id": "Q-MAT-16-004-02",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "xᵥ=−(−4)/(2×1)=2 e yᵥ=f(2)=4−8+3=−1.",
+      "new_explanation": "Para a função f(x)=x²−4x+3, os coeficientes são a=1 e b=−4. A abscissa do vértice é xᵥ=−b/(2a)=4/2=2. Substituindo na função, yᵥ=f(2)=4−8+3=−1. Assim, o vértice é o ponto (2, −1)."
+    },
+    {
+      "question_id": "Q-MAT-17-002-01",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "a₅=12+(5−1)(−3)=12−12=0, e não −3.",
+      "new_explanation": "Em uma progressão aritmética, aₙ = a₁ + (n−1)r. Substituindo a₁=12, r=−3 e n=5, temos a₅ = 12 + 4×(−3) = 12 − 12 = 0. Portanto, o quinto termo não é −3 e o julgamento correto é Errado."
+    },
+    {
+      "question_id": "Q-MAT-17-002-02",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "a₈=6+(8−1)×4=6+28=34.",
+      "new_explanation": "O oitavo termo de uma PA está a sete intervalos de distância do primeiro. Assim, a₈ = a₁ + (8−1)r = 6 + 7×4 = 6 + 28 = 34. O fator é 7, e não 8, porque o primeiro termo corresponde a zero avanços."
+    },
+    {
+      "question_id": "Q-MAT-17-004-02",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "a₅=2×3^(5−1)=2×81=162.",
+      "new_explanation": "Em uma progressão geométrica, cada termo é o anterior multiplicado pela razão. Do primeiro ao quinto ocorrem quatro multiplicações por 3. Logo, a₅ = a₁×q⁴ = 2×3⁴ = 2×81 = 162."
+    },
+    {
+      "question_id": "Q-MAT-18-004-03",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "250 cm=2,5 m. A área é 3×2,5=7,5 m².",
+      "new_explanation": "Antes de calcular a área, converta todas as medidas para a mesma unidade: 250 cm = 2,5 m. Como a sala é retangular, A = largura × comprimento = 3 m × 2,5 m = 7,5 m². O resultado deve estar em unidades quadradas."
+    },
+    {
+      "question_id": "Q-MAT-19-002-02",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "A soma interna é 180°: 180−45−65=70°.",
+      "new_explanation": "A soma dos três ângulos internos de qualquer triângulo plano é 180°. Subtraindo os dois conhecidos, o terceiro vale 180° − (45° + 65°) = 180° − 110° = 70°. Não se deve confundir a soma interna com a medida de um ângulo externo."
+    },
+    {
+      "question_id": "Q-MAT-20-002-01",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "A=base×altura/2=12×5/2=30 cm².",
+      "new_explanation": "A área de um triângulo é metade do produto da base pela altura perpendicular correspondente: A = (b×h)/2. Substituindo b=12 cm e h=5 cm, obtemos A = (12×5)/2 = 60/2 = 30 cm². A afirmação é correta."
+    },
+    {
+      "question_id": "Q-MAT-20-003-02",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "A=(B+b)×h/2=(14+8)×5/2=22×2,5=55 cm².",
+      "new_explanation": "Para o trapézio, a área é a média das bases paralelas multiplicada pela altura perpendicular: A = (B+b)×h/2. Com B=14 cm, b=8 cm e h=5 cm, A=(14+8)×5/2=22×2,5=55 cm²."
+    },
+    {
+      "question_id": "Q-MAT-20-003-04",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "A=(18+10)×6/2=28×3=84 m².",
+      "new_explanation": "A área do trapézio é dada por A = (B+b)×h/2, em que B e b são as bases paralelas e h é a altura perpendicular. Substituindo B=18 m, b=10 m e h=6 m, obtemos A=(18+10)×6/2=84 m²."
+    },
+    {
+      "question_id": "Q-RAC-08-004-02",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "Aplicando c=5×(3+1), temos c=5×4=20.",
+      "new_explanation": "A regra do quadro é c=a×(b+1). Na linha indicada, substitua a por 5 e b por 3: c=5×(3+1)=5×4=20. Primeiro resolvemos a soma entre parênteses; só depois multiplicamos pelo valor de a."
+    },
+    {
+      "question_id": "Q-RAC-11-004-01",
+      "changed_fields": [
+        "explanation"
+      ],
+      "gabarito_inalterado": true,
+      "old_explanation": "2×12−6=18; desfazendo: (18+6)/2=12.",
+      "new_explanation": "Se x é o número inicial, o enunciado descreve a equação 2x−6=18. Somando 6 a ambos os lados, temos 2x=24; dividindo por 2, x=12. A conferência dá 2×12−6=18, confirmando que a afirmação é verdadeira."
+    }
+  ],
+  "pendencias_qualidade": {
+    "exemplo_repetido_4_vezes": [
+      "MAT-07-001",
+      "MAT-07-002",
+      "MAT-07-003",
+      "MAT-07-004",
+      "MAT-07-005",
+      "MAT-08-001",
+      "MAT-08-002",
+      "MAT-08-003",
+      "MAT-08-004",
+      "MAT-08-005",
+      "MAT-09-001",
+      "MAT-09-002",
+      "MAT-09-003",
+      "MAT-09-004",
+      "MAT-09-005",
+      "MAT-10-001",
+      "MAT-10-002",
+      "MAT-10-003",
+      "MAT-10-004",
+      "MAT-10-005",
+      "MAT-11-001",
+      "MAT-11-002",
+      "MAT-11-003",
+      "MAT-11-004",
+      "MAT-11-005",
+      "MAT-12-001",
+      "MAT-12-002",
+      "MAT-12-003",
+      "MAT-12-004",
+      "MAT-12-005",
+      "RAC-01-001",
+      "RAC-01-002",
+      "RAC-01-003",
+      "RAC-01-004",
+      "RAC-01-005",
+      "RAC-02-001",
+      "RAC-02-002",
+      "RAC-02-003",
+      "RAC-02-004",
+      "RAC-02-005",
+      "RAC-03-001",
+      "RAC-03-002",
+      "RAC-03-003",
+      "RAC-03-004",
+      "RAC-03-005",
+      "RAC-04-001",
+      "RAC-04-002",
+      "RAC-04-003",
+      "RAC-04-004",
+      "RAC-04-005",
+      "RAC-05-001",
+      "RAC-05-002",
+      "RAC-05-003",
+      "RAC-05-004",
+      "RAC-05-005",
+      "RAC-06-001",
+      "RAC-06-002",
+      "RAC-06-003",
+      "RAC-06-004",
+      "RAC-06-005",
+      "RAC-07-001",
+      "RAC-07-002",
+      "RAC-07-003",
+      "RAC-07-004",
+      "RAC-07-005",
+      "RAC-08-001",
+      "RAC-08-002",
+      "RAC-08-003",
+      "RAC-08-004",
+      "RAC-08-005",
+      "RAC-09-001",
+      "RAC-09-002",
+      "RAC-09-003",
+      "RAC-09-004",
+      "RAC-09-005",
+      "RAC-10-001",
+      "RAC-10-002",
+      "RAC-10-003",
+      "RAC-10-004",
+      "RAC-10-005",
+      "RAC-11-001",
+      "RAC-11-002",
+      "RAC-11-003",
+      "RAC-11-004",
+      "RAC-11-005",
+      "RAC-12-001",
+      "RAC-12-002",
+      "RAC-12-003",
+      "RAC-12-004",
+      "RAC-12-005",
+      "RAC-13-001",
+      "RAC-13-002",
+      "RAC-13-003",
+      "RAC-13-004",
+      "RAC-13-005",
+      "RAC-14-001",
+      "RAC-14-002",
+      "RAC-14-003",
+      "RAC-14-004",
+      "RAC-14-005"
+    ],
+    "desafio_repetido_4_vezes": [
+      "RAC-01-001",
+      "RAC-01-002",
+      "RAC-01-003",
+      "RAC-01-004",
+      "RAC-01-005",
+      "RAC-02-001",
+      "RAC-02-002",
+      "RAC-02-003",
+      "RAC-02-004",
+      "RAC-02-005",
+      "RAC-03-001",
+      "RAC-03-002",
+      "RAC-03-003",
+      "RAC-03-004",
+      "RAC-03-005",
+      "RAC-04-001",
+      "RAC-04-002",
+      "RAC-04-003",
+      "RAC-04-004",
+      "RAC-04-005",
+      "RAC-05-001",
+      "RAC-05-002",
+      "RAC-05-003",
+      "RAC-05-004",
+      "RAC-05-005",
+      "RAC-06-001",
+      "RAC-06-002",
+      "RAC-06-003",
+      "RAC-06-004",
+      "RAC-06-005",
+      "RAC-07-001",
+      "RAC-07-002",
+      "RAC-07-003",
+      "RAC-07-004",
+      "RAC-07-005",
+      "RAC-08-001",
+      "RAC-08-002",
+      "RAC-08-003",
+      "RAC-08-004",
+      "RAC-08-005",
+      "RAC-09-001",
+      "RAC-09-002",
+      "RAC-09-003",
+      "RAC-09-004",
+      "RAC-09-005",
+      "RAC-10-001",
+      "RAC-10-002",
+      "RAC-10-003",
+      "RAC-10-004",
+      "RAC-10-005",
+      "RAC-11-001",
+      "RAC-11-002",
+      "RAC-11-003",
+      "RAC-11-004",
+      "RAC-11-005",
+      "RAC-12-001",
+      "RAC-12-002",
+      "RAC-12-003",
+      "RAC-12-004",
+      "RAC-12-005",
+      "RAC-13-001",
+      "RAC-13-002",
+      "RAC-13-003",
+      "RAC-13-004",
+      "RAC-13-005",
+      "RAC-14-001",
+      "RAC-14-002",
+      "RAC-14-003",
+      "RAC-14-004",
+      "RAC-14-005"
+    ],
+    "explicacao_inferior_60_caracteres": [
+      {
+        "question_id": "Q-MAT-01-002-01",
+        "length": 44
+      },
+      {
+        "question_id": "Q-MAT-01-002-03",
+        "length": 48
+      },
+      {
+        "question_id": "Q-MAT-01-003-03",
+        "length": 43
+      },
+      {
+        "question_id": "Q-MAT-01-003-04",
+        "length": 43
+      },
+      {
+        "question_id": "Q-MAT-01-004-01",
+        "length": 58
+      },
+      {
+        "question_id": "Q-MAT-01-005-03",
+        "length": 51
+      },
+      {
+        "question_id": "Q-MAT-02-002-03",
+        "length": 51
+      },
+      {
+        "question_id": "Q-MAT-02-002-04",
+        "length": 59
+      },
+      {
+        "question_id": "Q-MAT-02-003-02",
+        "length": 52
+      },
+      {
+        "question_id": "Q-MAT-02-004-04",
+        "length": 50
+      },
+      {
+        "question_id": "Q-MAT-03-001-02",
+        "length": 47
+      },
+      {
+        "question_id": "Q-MAT-03-001-03",
+        "length": 55
+      },
+      {
+        "question_id": "Q-MAT-03-003-02",
+        "length": 42
+      },
+      {
+        "question_id": "Q-MAT-03-003-04",
+        "length": 46
+      },
+      {
+        "question_id": "Q-MAT-04-002-02",
+        "length": 46
+      },
+      {
+        "question_id": "Q-MAT-04-003-02",
+        "length": 57
+      },
+      {
+        "question_id": "Q-MAT-04-003-03",
+        "length": 44
+      },
+      {
+        "question_id": "Q-MAT-04-005-02",
+        "length": 57
+      },
+      {
+        "question_id": "Q-MAT-05-005-02",
+        "length": 47
+      },
+      {
+        "question_id": "Q-MAT-07-005-04",
+        "length": 53
+      },
+      {
+        "question_id": "Q-MAT-08-001-02",
+        "length": 40
+      },
+      {
+        "question_id": "Q-MAT-08-001-03",
+        "length": 56
+      },
+      {
+        "question_id": "Q-MAT-08-002-01",
+        "length": 56
+      },
+      {
+        "question_id": "Q-MAT-08-002-02",
+        "length": 57
+      },
+      {
+        "question_id": "Q-MAT-08-003-02",
+        "length": 56
+      },
+      {
+        "question_id": "Q-MAT-08-004-02",
+        "length": 48
+      },
+      {
+        "question_id": "Q-MAT-08-005-02",
+        "length": 59
+      },
+      {
+        "question_id": "Q-MAT-09-003-02",
+        "length": 59
+      },
+      {
+        "question_id": "Q-MAT-11-002-03",
+        "length": 59
+      },
+      {
+        "question_id": "Q-MAT-12-003-02",
+        "length": 49
+      },
+      {
+        "question_id": "Q-MAT-12-004-02",
+        "length": 48
+      },
+      {
+        "question_id": "Q-MAT-12-004-04",
+        "length": 55
+      },
+      {
+        "question_id": "Q-MAT-13-002-02",
+        "length": 50
+      },
+      {
+        "question_id": "Q-MAT-14-002-01",
+        "length": 58
+      },
+      {
+        "question_id": "Q-MAT-14-002-04",
+        "length": 51
+      },
+      {
+        "question_id": "Q-MAT-14-003-02",
+        "length": 54
+      },
+      {
+        "question_id": "Q-MAT-14-003-04",
+        "length": 50
+      },
+      {
+        "question_id": "Q-MAT-15-002-02",
+        "length": 51
+      },
+      {
+        "question_id": "Q-MAT-15-003-02",
+        "length": 40
+      },
+      {
+        "question_id": "Q-MAT-15-003-04",
+        "length": 49
+      },
+      {
+        "question_id": "Q-MAT-16-003-02",
+        "length": 44
+      },
+      {
+        "question_id": "Q-MAT-16-004-04",
+        "length": 58
+      },
+      {
+        "question_id": "Q-MAT-17-001-03",
+        "length": 52
+      },
+      {
+        "question_id": "Q-MAT-17-002-03",
+        "length": 51
+      },
+      {
+        "question_id": "Q-MAT-17-003-02",
+        "length": 52
+      },
+      {
+        "question_id": "Q-MAT-17-003-03",
+        "length": 56
+      },
+      {
+        "question_id": "Q-MAT-17-004-04",
+        "length": 54
+      },
+      {
+        "question_id": "Q-MAT-17-005-03",
+        "length": 59
+      },
+      {
+        "question_id": "Q-MAT-18-001-02",
+        "length": 49
+      },
+      {
+        "question_id": "Q-MAT-18-001-04",
+        "length": 48
+      },
+      {
+        "question_id": "Q-MAT-18-002-02",
+        "length": 50
+      },
+      {
+        "question_id": "Q-MAT-18-003-02",
+        "length": 59
+      },
+      {
+        "question_id": "Q-MAT-18-005-02",
+        "length": 43
+      },
+      {
+        "question_id": "Q-MAT-19-003-02",
+        "length": 51
+      },
+      {
+        "question_id": "Q-MAT-19-004-02",
+        "length": 45
+      },
+      {
+        "question_id": "Q-MAT-19-004-03",
+        "length": 48
+      },
+      {
+        "question_id": "Q-MAT-20-001-04",
+        "length": 51
+      },
+      {
+        "question_id": "Q-MAT-20-002-02",
+        "length": 55
+      },
+      {
+        "question_id": "Q-MAT-20-002-04",
+        "length": 44
+      },
+      {
+        "question_id": "Q-MAT-20-004-02",
+        "length": 50
+      },
+      {
+        "question_id": "Q-MAT-20-004-03",
+        "length": 40
+      },
+      {
+        "question_id": "Q-MAT-21-002-03",
+        "length": 48
+      },
+      {
+        "question_id": "Q-MAT-22-003-02",
+        "length": 42
+      },
+      {
+        "question_id": "Q-MAT-22-004-01",
+        "length": 52
+      },
+      {
+        "question_id": "Q-MAT-22-004-02",
+        "length": 51
+      },
+      {
+        "question_id": "Q-MAT-23-002-01",
+        "length": 52
+      },
+      {
+        "question_id": "Q-MAT-23-004-01",
+        "length": 57
+      },
+      {
+        "question_id": "Q-MAT-24-002-02",
+        "length": 58
+      },
+      {
+        "question_id": "Q-MAT-24-002-03",
+        "length": 55
+      },
+      {
+        "question_id": "Q-MAT-24-004-02",
+        "length": 55
+      },
+      {
+        "question_id": "Q-RAC-02-001-02",
+        "length": 57
+      },
+      {
+        "question_id": "Q-RAC-08-004-04",
+        "length": 59
+      },
+      {
+        "question_id": "Q-RAC-12-005-01",
+        "length": 48
+      },
+      {
+        "question_id": "Q-RAC-14-004-02",
+        "length": 40
+      }
+    ],
+    "exemplo_novo_inferior_30_caracteres": [
+      {
+        "question_id": "Q-MAT-01-001-01",
+        "length": 10
+      },
+      {
+        "question_id": "Q-MAT-01-002-01",
+        "length": 24
+      },
+      {
+        "question_id": "Q-MAT-01-002-02",
+        "length": 24
+      },
+      {
+        "question_id": "Q-MAT-01-002-03",
+        "length": 20
+      },
+      {
+        "question_id": "Q-MAT-01-003-01",
+        "length": 16
+      },
+      {
+        "question_id": "Q-MAT-01-003-02",
+        "length": 21
+      },
+      {
+        "question_id": "Q-MAT-01-003-04",
+        "length": 15
+      },
+      {
+        "question_id": "Q-MAT-01-004-01",
+        "length": 15
+      },
+      {
+        "question_id": "Q-MAT-01-004-04",
+        "length": 23
+      },
+      {
+        "question_id": "Q-MAT-01-005-01",
+        "length": 18
+      },
+      {
+        "question_id": "Q-MAT-01-005-02",
+        "length": 12
+      },
+      {
+        "question_id": "Q-MAT-02-001-01",
+        "length": 11
+      },
+      {
+        "question_id": "Q-MAT-02-001-02",
+        "length": 12
+      },
+      {
+        "question_id": "Q-MAT-02-001-03",
+        "length": 22
+      },
+      {
+        "question_id": "Q-MAT-02-001-04",
+        "length": 28
+      },
+      {
+        "question_id": "Q-MAT-02-002-01",
+        "length": 14
+      },
+      {
+        "question_id": "Q-MAT-02-002-02",
+        "length": 19
+      },
+      {
+        "question_id": "Q-MAT-02-003-01",
+        "length": 12
+      },
+      {
+        "question_id": "Q-MAT-02-003-02",
+        "length": 24
+      },
+      {
+        "question_id": "Q-MAT-02-003-03",
+        "length": 16
+      },
+      {
+        "question_id": "Q-MAT-02-003-04",
+        "length": 28
+      },
+      {
+        "question_id": "Q-MAT-02-004-01",
+        "length": 15
+      },
+      {
+        "question_id": "Q-MAT-02-004-02",
+        "length": 14
+      },
+      {
+        "question_id": "Q-MAT-02-004-03",
+        "length": 27
+      },
+      {
+        "question_id": "Q-MAT-02-004-04",
+        "length": 20
+      },
+      {
+        "question_id": "Q-MAT-03-001-02",
+        "length": 17
+      },
+      {
+        "question_id": "Q-MAT-03-001-03",
+        "length": 19
+      },
+      {
+        "question_id": "Q-MAT-03-002-01",
+        "length": 19
+      },
+      {
+        "question_id": "Q-MAT-03-002-02",
+        "length": 17
+      },
+      {
+        "question_id": "Q-MAT-03-002-03",
+        "length": 22
+      },
+      {
+        "question_id": "Q-MAT-03-002-04",
+        "length": 20
+      },
+      {
+        "question_id": "Q-MAT-03-003-01",
+        "length": 19
+      },
+      {
+        "question_id": "Q-MAT-03-003-04",
+        "length": 21
+      },
+      {
+        "question_id": "Q-MAT-03-004-01",
+        "length": 18
+      },
+      {
+        "question_id": "Q-MAT-03-004-02",
+        "length": 26
+      },
+      {
+        "question_id": "Q-MAT-03-004-04",
+        "length": 21
+      },
+      {
+        "question_id": "Q-MAT-03-005-01",
+        "length": 28
+      },
+      {
+        "question_id": "Q-MAT-03-005-02",
+        "length": 18
+      },
+      {
+        "question_id": "Q-MAT-04-002-02",
+        "length": 24
+      },
+      {
+        "question_id": "Q-MAT-04-003-01",
+        "length": 13
+      },
+      {
+        "question_id": "Q-MAT-04-003-02",
+        "length": 14
+      },
+      {
+        "question_id": "Q-MAT-04-004-01",
+        "length": 13
+      },
+      {
+        "question_id": "Q-MAT-04-004-04",
+        "length": 29
+      },
+      {
+        "question_id": "Q-MAT-05-002-01",
+        "length": 26
+      },
+      {
+        "question_id": "Q-MAT-05-002-02",
+        "length": 20
+      },
+      {
+        "question_id": "Q-MAT-05-002-03",
+        "length": 21
+      },
+      {
+        "question_id": "Q-MAT-05-003-03",
+        "length": 25
+      },
+      {
+        "question_id": "Q-MAT-06-002-01",
+        "length": 27
+      },
+      {
+        "question_id": "Q-MAT-13-004-01",
+        "length": 27
+      },
+      {
+        "question_id": "Q-MAT-13-005-01",
+        "length": 28
+      },
+      {
+        "question_id": "Q-MAT-14-002-02",
+        "length": 28
+      },
+      {
+        "question_id": "Q-MAT-14-004-04",
+        "length": 28
+      },
+      {
+        "question_id": "Q-MAT-17-002-02",
+        "length": 29
+      },
+      {
+        "question_id": "Q-MAT-18-001-01",
+        "length": 24
+      },
+      {
+        "question_id": "Q-MAT-18-001-03",
+        "length": 20
+      },
+      {
+        "question_id": "Q-MAT-18-002-01",
+        "length": 25
+      },
+      {
+        "question_id": "Q-MAT-18-003-02",
+        "length": 24
+      },
+      {
+        "question_id": "Q-MAT-18-004-01",
+        "length": 28
+      },
+      {
+        "question_id": "Q-MAT-20-002-02",
+        "length": 29
+      }
+    ]
+  },
+  "limites_da_homologacao": [
+    "Testes de consistência entre comentário e alternativa não são provas de correção matemática dos enunciados.",
+    "A repetição de exemplos e desafios requer reescrita contextual e validação manual, não substituição automática.",
+    "A seleção de 6 questões difíceis foi verificada por teste; a qualidade cognitiva efetiva exige prova piloto com estudantes.",
+    "A homologação visual em navegador e a autenticação real do Google Drive não foram concluídas."
+  ],
+  "status": "HOMOLOGACAO_TECNICA_APROVADA_PEDAGOGICA_CONDICIONADA"
+}
