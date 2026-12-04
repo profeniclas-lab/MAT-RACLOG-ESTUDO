@@ -600,4 +600,105 @@ export const MAT_LESSONS = Object.freeze({
     "reviewQuestion": "Fatore x²−49 e diga para quais valores de x é possível simplificar (x²−49)/(x−7).",
     "reviewAnswer": "x²−49=(x−7)(x+7). A fração simplifica para x+7 somente quando x≠7, pois o denominador inicial não pode ser zero."
   }
+,
+  "MAT-13-001": {
+    "objective": "Aplicar propriedades de igualdade para isolar incógnitas sem modificar o conjunto-solução.",
+    "concept": "Equações equivalentes possuem as mesmas soluções; adicionar ou subtrair uma expressão igual nos dois lados conserva a igualdade; multiplicar ou dividir por constante não nula também.",
+    "explanation": "Resolver uma equação é encontrar valores que tornam a igualdade verdadeira. Se x+8=17, subtrair oito de ambos os lados produz x=9, sem alterar a solução. Para 5x=35, dividimos ambos os lados por cinco e obtemos x=7. Em 2x−3=13, somamos três aos dois membros e dividimos por dois: x=8. A ideia de “passar para o outro lado trocando o sinal” é um atalho para aplicar uma operação inversa nos dois lados, e não uma regra mágica. Multiplicar uma equação por zero apaga informações; dividir por zero é indefinido. Em equações com variável no denominador, é indispensável preservar as restrições do domínio.",
+    "example": "Resolva 4x+7=31: subtraia 7 de ambos os membros, 4x=24; divida por 4 e obtenha x=6. Conferência: 4×6+7=31.",
+    "examTip": "Escreva uma transformação por linha, mantendo a igualdade e evitando mudança indevida de sinal.",
+    "summary": "Use operações inversas em ambos os membros; não divida por zero e confira por substituição.",
+    "reviewQuestion": "Que valor de x satisfaz 7x−5=30?",
+    "reviewAnswer": "7x=35, então x=5; conferindo, 7×5−5=30."
+  },
+  "MAT-13-002": {
+    "objective": "Resolver equações lineares com parênteses, frações e incógnitas em ambos os membros.",
+    "concept": "Equação de primeiro grau reduz-se a ax+b=cx+d; se a≠c, x=(d−b)/(a−c).",
+    "explanation": "A sequência mais segura é retirar parênteses pela distributiva, reduzir termos semelhantes, reunir os termos com x num membro e as constantes no outro e dividir pelo coeficiente não nulo. Em 3(x−2)+4=2x+7, distribua o três para obter 3x−6+4=2x+7; simplifique para 3x−2=2x+7; subtraia 2x e some 2, chegando a x=9. Quando aparecerem frações, multiplique os dois membros pelo MMC dos denominadores numéricos para limpar a escrita. Se os termos com x se cancelam, pode haver identidade verdadeira para todos os reais ou contradição sem solução. Substituir a resposta na equação original é a checagem final.",
+    "example": "Resolva (x−1)/2+1=5: multiplique por 2, x−1+2=10; então x+1=10 e x=9. Confira: (9−1)/2+1=5.",
+    "examTip": "Atenção ao sinal negativo antes dos parênteses e à diferença entre eliminar denominadores e cancelamentos indevidos.",
+    "summary": "Distribua, reduza, isole x e confira. Se o coeficiente de x zerar, analise se há identidade ou contradição.",
+    "reviewQuestion": "Resolva a equação 2(x+3)−x=11, explicitando a incógnita.",
+    "reviewAnswer": "Distribuindo, 2x+6−x=11; então x+6=11 e x=5."
+  },
+  "MAT-13-003": {
+    "objective": "Traduzir situações de preços, idades e quantidades em equações do primeiro grau.",
+    "concept": "Modelagem algébrica: escolha uma incógnita, expresse as demais quantidades em função dela e escreva uma igualdade a partir do enunciado.",
+    "explanation": "Primeiro determine o que x representa, incluindo sua unidade. Se uma pessoa tem hoje x anos e outra é seis anos mais velha, as idades são x e x+6; daqui a cinco anos serão x+5 e x+11. Não some a diferença de idade novamente, porque ela permanece constante. Para preços, se um produto custa três reais a mais que outro, escreva x e x+3; se o total de dois produtos é 27, a equação é x+(x+3)=27. Em quantidades discretas, além de resolver a equação, confirme que o valor obtido é inteiro e não negativo quando essas forem condições naturais do problema. A tradução correta vale tanto quanto as contas.",
+    "example": "Duas idades somam 34 anos e a mais velha excede a mais nova em 8. Defina x para a mais nova: x+(x+8)=34; 2x=26, x=13 e a outra idade é 21.",
+    "examTip": "Não confunda “o dobro de x mais cinco” com “o dobro de x+5”: use parênteses para preservar o sentido.",
+    "summary": "Defina a incógnita, traduza relações em expressões, monte a igualdade e verifique unidade e plausibilidade.",
+    "reviewQuestion": "Um ingresso inteiro custa o triplo da meia; os dois somam R$ 64. Quais são os preços?",
+    "reviewAnswer": "x+3x=64 → x=16; meia R$ 16 e inteira R$ 48."
+  },
+  "MAT-13-004": {
+    "objective": "Resolver inequações lineares e expressar corretamente seus intervalos-solução.",
+    "concept": "Somar ou subtrair mesmo número conserva a ordem; multiplicar ou dividir por número negativo inverte <, >, ≤ ou ≥.",
+    "explanation": "Uma inequação compara expressões por uma relação de ordem. Para x+4≤10, subtraia quatro e conclua x≤6. Para −3x+2≥11, subtraia 2, obtendo −3x≥9; ao dividir por −3, a relação se inverte e fica x≤−3. Essa inversão decorre do fato de que multiplicar números por negativo troca sua posição relativa na reta. Uma desigualdade estrita, como x<4, não inclui o extremo 4; já x≤4 inclui. Ao multiplicar por expressão que contém x e cujo sinal não é conhecido, não se pode aplicar a regra mecanicamente: primeiro seria necessário analisar o sinal. Confira a solução com um valor que satisfaz e outro que não satisfaz.",
+    "example": "Resolva 5−2x<13: subtraia 5, −2x<8; dividindo por −2 e invertendo o sinal, x>−4. Por exemplo, x=0 satisfaz: 5<13.",
+    "examTip": "Marque com atenção se o extremo é incluído e destaque toda divisão por coeficiente negativo.",
+    "summary": "Isole x; inverta o sinal apenas quando multiplicar ou dividir a desigualdade por negativo.",
+    "reviewQuestion": "Qual é o conjunto-solução de −4x+1≤9?",
+    "reviewAnswer": "−4x≤8 → dividindo por −4, x≥−2."
+  },
+  "MAT-13-005": {
+    "objective": "Conferir soluções e respeitar restrições como quantidades inteiras e denominadores não nulos.",
+    "concept": "Solução algébrica deve satisfazer a igualdade original e o domínio definido pelo enunciado.",
+    "explanation": "Substituir um resultado na expressão inicial permite encontrar erros de distribuição, sinal e transposição. Se 2x+6=20, o candidato x=7 é válido porque 2×7+6=20. Entretanto, aplicações podem exigir outras condições: número de estudantes é inteiro não negativo, quantidade de caixas pode precisar ser natural e dimensões devem ser positivas. Se a equação oferece x=2,5 pessoas, não se pode arredondar automaticamente para três e afirmar que a igualdade continua verdadeira. Em equações fracionárias, denominadores não podem ser zero, mesmo que um cancelamento algébrico posterior esconda a restrição. Em inequações, teste um ponto interno e verifique se o extremo pertence ao conjunto-solução.",
+    "example": "Um lote de cadernos é dividido igualmente em 4 turmas, e cada turma recebe x+2; há 40 cadernos. 4(x+2)=40 → x=8. Confira: 4×10=40; x=8 é inteiro não negativo.",
+    "examTip": "Após calcular, releia o que foi perguntado: idade, diferença, total, número de unidades ou intervalo.",
+    "summary": "Uma conta correta deve também produzir solução que respeite unidade, restrições e contexto.",
+    "reviewQuestion": "Uma equação fornece x=−3 para a quantidade de mesas compradas. Como interpretar?",
+    "reviewAnswer": "Uma compra não pode ter −3 mesas; a equação ou as premissas não admitem solução válida nesse contexto."
+  },
+  "MAT-14-001": {
+    "objective": "Transformar duas relações entre quantidades em um sistema linear com duas incógnitas.",
+    "concept": "Sistema 2 × 2 reúne duas equações, como ax+by=c e dx+ey=f, que devem ser satisfeitas simultaneamente pelo par (x,y).",
+    "explanation": "Um problema de duas quantidades desconhecidas costuma oferecer duas informações independentes. Se foram comprados cinco itens entre cadernos e canetas, chame c a quantidade de cadernos e p a de canetas: c+p=5. Se cada caderno custa oito reais e cada caneta dois reais, e o total foi 22 reais, a segunda relação é 8c+2p=22. Resolver o sistema significa encontrar um par que cumpra as duas equações, e não uma resposta separada para cada uma. Por isso, os resultados devem ser substituídos nas duas condições. Para problemas de contagem, as incógnitas devem ser inteiras não negativas; para misturas, podem ser volumes contínuos não negativos. A escolha das unidades faz parte da modelagem.",
+    "example": "Cinco objetos custam R$ 22: c+p=5 e 8c+2p=22. De p=5−c, substitua: 8c+2(5−c)=22 → 6c=12 → c=2 e p=3.",
+    "examTip": "Cuidado para não escrever a mesma informação duas vezes: é preciso ter duas relações independentes.",
+    "summary": "Defina x e y; monte duas equações independentes, resolva e confira o par em ambas.",
+    "reviewQuestion": "Quatro ingressos, entre inteiros e meias, custam R$ 70; inteiro R$ 20, meia R$ 15. Monte o sistema.",
+    "reviewAnswer": "Se i e m são quantidades: i+m=4 e 20i+15m=70."
+  },
+  "MAT-14-002": {
+    "objective": "Resolver sistemas 2 × 2 isolando uma incógnita e substituindo na outra equação.",
+    "concept": "Substituição: isole x ou y em uma equação e substitua a expressão obtida na outra; encontre uma incógnita e depois a segunda.",
+    "explanation": "Escolha a equação em que uma incógnita tem coeficiente um ou menos um para simplificar as contas. Considere x+y=11 e x−y=3. Da primeira equação, x=11−y. Substitua na segunda: (11−y)−y=3 → 11−2y=3 → −2y=−8 → y=4. Retorne a x=11−y para obter x=7. Se houver parênteses, faça a distributiva com atenção, sobretudo ao substituir uma expressão negativa. A etapa de substituição não transforma a primeira igualdade em informação descartável: após encontrar o par, confira ambas. O método funciona também para sistemas com coeficientes fracionários, embora possa ser mais conveniente usar eliminação.",
+    "example": "Resolva 2x+y=16 e y=x+1. Substitua: 2x+(x+1)=16 → 3x=15 → x=5, y=6; conferência: 2×5+6=16.",
+    "examTip": "Escolha para isolar a variável cujo coeficiente é ±1; isso reduz frações e erros.",
+    "summary": "Isole uma incógnita, substitua na outra equação, encontre uma e volte para determinar a segunda.",
+    "reviewQuestion": "Qual par (x,y) resolve x+y=9 e y=2x?",
+    "reviewAnswer": "Substituindo y=2x, vem 3x=9, logo x=3 e y=6."
+  },
+  "MAT-14-003": {
+    "objective": "Resolver sistemas 2 × 2 combinando equações para eliminar uma incógnita.",
+    "concept": "Método da adição: somar múltiplos não nulos das equações para cancelar o coeficiente de x ou y.",
+    "explanation": "No sistema x+y=13 e x−y=5, os coeficientes de y são opostos; somando membro a membro, obtemos 2x=18 e x=9. Substituindo, y=4. Se os coeficientes não são opostos, multiplique uma ou ambas as equações por fatores não nulos. Por exemplo, em 2x+3y=13 e x+y=5, multiplique a segunda por −2: −2x−2y=−10; somando à primeira, y=3 e depois x=2. Não some apenas os lados esquerdos deixando de somar os direitos; a equivalência depende da operação completa. Ao escolher os multiplicadores, procure o MMC dos módulos dos coeficientes e cuide dos sinais. Esse método pode ser mais eficiente que substituição quando ambos os coeficientes são grandes.",
+    "example": "Resolva 3x+2y=18 e x+y=7. Multiplique a segunda por −2: −2x−2y=−14; some, x=4. Logo y=3.",
+    "examTip": "Verifique se a variável escolhida realmente se anula depois da soma, com sinal oposto.",
+    "summary": "Ajuste coeficientes, some equações completas, encontre uma incógnita e substitua para obter a outra.",
+    "reviewQuestion": "Resolva x+2y=11 e x−2y=3 por adição.",
+    "reviewAnswer": "Somando, 2x=14 → x=7; substituindo, 2y=4 → y=2."
+  },
+  "MAT-14-004": {
+    "objective": "Classificar sistemas lineares como possíveis determinados, possíveis indeterminados ou impossíveis.",
+    "concept": "SPD: um par solução; SPI: infinitos pares; SI: nenhum par. Retas concorrentes, coincidentes ou paralelas distintas, respectivamente.",
+    "explanation": "Duas equações lineares com duas incógnitas representam retas no plano. Quando se cruzam em um ponto, existe solução única, e o sistema é possível determinado (SPD). Se representam a mesma reta, todas as soluções de uma são também soluções da outra: possível indeterminado (SPI). Se são paralelas distintas, não há par que satisfaça ambas: sistema impossível (SI). Compare x+y=4 com 2x+2y=8: a segunda é o dobro da primeira, então SPI. Mas x+y=4 e 2x+2y=10 exigiriam ao mesmo tempo x+y=4 e x+y=5, contradição, portanto SI. Em eliminação, 0=0 indica equações dependentes; 0=k com k não nulo denuncia incompatibilidade. Não conclua uma solução única sem verificar consistência.",
+    "example": "Classifique x−y=2 e 2x−2y=4: as duas expressam a mesma reta, logo SPI. Se a segunda fosse 2x−2y=5, seria SI.",
+    "examTip": "Se os coeficientes são proporcionais, compare também os termos independentes antes de decidir SPI ou SI.",
+    "summary": "Uma interseção: SPD. Mesma reta: SPI. Paralelas distintas: SI.",
+    "reviewQuestion": "Qual a classificação de x+y=3 e 2x+2y=8?",
+    "reviewAnswer": "SI, pois a segunda exige x+y=4, incompatível com x+y=3."
+  },
+  "MAT-14-005": {
+    "objective": "Resolver problemas administrativos de preços, compras e misturas por sistemas lineares.",
+    "concept": "Cada compra ou mistura produz uma equação linear do tipo ax+by=c; duas relações independentes podem determinar os valores unitários.",
+    "explanation": "Em questões de compras, x e y podem representar preços unitários e os coeficientes representam quantidades adquiridas. Se duas unidades de A e uma de B custam 23 reais, escreva 2x+y=23. Se uma unidade de A e duas de B custam 19 reais, x+2y=19. Resolva, por exemplo, por substituição: y=23−2x; então x+2(23−2x)=19 → −3x=−27 → x=9 e y=5. A resposta precisa reproduzir os dois pagamentos. Para misturas, defina variáveis como volumes, mantendo mesma unidade; se aparecer concentração, a segunda relação soma quantidades da substância, não apenas volumes. Em problemas de contagem, confira se os resultados são inteiros e não negativos. Distinga sistema independente de duas equações apenas proporcionais.",
+    "example": "Três blocos A e dois B custam R$ 34; dois A e um B custam R$ 21. Equações 3x+2y=34 e 2x+y=21. Da segunda, y=21−2x; substituindo, 3x+42−4x=34 → x=8, y=5.",
+    "examTip": "Organize as duas compras em uma pequena tabela de quantidades; confira o preço final em ambas.",
+    "summary": "Dê significado às incógnitas, construa duas equações e valide os preços e quantidades encontrados.",
+    "reviewQuestion": "Duas canetas e três lápis custam R$ 13; uma caneta e dois lápis custam R$ 8. Quais os preços?",
+    "reviewAnswer": "2c+3l=13 e c+2l=8. Da segunda c=8−2l; substituindo, 16−4l+3l=13 → l=3, c=2."
+  }
 });

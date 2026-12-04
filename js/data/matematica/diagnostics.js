@@ -324,4 +324,59 @@ export const MAT_DIAGNOSTICS = Object.freeze({
       "back": "Pela diferença de quadrados: x²−9=(x−3)(x+3). Para x≠3, cancela-se o fator x−3 e obtém-se x+3. Em x=3, a expressão original tem denominador zero e é indefinida: a forma simplificada não elimina essa restrição."
     }
   ]
+,
+  "MAT-13": [
+    {
+      "subtopicId": "MAT-13-001",
+      "front": "Que operação mantém uma igualdade verdadeira? Se 2x+7=19, como isolar x?",
+      "back": "Somar ou subtrair a mesma quantidade dos dois lados mantém a igualdade; multiplicar ou dividir pelo mesmo número não nulo também. 2x+7=19 → 2x=12 → x=6. Dividir por zero é proibido."
+    },
+    {
+      "subtopicId": "MAT-13-002",
+      "front": "Como resolver 3(x−2)+4=2x+7 sem perder sinais ou termos?",
+      "back": "Distribua: 3x−6+4=2x+7 → 3x−2=2x+7 → x=9. Confira: esquerda 3(9−2)+4=25; direita 2×9+7=25. A solução deve satisfazer os dois membros da equação original."
+    },
+    {
+      "subtopicId": "MAT-13-003",
+      "front": "Se um ingresso inteiro custa o dobro do meia-entrada e ambos somam R$ 45, como modelar o preço de cada um?",
+      "back": "Defina x como o valor da meia-entrada; o inteiro vale 2x. A igualdade é x+2x=45, então 3x=45, x=15 e 2x=30. A escolha da incógnita deve corresponder exatamente à frase."
+    },
+    {
+      "subtopicId": "MAT-13-004",
+      "front": "Qual regra especial se aplica ao multiplicar ou dividir uma inequação por número negativo? Resolva −2x+3>11.",
+      "back": "Subtraindo 3: −2x>8. Ao dividir por −2, inverta o sentido: x<−4. Verifique x=−5: −2(−5)+3=13>11; x=−4 dá igualdade e não pertence à solução."
+    },
+    {
+      "subtopicId": "MAT-13-005",
+      "front": "Por que resolver uma equação não basta para um problema de quantidade de pessoas? O que ocorre se x=2,5?",
+      "back": "É necessário substituir na igualdade, verificar restrições do enunciado e interpretar a unidade. Se x representa pessoas, 2,5 não é uma quantidade admissível; o modelo pode não ter solução inteira nas condições descritas."
+    }
+  ],
+  "MAT-14": [
+    {
+      "subtopicId": "MAT-14-001",
+      "front": "Como montar duas equações a partir de “cinco itens, entre cadernos e canetas; caderno custa R$ 8 e caneta R$ 2; gasto R$ 22”?",
+      "back": "Defina c = quantidade de cadernos e p = de canetas. Então c+p=5 e 8c+2p=22. Resolvendo, c=2 e p=3. Identifique duas incógnitas e duas relações independentes."
+    },
+    {
+      "subtopicId": "MAT-14-002",
+      "front": "Como resolver x+y=11 e x−y=3 pelo método da substituição?",
+      "back": "Da primeira, x=11−y. Substituindo na segunda: 11−y−y=3 → 2y=8 → y=4 e x=7. Confira as duas equações: 7+4=11 e 7−4=3."
+    },
+    {
+      "subtopicId": "MAT-14-003",
+      "front": "Em x+y=13 e x−y=5, qual variável desaparece ao somar as equações?",
+      "back": "Somando membro a membro, y e −y se cancelam: 2x=18, logo x=9. Substituindo, y=4. Em outros casos, multiplique uma ou ambas as equações por números não nulos para obter coeficientes opostos."
+    },
+    {
+      "subtopicId": "MAT-14-004",
+      "front": "O que significa um sistema possível determinado, possível indeterminado ou impossível? Compare x+y=4 com 2x+2y=8 e com 2x+2y=10.",
+      "back": "Se as equações representam a mesma relação, há infinitas soluções (SPI): x+y=4 e 2x+2y=8. Se são incompatíveis, não há solução (SI): x+y=4 e 2x+2y=10. Duas retas que se cruzam num ponto formam SPD."
+    },
+    {
+      "subtopicId": "MAT-14-005",
+      "front": "Uma compra tem três produtos A de R$ 4 e dois produtos B de R$ 7. Como representar duas compras para encontrar os preços desconhecidos?",
+      "back": "Escolha x e y como preços unitários. Cada compra fornece uma equação, como 3x+2y=26. É necessária outra compra com combinação independente para determinar ambos. Duas equações proporcionais podem não determinar preços únicos."
+    }
+  ]
 });

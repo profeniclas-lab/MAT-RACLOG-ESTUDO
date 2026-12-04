@@ -6966,4 +6966,1165 @@ export const MAT_QUESTIONS = Object.freeze([
     "origem": "AUTORAL_INEDITA"
   }
 
+,
+  {
+    "id": "Q-MAT-13-001-01",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-001",
+    "topic": "Princípio da igualdade e operações equivalentes",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Adicionar o mesmo número aos dois membros de uma equação preserva suas soluções.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Somar a mesma quantidade aos dois lados mantém a equivalência. Se x=5, então x+3=8 tem exatamente a mesma solução.",
+      "Incorreta: A operação preserva a igualdade; negar isso confunde transformações equivalentes."
+    ],
+    "explanation": "Somar a mesma quantidade aos dois lados mantém a equivalência. Se x=5, então x+3=8 tem exatamente a mesma solução.",
+    "concept": "Equações equivalentes possuem as mesmas soluções; adicionar ou subtrair uma expressão igual nos dois lados conserva a igualdade; multiplicar ou dividir por constante não nula também.",
+    "trap": "Tratar o procedimento como troca de sinal sem aplicar a operação aos dois lados.",
+    "examTip": "Escreva uma transformação por linha, mantendo a igualdade e evitando mudança indevida de sinal.",
+    "newExample": "De x−2=4, somar 2 a ambos os lados produz x=6.",
+    "challenge": "Explique por que multiplicar ambos os lados por zero não é operação equivalente.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-001-02",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-001",
+    "topic": "Princípio da igualdade e operações equivalentes",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Em 5x−7=18, qual é o valor de x?",
+    "options": [
+      "3",
+      "5",
+      "11/5",
+      "25"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 3 surge ao dividir 18 por 6 sem considerar o termo independente.",
+      "Correta: Somando 7 aos dois lados: 5x=25. Dividindo por 5, obtemos x=5 e verificamos 25−7=18.",
+      "Incorreta: 11/5 surge da subtração errada 18−7.",
+      "Incorreta: 25 é o valor de 5x, não de x."
+    ],
+    "explanation": "Somando 7 aos dois lados: 5x=25. Dividindo por 5, obtemos x=5 e verificamos 25−7=18.",
+    "concept": "Equações equivalentes possuem as mesmas soluções; adicionar ou subtrair uma expressão igual nos dois lados conserva a igualdade; multiplicar ou dividir por constante não nula também.",
+    "trap": "Confundir o valor de 5x com o valor de x.",
+    "examTip": "Escreva uma transformação por linha, mantendo a igualdade e evitando mudança indevida de sinal.",
+    "newExample": "Para 3x+4=16, x=4 após subtrair 4 e dividir por 3.",
+    "challenge": "Encontre x em 7x+2=44 e confira substituindo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-001-03",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-001",
+    "topic": "Princípio da igualdade e operações equivalentes",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue as afirmações sobre equações: (I) Somar 4 aos dois membros preserva soluções. (II) Multiplicar ambos os membros por zero mantém a equivalência. (III) Dividir ambos os membros por −2, quando possível, preserva as soluções. Qual é a sequência?",
+    "options": [
+      "V, V, V",
+      "V, F, V",
+      "F, F, V",
+      "V, V, F"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: II é falsa: multiplicar por zero pode transformar qualquer equação em 0=0.",
+      "Correta: I é verdadeira; II é falsa porque a equação pode virar 0=0 e perder restrições; III é verdadeira para divisor não nulo.",
+      "Incorreta: I é verdadeira porque adição igual nos dois lados conserva a igualdade.",
+      "Incorreta: II é falsa e III é verdadeira: dividir por número negativo não rompe uma igualdade."
+    ],
+    "explanation": "I é verdadeira; II é falsa porque a equação pode virar 0=0 e perder restrições; III é verdadeira para divisor não nulo.",
+    "concept": "Equações equivalentes possuem as mesmas soluções; adicionar ou subtrair uma expressão igual nos dois lados conserva a igualdade; multiplicar ou dividir por constante não nula também.",
+    "trap": "Confundir regra de desigualdades com preservação de igualdades ao dividir por negativo.",
+    "examTip": "Escreva uma transformação por linha, mantendo a igualdade e evitando mudança indevida de sinal.",
+    "newExample": "De −2x=6, dividir por −2 resulta x=−3, com equivalência preservada.",
+    "challenge": "Compare as soluções de x=1 e 0×x=0.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-001-04",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-001",
+    "topic": "Princípio da igualdade e operações equivalentes",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um candidato parte de x−4=9 e multiplica os dois membros por um mesmo número a, obtendo ax−4a=9a. Para que essa transformação seja reversível, qual condição é necessária?",
+    "options": [
+      "a=0",
+      "a≠0",
+      "a>1",
+      "a<0"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: a=0 elimina a informação sobre x.",
+      "Correta: Se a é não nulo, dividir depois por a recupera a equação original. Se a=0, a igualdade se reduz a 0=0 e deixa de determinar x.",
+      "Incorreta: a>1 é uma restrição desnecessária: a=1 ou a=−1 também servem.",
+      "Incorreta: a<0 não é obrigatório; qualquer a não nulo serve."
+    ],
+    "explanation": "Se a é não nulo, dividir depois por a recupera a equação original. Se a=0, a igualdade se reduz a 0=0 e deixa de determinar x.",
+    "concept": "Equações equivalentes possuem as mesmas soluções; adicionar ou subtrair uma expressão igual nos dois lados conserva a igualdade; multiplicar ou dividir por constante não nula também.",
+    "trap": "Assumir que o multiplicador deve ser positivo, como ocorre em algumas transformações de inequações.",
+    "examTip": "Escreva uma transformação por linha, mantendo a igualdade e evitando mudança indevida de sinal.",
+    "newExample": "Com a=−3, a equação −3x+12=−27 é equivalente a x−4=9.",
+    "challenge": "Dê um exemplo em que multiplicar por zero introduza soluções falsas.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-002-01",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-002",
+    "topic": "Equações lineares e resolução passo a passo",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Na equação 2(x+3)=2x+6, existe apenas a solução x=3.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A afirmação não é correta: os dois membros são iguais para todos os valores de x.",
+      "Correta: A igualdade é uma identidade: para qualquer x real, 2(x+3)=2x+6. Portanto não há solução única."
+    ],
+    "explanation": "A igualdade é uma identidade: para qualquer x real, 2(x+3)=2x+6. Portanto não há solução única.",
+    "concept": "Equação de primeiro grau reduz-se a ax+b=cx+d; se a≠c, x=(d−b)/(a−c).",
+    "trap": "Forçar uma solução numérica quando os termos com a incógnita se cancelam.",
+    "examTip": "Atenção ao sinal negativo antes dos parênteses e à diferença entre eliminar denominadores e cancelamentos indevidos.",
+    "newExample": "x+5=x+5 é verdadeira para todos os números reais.",
+    "challenge": "O que acontece ao reduzir 3(x−1)=3x−5?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-002-02",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-002",
+    "topic": "Equações lineares e resolução passo a passo",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Ao resolver 3(x−2)+4=2x+7, obtemos 3x−2=2x+7 e, portanto, x=____. Assinale o valor correto.",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "11"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 5 é resultado de mover constantes com sinal incorreto.",
+      "Incorreta: 7 omite a constante −2 no lado esquerdo.",
+      "Correta: Da igualdade 3x−2=2x+7, subtraia 2x e some 2: x=9.",
+      "Incorreta: 11 aparece ao somar 2 duas vezes na etapa final."
+    ],
+    "explanation": "Da igualdade 3x−2=2x+7, subtraia 2x e some 2: x=9.",
+    "concept": "Equação de primeiro grau reduz-se a ax+b=cx+d; se a≠c, x=(d−b)/(a−c).",
+    "trap": "Esquecer que 3(x−2) é 3x−6, não 3x−2.",
+    "examTip": "Atenção ao sinal negativo antes dos parênteses e à diferença entre eliminar denominadores e cancelamentos indevidos.",
+    "newExample": "Em 4(x−1)+3=3x+5, temos 4x−1=3x+5 e x=6.",
+    "challenge": "Resolva 5(x−1)+2=3x+11.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-002-03",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-002",
+    "topic": "Equações lineares e resolução passo a passo",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Considere: I. 4(x−1)=4x−4 possui infinitas soluções. II. 2x+5=2x+9 não possui solução. III. (x−1)/2=3 tem solução x=5. Quais estão corretas?",
+    "options": [
+      "Apenas I e II",
+      "Apenas I e III",
+      "Apenas II e III",
+      "I, II e III"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: I é identidade; II exige a contradição 5=9; III é falsa porque x−1=6, então x=7.",
+      "Incorreta: III é falsa: para (x−1)/2=3, a solução é 7, não 5.",
+      "Incorreta: III é falsa e II é verdadeira, pois 5 não pode igualar 9.",
+      "Incorreta: III é falsa; logo as três não podem estar corretas."
+    ],
+    "explanation": "I é identidade; II exige a contradição 5=9; III é falsa porque x−1=6, então x=7.",
+    "concept": "Equação de primeiro grau reduz-se a ax+b=cx+d; se a≠c, x=(d−b)/(a−c).",
+    "trap": "Não reconhecer a diferença entre identidade, contradição e equação com solução única.",
+    "examTip": "Atenção ao sinal negativo antes dos parênteses e à diferença entre eliminar denominadores e cancelamentos indevidos.",
+    "newExample": "Em 5x−2=5x−2, todos os reais resolvem; em 5x−2=5x+1, nenhum.",
+    "challenge": "Classifique 2(x+1)=2x+1 e 2(x+1)=2x+2.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-002-04",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-002",
+    "topic": "Equações lineares e resolução passo a passo",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Qual é a solução da equação (x−2)/3 + (x+1)/2 = 5?",
+    "options": [
+      "31/5",
+      "29/5",
+      "6",
+      "33/5"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Multiplicando tudo por 6: 2(x−2)+3(x+1)=30 → 5x−1=30 → x=31/5.",
+      "Incorreta: 29/5 decorre de trocar o sinal do termo constante.",
+      "Incorreta: 6 não satisfaz: (6−2)/3+(6+1)/2=29/6, não 5.",
+      "Incorreta: 33/5 aparece ao somar constantes com sinal errado."
+    ],
+    "explanation": "Multiplicando tudo por 6: 2(x−2)+3(x+1)=30 → 5x−1=30 → x=31/5.",
+    "concept": "Equação de primeiro grau reduz-se a ax+b=cx+d; se a≠c, x=(d−b)/(a−c).",
+    "trap": "Eliminar denominadores sem multiplicar todos os termos ou errar a distributiva.",
+    "examTip": "Atenção ao sinal negativo antes dos parênteses e à diferença entre eliminar denominadores e cancelamentos indevidos.",
+    "newExample": "Para (x+1)/2=4, multiplique por 2 e obtenha x=7.",
+    "challenge": "Encontre x em (x+2)/2+(x−1)/3=5.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-003-01",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-003",
+    "topic": "Problemas de idades, preços e quantidades",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Se a idade de Ana é x e Bruno tem cinco anos a mais, daqui a três anos Bruno terá x+8 anos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A idade atual de Bruno é x+5. Daqui a três anos, será x+5+3=x+8.",
+      "Incorreta: A afirmação é correta; a diferença de cinco anos não se altera com o tempo."
+    ],
+    "explanation": "A idade atual de Bruno é x+5. Daqui a três anos, será x+5+3=x+8.",
+    "concept": "Modelagem algébrica: escolha uma incógnita, expresse as demais quantidades em função dela e escreva uma igualdade a partir do enunciado.",
+    "trap": "Somar o intervalo de tempo à idade de apenas uma das pessoas.",
+    "examTip": "Não confunda “o dobro de x mais cinco” com “o dobro de x+5”: use parênteses para preservar o sentido.",
+    "newExample": "Se Ana tem 12 anos, Bruno tem 17 e terá 20 em três anos.",
+    "challenge": "Escreva as idades daqui a sete anos se hoje Ana tem y e Bruno tem y−2.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-003-02",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-003",
+    "topic": "Problemas de idades, preços e quantidades",
+    "type": "caso",
+    "difficulty": "media",
+    "stem": "Uma pessoa compra um livro e um caderno. O livro custa R$ 12 a mais que o caderno; o total é R$ 48. Qual o preço do caderno?",
+    "options": [
+      "R$ 12",
+      "R$ 18",
+      "R$ 24",
+      "R$ 30"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: R$ 12 é a diferença entre os produtos, não o preço do caderno.",
+      "Correta: Se x é o preço do caderno, livro=x+12 e x+(x+12)=48. Logo 2x=36 e x=18 reais.",
+      "Incorreta: R$ 24 divide o total por dois, ignorando a diferença.",
+      "Incorreta: R$ 30 é o preço do livro, não do caderno."
+    ],
+    "explanation": "Se x é o preço do caderno, livro=x+12 e x+(x+12)=48. Logo 2x=36 e x=18 reais.",
+    "concept": "Modelagem algébrica: escolha uma incógnita, expresse as demais quantidades em função dela e escreva uma igualdade a partir do enunciado.",
+    "trap": "Responder o preço do item mais caro quando se pede o mais barato.",
+    "examTip": "Não confunda “o dobro de x mais cinco” com “o dobro de x+5”: use parênteses para preservar o sentido.",
+    "newExample": "Em soma de R$ 50 com diferença de R$ 10, o item mais barato custa R$ 20.",
+    "challenge": "Se o total fosse R$ 68 e a diferença R$ 14, quanto custaria o item mais barato?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-003-03",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-003",
+    "topic": "Problemas de idades, preços e quantidades",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe as descrições às expressões: 1. O triplo da soma de x com 2; 2. A soma do triplo de x com 2; 3. A metade da diferença entre x e 2. A) 3x+2; B) (x−2)/2; C) 3(x+2). Qual associação está correta?",
+    "options": [
+      "1-A, 2-C, 3-B",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-A, 3-C"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 1-A distribui mal o triplo, pois faltaria multiplicar a constante por três.",
+      "Correta: 1-C porque o triplo atua na soma; 2-A porque só x é triplicado; 3-B porque a diferença inteira é dividida por 2.",
+      "Incorreta: 2-B confunde soma com metade de diferença.",
+      "Incorreta: 1-B e 3-C trocam completamente as operações pedidas."
+    ],
+    "explanation": "1-C porque o triplo atua na soma; 2-A porque só x é triplicado; 3-B porque a diferença inteira é dividida por 2.",
+    "concept": "Modelagem algébrica: escolha uma incógnita, expresse as demais quantidades em função dela e escreva uma igualdade a partir do enunciado.",
+    "trap": "Ignorar parênteses em expressões verbais com “da soma” e “da diferença”.",
+    "examTip": "Não confunda “o dobro de x mais cinco” com “o dobro de x+5”: use parênteses para preservar o sentido.",
+    "newExample": "“Dobro de x menos 3” é 2x−3; “dobro de (x menos 3)” é 2(x−3).",
+    "challenge": "Traduza “a terça parte da soma de n e 6”.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-003-04",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-003",
+    "topic": "Problemas de idades, preços e quantidades",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "A soma das idades atuais de dois irmãos é 38 anos, e o mais velho tem 8 anos a mais que o mais novo. Daqui a quatro anos, qual será a idade do mais velho?",
+    "options": [
+      "19 anos",
+      "23 anos",
+      "27 anos",
+      "29 anos"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 19 confunde metade da soma com a idade do mais velho.",
+      "Incorreta: 23 é a idade atual do mais velho, sem o avanço de quatro anos.",
+      "Correta: O mais novo tem x; o mais velho x+8. 2x+8=38 → x=15; o mais velho tem 23 hoje e terá 27 em quatro anos.",
+      "Incorreta: 29 adiciona seis anos em vez de quatro."
+    ],
+    "explanation": "O mais novo tem x; o mais velho x+8. 2x+8=38 → x=15; o mais velho tem 23 hoje e terá 27 em quatro anos.",
+    "concept": "Modelagem algébrica: escolha uma incógnita, expresse as demais quantidades em função dela e escreva uma igualdade a partir do enunciado.",
+    "trap": "Esquecer de avançar no tempo depois de encontrar as idades atuais.",
+    "examTip": "Não confunda “o dobro de x mais cinco” com “o dobro de x+5”: use parênteses para preservar o sentido.",
+    "newExample": "Se a soma atual é 30 e a diferença é 6, as idades são 12 e 18.",
+    "challenge": "Calcule as idades daqui a seis anos se hoje a soma for 42 e a diferença 10.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-004-01",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-004",
+    "topic": "Inequações de primeiro grau",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Ao dividir os dois lados da inequação −3x>12 por −3, o resultado é x>−4.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O sentido deveria ser invertido: x<−4, e não x>−4.",
+      "Correta: Dividir por número negativo inverte a desigualdade. Assim, −3x>12 equivale a x<−4."
+    ],
+    "explanation": "Dividir por número negativo inverte a desigualdade. Assim, −3x>12 equivale a x<−4.",
+    "concept": "Somar ou subtrair mesmo número conserva a ordem; multiplicar ou dividir por número negativo inverte <, >, ≤ ou ≥.",
+    "trap": "Aplicar a regra da igualdade e esquecer de inverter o comparador.",
+    "examTip": "Marque com atenção se o extremo é incluído e destaque toda divisão por coeficiente negativo.",
+    "newExample": "Em −2x≤6, a solução é x≥−3.",
+    "challenge": "Resolva −5x≥20 e diga se o extremo pertence à solução.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-004-02",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-004",
+    "topic": "Inequações de primeiro grau",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Qual é o conjunto-solução de 2x+5≤17 nos reais?",
+    "options": [
+      "x≤6",
+      "x≥6",
+      "x<6",
+      "x≤11"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Subtraindo 5: 2x≤12. Dividindo por 2 positivo, x≤6, incluindo o extremo.",
+      "Incorreta: x≥6 inverte a desigualdade sem motivo.",
+      "Incorreta: x<6 exclui indevidamente o extremo 6.",
+      "Incorreta: x≤11 esquece de dividir pelo coeficiente 2."
+    ],
+    "explanation": "Subtraindo 5: 2x≤12. Dividindo por 2 positivo, x≤6, incluindo o extremo.",
+    "concept": "Somar ou subtrair mesmo número conserva a ordem; multiplicar ou dividir por número negativo inverte <, >, ≤ ou ≥.",
+    "trap": "Trocar ≤ por < e eliminar indevidamente o extremo.",
+    "examTip": "Marque com atenção se o extremo é incluído e destaque toda divisão por coeficiente negativo.",
+    "newExample": "Em 3x+2<11, obtemos x<3, com extremo excluído.",
+    "challenge": "Qual o intervalo real que resolve 4x−1>7?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-004-03",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-004",
+    "topic": "Inequações de primeiro grau",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue: I. −2x≤8 implica x≥−4. II. 3x−6>0 implica x>2. III. x+5≥5 implica x≥5. Qual a sequência V/F?",
+    "options": [
+      "V, V, F",
+      "F, V, V",
+      "V, F, V",
+      "V, V, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: I é verdadeira pela inversão ao dividir por −2; II equivale a x>2; III equivale a x≥0, não x≥5.",
+      "Incorreta: I é verdadeira, pois o coeficiente negativo exige inversão.",
+      "Incorreta: II é verdadeira: 3x>6 produz x>2.",
+      "Incorreta: III é falsa: x+5≥5 significa x≥0."
+    ],
+    "explanation": "I é verdadeira pela inversão ao dividir por −2; II equivale a x>2; III equivale a x≥0, não x≥5.",
+    "concept": "Somar ou subtrair mesmo número conserva a ordem; multiplicar ou dividir por número negativo inverte <, >, ≤ ou ≥.",
+    "trap": "Não subtrair o termo constante antes de comparar a variável.",
+    "examTip": "Marque com atenção se o extremo é incluído e destaque toda divisão por coeficiente negativo.",
+    "newExample": "Em −x≥3, dividindo por −1, encontramos x≤−3.",
+    "challenge": "Classifique 4−2x>10 e descreva a solução em intervalo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-004-04",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-004",
+    "topic": "Inequações de primeiro grau",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um serviço exige no mínimo 70 pontos. Uma pessoa já possui 22 pontos e ganha 6 por tarefa inteira concluída. Qual é o menor número de tarefas para alcançar o mínimo?",
+    "options": [
+      "7",
+      "8",
+      "9",
+      "10"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 7 tarefas produzem apenas 64 pontos, abaixo de 70.",
+      "Correta: Monte 22+6t≥70 → 6t≥48 → t≥8. Como t é inteiro não negativo, o menor valor é 8.",
+      "Incorreta: 9 ultrapassa a meta, mas não é o mínimo solicitado.",
+      "Incorreta: 10 também ultrapassa a meta, porém não minimiza a quantidade."
+    ],
+    "explanation": "Monte 22+6t≥70 → 6t≥48 → t≥8. Como t é inteiro não negativo, o menor valor é 8.",
+    "concept": "Somar ou subtrair mesmo número conserva a ordem; multiplicar ou dividir por número negativo inverte <, >, ≤ ou ≥.",
+    "trap": "Ignorar o significado de “no mínimo” ou não verificar o caráter inteiro da quantidade.",
+    "examTip": "Marque com atenção se o extremo é incluído e destaque toda divisão por coeficiente negativo.",
+    "newExample": "Com 15 pontos fixos e 5 por tarefa para chegar a pelo menos 40, bastam 5 tarefas.",
+    "challenge": "Quantas tarefas de 4 pontos são necessárias para passar estritamente de 31, tendo 7 pontos iniciais?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-005-01",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-005",
+    "topic": "Verificação e interpretação das soluções",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Uma solução obtida por manipulação algébrica deve ser substituída na equação original para conferir a igualdade.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A conferência por substituição revela erros de sinais e transformações e permite verificar as restrições da expressão original.",
+      "Incorreta: Ignorar a substituição pode aceitar um valor que não satisfaz a igualdade original."
+    ],
+    "explanation": "A conferência por substituição revela erros de sinais e transformações e permite verificar as restrições da expressão original.",
+    "concept": "Solução algébrica deve satisfazer a igualdade original e o domínio definido pelo enunciado.",
+    "trap": "Confundir solução candidata com solução validada.",
+    "examTip": "Após calcular, releia o que foi perguntado: idade, diferença, total, número de unidades ou intervalo.",
+    "newExample": "Para 3x−1=11, x=4: 3×4−1=11.",
+    "challenge": "Dê um exemplo de valor encontrado por conta errada que falha na substituição.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-005-02",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-005",
+    "topic": "Verificação e interpretação das soluções",
+    "type": "afirmacoes",
+    "difficulty": "media",
+    "stem": "Considere x=3 como candidato da equação 4x−2=10. I. A substituição produz 10=10. II. x é solução. III. A equação admite x=−3 como segunda solução. Quais afirmações estão corretas?",
+    "options": [
+      "Somente I",
+      "Somente II e III",
+      "Somente I e II",
+      "I, II e III"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: II é verdadeira, já que a conferência foi bem-sucedida.",
+      "Incorreta: III é falsa: −3 não satisfaz a igualdade.",
+      "Correta: 4×3−2=10; logo I e II são verdadeiras. Para x=−3, 4×(−3)−2=−14, não 10; III é falsa.",
+      "Incorreta: III é falsa: equação linear com coeficiente de x não nulo tem uma única solução."
+    ],
+    "explanation": "4×3−2=10; logo I e II são verdadeiras. Para x=−3, 4×(−3)−2=−14, não 10; III é falsa.",
+    "concept": "Solução algébrica deve satisfazer a igualdade original e o domínio definido pelo enunciado.",
+    "trap": "Confundir equações de primeiro grau com algumas equações de segundo grau que podem ter duas raízes.",
+    "examTip": "Após calcular, releia o que foi perguntado: idade, diferença, total, número de unidades ou intervalo.",
+    "newExample": "Na equação 2x+1=9, x=4 satisfaz; x=−4 não.",
+    "challenge": "Verifique se x=2 satisfaz 3(x+1)=10.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-005-03",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-005",
+    "topic": "Verificação e interpretação das soluções",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "A expressão (x²−9)/(x−3), definida para x≠3, é igual a 6 para qual valor admissível de x?",
+    "options": [
+      "x=3",
+      "x=−3",
+      "x=6",
+      "Não existe valor admissível"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: x=3 torna o denominador zero e não pertence ao domínio.",
+      "Incorreta: x=−3 gera 0, e não 6, na expressão simplificada.",
+      "Incorreta: x=6 gera 9, e não 6, na expressão simplificada.",
+      "Correta: Para x≠3, (x²−9)/(x−3)=x+3. A igualdade x+3=6 daria x=3, mas esse valor anula o denominador original e é proibido."
+    ],
+    "explanation": "Para x≠3, (x²−9)/(x−3)=x+3. A igualdade x+3=6 daria x=3, mas esse valor anula o denominador original e é proibido.",
+    "concept": "Solução algébrica deve satisfazer a igualdade original e o domínio definido pelo enunciado.",
+    "trap": "Cancelar um fator e esquecer a restrição original do denominador.",
+    "examTip": "Após calcular, releia o que foi perguntado: idade, diferença, total, número de unidades ou intervalo.",
+    "newExample": "Em (x²−4)/(x−2)=4, a única solução algébrica seria x=2, que é proibida; não há solução.",
+    "challenge": "Encontre o domínio e resolva (x²−16)/(x−4)=8.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-13-005-04",
+    "moduleId": "MAT-13",
+    "subtopicId": "MAT-13-005",
+    "topic": "Verificação e interpretação das soluções",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma repartição deverá comprar caixas idênticas, cada uma contendo 6 pacotes. Se o total exigido é exatamente 41 pacotes e todas as caixas precisam ser compradas inteiras, qual conclusão é correta?",
+    "options": [
+      "Comprar 6 caixas resolve exatamente.",
+      "Comprar 7 caixas resolve exatamente.",
+      "Não existe quantidade inteira de caixas que produza exatamente 41 pacotes.",
+      "Comprar 41 caixas resolve exatamente."
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Seis caixas fornecem 36, não 41 pacotes.",
+      "Incorreta: Sete caixas fornecem 42, não exatamente 41 pacotes.",
+      "Correta: A equação 6x=41 dá x=41/6, que não é inteiro; nenhuma quantidade inteira de caixas produz exatamente 41 pacotes.",
+      "Incorreta: Quarenta e uma caixas fornecem 246 pacotes, não 41."
+    ],
+    "explanation": "A equação 6x=41 dá x=41/6, que não é inteiro; nenhuma quantidade inteira de caixas produz exatamente 41 pacotes.",
+    "concept": "Solução algébrica deve satisfazer a igualdade original e o domínio definido pelo enunciado.",
+    "trap": "Arredondar uma solução racional para cima sem considerar que a exigência diz “exatamente”.",
+    "examTip": "Após calcular, releia o que foi perguntado: idade, diferença, total, número de unidades ou intervalo.",
+    "newExample": "Para 42 pacotes exatos em caixas de 6, x=7 é solução inteira.",
+    "challenge": "Se a exigência fosse “pelo menos 41 pacotes”, quantas caixas seriam necessárias?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-001-01",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-001",
+    "topic": "Modelagem de sistemas 2 × 2",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "O par (2,3) é solução do sistema c+p=5 e 8c+2p=22.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Substituindo c=2 e p=3: 2+3=5 e 8×2+2×3=16+6=22. Ambas as igualdades são satisfeitas.",
+      "Incorreta: O par satisfaz as duas equações; não existe incompatibilidade."
+    ],
+    "explanation": "Substituindo c=2 e p=3: 2+3=5 e 8×2+2×3=16+6=22. Ambas as igualdades são satisfeitas.",
+    "concept": "Sistema 2 × 2 reúne duas equações, como ax+by=c e dx+ey=f, que devem ser satisfeitas simultaneamente pelo par (x,y).",
+    "trap": "Conferir somente uma das equações do sistema.",
+    "examTip": "Cuidado para não escrever a mesma informação duas vezes: é preciso ter duas relações independentes.",
+    "newExample": "O par (1,4) satisfaz x+y=5, mas não 8x+2y=22.",
+    "challenge": "Encontre outro par que satisfaça apenas a primeira equação e não a segunda.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-001-02",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-001",
+    "topic": "Modelagem de sistemas 2 × 2",
+    "type": "associacao",
+    "difficulty": "media",
+    "stem": "Em um sistema de compras, associe: 1. x+y=10; 2. 3x+2y=26; 3. (x,y)=(6,4). A) Preço total de 3 unidades do primeiro item e 2 do segundo, se x e y forem preços; B) Par de valores candidatos para ambas as equações; C) Soma de duas quantidades vale dez. Qual a associação correta?",
+    "options": [
+      "1-A, 2-C, 3-B",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C",
+      "1-C, 2-B, 3-A"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 1-A não exprime o custo de quantidades ponderadas.",
+      "Correta: A primeira igualdade representa soma, a segunda representa custo com coeficientes e a terceira é um par candidato.",
+      "Incorreta: 1-B confunde equação com um par ordenado.",
+      "Incorreta: 2-B confunde a expressão ponderada com os valores de duas incógnitas."
+    ],
+    "explanation": "A primeira igualdade representa soma, a segunda representa custo com coeficientes e a terceira é um par candidato.",
+    "concept": "Sistema 2 × 2 reúne duas equações, como ax+by=c e dx+ey=f, que devem ser satisfeitas simultaneamente pelo par (x,y).",
+    "trap": "Confundir coeficientes das compras com os próprios valores unitários.",
+    "examTip": "Cuidado para não escrever a mesma informação duas vezes: é preciso ter duas relações independentes.",
+    "newExample": "Se 2x+3y=19 e x,y são preços, há duas unidades do item x e três do item y.",
+    "challenge": "Defina um par ordenado que satisfaz x+y=10 e x−y=2.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-001-03",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-001",
+    "topic": "Modelagem de sistemas 2 × 2",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma papelaria vende cadernos a R$ 8 e canetas a R$ 2. Um pedido contém cinco itens e custa R$ 22. Quantos cadernos foram comprados?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Um caderno e quatro canetas custam R$ 16, não R$ 22.",
+      "Correta: c+p=5, 8c+2p=22. Substituindo p=5−c: 8c+10−2c=22 → 6c=12 → c=2.",
+      "Incorreta: Três cadernos e duas canetas custam R$ 28.",
+      "Incorreta: Quatro cadernos e uma caneta custam R$ 34."
+    ],
+    "explanation": "c+p=5, 8c+2p=22. Substituindo p=5−c: 8c+10−2c=22 → 6c=12 → c=2.",
+    "concept": "Sistema 2 × 2 reúne duas equações, como ax+by=c e dx+ey=f, que devem ser satisfeitas simultaneamente pelo par (x,y).",
+    "trap": "Resolver só o total de itens, sem aplicar a equação de custo.",
+    "examTip": "Cuidado para não escrever a mesma informação duas vezes: é preciso ter duas relações independentes.",
+    "newExample": "Com 4 itens custando R$ 20, seriam 2 cadernos e 2 canetas.",
+    "challenge": "Quantos cadernos há em 6 itens que custam R$ 30?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-001-04",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-001",
+    "topic": "Modelagem de sistemas 2 × 2",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "stem": "Em uma compra, x é o preço da pasta e y o preço do lápis. Duas pastas e três lápis custam R$ 31; uma pasta e um lápis custam R$ 12. O sistema é ______; sua solução é ______.",
+    "options": [
+      "2x+3y=31 e x+y=12; x=5 e y=7",
+      "2x+3y=31 e x+y=12; x=7 e y=5",
+      "x+3y=31 e x+y=12; x=7 e y=5",
+      "2x+3y=31 e x+y=12; x=8 e y=4"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Da segunda, x=12−y. Substituindo na primeira, 24−2y+3y=31 → y=7, x=5.",
+      "Incorreta: x=7 e y=5 fornecem 2×7+3×5=29, não 31.",
+      "Incorreta: Falta o coeficiente dois para a pasta na primeira compra.",
+      "Incorreta: x=8 e y=4 produzem 2×8+3×4=28, não 31."
+    ],
+    "explanation": "Da segunda, x=12−y. Substituindo na primeira, 24−2y+3y=31 → y=7, x=5.",
+    "concept": "Sistema 2 × 2 reúne duas equações, como ax+by=c e dx+ey=f, que devem ser satisfeitas simultaneamente pelo par (x,y).",
+    "trap": "Trocar os valores encontrados entre as incógnitas sem verificar os coeficientes.",
+    "examTip": "Cuidado para não escrever a mesma informação duas vezes: é preciso ter duas relações independentes.",
+    "newExample": "Se x+y=10 e 2x+3y=25, então x=5, y=5.",
+    "challenge": "Altere o total da primeira compra para 34 e resolva o novo sistema.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-002-01",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-002",
+    "topic": "Método da substituição",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Para o sistema x+y=11 e x−y=3, o par solução é (x,y)=(4,7).",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O candidato atende à primeira equação, mas falha na segunda; a afirmação é falsa.",
+      "Correta: 4+7=11, mas 4−7=−3, diferente de 3. O par correto é (7,4)."
+    ],
+    "explanation": "4+7=11, mas 4−7=−3, diferente de 3. O par correto é (7,4).",
+    "concept": "Substituição: isole x ou y em uma equação e substitua a expressão obtida na outra; encontre uma incógnita e depois a segunda.",
+    "trap": "Inverter a posição de x e y no par ordenado.",
+    "examTip": "Escolha para isolar a variável cujo coeficiente é ±1; isso reduz frações e erros.",
+    "newExample": "Em x+y=10 e x−y=2, o par é (6,4).",
+    "challenge": "Resolva x+y=17 e x−y=5 e confira os dois membros.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-002-02",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-002",
+    "topic": "Método da substituição",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Resolva por substituição o sistema y=x+2 e 2x+y=14. Qual é o par (x,y)?",
+    "options": [
+      "(3,5)",
+      "(4,6)",
+      "(5,4)",
+      "(6,4)"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: (3,5) dá 2×3+5=11, não 14.",
+      "Correta: Substitua y=x+2 na outra: 2x+x+2=14 → 3x=12 → x=4; então y=6.",
+      "Incorreta: (5,4) viola y=x+2 e produz 2×5+4=14 apenas na segunda.",
+      "Incorreta: (6,4) não atende a y=x+2 e produz 16 na segunda."
+    ],
+    "explanation": "Substitua y=x+2 na outra: 2x+x+2=14 → 3x=12 → x=4; então y=6.",
+    "concept": "Substituição: isole x ou y em uma equação e substitua a expressão obtida na outra; encontre uma incógnita e depois a segunda.",
+    "trap": "Parar após obter uma incógnita e inferir a outra pela equação errada.",
+    "examTip": "Escolha para isolar a variável cujo coeficiente é ±1; isso reduz frações e erros.",
+    "newExample": "Em y=x+1 e x+y=7, x=3 e y=4.",
+    "challenge": "Resolva y=2x−1 e x+y=14.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-002-03",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-002",
+    "topic": "Método da substituição",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Sobre substituição, julgue: I. Isolar y=10−x em x+y=10 e inseri-lo na outra equação é válido. II. Se x=3 e y=2x+1, então y=7. III. Se as duas equações são a mesma relação, o sistema necessariamente tem uma única solução. Qual sequência está correta?",
+    "options": [
+      "V, V, V",
+      "V, F, V",
+      "V, V, F",
+      "F, V, F"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: III é falsa: relações coincidentes não determinam um único par.",
+      "Incorreta: II é verdadeira: 2×3+1=7.",
+      "Correta: I preserva equivalência; II produz y=7; III é falsa porque equações coincidentes admitem infinitos pares reais.",
+      "Incorreta: I é verdadeira, pois a isolação foi correta."
+    ],
+    "explanation": "I preserva equivalência; II produz y=7; III é falsa porque equações coincidentes admitem infinitos pares reais.",
+    "concept": "Substituição: isole x ou y em uma equação e substitua a expressão obtida na outra; encontre uma incógnita e depois a segunda.",
+    "trap": "Confundir número de equações escritas com número de relações independentes.",
+    "examTip": "Escolha para isolar a variável cujo coeficiente é ±1; isso reduz frações e erros.",
+    "newExample": "Em x+y=5 e 2x+2y=10, qualquer par da reta x+y=5 resolve ambas.",
+    "challenge": "Explique por que duas cópias da mesma equação não fixam dois valores.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-002-04",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-002",
+    "topic": "Método da substituição",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma equipe tem x analistas e y auxiliares, com x+y=12 e y=2x−3. Quantos auxiliares há?",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "9"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 5 é a quantidade de analistas, não de auxiliares.",
+      "Incorreta: 6 satisfaz o total com x=6, mas viola y=2x−3.",
+      "Correta: Substituindo y=2x−3: x+2x−3=12 → 3x=15 → x=5 e y=7.",
+      "Incorreta: 9 exigiria x=3, e 2×3−3=3, não 9."
+    ],
+    "explanation": "Substituindo y=2x−3: x+2x−3=12 → 3x=15 → x=5 e y=7.",
+    "concept": "Substituição: isole x ou y em uma equação e substitua a expressão obtida na outra; encontre uma incógnita e depois a segunda.",
+    "trap": "Responder a quantidade de x quando a pergunta pede y.",
+    "examTip": "Escolha para isolar a variável cujo coeficiente é ±1; isso reduz frações e erros.",
+    "newExample": "Em x+y=9 e y=2x, temos x=3 e y=6.",
+    "challenge": "Para x+y=18 e y=3x−2, quantos auxiliares há?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-003-01",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-003",
+    "topic": "Método da adição ou eliminação",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Somar as equações x+y=13 e x−y=5 elimina y e produz 2x=18.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Na soma membro a membro, y+(−y)=0 e 13+5=18. Resulta 2x=18 e x=9.",
+      "Incorreta: A soma efetivamente cancela y; negar isso ignora os coeficientes opostos."
+    ],
+    "explanation": "Na soma membro a membro, y+(−y)=0 e 13+5=18. Resulta 2x=18 e x=9.",
+    "concept": "Método da adição: somar múltiplos não nulos das equações para cancelar o coeficiente de x ou y.",
+    "trap": "Somar uma variável e esquecer de somar todos os termos dos dois lados.",
+    "examTip": "Verifique se a variável escolhida realmente se anula depois da soma, com sinal oposto.",
+    "newExample": "Em 2x+y=10 e x−y=5, a soma produz 3x=15.",
+    "challenge": "Em x+2y=10 e x−2y=4, encontre x pela adição.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-003-02",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-003",
+    "topic": "Método da adição ou eliminação",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "No sistema 2x+y=15 e x−y=3, ao somar as equações obtemos ____ e, portanto, x=____.",
+    "options": [
+      "3x=12; 4",
+      "2x=18; 9",
+      "3x=18; 6",
+      "x=18; 18"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: O lado direito é 18, não 12.",
+      "Incorreta: Os coeficientes de x somam três, não dois.",
+      "Correta: Somando os membros: 2x+x=3x, y−y=0, 15+3=18; logo x=6.",
+      "Incorreta: Faltou considerar que o coeficiente de x é três."
+    ],
+    "explanation": "Somando os membros: 2x+x=3x, y−y=0, 15+3=18; logo x=6.",
+    "concept": "Método da adição: somar múltiplos não nulos das equações para cancelar o coeficiente de x ou y.",
+    "trap": "Cancelar y corretamente mas não somar os coeficientes de x.",
+    "examTip": "Verifique se a variável escolhida realmente se anula depois da soma, com sinal oposto.",
+    "newExample": "Se x+y=8 e x−y=2, a soma dá 2x=10, então x=5.",
+    "challenge": "Resolva 3x+2y=22 e x−2y=2.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-003-03",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-003",
+    "topic": "Método da adição ou eliminação",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Qual par resolve o sistema 3x+2y=18 e x+y=7?",
+    "options": [
+      "(3,4)",
+      "(4,3)",
+      "(5,2)",
+      "(2,5)"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: (3,4) fornece 3×3+2×4=17, não 18.",
+      "Correta: Multiplique a segunda por −2: −2x−2y=−14; somando à primeira, x=4. Depois y=3.",
+      "Incorreta: (5,2) fornece 3×5+2×2=19, não 18.",
+      "Incorreta: (2,5) fornece 6+10=16, não 18."
+    ],
+    "explanation": "Multiplique a segunda por −2: −2x−2y=−14; somando à primeira, x=4. Depois y=3.",
+    "concept": "Método da adição: somar múltiplos não nulos das equações para cancelar o coeficiente de x ou y.",
+    "trap": "Confundir o sinal do multiplicador usado para anular uma incógnita.",
+    "examTip": "Verifique se a variável escolhida realmente se anula depois da soma, com sinal oposto.",
+    "newExample": "Em 2x+y=9 e x+y=5, subtraindo a segunda da primeira x=4 e y=1.",
+    "challenge": "Use eliminação em 2x+3y=18 e x+y=7.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-003-04",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-003",
+    "topic": "Método da adição ou eliminação",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe os sistemas aos pares-solução: 1. x+y=9 e x−y=1; 2. x+y=8 e x−y=4; 3. x+y=10 e x−y=0. A) (5,5); B) (6,2); C) (5,4). Qual associação correta?",
+    "options": [
+      "1-C, 2-B, 3-A",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-A, 2-B, 3-C"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: 1 tem x=(9+1)/2=5, y=4; 2 dá x=6, y=2; 3 dá x=y=5.",
+      "Incorreta: 1 não pode ter (6,2), cuja soma é 8.",
+      "Incorreta: 2 não pode ter (5,5), cuja diferença é zero.",
+      "Incorreta: 1 não pode ter (5,5), cuja diferença é zero e não um."
+    ],
+    "explanation": "1 tem x=(9+1)/2=5, y=4; 2 dá x=6, y=2; 3 dá x=y=5.",
+    "concept": "Método da adição: somar múltiplos não nulos das equações para cancelar o coeficiente de x ou y.",
+    "trap": "Conferir a soma sem conferir a diferença requerida pela segunda equação.",
+    "examTip": "Verifique se a variável escolhida realmente se anula depois da soma, com sinal oposto.",
+    "newExample": "Para x+y=14 e x−y=2, x=8 e y=6.",
+    "challenge": "Determine o par do sistema x+y=16 e x−y=6.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-004-01",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-004",
+    "topic": "Classificação e consistência de sistemas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Se as duas equações de um sistema representam retas paralelas distintas, ele possui infinitas soluções.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Infinitas soluções ocorrem em retas coincidentes, não em paralelas distintas.",
+      "Correta: Retas paralelas distintas nunca se cruzam; portanto, não há par que satisfaça ambas as equações (sistema impossível)."
+    ],
+    "explanation": "Retas paralelas distintas nunca se cruzam; portanto, não há par que satisfaça ambas as equações (sistema impossível).",
+    "concept": "SPD: um par solução; SPI: infinitos pares; SI: nenhum par. Retas concorrentes, coincidentes ou paralelas distintas, respectivamente.",
+    "trap": "Confundir paralelismo com coincidência de retas.",
+    "examTip": "Se os coeficientes são proporcionais, compare também os termos independentes antes de decidir SPI ou SI.",
+    "newExample": "As retas x+y=4 e x+y=5 são paralelas distintas e formam sistema impossível.",
+    "challenge": "Classifique x−y=2 e 2x−2y=4.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-004-02",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-004",
+    "topic": "Classificação e consistência de sistemas",
+    "type": "afirmacoes",
+    "difficulty": "media",
+    "stem": "Considere: I. Um sistema possível determinado tem um único par solução. II. Um sistema impossível não possui par solução. III. Um sistema possível indeterminado tem exatamente dois pares solução. Quais afirmações estão corretas?",
+    "options": [
+      "Somente I",
+      "Somente I e II",
+      "Somente II e III",
+      "I, II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: II também é verdadeira: SI não tem solução.",
+      "Correta: I e II são definições corretas. III é falsa: SPI possui infinitas soluções reais, não exatamente duas.",
+      "Incorreta: III é falsa: SPI admite infinitos pares, não apenas dois.",
+      "Incorreta: III é falsa porque sistema indeterminado não se limita a dois pontos."
+    ],
+    "explanation": "I e II são definições corretas. III é falsa: SPI possui infinitas soluções reais, não exatamente duas.",
+    "concept": "SPD: um par solução; SPI: infinitos pares; SI: nenhum par. Retas concorrentes, coincidentes ou paralelas distintas, respectivamente.",
+    "trap": "Interpretar “indeterminado” como “dois resultados possíveis”.",
+    "examTip": "Se os coeficientes são proporcionais, compare também os termos independentes antes de decidir SPI ou SI.",
+    "newExample": "Equações x+y=3 e 2x+2y=6 formam SPI.",
+    "challenge": "Classifique x+y=4 e x−y=0 e justifique.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-004-03",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-004",
+    "topic": "Classificação e consistência de sistemas",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue as classificações: I. x+y=4 e 2x+2y=8 é SPI. II. x+y=4 e 2x+2y=10 é SI. III. x+y=4 e x−y=2 é SPD. Qual sequência V/F?",
+    "options": [
+      "V, V, V",
+      "V, F, V",
+      "F, V, V",
+      "V, V, F"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: I é SPI porque uma equação é o dobro da outra; II é SI porque 2(x+y) não pode ser 10 se x+y=4; III é SPD com solução (3,1).",
+      "Incorreta: II é verdadeira: a segunda exige soma igual a 5, contradizendo soma 4.",
+      "Incorreta: I é verdadeira: as duas equações são equivalentes.",
+      "Incorreta: III é verdadeira: a solução única é x=3 e y=1."
+    ],
+    "explanation": "I é SPI porque uma equação é o dobro da outra; II é SI porque 2(x+y) não pode ser 10 se x+y=4; III é SPD com solução (3,1).",
+    "concept": "SPD: um par solução; SPI: infinitos pares; SI: nenhum par. Retas concorrentes, coincidentes ou paralelas distintas, respectivamente.",
+    "trap": "Aplicar apenas proporcionalidade dos coeficientes e ignorar os termos independentes.",
+    "examTip": "Se os coeficientes são proporcionais, compare também os termos independentes antes de decidir SPI ou SI.",
+    "newExample": "x+y=4 e x−y=0 tem solução única (2,2).",
+    "challenge": "Classifique x+y=6 e 3x+3y=17.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-004-04",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-004",
+    "topic": "Classificação e consistência de sistemas",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Em um sistema com parâmetro k, temos x+y=6 e 2x+2y=k. Para qual valor de k o sistema tem infinitas soluções?",
+    "options": [
+      "k=6",
+      "k=10",
+      "k=12",
+      "k=18"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: k=6 exige soma 3 na segunda, incompatível com soma 6.",
+      "Incorreta: k=10 exige soma 5 na segunda, incompatível com soma 6.",
+      "Correta: Multiplicando a primeira igualdade por 2, obtemos 2x+2y=12. Só quando k=12 a segunda equação coincide com a primeira.",
+      "Incorreta: k=18 exige soma 9 na segunda, incompatível com soma 6."
+    ],
+    "explanation": "Multiplicando a primeira igualdade por 2, obtemos 2x+2y=12. Só quando k=12 a segunda equação coincide com a primeira.",
+    "concept": "SPD: um par solução; SPI: infinitos pares; SI: nenhum par. Retas concorrentes, coincidentes ou paralelas distintas, respectivamente.",
+    "trap": "Achar que qualquer termo independente gera a mesma reta se os coeficientes forem proporcionais.",
+    "examTip": "Se os coeficientes são proporcionais, compare também os termos independentes antes de decidir SPI ou SI.",
+    "newExample": "x+y=5 e 3x+3y=15 formam SPI.",
+    "challenge": "Para x−y=4 e 5x−5y=t, determine t para haver infinitos pares.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-005-01",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-005",
+    "topic": "Problemas de misturas, preços e quantidades",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Duas compras sempre determinam preços unitários únicos, mesmo quando as duas equações são equivalentes.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A afirmação ignora que equações proporcionais representam uma única relação e podem admitir infinitos preços possíveis.",
+      "Correta: Duas relações equivalentes representam apenas uma informação, sem determinar um par único de preços. É necessária independência para uma solução única."
+    ],
+    "explanation": "Duas relações equivalentes representam apenas uma informação, sem determinar um par único de preços. É necessária independência para uma solução única.",
+    "concept": "Cada compra ou mistura produz uma equação linear do tipo ax+by=c; duas relações independentes podem determinar os valores unitários.",
+    "trap": "Confundir quantidade de compras com existência de relações independentes.",
+    "examTip": "Organize as duas compras em uma pequena tabela de quantidades; confira o preço final em ambas.",
+    "newExample": "Uma compra de 2A+B por R$ 23 e outra de A+2B por R$ 19 determinam A=9 e B=5.",
+    "challenge": "Explique o problema de conhecer apenas o total de uma compra para obter dois preços desconhecidos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-005-02",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-005",
+    "topic": "Problemas de misturas, preços e quantidades",
+    "type": "caso",
+    "difficulty": "media",
+    "stem": "Duas canetas e três lápis custam R$ 13. Uma caneta e dois lápis custam R$ 8. Qual o preço de uma caneta?",
+    "options": [
+      "R$ 2",
+      "R$ 3",
+      "R$ 4",
+      "R$ 5"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: 2c+3l=13 e c+2l=8. Da segunda c=8−2l. Substituindo, 16−4l+3l=13 → l=3 e c=2.",
+      "Incorreta: R$ 3 é o preço do lápis, não da caneta.",
+      "Incorreta: Se c=4, a segunda exige l=2, mas a primeira daria 14 reais.",
+      "Incorreta: Se c=5, a segunda exige l=1,50 e a primeira não resulta em R$ 13."
+    ],
+    "explanation": "2c+3l=13 e c+2l=8. Da segunda c=8−2l. Substituindo, 16−4l+3l=13 → l=3 e c=2.",
+    "concept": "Cada compra ou mistura produz uma equação linear do tipo ax+by=c; duas relações independentes podem determinar os valores unitários.",
+    "trap": "Inverter as incógnitas após obter os valores no sistema.",
+    "examTip": "Organize as duas compras em uma pequena tabela de quantidades; confira o preço final em ambas.",
+    "newExample": "Se c=3 e l=2, 2 canetas e 3 lápis custam R$ 12.",
+    "challenge": "Se dois itens A e um B custam R$ 19, e um A e dois B custam R$ 17, quanto custa A?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-005-03",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-005",
+    "topic": "Problemas de misturas, preços e quantidades",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Três unidades do produto A e duas do produto B custam R$ 34. Duas unidades de A e uma de B custam R$ 21. Qual é o preço unitário de A?",
+    "options": [
+      "R$ 5",
+      "R$ 7",
+      "R$ 8",
+      "R$ 9"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: R$ 5 é o preço de B, não o preço de A.",
+      "Incorreta: Com a=7, da segunda b=7; a primeira soma 35 reais, não 34.",
+      "Correta: 3a+2b=34 e 2a+b=21. Multiplicando a segunda por −2 e somando, −a=−8 → a=8; depois b=5.",
+      "Incorreta: Com a=9, da segunda b=3; a primeira soma 33 reais, não 34."
+    ],
+    "explanation": "3a+2b=34 e 2a+b=21. Multiplicando a segunda por −2 e somando, −a=−8 → a=8; depois b=5.",
+    "concept": "Cada compra ou mistura produz uma equação linear do tipo ax+by=c; duas relações independentes podem determinar os valores unitários.",
+    "trap": "Aplicar eliminação com coeficientes errados ou trocar preço de A por B.",
+    "examTip": "Organize as duas compras em uma pequena tabela de quantidades; confira o preço final em ambas.",
+    "newExample": "Para 2a+b=19 e a+b=12, temos a=7 e b=5.",
+    "challenge": "Quanto custará uma compra de 5A e 3B com os valores encontrados?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-14-005-04",
+    "moduleId": "MAT-14",
+    "subtopicId": "MAT-14-005",
+    "topic": "Problemas de misturas, preços e quantidades",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Duas compras determinam preços: 2A+B=20 e A+2B=19. Associe: 1. Preço de A; 2. Preço de B; 3. Custo de A+B. A) R$ 6; B) R$ 13; C) R$ 7. Qual associação correta?",
+    "options": [
+      "1-A, 2-C, 3-B",
+      "1-C, 2-A, 3-B",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-A, 3-C"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 1-A inverte os preços: A vale 7, não 6.",
+      "Correta: Multiplique a segunda por 2: 2A+4B=38; subtraia a primeira: 3B=18, B=6, A=7 e A+B=13.",
+      "Incorreta: 2-B confunde o preço de B com a soma dos preços.",
+      "Incorreta: 1-B confunde preço unitário de A com custo conjunto."
+    ],
+    "explanation": "Multiplique a segunda por 2: 2A+4B=38; subtraia a primeira: 3B=18, B=6, A=7 e A+B=13.",
+    "concept": "Cada compra ou mistura produz uma equação linear do tipo ax+by=c; duas relações independentes podem determinar os valores unitários.",
+    "trap": "Trocar os valores das incógnitas ou confundir preço unitário com soma dos preços.",
+    "examTip": "Organize as duas compras em uma pequena tabela de quantidades; confira o preço final em ambas.",
+    "newExample": "Em 2x+y=17 e x+2y=16, x=6 e y=5; x+y=11.",
+    "challenge": "Calcule o custo de 3 unidades de A e 4 de B usando os valores obtidos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  }
 ]);
