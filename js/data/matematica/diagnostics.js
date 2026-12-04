@@ -379,4 +379,59 @@ export const MAT_DIAGNOSTICS = Object.freeze({
       "back": "Escolha x e y como preços unitários. Cada compra fornece uma equação, como 3x+2y=26. É necessária outra compra com combinação independente para determinar ambos. Duas equações proporcionais podem não determinar preços únicos."
     }
   ]
+,
+  "MAT-15": [
+    {
+      "subtopicId": "MAT-15-001",
+      "front": "Como reconhecer uma equação do segundo grau? Resolva x²−9=0 e diga por que x²+4=0 não tem raiz real.",
+      "back": "A forma é ax²+bx+c=0, com a≠0. Se b=0 ou c=0, a equação é incompleta. x²−9=0 exige x²=9 e gera x=−3 ou x=3. Já x²+4=0 exigiria x²=−4, impossível nos números reais."
+    },
+    {
+      "subtopicId": "MAT-15-002",
+      "front": "Como fatorar x²−5x+6 e o que indica o sinal de Δ=b²−4ac sobre as raízes reais?",
+      "back": "x²−5x+6=(x−2)(x−3), com raízes 2 e 3. Seu discriminante é 25−24=1>0. Δ>0 indica duas raízes reais distintas; Δ=0, uma raiz real dupla; Δ<0, nenhuma raiz real."
+    },
+    {
+      "subtopicId": "MAT-15-003",
+      "front": "Use x=(−b±√Δ)/(2a) para resolver x²−4x−5=0. Quais são as raízes?",
+      "back": "a=1, b=−4, c=−5; Δ=16+20=36, √Δ=6. Logo x=(4±6)/2 e as raízes são x=5 e x=−1. A substituição confirma que ambas anulam o polinômio."
+    },
+    {
+      "subtopicId": "MAT-15-004",
+      "front": "Sem resolver diretamente, qual é a soma e o produto das raízes de 2x²−7x+3=0?",
+      "back": "Pelas relações de Viète, soma=−b/a=7/2 e produto=c/a=3/2. As raízes 3 e 1/2 confirmam as relações."
+    },
+    {
+      "subtopicId": "MAT-15-005",
+      "front": "Qual é a área máxima de um retângulo cujos lados x e 12−x, com 0<x<12?",
+      "back": "A(x)=x(12−x)=−x²+12x é parábola voltada para baixo. O vértice ocorre em x=6 e A(6)=36 unidades quadradas, máximo no domínio dado."
+    }
+  ],
+  "MAT-16": [
+    {
+      "subtopicId": "MAT-16-001",
+      "front": "O que torna uma relação uma função? Para f(x)=2x+1, com domínio {0,1,2}, qual é a imagem?",
+      "back": "Uma função associa cada elemento do domínio a exatamente um valor de saída. f(0)=1, f(1)=3, f(2)=5. Logo, a imagem nesse domínio é {1,3,5}. Várias entradas podem ter a mesma saída; a mesma entrada não pode ter duas."
+    },
+    {
+      "subtopicId": "MAT-16-002",
+      "front": "Na função f(x)=−2x+6, quais são o coeficiente angular, a ordenada na origem e o zero?",
+      "back": "O coeficiente angular é −2, logo a reta é decrescente; o coeficiente linear é 6, logo passa por (0,6). O zero resolve −2x+6=0, portanto x=3."
+    },
+    {
+      "subtopicId": "MAT-16-003",
+      "front": "Uma reta passa por (1,3) e (4,9). Qual é sua taxa de variação e onde corta o eixo vertical?",
+      "back": "A taxa é (9−3)/(4−1)=6/3=2. Escrevendo y=2x+b, use (1,3): 3=2+b, então b=1. A reta é y=2x+1 e corta o eixo vertical em (0,1)."
+    },
+    {
+      "subtopicId": "MAT-16-004",
+      "front": "Para f(x)=x²−4x+3, quais são os zeros e o vértice do gráfico?",
+      "back": "Fatorando (x−1)(x−3), os zeros são 1 e 3. O vértice tem xᵥ=4/2=2 e yᵥ=f(2)=−1, portanto V=(2,−1). Como a>0, o gráfico abre para cima."
+    },
+    {
+      "subtopicId": "MAT-16-005",
+      "front": "Uma tabela informa custos de R$ 20 para 0 itens, R$ 30 para 2 itens e R$ 40 para 4 itens. Se o custo é afim, qual é a regra?",
+      "back": "O custo cresce R$ 10 quando a quantidade cresce duas unidades, taxa de R$ 5 por item. Há R$ 20 de custo fixo. Assim, C(x)=20+5x, para valores de x admitidos pelo contexto."
+    }
+  ]
 });

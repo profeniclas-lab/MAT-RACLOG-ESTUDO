@@ -35,13 +35,13 @@ test('C01: catálogo contém 24 módulos MAT e 14 RAC, com 190 subtópicos',()=>
   assert.equal(ALL_PLANNED_MODULES.reduce((n,m)=>n+m.subtopics.length,0),190);
 });
 
-test('C02: MAT-01 a MAT-14 publicados com conteúdo, demais em preparação; nunca material PT',()=>{
-  assert.deepEqual(MODULES.map(m=>m.id),['MAT-01','MAT-02','MAT-03','MAT-04','MAT-05','MAT-06','MAT-07','MAT-08','MAT-09','MAT-10','MAT-11','MAT-12','MAT-13','MAT-14']);
-  assert.equal(PENDING_MODULES.length,24);
+test('C02: MAT-01 a MAT-16 publicados com conteúdo, demais em preparação; nunca material PT',()=>{
+  assert.deepEqual(MODULES.map(m=>m.id),['MAT-01','MAT-02','MAT-03','MAT-04','MAT-05','MAT-06','MAT-07','MAT-08','MAT-09','MAT-10','MAT-11','MAT-12','MAT-13','MAT-14','MAT-15','MAT-16']);
+  assert.equal(PENDING_MODULES.length,22);
   assert.ok(PENDING_MODULES.every(m=>m.status==='em_preparacao'));
-  assert.equal(QUESTIONS.length,280);
-  assert.equal(Object.keys(LESSONS).length,70);
-  assert.equal(Object.keys(DIAGNOSTICS).length,14);
+  assert.equal(QUESTIONS.length,320);
+  assert.equal(Object.keys(LESSONS).length,80);
+  assert.equal(Object.keys(DIAGNOSTICS).length,16);
   assert.equal(Object.keys(TEXTOS_BASE).length,0);
   assert.deepEqual(questionsForModule('POR-01'),[]);
   assert.equal(getLesson('POR-01-001'),null);
@@ -79,7 +79,7 @@ test('C04: somente módulos publicados podem iniciar atividades',()=>{
   assert.equal(getSubtopicById('MAT-12-001')?.module?.id,'MAT-12');
   assert.equal(getSubtopicById('MAT-13-001')?.module?.id,'MAT-13');
   assert.equal(getSubtopicById('MAT-14-001')?.module?.id,'MAT-14');
-  assert.equal(getSubtopicById('MAT-15-001'),null);
+  assert.equal(getSubtopicById('MAT-17-001'),null);
   assert.equal(getPlannedModuleById('MAT-01')?.area,'MAT');
   assert.equal(getPlannedModuleById('RAC-14')?.area,'RAC');
   assert.equal(getPlannedModuleById('POR-01'),null);
@@ -88,11 +88,11 @@ test('C04: somente módulos publicados podem iniciar atividades',()=>{
 test('C05: material publicado validado; módulo futuro sem conteúdo continua bloqueado',()=>{
   assert.equal(CATALOG_READY,true);
   assert.equal(CURRICULUM_READY,true);
-  assert.equal(PUBLISHED_MODULE_COUNT,14);
+  assert.equal(PUBLISHED_MODULE_COUNT,16);
   const current=clone(getPlannedModuleById('MAT-01'));
   assert.equal(isPublishedModuleReady(current),true);
   assert.equal(getDiagnosticCards(current).length,5);
-  const candidate=clone(getPlannedModuleById('MAT-15'));
+  const candidate=clone(getPlannedModuleById('MAT-17'));
   candidate.status='disponivel';
   assert.equal(isPublishedModuleReady(candidate),false);
   assert.equal(getDiagnosticCards(candidate),null);
@@ -102,6 +102,7 @@ test('C06: tela Módulos lista toda a matriz e não inicia módulos pendentes',(
   const root={innerHTML:''};
   renderModules(root,createInitialState());
   assert.match(root.innerHTML,/38 módulos planejados/);
+  assert.match(root.innerHTML,/16 disponíveis · 22 em preparação/);
   assert.match(root.innerHTML,/24\)/);
   assert.match(root.innerHTML,/14\)/);
   assert.match(root.innerHTML,/MAT-01/);
@@ -122,14 +123,16 @@ test('C06: tela Módulos lista toda a matriz e não inicia módulos pendentes',(
   assert.match(root.innerHTML,/data-module-id="MAT-12"/);
   assert.match(root.innerHTML,/data-module-id="MAT-13"/);
   assert.match(root.innerHTML,/data-module-id="MAT-14"/);
-  assert.doesNotMatch(root.innerHTML,/data-module-id="MAT-15"/);
+  assert.match(root.innerHTML,/data-module-id="MAT-15"/);
+  assert.match(root.innerHTML,/data-module-id="MAT-16"/);
+  assert.doesNotMatch(root.innerHTML,/data-module-id="MAT-17"/);
   assert.doesNotMatch(root.innerHTML,/Português|Redação Oficial/);
 });
 
-test('C07: dashboard inicia com catorze módulos sem inventar progresso',()=>{
+test('C07: dashboard inicia com dezesseis módulos sem inventar progresso',()=>{
   const state=createInitialState(),root={innerHTML:'',querySelector(){return null;}};
   const summary=dashboardSummary(state);
-  assert.equal(summary.modules.length,14);
+  assert.equal(summary.modules.length,16);
   renderDashboard(root,state);
   assert.match(root.innerHTML,/Nenhum módulo iniciado/);
   assert.match(root.innerHTML,/Ver todos os módulos/);

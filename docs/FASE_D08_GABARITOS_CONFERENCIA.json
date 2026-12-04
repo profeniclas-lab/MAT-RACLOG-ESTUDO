@@ -1,0 +1,311 @@
+{
+  "phase": "D08",
+  "moduleIds": [
+    "MAT-15",
+    "MAT-16"
+  ],
+  "questionCount": 40,
+  "answerIndexConvention": "zero-based, order in questions.js before shuffling",
+  "subtopics": {
+    "MAT-15-001": [
+      {
+        "id": "Q-MAT-15-001-01",
+        "type": "ce",
+        "difficulty": "media",
+        "correctOption": "Certo",
+        "optionIndexZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-15-001-02",
+        "type": "classica",
+        "difficulty": "media",
+        "correctOption": "{0, 7}",
+        "optionIndexZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-15-001-03",
+        "type": "vfseq",
+        "difficulty": "dificil",
+        "correctOption": "V, V, F",
+        "optionIndexZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-15-001-04",
+        "type": "caso",
+        "difficulty": "dificil",
+        "correctOption": "7",
+        "optionIndexZeroBased": 1
+      }
+    ],
+    "MAT-15-002": [
+      {
+        "id": "Q-MAT-15-002-01",
+        "type": "ce",
+        "difficulty": "media",
+        "correctOption": "Errado",
+        "optionIndexZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-15-002-02",
+        "type": "lacunas",
+        "difficulty": "media",
+        "correctOption": "0",
+        "optionIndexZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-15-002-03",
+        "type": "afirmacoes",
+        "difficulty": "dificil",
+        "correctOption": "Apenas I e II",
+        "optionIndexZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-15-002-04",
+        "type": "classica",
+        "difficulty": "dificil",
+        "correctOption": "1/2 e 3",
+        "optionIndexZeroBased": 2
+      }
+    ],
+    "MAT-15-003": [
+      {
+        "id": "Q-MAT-15-003-01",
+        "type": "ce",
+        "difficulty": "media",
+        "correctOption": "Certo",
+        "optionIndexZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-15-003-02",
+        "type": "classica",
+        "difficulty": "media",
+        "correctOption": "{5, −1}",
+        "optionIndexZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-15-003-03",
+        "type": "vfseq",
+        "difficulty": "dificil",
+        "correctOption": "V, V, F",
+        "optionIndexZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-15-003-04",
+        "type": "caso",
+        "difficulty": "dificil",
+        "correctOption": "{3, −1/2}",
+        "optionIndexZeroBased": 2
+      }
+    ],
+    "MAT-15-004": [
+      {
+        "id": "Q-MAT-15-004-01",
+        "type": "ce",
+        "difficulty": "media",
+        "correctOption": "Errado",
+        "optionIndexZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-15-004-02",
+        "type": "associacao",
+        "difficulty": "media",
+        "correctOption": "1-C, 2-A, 3-B",
+        "optionIndexZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-15-004-03",
+        "type": "lacunas",
+        "difficulty": "dificil",
+        "correctOption": "−3; −10",
+        "optionIndexZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-15-004-04",
+        "type": "afirmacoes",
+        "difficulty": "dificil",
+        "correctOption": "Apenas I e II",
+        "optionIndexZeroBased": 0
+      }
+    ],
+    "MAT-15-005": [
+      {
+        "id": "Q-MAT-15-005-01",
+        "type": "ce",
+        "difficulty": "media",
+        "correctOption": "Certo",
+        "optionIndexZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-15-005-02",
+        "type": "caso",
+        "difficulty": "media",
+        "correctOption": "36 m²",
+        "optionIndexZeroBased": 2
+      },
+      {
+        "id": "Q-MAT-15-005-03",
+        "type": "classica",
+        "difficulty": "dificil",
+        "correctOption": "32",
+        "optionIndexZeroBased": 2
+      },
+      {
+        "id": "Q-MAT-15-005-04",
+        "type": "afirmacoes",
+        "difficulty": "dificil",
+        "correctOption": "Apenas I e II",
+        "optionIndexZeroBased": 0
+      }
+    ],
+    "MAT-16-001": [
+      {
+        "id": "Q-MAT-16-001-01",
+        "type": "ce",
+        "difficulty": "media",
+        "correctOption": "Errado",
+        "optionIndexZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-16-001-02",
+        "type": "classica",
+        "difficulty": "media",
+        "correctOption": "{1, 2, 5}",
+        "optionIndexZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-16-001-03",
+        "type": "associacao",
+        "difficulty": "dificil",
+        "correctOption": "1-C, 2-B, 3-A",
+        "optionIndexZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-16-001-04",
+        "type": "caso",
+        "difficulty": "dificil",
+        "correctOption": "n=3; R$ 25",
+        "optionIndexZeroBased": 1
+      }
+    ],
+    "MAT-16-002": [
+      {
+        "id": "Q-MAT-16-002-01",
+        "type": "ce",
+        "difficulty": "media",
+        "correctOption": "Certo",
+        "optionIndexZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-16-002-02",
+        "type": "lacunas",
+        "difficulty": "media",
+        "correctOption": "R$ 12; R$ 4",
+        "optionIndexZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-16-002-03",
+        "type": "vfseq",
+        "difficulty": "dificil",
+        "correctOption": "V, V, F",
+        "optionIndexZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-16-002-04",
+        "type": "classica",
+        "difficulty": "dificil",
+        "correctOption": "19",
+        "optionIndexZeroBased": 2
+      }
+    ],
+    "MAT-16-003": [
+      {
+        "id": "Q-MAT-16-003-01",
+        "type": "ce",
+        "difficulty": "media",
+        "correctOption": "Errado",
+        "optionIndexZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-16-003-02",
+        "type": "classica",
+        "difficulty": "media",
+        "correctOption": "3",
+        "optionIndexZeroBased": 2
+      },
+      {
+        "id": "Q-MAT-16-003-03",
+        "type": "caso",
+        "difficulty": "dificil",
+        "correctOption": "6",
+        "optionIndexZeroBased": 2
+      },
+      {
+        "id": "Q-MAT-16-003-04",
+        "type": "associacao",
+        "difficulty": "dificil",
+        "correctOption": "1-B, 2-C, 3-A",
+        "optionIndexZeroBased": 0
+      }
+    ],
+    "MAT-16-004": [
+      {
+        "id": "Q-MAT-16-004-01",
+        "type": "ce",
+        "difficulty": "media",
+        "correctOption": "Certo",
+        "optionIndexZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-16-004-02",
+        "type": "classica",
+        "difficulty": "media",
+        "correctOption": "(2, −1)",
+        "optionIndexZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-16-004-03",
+        "type": "afirmacoes",
+        "difficulty": "dificil",
+        "correctOption": "Apenas I e II",
+        "optionIndexZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-16-004-04",
+        "type": "vfseq",
+        "difficulty": "dificil",
+        "correctOption": "F, V, V",
+        "optionIndexZeroBased": 0
+      }
+    ],
+    "MAT-16-005": [
+      {
+        "id": "Q-MAT-16-005-01",
+        "type": "ce",
+        "difficulty": "media",
+        "correctOption": "Errado",
+        "optionIndexZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-16-005-02",
+        "type": "caso",
+        "difficulty": "media",
+        "correctOption": "R$ 55",
+        "optionIndexZeroBased": 2
+      },
+      {
+        "id": "Q-MAT-16-005-03",
+        "type": "lacunas",
+        "difficulty": "dificil",
+        "correctOption": "3; 5; 23",
+        "optionIndexZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-16-005-04",
+        "type": "caso",
+        "difficulty": "dificil",
+        "correctOption": "R$ 37",
+        "optionIndexZeroBased": 2
+      }
+    ]
+  }
+}

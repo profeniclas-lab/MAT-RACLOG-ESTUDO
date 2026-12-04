@@ -8127,4 +8127,1165 @@ export const MAT_QUESTIONS = Object.freeze([
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }
+,
+  {
+    "id": "Q-MAT-15-001-01",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-001",
+    "topic": "Equações completas e incompletas do segundo grau",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Para ser uma equação do segundo grau, a expressão ax²+bx+c=0 precisa ter a diferente de zero.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Se a fosse zero, o termo x² desapareceria e não teríamos uma equação quadrática.",
+      "Incorreta: Uma equação com a=0 é, no máximo, do primeiro grau, não quadrática."
+    ],
+    "explanation": "Se a fosse zero, o termo x² desapareceria e não teríamos uma equação quadrática.",
+    "trap": "Supor que o termo quadrático pode ter coeficiente nulo.",
+    "newExample": "x²+2x+1=0 tem a=1; 0x²+2x+1=0 não é quadrática.",
+    "challenge": "Classifique a equação 5x²=0 e encontre suas raízes reais.",
+    "concept": "Uma equação do segundo grau admite reescrita ax²+bx+c=0, com a≠0. O termo quadrático é indispensável; b e c podem ser zero.",
+    "examTip": "Se a pergunta envolver medida ou idade, uma raiz negativa pode ser algébrica mas não admissível no contexto.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-001-02",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-001",
+    "topic": "Equações completas e incompletas do segundo grau",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Qual é o conjunto das soluções reais de x²−7x=0?",
+    "options": [
+      "{0, 7}",
+      "{7}",
+      "{−7, 0}",
+      "{−7, 7}"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Colocando x em evidência, x(x−7)=0. Pelo produto nulo, x=0 ou x=7.",
+      "Incorreta: A raiz zero foi eliminada indevidamente pela divisão por x.",
+      "Incorreta: A fatoração é x(x−7), e não x(x+7).",
+      "Incorreta: A equação não envolve x²−49, logo não fornece ±7."
+    ],
+    "explanation": "Colocando x em evidência, x(x−7)=0. Pelo produto nulo, x=0 ou x=7.",
+    "trap": "Dividir a expressão por x antes de procurar todas as raízes.",
+    "newExample": "Para 3x²−12x=0, fatorando 3x(x−4)=0, raízes 0 e 4.",
+    "challenge": "Resolva 2x²+8x=0 e verifique as duas soluções.",
+    "concept": "Uma equação do segundo grau admite reescrita ax²+bx+c=0, com a≠0. O termo quadrático é indispensável; b e c podem ser zero.",
+    "examTip": "Se a pergunta envolver medida ou idade, uma raiz negativa pode ser algébrica mas não admissível no contexto.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-001-03",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-001",
+    "topic": "Equações completas e incompletas do segundo grau",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue: I. x²−16=0 possui duas soluções reais. II. x²+16=0 não possui raízes reais. III. x(x+4)=0 tem apenas a raiz −4. Qual sequência V/F?",
+    "options": [
+      "V, V, V",
+      "V, V, F",
+      "F, V, F",
+      "V, F, F"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: III é falsa: o fator x também pode ser zero.",
+      "Correta: I: raízes ±4. II: quadrado não pode ser −16 nos reais. III: raízes 0 e −4, portanto a afirmação é falsa.",
+      "Incorreta: I é verdadeira: 4 e −4 anulam x²−16.",
+      "Incorreta: II é verdadeira: não há quadrado real negativo."
+    ],
+    "explanation": "I: raízes ±4. II: quadrado não pode ser −16 nos reais. III: raízes 0 e −4, portanto a afirmação é falsa.",
+    "trap": "Confundir inexistência de raízes com raízes negativas e omitir a raiz zero.",
+    "newExample": "x²−25=0 tem raízes ±5, enquanto x²+25=0 não tem raiz real.",
+    "challenge": "Quais raízes reais possui x(x−9)=0?",
+    "concept": "Uma equação do segundo grau admite reescrita ax²+bx+c=0, com a≠0. O termo quadrático é indispensável; b e c podem ser zero.",
+    "examTip": "Se a pergunta envolver medida ou idade, uma raiz negativa pode ser algébrica mas não admissível no contexto.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-001-04",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-001",
+    "topic": "Equações completas e incompletas do segundo grau",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma placa quadrada tem área de 49 cm². Qual é a medida, em centímetros, de cada lado?",
+    "options": [
+      "−7",
+      "7",
+      "±7",
+      "49"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Comprimentos físicos não são negativos.",
+      "Correta: Se o lado mede x, x²=49 dá soluções algébricas ±7; comprimento deve ser positivo, logo x=7 cm.",
+      "Incorreta: As duas raízes existem na equação, mas apenas a positiva é medida admissível.",
+      "Incorreta: 49 é a área em cm², não a medida linear em cm."
+    ],
+    "explanation": "Se o lado mede x, x²=49 dá soluções algébricas ±7; comprimento deve ser positivo, logo x=7 cm.",
+    "trap": "Aceitar ambas as raízes algébricas como comprimentos físicos.",
+    "newExample": "Um quadrado de 81 m² possui lado 9 m, e não −9 m.",
+    "challenge": "Uma sala quadrada tem área 64 m². Calcule seu perímetro.",
+    "concept": "Uma equação do segundo grau admite reescrita ax²+bx+c=0, com a≠0. O termo quadrático é indispensável; b e c podem ser zero.",
+    "examTip": "Se a pergunta envolver medida ou idade, uma raiz negativa pode ser algébrica mas não admissível no contexto.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-002-01",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-002",
+    "topic": "Fatoração, raízes e discriminante",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Uma equação quadrática com Δ<0 possui duas raízes reais distintas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Duas raízes reais distintas correspondem a Δ>0, não a discriminante negativo.",
+      "Correta: Se Δ<0, a fórmula exigiria raiz quadrada de número negativo, que não existe no conjunto dos reais."
+    ],
+    "explanation": "Se Δ<0, a fórmula exigiria raiz quadrada de número negativo, que não existe no conjunto dos reais.",
+    "trap": "Trocar os casos Δ>0 e Δ<0 ao contar raízes reais.",
+    "newExample": "x²+1=0 tem Δ=−4 e nenhuma solução real.",
+    "challenge": "Determine o discriminante de x²−2x+5=0 e classifique suas raízes reais.",
+    "concept": "Um produto de fatores é zero quando ao menos um fator é zero; o discriminante é Δ=b²−4ac.",
+    "examTip": "Não confunda Δ<0 com “equação sem solução”: ela não tem solução real, mas pode ter raízes complexas fora do escopo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-002-02",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-002",
+    "topic": "Fatoração, raízes e discriminante",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "O discriminante da equação x²−6x+9=0 é Δ=____.",
+    "options": [
+      "0",
+      "9",
+      "36",
+      "72"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Δ=(−6)²−4×1×9=36−36=0; há uma raiz real dupla, x=3.",
+      "Incorreta: 9 é o termo independente, não o discriminante.",
+      "Incorreta: 36 corresponde somente a b², sem subtrair 4ac.",
+      "Incorreta: 72 resulta de somar os valores absolutos em vez de subtrair 4ac."
+    ],
+    "explanation": "Δ=(−6)²−4×1×9=36−36=0; há uma raiz real dupla, x=3.",
+    "trap": "Calcular somente b² e ignorar o termo 4ac.",
+    "newExample": "Na equação x²−4x+4=0, Δ=16−16=0 e a raiz é 2.",
+    "challenge": "Calcule Δ de x²+4x+8=0 e conclua sobre raízes reais.",
+    "concept": "Um produto de fatores é zero quando ao menos um fator é zero; o discriminante é Δ=b²−4ac.",
+    "examTip": "Não confunda Δ<0 com “equação sem solução”: ela não tem solução real, mas pode ter raízes complexas fora do escopo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-002-03",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-002",
+    "topic": "Fatoração, raízes e discriminante",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Considere I. x²−5x+6=(x−2)(x−3). II. x²−5x+6 possui discriminante 1. III. x²+4x+4 possui duas raízes reais distintas. Quais estão corretas?",
+    "options": [
+      "Apenas I e II",
+      "Apenas II e III",
+      "Apenas I e III",
+      "I, II e III"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: I está correta pela expansão; II: 25−24=1. III é falsa, pois Δ=16−16=0, raiz dupla −2.",
+      "Incorreta: III é falsa; a última equação possui uma raiz dupla.",
+      "Incorreta: II é verdadeira, pois 25−24=1.",
+      "Incorreta: III é falsa porque discriminante nulo não fornece raízes distintas."
+    ],
+    "explanation": "I está correta pela expansão; II: 25−24=1. III é falsa, pois Δ=16−16=0, raiz dupla −2.",
+    "trap": "Concluir duas raízes distintas quando o discriminante é zero.",
+    "newExample": "x²−3x+2=(x−1)(x−2) e possui Δ=1>0.",
+    "challenge": "Fatore x²−9x+20 e calcule seu discriminante.",
+    "concept": "Um produto de fatores é zero quando ao menos um fator é zero; o discriminante é Δ=b²−4ac.",
+    "examTip": "Não confunda Δ<0 com “equação sem solução”: ela não tem solução real, mas pode ter raízes complexas fora do escopo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-002-04",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-002",
+    "topic": "Fatoração, raízes e discriminante",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Quais são as raízes reais de 2x²−7x+3=0?",
+    "options": [
+      "1 e 3",
+      "−1/2 e 3",
+      "1/2 e 3",
+      "1/2 e −3"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: A primeira raiz satisfaz 2x−1=0, logo é 1/2 e não 1.",
+      "Incorreta: O fator 2x−1 dá raiz positiva, não −1/2.",
+      "Correta: Fatorando: (2x−1)(x−3)=0. Assim, x=1/2 ou x=3; ambas anulam o polinômio.",
+      "Incorreta: O fator x−3 dá x=3, não x=−3."
+    ],
+    "explanation": "Fatorando: (2x−1)(x−3)=0. Assim, x=1/2 ou x=3; ambas anulam o polinômio.",
+    "trap": "Ignorar o coeficiente 2 no fator que determina a raiz fracionária.",
+    "newExample": "Em 2x²−5x+2=(2x−1)(x−2), as raízes são 1/2 e 2.",
+    "challenge": "Fatore 3x²−10x+3 para encontrar suas raízes reais.",
+    "concept": "Um produto de fatores é zero quando ao menos um fator é zero; o discriminante é Δ=b²−4ac.",
+    "examTip": "Não confunda Δ<0 com “equação sem solução”: ela não tem solução real, mas pode ter raízes complexas fora do escopo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-003-01",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-003",
+    "topic": "Fórmula de resolução e verificação",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Na fórmula x=(−b±√Δ)/(2a), ambos os ramos devem usar todo o denominador 2a.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O numerador inteiro −b±√Δ é dividido por 2a; usar só uma parte do numerador sobre 2a muda as raízes.",
+      "Incorreta: A divisão por 2a aplica-se ao numerador inteiro nos dois ramos."
+    ],
+    "explanation": "O numerador inteiro −b±√Δ é dividido por 2a; usar só uma parte do numerador sobre 2a muda as raízes.",
+    "trap": "Tratar 2a como denominador apenas de √Δ ou ignorar parênteses.",
+    "newExample": "Em 2x²−3x−2=0, os numeradores são 3±5 e o denominador é 4.",
+    "challenge": "Aplique a fórmula para resolver x²−2x−3=0.",
+    "concept": "Para ax²+bx+c=0, a≠0, calcula-se Δ=b²−4ac; com Δ≥0, x=(−b±√Δ)/(2a).",
+    "examTip": "Escreva a fórmula com parênteses no denominador: (−b±√Δ)/(2a); usar apenas /2×a pode alterar o resultado.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-003-02",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-003",
+    "topic": "Fórmula de resolução e verificação",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Qual conjunto contém todas as raízes reais de x²−4x−5=0?",
+    "options": [
+      "{5, −1}",
+      "{5, 1}",
+      "{−5, 1}",
+      "{4, −5}"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Δ=16+20=36. x=(4±6)/2, logo x=5 ou x=−1.",
+      "Incorreta: O segundo ramo é (4−6)/2=−1, não 1.",
+      "Incorreta: O primeiro ramo é 5, não −5.",
+      "Incorreta: Os números 4 e −5 são coeficientes, não as duas raízes."
+    ],
+    "explanation": "Δ=16+20=36. x=(4±6)/2, logo x=5 ou x=−1.",
+    "trap": "Esquecer o sinal negativo de um ramo depois da subtração.",
+    "newExample": "x²−3x−4=0 possui raízes 4 e −1.",
+    "challenge": "Resolva x²−x−12=0 pela fórmula.",
+    "concept": "Para ax²+bx+c=0, a≠0, calcula-se Δ=b²−4ac; com Δ≥0, x=(−b±√Δ)/(2a).",
+    "examTip": "Escreva a fórmula com parênteses no denominador: (−b±√Δ)/(2a); usar apenas /2×a pode alterar o resultado.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-003-03",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-003",
+    "topic": "Fórmula de resolução e verificação",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue: I. Em 2x²−3x−2=0, Δ=25. II. Suas raízes são 2 e −1/2. III. A escrita (−b+√Δ)/2×a sempre equivale a (−b+√Δ)/(2a). Qual a sequência?",
+    "options": [
+      "V, V, F",
+      "V, F, V",
+      "F, V, F",
+      "V, V, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: I: 9+16=25; II: (3±5)/4 produz 2 e −1/2; III: a escrita sem parênteses é ambígua e pode mudar a ordem das operações.",
+      "Incorreta: II é verdadeira, pois (3−5)/4=−1/2.",
+      "Incorreta: I é verdadeira, pois 9+16=25.",
+      "Incorreta: III é falsa: deve-se usar o denominador (2a) para ambos os termos."
+    ],
+    "explanation": "I: 9+16=25; II: (3±5)/4 produz 2 e −1/2; III: a escrita sem parênteses é ambígua e pode mudar a ordem das operações.",
+    "trap": "Transformar (−b±√Δ)/(2a) em uma operação de esquerda para direita.",
+    "newExample": "Em 3x²−10x+3, Δ=100−36=64 e a fórmula divide por 6.",
+    "challenge": "Calcule as raízes de 3x²−10x+3=0 sem perder os parênteses.",
+    "concept": "Para ax²+bx+c=0, a≠0, calcula-se Δ=b²−4ac; com Δ≥0, x=(−b±√Δ)/(2a).",
+    "examTip": "Escreva a fórmula com parênteses no denominador: (−b±√Δ)/(2a); usar apenas /2×a pode alterar o resultado.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-003-04",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-003",
+    "topic": "Fórmula de resolução e verificação",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Ao resolver 2x²−5x−3=0, um candidato encontra duas raízes. Qual é o conjunto correto?",
+    "options": [
+      "{3, 1/2}",
+      "{−3, −1/2}",
+      "{3, −1/2}",
+      "{−3, 1/2}"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: O ramo menor é −2/4=−1/2, não positivo.",
+      "Incorreta: O ramo maior é 3, não −3.",
+      "Correta: Δ=25+24=49. x=(5±7)/4 fornece 12/4=3 e −2/4=−1/2.",
+      "Incorreta: Os sinais das duas raízes foram invertidos ao aplicar −b±√Δ."
+    ],
+    "explanation": "Δ=25+24=49. x=(5±7)/4 fornece 12/4=3 e −2/4=−1/2.",
+    "trap": "Perder o sinal do ramo que resulta em numerador negativo.",
+    "newExample": "Para x²−5x−6=0, as raízes são 6 e −1, porque (x−6)(x+1)=0.",
+    "challenge": "Resolva 2x²−x−6=0 e confira cada raiz.",
+    "concept": "Para ax²+bx+c=0, a≠0, calcula-se Δ=b²−4ac; com Δ≥0, x=(−b±√Δ)/(2a).",
+    "examTip": "Escreva a fórmula com parênteses no denominador: (−b±√Δ)/(2a); usar apenas /2×a pode alterar o resultado.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-004-01",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-004",
+    "topic": "Relação entre raízes e coeficientes",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em ax²+bx+c=0, a soma das raízes é b/a, sem necessidade de trocar o sinal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A soma das raízes tem sinal oposto ao coeficiente b dividido por a.",
+      "Correta: Pelas relações de Viète, a soma é −b/a, com sinal negativo; o produto é c/a."
+    ],
+    "explanation": "Pelas relações de Viète, a soma é −b/a, com sinal negativo; o produto é c/a.",
+    "trap": "Esquecer o sinal negativo na soma das raízes.",
+    "newExample": "Em x²−7x+10=0, a soma das raízes é 7, não −7.",
+    "challenge": "Informe soma e produto das raízes de 2x²+6x+1=0.",
+    "concept": "Em ax²+bx+c=0, a≠0, a soma das raízes é −b/a e o produto é c/a, contando multiplicidades.",
+    "examTip": "Em “qual a soma das raízes?”, não é preciso gastar tempo com a fórmula quadrática se a equação já está na forma padrão.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-004-02",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-004",
+    "topic": "Relação entre raízes e coeficientes",
+    "type": "associacao",
+    "difficulty": "media",
+    "stem": "Para 3x²−12x+9=0, associe: 1. Soma das raízes; 2. Produto; 3. Número de raízes reais distintas. A) 3; B) 2; C) 4. Qual associação é correta?",
+    "options": [
+      "1-C, 2-A, 3-B",
+      "1-A, 2-C, 3-B",
+      "1-B, 2-A, 3-C",
+      "1-C, 2-B, 3-A"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Soma=12/3=4 (C), produto=9/3=3 (A) e Δ=144−108=36>0: duas raízes distintas (B).",
+      "Incorreta: A soma vale 4, e não 3; os coeficientes precisam ser divididos por a.",
+      "Incorreta: O número de raízes distintas é 2, não 4.",
+      "Incorreta: O produto vale 3, e o número de raízes reais distintas é 2."
+    ],
+    "explanation": "Soma=12/3=4 (C), produto=9/3=3 (A) e Δ=144−108=36>0: duas raízes distintas (B).",
+    "trap": "Confundir a quantidade de raízes distintas com o produto das raízes.",
+    "newExample": "Em x²−5x+6=0, soma=5, produto=6 e há duas raízes reais distintas.",
+    "challenge": "Associe soma, produto e quantidade de raízes reais de x²+4x+4=0.",
+    "concept": "Em ax²+bx+c=0, a≠0, a soma das raízes é −b/a e o produto é c/a, contando multiplicidades.",
+    "examTip": "Em “qual a soma das raízes?”, não é preciso gastar tempo com a fórmula quadrática se a equação já está na forma padrão.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-004-03",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-004",
+    "topic": "Relação entre raízes e coeficientes",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "stem": "A equação mônica cujas raízes são −2 e 5 é x²+____x+____=0.",
+    "options": [
+      "−3; −10",
+      "3; −10",
+      "−3; 10",
+      "3; 10"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A soma é 3 e o produto é −10; a equação é x²−(soma)x+produto=0, isto é, x²−3x−10=0.",
+      "Incorreta: O coeficiente de x é o oposto da soma, portanto −3.",
+      "Incorreta: O produto das raízes é negativo, e não positivo.",
+      "Incorreta: Tanto o sinal da soma quanto o do produto foram tratados incorretamente."
+    ],
+    "explanation": "A soma é 3 e o produto é −10; a equação é x²−(soma)x+produto=0, isto é, x²−3x−10=0.",
+    "trap": "Trocar o sinal do termo linear ao reconstruir um polinômio.",
+    "newExample": "Raízes −1 e 4 geram (x+1)(x−4)=x²−3x−4.",
+    "challenge": "Construa a equação mônica cujas raízes são 2 e −5.",
+    "concept": "Em ax²+bx+c=0, a≠0, a soma das raízes é −b/a e o produto é c/a, contando multiplicidades.",
+    "examTip": "Em “qual a soma das raízes?”, não é preciso gastar tempo com a fórmula quadrática se a equação já está na forma padrão.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-004-04",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-004",
+    "topic": "Relação entre raízes e coeficientes",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Na equação 2x²−7x+3=0, examine: I. A soma das raízes é 7/2. II. O produto é 3/2. III. Ambas as raízes são negativas. Assinale o correto.",
+    "options": [
+      "Apenas I e II",
+      "Apenas II e III",
+      "Apenas I e III",
+      "I, II e III"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: I e II decorrem de Viète. III é falsa: as raízes são 3 e 1/2, ambas positivas.",
+      "Incorreta: III é falsa, porque o produto positivo e a soma positiva correspondem a duas raízes positivas neste caso.",
+      "Incorreta: II é verdadeira e III é falsa; o produto é 3/2.",
+      "Incorreta: As raízes são positivas, então a afirmação III não é verdadeira."
+    ],
+    "explanation": "I e II decorrem de Viète. III é falsa: as raízes são 3 e 1/2, ambas positivas.",
+    "trap": "Concluir que as duas raízes são negativas só porque b é negativo.",
+    "newExample": "Em x²−5x+4=0, soma 5 e produto 4; raízes 1 e 4.",
+    "challenge": "Determine o sinal das raízes reais de x²−9x+8=0.",
+    "concept": "Em ax²+bx+c=0, a≠0, a soma das raízes é −b/a e o produto é c/a, contando multiplicidades.",
+    "examTip": "Em “qual a soma das raízes?”, não é preciso gastar tempo com a fórmula quadrática se a equação já está na forma padrão.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-005-01",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-005",
+    "topic": "Problemas simples com máximos, mínimos e áreas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Se a<0 em f(x)=ax²+bx+c, o vértice da parábola fornece um valor máximo de f nos reais.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Com a<0, a parábola abre para baixo e a ordenada do vértice é o maior valor da função no domínio real.",
+      "Incorreta: O vértice da parábola voltada para baixo é ponto de máximo, não de mínimo."
+    ],
+    "explanation": "Com a<0, a parábola abre para baixo e a ordenada do vértice é o maior valor da função no domínio real.",
+    "trap": "Confundir o x do vértice com o valor máximo f(x).",
+    "newExample": "f(x)=−(x−2)²+7 possui valor máximo 7, atingido em x=2.",
+    "challenge": "Determine o máximo de g(x)=−x²+4x+1.",
+    "concept": "Para f(x)=ax²+bx+c, a≠0, o vértice tem xᵥ=−b/(2a), yᵥ=f(xᵥ); se a<0 há máximo, se a>0 há mínimo.",
+    "examTip": "Identifique se a questão pede o x do vértice ou o valor f(x) no vértice; confundir os dois é erro frequente.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-005-02",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-005",
+    "topic": "Problemas simples com máximos, mínimos e áreas",
+    "type": "caso",
+    "difficulty": "media",
+    "stem": "Os lados de um retângulo medem x e 12−x metros, com 0<x<12. Qual é a área máxima possível?",
+    "options": [
+      "24 m²",
+      "30 m²",
+      "36 m²",
+      "72 m²"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 24 não corresponde à área no vértice x=6.",
+      "Incorreta: 30 é uma área possível, mas inferior ao máximo 36.",
+      "Correta: A(x)=−x²+12x. O vértice tem x=−12/(−2)=6; então A(6)=6×6=36 m².",
+      "Incorreta: 72 ignora que a soma das dimensões está fixa em 12."
+    ],
+    "explanation": "A(x)=−x²+12x. O vértice tem x=−12/(−2)=6; então A(6)=6×6=36 m².",
+    "trap": "Confundir o perímetro ou a soma dos lados com a área máxima.",
+    "newExample": "Com lados x e 10−x, a área máxima é 25 m², em x=5.",
+    "challenge": "Para lados x e 20−x, qual é a área máxima?",
+    "concept": "Para f(x)=ax²+bx+c, a≠0, o vértice tem xᵥ=−b/(2a), yᵥ=f(xᵥ); se a<0 há máximo, se a>0 há mínimo.",
+    "examTip": "Identifique se a questão pede o x do vértice ou o valor f(x) no vértice; confundir os dois é erro frequente.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-005-03",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-005",
+    "topic": "Problemas simples com máximos, mínimos e áreas",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Uma função hipotética de receita é R(x)=−2x²+24x−40. Qual é o valor máximo de R(x), para x real?",
+    "options": [
+      "6",
+      "24",
+      "32",
+      "40"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 6 é o ponto onde ocorre o máximo, não o valor máximo.",
+      "Incorreta: 24 é o coeficiente de x, não o máximo calculado.",
+      "Correta: O máximo ocorre em x=−24/(2×−2)=6. Então R(6)=−72+144−40=32.",
+      "Incorreta: 40 é o módulo do termo constante, sem relação direta com o máximo."
+    ],
+    "explanation": "O máximo ocorre em x=−24/(2×−2)=6. Então R(6)=−72+144−40=32.",
+    "trap": "Responder a abscissa do vértice quando a pergunta pede o valor da função.",
+    "newExample": "Em −x²+10x, o máximo é 25 quando x=5.",
+    "challenge": "Para R(x)=−x²+14x−20, encontre o valor máximo.",
+    "concept": "Para f(x)=ax²+bx+c, a≠0, o vértice tem xᵥ=−b/(2a), yᵥ=f(xᵥ); se a<0 há máximo, se a>0 há mínimo.",
+    "examTip": "Identifique se a questão pede o x do vértice ou o valor f(x) no vértice; confundir os dois é erro frequente.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-15-005-04",
+    "moduleId": "MAT-15",
+    "subtopicId": "MAT-15-005",
+    "topic": "Problemas simples com máximos, mínimos e áreas",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Para A(x)=x(12−x), com 0<x<12, examine: I. A(3)=A(9)=27. II. A função tem máximo 36. III. O vértice ocorre em x=12. Quais estão corretas?",
+    "options": [
+      "Apenas I e II",
+      "Apenas II e III",
+      "Apenas I e III",
+      "I, II e III"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: I é verdadeira pela simetria, II pelo máximo em x=6. III é falsa: a abscissa do vértice é 6.",
+      "Incorreta: III é falsa: x=12 é extremo do domínio, com área nula, não vértice.",
+      "Incorreta: I é verdadeira porque 3×9=9×3=27.",
+      "Incorreta: III é falsa e, portanto, não são verdadeiras as três afirmações."
+    ],
+    "explanation": "I é verdadeira pela simetria, II pelo máximo em x=6. III é falsa: a abscissa do vértice é 6.",
+    "trap": "Atribuir o máximo ao limite do intervalo em vez do ponto médio.",
+    "newExample": "Para B(x)=x(10−x), B(2)=B(8)=16 e o vértice está em x=5.",
+    "challenge": "Se um retângulo tem lados x e 16−x, onde se obtém a área máxima?",
+    "concept": "Para f(x)=ax²+bx+c, a≠0, o vértice tem xᵥ=−b/(2a), yᵥ=f(xᵥ); se a<0 há máximo, se a>0 há mínimo.",
+    "examTip": "Identifique se a questão pede o x do vértice ou o valor f(x) no vértice; confundir os dois é erro frequente.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-001-01",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-001",
+    "topic": "Conceito de função, domínio e imagem",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A relação {(1,2),(1,3)} define uma função com domínio {1}, pois relaciona uma entrada a dois valores distintos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A mesma entrada não pode ter duas saídas distintas em uma função.",
+      "Correta: Uma função precisa atribuir exatamente um valor a cada entrada. O elemento 1 está ligado a 2 e a 3, logo a relação não é função."
+    ],
+    "explanation": "Uma função precisa atribuir exatamente um valor a cada entrada. O elemento 1 está ligado a 2 e a 3, logo a relação não é função.",
+    "trap": "Confundir duas entradas com a mesma saída e uma entrada com duas saídas.",
+    "newExample": "A relação {(1,2),(2,2)} é função: entradas diferentes podem ter saída igual.",
+    "challenge": "Explique por que {(0,1),(0,1)} não viola unicidade após retirar o par repetido.",
+    "concept": "Função é uma correspondência que atribui a cada entrada do domínio exatamente uma saída no contradomínio; a imagem reúne as saídas efetivas.",
+    "examTip": "Não confunda a imagem com todo o contradomínio; a função pode não atingir certos valores dele.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-001-02",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-001",
+    "topic": "Conceito de função, domínio e imagem",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Para f(x)=x²+1 com domínio D={−1,0,2}, qual é o conjunto imagem?",
+    "options": [
+      "{−1, 0, 2}",
+      "{1, 2, 5}",
+      "{0, 1, 4}",
+      "{−2, 1, 5}"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O conjunto apresentado é o domínio, não a imagem.",
+      "Correta: f(−1)=2, f(0)=1 e f(2)=5; os valores distintos efetivamente obtidos formam {1,2,5}.",
+      "Incorreta: Os resultados da função incluem o +1 que foi omitido.",
+      "Incorreta: Quadrados não geram −2 nesta função; f(−1)=2."
+    ],
+    "explanation": "f(−1)=2, f(0)=1 e f(2)=5; os valores distintos efetivamente obtidos formam {1,2,5}.",
+    "trap": "Misturar entradas do domínio com saídas ou esquecer o termo constante.",
+    "newExample": "Para g(x)=2x com domínio {1,3}, a imagem é {2,6}.",
+    "challenge": "Encontre a imagem de h(x)=x² no domínio {−2,−1,1}.",
+    "concept": "Função é uma correspondência que atribui a cada entrada do domínio exatamente uma saída no contradomínio; a imagem reúne as saídas efetivas.",
+    "examTip": "Não confunda a imagem com todo o contradomínio; a função pode não atingir certos valores dele.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-001-03",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-001",
+    "topic": "Conceito de função, domínio e imagem",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe: 1. {(0,2),(1,3)}; 2. {(0,2),(0,3)}; 3. {(1,4),(2,4)}. A) Função com saídas iguais. B) Não é função. C) Função com saídas diferentes. Escolha.",
+    "options": [
+      "1-A, 2-C, 3-B",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 1 tem saídas diferentes e 2 não é função.",
+      "Correta: 1 é função com saídas distintas (C); 2 associa a entrada 0 a duas saídas (B); 3 é função com saída 4 compartilhada (A).",
+      "Incorreta: 1 não viola unicidade: cada entrada tem apenas uma saída.",
+      "Incorreta: 2 não é função, porque a entrada 0 aparece com duas saídas."
+    ],
+    "explanation": "1 é função com saídas distintas (C); 2 associa a entrada 0 a duas saídas (B); 3 é função com saída 4 compartilhada (A).",
+    "trap": "Tomar repetição de saídas como impedimento de ser função.",
+    "newExample": "A relação {(2,7),(3,7)} é função mesmo com imagem unitária {7}.",
+    "challenge": "Classifique {(1,1),(2,2),(2,3)} no domínio {1,2}.",
+    "concept": "Função é uma correspondência que atribui a cada entrada do domínio exatamente uma saída no contradomínio; a imagem reúne as saídas efetivas.",
+    "examTip": "Não confunda a imagem com todo o contradomínio; a função pode não atingir certos valores dele.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-001-04",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-001",
+    "topic": "Conceito de função, domínio e imagem",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um serviço cobra R$ 10 fixos mais R$ 5 por atendimento. Se n é inteiro não negativo, qual alternativa fornece uma entrada válida e seu custo?",
+    "options": [
+      "n=−1; R$ 5",
+      "n=3; R$ 25",
+      "n=3; R$ 15",
+      "n=2,5; R$ 22,50"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: n=−1 não está no domínio porque quantidade de atendimentos não pode ser negativa.",
+      "Correta: Pelo modelo C(n)=10+5n e domínio de quantidades inteiras não negativas, n=3 dá C(3)=25 reais.",
+      "Incorreta: Para três atendimentos, além de 15 reais variáveis há 10 de custo fixo.",
+      "Incorreta: n=2,5 não é número inteiro de atendimentos."
+    ],
+    "explanation": "Pelo modelo C(n)=10+5n e domínio de quantidades inteiras não negativas, n=3 dá C(3)=25 reais.",
+    "trap": "Aplicar a fórmula sem verificar o domínio contextual da variável.",
+    "newExample": "Para quatro atendimentos, C(4)=10+5×4=30 reais.",
+    "challenge": "Qual seria o custo total de oito atendimentos nesse modelo?",
+    "concept": "Função é uma correspondência que atribui a cada entrada do domínio exatamente uma saída no contradomínio; a imagem reúne as saídas efetivas.",
+    "examTip": "Não confunda a imagem com todo o contradomínio; a função pode não atingir certos valores dele.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-002-01",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-002",
+    "topic": "Função afim e coeficientes",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A função f(x)=−2x+6 é decrescente e tem zero em x=3.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O coeficiente angular é −2<0, logo decresce. Resolvendo −2x+6=0, encontramos x=3.",
+      "Incorreta: A inclinação é negativa e o zero de f é 3, de modo que a afirmação está correta."
+    ],
+    "explanation": "O coeficiente angular é −2<0, logo decresce. Resolvendo −2x+6=0, encontramos x=3.",
+    "trap": "Confundir valor inicial b=6 com o zero da função.",
+    "newExample": "f(x)=−3x+12 é decrescente e zera em x=4.",
+    "challenge": "Para g(x)=−4x+20, encontre o zero e indique monotonicidade.",
+    "concept": "Função afim: f(x)=ax+b. O número a é a inclinação (taxa de variação por unidade de x), e b é f(0).",
+    "examTip": "O zero de f(x) não é o termo independente b; é a solução da equação ax+b=0.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-002-02",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-002",
+    "topic": "Função afim e coeficientes",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Em uma tarifa C(x)=4x+12, o custo fixo e a taxa por unidade são, respectivamente, ____ e ____.",
+    "options": [
+      "R$ 4; R$ 12",
+      "R$ 12; R$ 4",
+      "R$ 16; R$ 4",
+      "R$ 12; R$ 16"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A primeira alternativa inverte coeficiente angular e termo constante.",
+      "Correta: C(0)=12 é o custo fixo; cada unidade aumenta o custo em 4 reais, coeficiente angular da função.",
+      "Incorreta: O valor 16 é C(1), não o custo fixo.",
+      "Incorreta: 16 é o custo de uma unidade, não a taxa por unidade."
+    ],
+    "explanation": "C(0)=12 é o custo fixo; cada unidade aumenta o custo em 4 reais, coeficiente angular da função.",
+    "trap": "Trocar b, custo fixo, por a, custo variável unitário.",
+    "newExample": "Em C(x)=7x+9, o custo fixo é 9 e o custo variável unitário é 7.",
+    "challenge": "Se C(x)=15+3x, quanto custam cinco unidades?",
+    "concept": "Função afim: f(x)=ax+b. O número a é a inclinação (taxa de variação por unidade de x), e b é f(0).",
+    "examTip": "O zero de f(x) não é o termo independente b; é a solução da equação ax+b=0.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-002-03",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-002",
+    "topic": "Função afim e coeficientes",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Para f(x)=−3x+9, julgue: I. A função é decrescente. II. Seu zero é x=3. III. f(−1)=6. Qual a sequência V/F?",
+    "options": [
+      "V, V, F",
+      "V, F, V",
+      "F, V, V",
+      "V, V, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Coeficiente −3 dá decrescimento; −3×3+9=0; mas f(−1)=3+9=12, não 6.",
+      "Incorreta: O zero realmente é 3 porque −9+9=0.",
+      "Incorreta: A função é decrescente, não crescente, pois a=−3.",
+      "Incorreta: A terceira afirmação é falsa: f(−1)=12."
+    ],
+    "explanation": "Coeficiente −3 dá decrescimento; −3×3+9=0; mas f(−1)=3+9=12, não 6.",
+    "trap": "Errar o produto de dois números negativos ao avaliar a função.",
+    "newExample": "Para g(x)=−2x+8, g(−1)=10 e seu zero é 4.",
+    "challenge": "Determine o sinal e o zero de h(x)=−5x+15.",
+    "concept": "Função afim: f(x)=ax+b. O número a é a inclinação (taxa de variação por unidade de x), e b é f(0).",
+    "examTip": "O zero de f(x) não é o termo independente b; é a solução da equação ax+b=0.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-002-04",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-002",
+    "topic": "Função afim e coeficientes",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "A reta de uma função afim passa pelos pontos (0,4) e (2,10). Qual é o valor de f(5)?",
+    "options": [
+      "15",
+      "17",
+      "19",
+      "21"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 15 considera só a parte variável 3×5, sem somar 4.",
+      "Incorreta: 17 resulta de taxa inferior à variação observada.",
+      "Correta: A inclinação é (10−4)/(2−0)=3 e f(0)=4; logo f(x)=3x+4 e f(5)=19.",
+      "Incorreta: 21 corresponde a uma taxa ou intercepto incompatível com os pontos dados."
+    ],
+    "explanation": "A inclinação é (10−4)/(2−0)=3 e f(0)=4; logo f(x)=3x+4 e f(5)=19.",
+    "trap": "Ignorar a interceptação vertical obtida em x=0.",
+    "newExample": "Para (0,2) e (3,11), temos f(x)=3x+2, logo f(4)=14.",
+    "challenge": "Encontre f(6) para a reta que passa por (0,5) e (2,9).",
+    "concept": "Função afim: f(x)=ax+b. O número a é a inclinação (taxa de variação por unidade de x), e b é f(0).",
+    "examTip": "O zero de f(x) não é o termo independente b; é a solução da equação ax+b=0.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-003-01",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-003",
+    "topic": "Gráficos, zeros e taxa de variação",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A taxa de variação da reta que passa por (1,3) e (4,9) é (4−1)/(9−3)=1/2.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A fórmula usada inverte numerador e denominador; o correto é Δy/Δx=2.",
+      "Correta: A inclinação é a variação vertical dividida pela horizontal: (9−3)/(4−1)=6/3=2."
+    ],
+    "explanation": "A inclinação é a variação vertical dividida pela horizontal: (9−3)/(4−1)=6/3=2.",
+    "trap": "Inverter a razão Δy/Δx ao calcular a taxa de variação.",
+    "newExample": "Entre (2,5) e (6,13), a taxa é (13−5)/(6−2)=2.",
+    "challenge": "Calcule a inclinação entre (−1,0) e (2,9).",
+    "concept": "Em uma reta não vertical, a taxa de variação é Δy/Δx=(y₂−y₁)/(x₂−x₁), com x₂≠x₁.",
+    "examTip": "Duas alturas visuais semelhantes no gráfico não dispensam ler a escala numérica dos eixos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-003-02",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-003",
+    "topic": "Gráficos, zeros e taxa de variação",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Em qual valor de x a reta y=2x−6 cruza o eixo horizontal?",
+    "options": [
+      "−3",
+      "0",
+      "3",
+      "6"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: x=−3 produziria y=−12, não zero.",
+      "Incorreta: x=0 corresponde ao intercepto vertical y=−6.",
+      "Correta: No eixo horizontal, y=0: 2x−6=0 implica x=3.",
+      "Incorreta: x=6 produz y=6, e não zero."
+    ],
+    "explanation": "No eixo horizontal, y=0: 2x−6=0 implica x=3.",
+    "trap": "Confundir o zero da função com a interceptação vertical.",
+    "newExample": "A reta y=3x−12 cruza o eixo horizontal em x=4.",
+    "challenge": "Calcule o ponto em que y=−4x+8 cruza o eixo horizontal.",
+    "concept": "Em uma reta não vertical, a taxa de variação é Δy/Δx=(y₂−y₁)/(x₂−x₁), com x₂≠x₁.",
+    "examTip": "Duas alturas visuais semelhantes no gráfico não dispensam ler a escala numérica dos eixos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-003-03",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-003",
+    "topic": "Gráficos, zeros e taxa de variação",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Em um gráfico linear, os pontos (2,8) e (5,2) pertencem à mesma reta. Em que x o valor y dessa reta será zero?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "12"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Para x=4, o valor y é 4, não zero.",
+      "Incorreta: Para x=5, o gráfico marca y=2, não zero.",
+      "Correta: A taxa é (2−8)/(5−2)=−2; de 8=−2×2+b, b=12. Logo y=−2x+12 e zero em x=6.",
+      "Incorreta: 12 é a interceptação vertical, não a abscissa do zero."
+    ],
+    "explanation": "A taxa é (2−8)/(5−2)=−2; de 8=−2×2+b, b=12. Logo y=−2x+12 e zero em x=6.",
+    "trap": "Confundir a ordenada na origem com a abscissa da interseção horizontal.",
+    "newExample": "Se uma reta é y=−3x+15, o zero é x=5.",
+    "challenge": "Encontre o zero da reta pelos pontos (1,7) e (3,3).",
+    "concept": "Em uma reta não vertical, a taxa de variação é Δy/Δx=(y₂−y₁)/(x₂−x₁), com x₂≠x₁.",
+    "examTip": "Duas alturas visuais semelhantes no gráfico não dispensam ler a escala numérica dos eixos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-003-04",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-003",
+    "topic": "Gráficos, zeros e taxa de variação",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Na função f(x)=3x−6, associe: 1. Taxa de variação; 2. Zero; 3. Intercepto vertical. A) −6; B) 3; C) 2. Qual associação é correta?",
+    "options": [
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-A, 3-C",
+      "1-A, 2-C, 3-B"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A taxa é coeficiente angular 3 (B), o zero resolve 3x−6=0 e é 2 (C), e f(0)=−6 (A).",
+      "Incorreta: A taxa é 3 e o zero é 2; a primeira alternativa os troca.",
+      "Incorreta: O zero não é −6, que é a ordenada na origem.",
+      "Incorreta: −6 não é taxa de variação, e sim intercepto vertical."
+    ],
+    "explanation": "A taxa é coeficiente angular 3 (B), o zero resolve 3x−6=0 e é 2 (C), e f(0)=−6 (A).",
+    "trap": "Trocar coeficiente angular, intercepto vertical e zero da função.",
+    "newExample": "Na função y=−2x+8, taxa=−2, zero=4 e intercepto vertical=8.",
+    "challenge": "Identifique taxa, zero e intercepto da reta y=4x+8.",
+    "concept": "Em uma reta não vertical, a taxa de variação é Δy/Δx=(y₂−y₁)/(x₂−x₁), com x₂≠x₁.",
+    "examTip": "Duas alturas visuais semelhantes no gráfico não dispensam ler a escala numérica dos eixos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-004-01",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-004",
+    "topic": "Introdução ao gráfico de função quadrática",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "O gráfico de f(x)=ax²+bx+c, com a>0, tem concavidade voltada para cima.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O coeficiente principal positivo faz a parábola abrir para cima, tendo mínimo no vértice.",
+      "Incorreta: Quando a>0, a abertura é para cima, não para baixo."
+    ],
+    "explanation": "O coeficiente principal positivo faz a parábola abrir para cima, tendo mínimo no vértice.",
+    "trap": "Trocar o sinal de a pelo sinal de b ou de c.",
+    "newExample": "A função x²−4x possui parábola voltada para cima porque a=1.",
+    "challenge": "Qual é a concavidade da parábola y=−3x²+2x+1?",
+    "concept": "O gráfico de f(x)=ax²+bx+c, a≠0, é uma parábola; o sinal de a define a concavidade, e o eixo de simetria é x=−b/(2a).",
+    "examTip": "Não confunda o ponto (0,c), no eixo vertical, com os zeros da função, que ficam no eixo horizontal.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-004-02",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-004",
+    "topic": "Introdução ao gráfico de função quadrática",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Qual é o vértice da parábola f(x)=x²−4x+3?",
+    "options": [
+      "(2, −1)",
+      "(−2, −1)",
+      "(2, 3)",
+      "(1, 3)"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: xᵥ=−(−4)/(2×1)=2 e yᵥ=f(2)=4−8+3=−1.",
+      "Incorreta: O sinal de −b foi esquecido ao encontrar a abscissa.",
+      "Incorreta: 3 é a interceptação vertical f(0), não a ordenada do vértice.",
+      "Incorreta: O ponto (1,3) nem pertence à parábola, pois f(1)=0."
+    ],
+    "explanation": "xᵥ=−(−4)/(2×1)=2 e yᵥ=f(2)=4−8+3=−1.",
+    "trap": "Confundir o termo independente c com a ordenada do vértice.",
+    "newExample": "Em x²−6x+8, xᵥ=3 e f(3)=−1; vértice (3,−1).",
+    "challenge": "Determine o vértice da parábola y=x²−8x+12.",
+    "concept": "O gráfico de f(x)=ax²+bx+c, a≠0, é uma parábola; o sinal de a define a concavidade, e o eixo de simetria é x=−b/(2a).",
+    "examTip": "Não confunda o ponto (0,c), no eixo vertical, com os zeros da função, que ficam no eixo horizontal.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-004-03",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-004",
+    "topic": "Introdução ao gráfico de função quadrática",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Para g(x)=−x²+6x−5, examine: I. O gráfico abre para baixo. II. O vértice é (3,4). III. A interseção com o eixo vertical é (0,5). Quais estão corretas?",
+    "options": [
+      "Apenas I e II",
+      "Apenas II e III",
+      "Apenas I e III",
+      "I, II e III"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: I: a=−1<0. II: xᵥ=3 e g(3)=4. III é falsa: g(0)=−5, portanto o intercepto é (0,−5).",
+      "Incorreta: III é falsa, pois o intercepto vertical é −5.",
+      "Incorreta: II é verdadeira, mas III é falsa porque c=−5.",
+      "Incorreta: III é falsa, então as três não podem estar corretas."
+    ],
+    "explanation": "I: a=−1<0. II: xᵥ=3 e g(3)=4. III é falsa: g(0)=−5, portanto o intercepto é (0,−5).",
+    "trap": "Trocar o sinal do intercepto vertical da parábola.",
+    "newExample": "Em h(x)=−x²+4x, o vértice é (2,4) e o intercepto vertical é zero.",
+    "challenge": "Encontre vértice e intercepto vertical de −x²+8x−12.",
+    "concept": "O gráfico de f(x)=ax²+bx+c, a≠0, é uma parábola; o sinal de a define a concavidade, e o eixo de simetria é x=−b/(2a).",
+    "examTip": "Não confunda o ponto (0,c), no eixo vertical, com os zeros da função, que ficam no eixo horizontal.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-004-04",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-004",
+    "topic": "Introdução ao gráfico de função quadrática",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Para f(x)=x²+2x+5, julgue: I. A função possui dois zeros reais. II. Seu vértice é (−1,4). III. A interseção vertical é (0,5). Qual sequência?",
+    "options": [
+      "F, V, V",
+      "V, V, F",
+      "F, F, V",
+      "V, F, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Δ=4−20=−16, sem zeros reais; xᵥ=−2/2=−1 e f(−1)=4; f(0)=5.",
+      "Incorreta: I é falsa porque o discriminante é negativo, e III é verdadeira.",
+      "Incorreta: II é verdadeira: o vértice fica em (−1,4).",
+      "Incorreta: I é falsa, pois não há interseção real com o eixo horizontal."
+    ],
+    "explanation": "Δ=4−20=−16, sem zeros reais; xᵥ=−2/2=−1 e f(−1)=4; f(0)=5.",
+    "trap": "Achar que toda parábola necessariamente cruza o eixo x.",
+    "newExample": "Na parábola x²+4x+8, Δ=16−32<0, e o vértice é (−2,4).",
+    "challenge": "Verifique se x²+6x+12 cruza o eixo horizontal.",
+    "concept": "O gráfico de f(x)=ax²+bx+c, a≠0, é uma parábola; o sinal de a define a concavidade, e o eixo de simetria é x=−b/(2a).",
+    "examTip": "Não confunda o ponto (0,c), no eixo vertical, com os zeros da função, que ficam no eixo horizontal.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-005-01",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-005",
+    "topic": "Interpretação de funções em tabelas e situações reais",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Observar três pares de valores alinhados em uma tabela prova que uma relação será linear para todas as entradas possíveis.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Uma amostra finita não prova uma lei universal; o modelo exige hipótese adicional.",
+      "Correta: Três observações podem ser compatíveis com uma função afim, mas não garantem que a regra se estenda indefinidamente a outros valores."
+    ],
+    "explanation": "Três observações podem ser compatíveis com uma função afim, mas não garantem que a regra se estenda indefinidamente a outros valores.",
+    "trap": "Extrapolar valores tabelados sem justificar a hipótese do modelo.",
+    "newExample": "Uma tabela 0→5, 1→7, 2→9 sugere y=2x+5, mas isso é hipótese de modelo.",
+    "challenge": "Cite uma situação em que a variação deixa de ser constante depois de certo limite.",
+    "concept": "Uma tabela pode sugerir relação afim quando as diferenças de saída são proporcionais às diferenças de entrada.",
+    "examTip": "A expressão “se o padrão continuar” importa: valores extrapolados não são observações da tabela.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-005-02",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-005",
+    "topic": "Interpretação de funções em tabelas e situações reais",
+    "type": "caso",
+    "difficulty": "media",
+    "stem": "Uma tabela de custo traz (0 itens, R$ 20), (2 itens, R$ 30) e (4 itens, R$ 40). Admitindo modelo afim, qual o custo de 7 itens?",
+    "options": [
+      "R$ 45",
+      "R$ 50",
+      "R$ 55",
+      "R$ 60"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 45 resulta de considerar apenas cinco itens adicionais sem o total correto.",
+      "Incorreta: 50 corresponde ao custo de seis itens, não sete.",
+      "Correta: A taxa é 10/2=5 reais por item, com custo fixo 20. Portanto C(7)=20+5×7=55.",
+      "Incorreta: 60 seria o custo de oito itens no mesmo modelo."
+    ],
+    "explanation": "A taxa é 10/2=5 reais por item, com custo fixo 20. Portanto C(7)=20+5×7=55.",
+    "trap": "Extrapolar por diferença inadequada ou desconsiderar custo fixo.",
+    "newExample": "Se C(x)=10+4x, o custo de 3 itens é 22 reais.",
+    "challenge": "Com a mesma tabela, quanto custa produzir 9 itens no modelo afim?",
+    "concept": "Uma tabela pode sugerir relação afim quando as diferenças de saída são proporcionais às diferenças de entrada.",
+    "examTip": "A expressão “se o padrão continuar” importa: valores extrapolados não são observações da tabela.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-005-03",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-005",
+    "topic": "Interpretação de funções em tabelas e situações reais",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "stem": "Uma relação afim passa pelos dados (1,8), (3,14), (5,20). A regra é f(x)=____x+____ e f(6)=____.",
+    "options": [
+      "3; 5; 23",
+      "5; 3; 33",
+      "3; 8; 26",
+      "6; 2; 38"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A taxa é (14−8)/(3−1)=3; com (1,8), 8=3+b, b=5. Assim f(6)=3×6+5=23.",
+      "Incorreta: A taxa é 3, não 5, porque o Δx é 2.",
+      "Incorreta: O termo constante é 5, não a ordenada 8 em x=1.",
+      "Incorreta: A variação por unidade não é 6; é a razão 6/2=3."
+    ],
+    "explanation": "A taxa é (14−8)/(3−1)=3; com (1,8), 8=3+b, b=5. Assim f(6)=3×6+5=23.",
+    "trap": "Usar Δy sem dividir por Δx ou confundir valor tabelado com intercepto.",
+    "newExample": "Pontos (1,5) e (3,9) geram taxa 2 e função f(x)=2x+3.",
+    "challenge": "Construa uma função afim pelos pontos (2,7) e (4,13).",
+    "concept": "Uma tabela pode sugerir relação afim quando as diferenças de saída são proporcionais às diferenças de entrada.",
+    "examTip": "A expressão “se o padrão continuar” importa: valores extrapolados não são observações da tabela.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-16-005-04",
+    "moduleId": "MAT-16",
+    "subtopicId": "MAT-16-005",
+    "topic": "Interpretação de funções em tabelas e situações reais",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma tarifa afim custa R$ 17 para 2 unidades e R$ 27 para 6 unidades. Mantida a regra, qual será o valor para 10 unidades?",
+    "options": [
+      "R$ 32",
+      "R$ 35",
+      "R$ 37",
+      "R$ 42"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 32 ignora parte do custo fixo ao extrapolar.",
+      "Incorreta: 35 aplica só o valor variável de modo inadequado.",
+      "Correta: A variação é 10 reais para 4 unidades: taxa 2,50. Com 17=2,50×2+b, b=12. Então C(10)=12+25=37 reais.",
+      "Incorreta: 42 adiciona 5 reais a mais, embora a taxa seja 2,50 por unidade."
+    ],
+    "explanation": "A variação é 10 reais para 4 unidades: taxa 2,50. Com 17=2,50×2+b, b=12. Então C(10)=12+25=37 reais.",
+    "trap": "Confundir diferença total entre observações com taxa por unidade.",
+    "newExample": "Se C(1)=15 e C(3)=21, a taxa é 3 e o custo fixo é 12.",
+    "challenge": "No mesmo modelo, encontre C(0) e interprete o resultado.",
+    "concept": "Uma tabela pode sugerir relação afim quando as diferenças de saída são proporcionais às diferenças de entrada.",
+    "examTip": "A expressão “se o padrão continuar” importa: valores extrapolados não são observações da tabela.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  }
 ]);

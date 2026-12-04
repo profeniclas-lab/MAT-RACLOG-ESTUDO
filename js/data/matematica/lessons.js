@@ -701,4 +701,105 @@ export const MAT_LESSONS = Object.freeze({
     "reviewQuestion": "Duas canetas e três lápis custam R$ 13; uma caneta e dois lápis custam R$ 8. Quais os preços?",
     "reviewAnswer": "2c+3l=13 e c+2l=8. Da segunda c=8−2l; substituindo, 16−4l+3l=13 → l=3, c=2."
   }
+,
+  "MAT-15-001": {
+    "objective": "Reconhecer a forma da equação quadrática e resolver corretamente casos incompletos nos reais.",
+    "concept": "Uma equação do segundo grau admite reescrita ax²+bx+c=0, com a≠0. O termo quadrático é indispensável; b e c podem ser zero.",
+    "explanation": "Equações quadráticas surgem em áreas, dimensões e relações que envolvem produtos de incógnitas. Primeiro reduza os termos e escreva ax²+bx+c=0. Se a=0, a expressão não é do segundo grau. Em ax²+c=0, isole x² e analise o sinal do resultado: x²=k possui duas soluções reais se k>0, uma se k=0 e nenhuma se k<0. Em ax²+bx=0, coloque x em evidência: x(ax+b)=0 e aplique o produto nulo. Não descarte a raiz x=0. Já nas equações completas, com b e c diferentes de zero, podem ser úteis fatoração ou fórmula quadrática. Todas as soluções devem ser verificadas no enunciado original, sobretudo quando representam medidas, para as quais o domínio pode exigir valores positivos.",
+    "example": "Em 2x²−18=0, divida por 2: x²−9=0. Portanto x=3 ou x=−3; ambas satisfazem a equação, pois 2×9−18=0.",
+    "examTip": "Se a pergunta envolver medida ou idade, uma raiz negativa pode ser algébrica mas não admissível no contexto.",
+    "summary": "Coloque a equação em ax²+bx+c=0, verifique a≠0 e trate separadamente casos incompletos e restrições reais.",
+    "reviewQuestion": "Resolva x²−5x=0 sem dividir a equação inteira por x.",
+    "reviewAnswer": "Fatorando: x(x−5)=0. As soluções são x=0 e x=5; dividir por x faria perder a primeira."
+  },
+  "MAT-15-002": {
+    "objective": "Relacionar fatoração, produto nulo e discriminante à quantidade de raízes reais.",
+    "concept": "Um produto de fatores é zero quando ao menos um fator é zero; o discriminante é Δ=b²−4ac.",
+    "explanation": "Para fatorar x²−5x+6, procure dois números cuja soma seja −5 e cujo produto seja 6: −2 e −3. Assim, (x−2)(x−3)=0 implica x=2 ou x=3. Essa técnica é especialmente prática para coeficiente de x² igual a um e fatores inteiros. Caso a fatoração não seja evidente, calcule Δ=b²−4ac. O sinal de Δ determina a quantidade de raízes reais sem exigir cálculo delas: positivo significa duas distintas, nulo significa uma repetida, negativo significa nenhuma real. Atenção: Δ usa b ao quadrado, mesmo quando b é negativo, e a multiplicação 4ac conserva o sinal de a e c. O discriminante não informa sozinho se as raízes são positivas, negativas ou inteiras. Quando fatorar, expanda os fatores para conferir se reconstrói o polinômio original.",
+    "example": "Em x²−7x+12=0, fatorando (x−3)(x−4)=0, as raízes são 3 e 4. Δ=(−7)²−4×1×12=1.",
+    "examTip": "Não confunda Δ<0 com “equação sem solução”: ela não tem solução real, mas pode ter raízes complexas fora do escopo.",
+    "summary": "Fatore quando possível; use Δ para classificar as raízes reais e confira a expansão.",
+    "reviewQuestion": "Qual a classificação das raízes de x²+2x+1=0?",
+    "reviewAnswer": "Δ=4−4=0: uma raiz real dupla, x=−1, e x²+2x+1=(x+1)²."
+  },
+  "MAT-15-003": {
+    "objective": "Aplicar a fórmula quadrática identificando coeficientes e verificando as raízes obtidas.",
+    "concept": "Para ax²+bx+c=0, a≠0, calcula-se Δ=b²−4ac; com Δ≥0, x=(−b±√Δ)/(2a).",
+    "explanation": "Antes de aplicar a fórmula, reduza a equação para a forma padrão e registre a, b e c com seus sinais. Por exemplo, em 2x²−3x−2=0, a=2, b=−3, c=−2. Portanto Δ=(−3)²−4×2×(−2)=25 e as raízes são (3±5)/4, isto é, 2 e −1/2. O denominador da fórmula é 2a para os dois ramos, não apenas para a raiz quadrada. Não se deve esquecer o sinal “menos b”: se b é negativo, −b é positivo. Se Δ<0, não existem raízes reais. Depois de encontrar as soluções, substitua cada uma no polinômio original. Em questões contextualizadas, selecione as que fazem sentido para o domínio, como comprimentos positivos ou quantidades inteiras.",
+    "example": "Resolva 2x²−3x−2=0: Δ=25, x=(3±5)/4, logo x=2 ou x=−1/2. Para x=2: 8−6−2=0; para x=−1/2: 1/2+3/2−2=0.",
+    "examTip": "Escreva a fórmula com parênteses no denominador: (−b±√Δ)/(2a); usar apenas /2×a pode alterar o resultado.",
+    "summary": "Identifique sinais, calcule Δ, aplique ambos os ramos da fórmula e confirme as raízes.",
+    "reviewQuestion": "Resolva x²−6x+8=0 pela fórmula.",
+    "reviewAnswer": "Δ=36−32=4; x=(6±2)/2, então x=2 ou x=4."
+  },
+  "MAT-15-004": {
+    "objective": "Usar soma e produto das raízes para interpretar e reconstruir equações quadráticas.",
+    "concept": "Em ax²+bx+c=0, a≠0, a soma das raízes é −b/a e o produto é c/a, contando multiplicidades.",
+    "explanation": "As relações entre raízes e coeficientes resultam de expandir a(x−r₁)(x−r₂)=ax²−a(r₁+r₂)x+ar₁r₂. Comparando os coeficientes, descobrimos r₁+r₂=−b/a e r₁r₂=c/a. Essa técnica permite descobrir soma ou produto sem calcular individualmente as raízes. Para x²−9x+20=0, a soma é 9 e o produto é 20, sugerindo raízes 4 e 5. Para coeficiente a diferente de um, não esqueça a divisão por a. A soma não é b/a: existe o sinal negativo. Se o discriminante for negativo, as fórmulas de Viète continuam sendo relações algébricas entre raízes complexas, mas não autorizam afirmar duas raízes reais. Em concurso de nível médio, geralmente usamos casos reais ou fatoráveis.",
+    "example": "Em 3x²−12x+9=0, soma=12/3=4 e produto=9/3=3. De fato, a equação equivale a 3(x−1)(x−3)=0, raízes 1 e 3.",
+    "examTip": "Em “qual a soma das raízes?”, não é preciso gastar tempo com a fórmula quadrática se a equação já está na forma padrão.",
+    "summary": "Soma=−b/a, produto=c/a. Confira se a equação foi reduzida a zero antes da comparação.",
+    "reviewQuestion": "Quais são a soma e o produto das raízes de x²+4x−12=0?",
+    "reviewAnswer": "Soma=−4; produto=−12. As raízes 2 e −6 confirmam as relações."
+  },
+  "MAT-15-005": {
+    "objective": "Aplicar o vértice da parábola a problemas de área e otimização simples.",
+    "concept": "Para f(x)=ax²+bx+c, a≠0, o vértice tem xᵥ=−b/(2a), yᵥ=f(xᵥ); se a<0 há máximo, se a>0 há mínimo.",
+    "explanation": "Problemas de otimização podem gerar uma função quadrática a partir de dimensões. Se os lados de um retângulo somam 12, chame-os x e 12−x. A área é A(x)=x(12−x)=−x²+12x. Como a=−1 é negativo, o gráfico abre para baixo e há um máximo no vértice. xᵥ=−12/(2×(−1))=6; a área máxima é 36, com lados 6 e 6. O domínio físico exige 0<x<12, pois lados não podem ser negativos nem nulos se houver retângulo de área positiva. A ordenada do vértice também pode ser obtida por −Δ/(4a). Para função com a>0, o vértice dá mínimo. Em enunciados de receita, lucro ou área, a resposta pode pedir a variável que otimiza ou o valor máximo, e esses são números diferentes.",
+    "example": "Uma receita hipotética é R(x)=−2x²+40x. O máximo ocorre em x=−40/(−4)=10; receita máxima R(10)=200 unidades monetárias.",
+    "examTip": "Identifique se a questão pede o x do vértice ou o valor f(x) no vértice; confundir os dois é erro frequente.",
+    "summary": "O sinal de a determina máximo ou mínimo. Calcule xᵥ=−b/(2a), depois avalie f(xᵥ) e confira o domínio.",
+    "reviewQuestion": "Qual o valor mínimo de f(x)=x²−8x+20?",
+    "reviewAnswer": "O vértice ocorre em x=4; f(4)=16−32+20=4, mínimo porque a=1>0."
+  },
+  "MAT-16-001": {
+    "objective": "Identificar função, domínio, contradomínio e conjunto imagem em relações e tabelas.",
+    "concept": "Função é uma correspondência que atribui a cada entrada do domínio exatamente uma saída no contradomínio; a imagem reúne as saídas efetivas.",
+    "explanation": "Para decidir se uma relação é função, olhe para cada entrada x: ela deve estar associada a exatamente um valor y. Entradas distintas podem ter a mesma saída, como f(−1)=1 e f(1)=1 em f(x)=x². Mas a relação {(1,2),(1,3)} não define função de domínio {1}, pois x=1 tem duas saídas diferentes. Domínio é o conjunto de entradas permitidas; contradomínio é o conjunto escolhido para os valores possíveis; imagem é formada somente pelos resultados que realmente aparecem. Em problemas reais, o domínio pode estar restrito a inteiros não negativos, como número de atendimentos. Gráficos de funções podem ser reconhecidos pelo teste da reta vertical: nenhuma vertical pode encontrar o gráfico em dois pontos distintos.",
+    "example": "Se D={−1,0,2} e f(x)=x²+1, as saídas são f(−1)=2, f(0)=1, f(2)=5; a imagem é {1,2,5}.",
+    "examTip": "Não confunda a imagem com todo o contradomínio; a função pode não atingir certos valores dele.",
+    "summary": "Uma entrada possui uma só saída; imagem é o conjunto dos valores efetivamente assumidos.",
+    "reviewQuestion": "A relação {(0,2),(1,2),(2,5)} define uma função? Qual sua imagem?",
+    "reviewAnswer": "Sim, cada entrada tem exatamente uma saída; a imagem é {2,5}."
+  },
+  "MAT-16-002": {
+    "objective": "Interpretar coeficiente angular, termo constante, zero e monotonicidade de funções afins.",
+    "concept": "Função afim: f(x)=ax+b. O número a é a inclinação (taxa de variação por unidade de x), e b é f(0).",
+    "explanation": "Uma função afim representa uma relação de taxa constante. Em f(x)=3x+4, cada aumento de uma unidade na entrada eleva a saída em três: o coeficiente angular a=3 é positivo, e a reta cresce. O termo b=4 informa o ponto em que a reta encontra o eixo vertical. O zero da função é o valor x que torna f(x)=0; quando a≠0, x=−b/a. Em f(x)=−2x+6, a reta decresce e cruza o eixo horizontal em x=3. Se a=0, a função é constante e não há inclinação positiva nem negativa; caso b=0, todos os x são zeros, caso b≠0, nenhum é zero. No contexto de tarifas, b costuma representar custo fixo e a representa custo por unidade, mas é importante considerar as unidades.",
+    "example": "Uma gráfica cobra R$ 15 fixos e R$ 2 por folha: C(x)=2x+15. A taxa de variação é R$ 2/folha e C(0)=15.",
+    "examTip": "O zero de f(x) não é o termo independente b; é a solução da equação ax+b=0.",
+    "summary": "Coeficiente a dá variação por unidade; b dá intercepto vertical; zero resolve f(x)=0.",
+    "reviewQuestion": "A função g(x)=5−x é crescente ou decrescente? Em que x seu valor é zero?",
+    "reviewAnswer": "É decrescente porque a=−1; 5−x=0 implica x=5."
+  },
+  "MAT-16-003": {
+    "objective": "Extrair inclinação, interceptos e tendências de gráficos e de dois pontos distintos.",
+    "concept": "Em uma reta não vertical, a taxa de variação é Δy/Δx=(y₂−y₁)/(x₂−x₁), com x₂≠x₁.",
+    "explanation": "Ao comparar duas observações (x₁,y₁) e (x₂,y₂) de uma relação afim, a razão entre a variação da saída e a variação da entrada é constante. Por exemplo, de (1,3) até (4,9), Δy=6 e Δx=3; a taxa é 2 por unidade de x. Com isso, escreva y=2x+b e substitua um ponto para obter b=1. O zero ocorre quando y=0, isto é, 2x+1=0 e x=−1/2. O intercepto vertical ocorre em x=0. Não é correto calcular Δx/Δy como se fosse a inclinação. Se x₂=x₁ para dois valores y distintos, trata-se de linha vertical, que não é gráfico de função y=f(x). Gráficos de concursos podem usar escalas diferentes nos eixos; sempre leia as unidades antes de interpretar a taxa.",
+    "example": "A reta pelos pontos (2,8) e (5,2) tem taxa (2−8)/(5−2)=−2. Como 8=−2×2+b, obtemos b=12; logo f(x)=−2x+12.",
+    "examTip": "Duas alturas visuais semelhantes no gráfico não dispensam ler a escala numérica dos eixos.",
+    "summary": "A variação por unidade é Δy/Δx; para descobrir b, substitua um ponto em y=ax+b.",
+    "reviewQuestion": "Qual a função afim que passa por (0,−3) e (2,1)?",
+    "reviewAnswer": "a=(1−(−3))/2=2 e b=−3; portanto f(x)=2x−3."
+  },
+  "MAT-16-004": {
+    "objective": "Reconhecer concavidade, vértice, interceptos e simetria de parábolas.",
+    "concept": "O gráfico de f(x)=ax²+bx+c, a≠0, é uma parábola; o sinal de a define a concavidade, e o eixo de simetria é x=−b/(2a).",
+    "explanation": "Para esboçar uma parábola, identifique a, b e c. Se a>0, a concavidade é voltada para cima e o vértice é um ponto de mínimo; se a<0, há máximo. O ponto onde o gráfico cruza o eixo vertical é (0,c). As interseções com o eixo horizontal são raízes reais de ax²+bx+c=0: duas se Δ>0, uma tangência se Δ=0 e nenhuma se Δ<0. O eixo vertical de simetria passa por xᵥ=−b/(2a); pontos equidistantes desse eixo possuem a mesma ordenada. Em f(x)=x²−4x+3, o vértice está em (2,−1), os zeros são 1 e 3 e o intercepto vertical é 3. O esboço qualitativo pode ser feito sem gráfico eletrônico, desde que os pontos e a concavidade sejam determinados corretamente.",
+    "example": "Para g(x)=−x²+6x−5, a<0, zeros 1 e 5, vértice em x=3 e g(3)=4. A parábola abre para baixo e tem máximo 4.",
+    "examTip": "Não confunda o ponto (0,c), no eixo vertical, com os zeros da função, que ficam no eixo horizontal.",
+    "summary": "Concavidade segue o sinal de a; eixo é xᵥ; vértice dá extremo; zeros resolvem f(x)=0.",
+    "reviewQuestion": "Em h(x)=x²−6x+8, qual é o vértice?",
+    "reviewAnswer": "xᵥ=6/2=3 e h(3)=9−18+8=−1; vértice V=(3,−1)."
+  },
+  "MAT-16-005": {
+    "objective": "Inferir modelos afins simples a partir de tabelas e interpretar valores no contexto.",
+    "concept": "Uma tabela pode sugerir relação afim quando as diferenças de saída são proporcionais às diferenças de entrada.",
+    "explanation": "Em uma tabela de preços, despesas ou produção, associe cada entrada x a sua saída y e confira se a variação por unidade é constante. Se C(0)=20, C(2)=30 e C(4)=40, a taxa é (30−20)/(2−0)=5; portanto C(x)=5x+20, supondo que a relação é afim no intervalo relevante. Para sete itens, C(7)=55. O valor C(0)=20 representa custo fixo nesse modelo. Observe que apenas três observações não provam uma lei universal: interpolar ou extrapolar exige a hipótese de que o padrão continua válido. Em um modelo quadrático, diferenças de primeira ordem podem variar e as diferenças de segunda ordem, para incrementos uniformes, podem ser constantes. Também respeite o domínio: quantidade de bilhetes é inteira não negativa, enquanto temperatura pode ser contínua.",
+    "example": "Um serviço custa R$ 12 fixos e R$ 3 por hora. A tabela h=0,1,2 e C=12,15,18 é compatível com C(h)=12+3h; para h=5, C=27.",
+    "examTip": "A expressão “se o padrão continuar” importa: valores extrapolados não são observações da tabela.",
+    "summary": "Leia os pares, calcule Δy/Δx, encontre o valor inicial e verifique se a hipótese é coerente.",
+    "reviewQuestion": "Uma tabela apresenta (x,y)=(1,8),(3,14),(5,20). Encontre a regra afim.",
+    "reviewAnswer": "A taxa é (14−8)/(3−1)=3. Como 8=3×1+b, b=5; logo f(x)=3x+5."
+  }
 });
