@@ -43,10 +43,10 @@ const answers={
 
 test('D13-01: currículo 26 módulos publicados, 12 em preparação',()=>{
  assert.deepEqual(validateCatalog(),[]); assert.equal(ALL_PLANNED_MODULES.length,38);
- assert.equal(MODULES.length,30);assert.equal(PENDING_MODULES.length,8);
+ assert.equal(MODULES.length,32);assert.equal(PENDING_MODULES.length,6);
  assert.deepEqual(MODULES.slice(24,26).map(m=>m.id),mids);
- assert.ok(PENDING_MODULES.every(m=>m.id.startsWith('RAC-')&&Number(m.id.slice(-2))>=7));
- assert.equal(PUBLISHED_MODULE_COUNT,30);assert.equal(CURRICULUM_READY,true);
+ assert.ok(PENDING_MODULES.every(m=>m.id.startsWith('RAC-')&&Number(m.id.slice(-2))>=9));
+ assert.equal(PUBLISHED_MODULE_COUNT,32);assert.equal(CURRICULUM_READY,true);
  assert.ok(mods.every(isPublishedModuleReady));
 });
 test('D13-02: diagnóstico um flashcard por subtópico, frente e verso completos',()=>{
@@ -63,7 +63,7 @@ test('D13-03: dez aulas RAC com campos completos e exemplos',()=>{
   assert.ok(l.example.length>90,`${t.id} exemplo insuficiente`);}
 });
 test('D13-04: exatamente quatro questões autorais por subtópico, sete formatos',()=>{
- assert.equal(QUESTIONS.length,600);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,600);
+ assert.equal(QUESTIONS.length,640);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,640);
  assert.equal(fresh.length,40);
  for(const m of mods){assert.equal(questionsForModule(m.id).length,20);
   for(const st of m.subtopics){const arr=questionsForModule(m.id).filter(q=>q.subtopicId===st.id);
@@ -169,7 +169,7 @@ test('D13-12: Banco, Simulados, Flashcards e isolamento de backups MAT/RAC',()=>
  assert.equal(THEME_KEY,'matRaclogEstudo.ui.theme');assert.equal(BACKUP_FORMAT,'mat-raclog-estudo-progress-backup');
  assert.ok(QUESTIONS.every(q=>/^(MAT|RAC)-/.test(q.moduleId)));
  const state=createInitialState();assert.equal(inspectProgressIdentity(state).ok,true);
- for(const [fn,re] of [[renderQuestionBank,/600/],[renderFlashcards,/150/],[renderSimulados,/600/]]){
+ for(const [fn,re] of [[renderQuestionBank,/640/],[renderFlashcards,/160/],[renderSimulados,/640/]]){
   const el=root();fn(el,state);assert.match(el.innerHTML,re);}
  assert.equal(validateProgressBackup(backup(state)).valid,true);
  state.progress.modules['POR-01']={started:true};assert.equal(validateProgressBackup(backup(state)).valid,false);

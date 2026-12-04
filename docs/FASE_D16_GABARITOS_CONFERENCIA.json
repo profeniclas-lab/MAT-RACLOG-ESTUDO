@@ -1,0 +1,311 @@
+{
+  "fase": "D16",
+  "modulos": [
+    "RAC-07",
+    "RAC-08"
+  ],
+  "totalQuestoesNovas": 40,
+  "observacao": "answer corresponde ao índice zero-based da alternativa correta; C/E mantém ordem fixa.",
+  "porSubtopico": {
+    "RAC-07-001": [
+      {
+        "id": "Q-RAC-07-001-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Certo",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-07-001-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "{2}∈A",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-07-001-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Somente I e II",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-07-001-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "A⊆B, mas B não é subconjunto de A.",
+        "indiceZeroBased": 2
+      }
+    ],
+    "RAC-07-002": [
+      {
+        "id": "Q-RAC-07-002-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Errado",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-07-002-02",
+        "formato": "lacunas",
+        "dificuldade": "media",
+        "respostaCorreta": "{2,4}; {1}",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-07-002-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "respostaCorreta": "V, V, F",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-07-002-04",
+        "formato": "associacao",
+        "dificuldade": "dificil",
+        "respostaCorreta": "1-C, 2-B, 3-A",
+        "indiceZeroBased": 1
+      }
+    ],
+    "RAC-07-003": [
+      {
+        "id": "Q-RAC-07-003-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Certo",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-07-003-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "{b,d}",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-07-003-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Somente I e II",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-07-003-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "{5,7}",
+        "indiceZeroBased": 2
+      }
+    ],
+    "RAC-07-004": [
+      {
+        "id": "Q-RAC-07-004-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Errado",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-07-004-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "12",
+        "indiceZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-07-004-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "respostaCorreta": "I, II e III",
+        "indiceZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-07-004-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "6",
+        "indiceZeroBased": 2
+      }
+    ],
+    "RAC-07-005": [
+      {
+        "id": "Q-RAC-07-005-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Certo",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-07-005-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "18",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-07-005-03",
+        "formato": "lacunas",
+        "dificuldade": "dificil",
+        "respostaCorreta": "22; 37",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-07-005-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "59",
+        "indiceZeroBased": 1
+      }
+    ],
+    "RAC-08-001": [
+      {
+        "id": "Q-RAC-08-001-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Errado",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-08-001-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "12",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-08-001-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "respostaCorreta": "V, V, F",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-08-001-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "25,50",
+        "indiceZeroBased": 0
+      }
+    ],
+    "RAC-08-002": [
+      {
+        "id": "Q-RAC-08-002-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Certo",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-08-002-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "243",
+        "indiceZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-08-002-03",
+        "formato": "lacunas",
+        "dificuldade": "dificil",
+        "respostaCorreta": "36; 49",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-08-002-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "30",
+        "indiceZeroBased": 1
+      }
+    ],
+    "RAC-08-003": [
+      {
+        "id": "Q-RAC-08-003-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Errado",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-08-003-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "U",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-08-003-03",
+        "formato": "associacao",
+        "dificuldade": "dificil",
+        "respostaCorreta": "1-B, 2-C, 3-A",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-08-003-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "R",
+        "indiceZeroBased": 2
+      }
+    ],
+    "RAC-08-004": [
+      {
+        "id": "Q-RAC-08-004-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Certo",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-08-004-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "20",
+        "indiceZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-08-004-03",
+        "formato": "lacunas",
+        "dificuldade": "dificil",
+        "respostaCorreta": "10; 11; 16",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-08-004-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "28",
+        "indiceZeroBased": 1
+      }
+    ],
+    "RAC-08-005": [
+      {
+        "id": "Q-RAC-08-005-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Errado",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-08-005-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "40",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-08-005-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "respostaCorreta": "V, V, V",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-08-005-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "34",
+        "indiceZeroBased": 0
+      }
+    ]
+  }
+}

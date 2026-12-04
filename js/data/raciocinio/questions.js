@@ -1,4 +1,4 @@
-/** Fases D13–D15 — 120 questões autorais de Raciocínio Lógico */
+/** Fases D13–D16 — 160 questões autorais de Raciocínio Lógico */
 export const RAC_QUESTIONS = Object.freeze([
   {
     "id": "Q-RAC-01-001-01",
@@ -3477,6 +3477,1166 @@ export const RAC_QUESTIONS = Object.freeze([
     "challenge": "Teste p∨q e ¬p, concluindo q: essa inferência é válida?",
     "concept": "Contraexemplo de validade = premissas todas V e conclusão F na mesma atribuição.",
     "examTip": "Busque V em todas as premissas e F na conclusão; se não conseguir, explique por que é impossível.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-001-01",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-001",
+    "topic": "Elementos, conjuntos e subconjuntos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Para A={2,4,6}, a afirmação {4}⊆A é verdadeira.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O conjunto unitário {4} é subconjunto de A porque seu único elemento, 4, pertence a A.",
+      "Incorreta: Incluir um conjunto unitário não exige que ele seja listado como elemento; basta seu conteúdo estar em A."
+    ],
+    "explanation": "O conjunto unitário {4} é subconjunto de A porque seu único elemento, 4, pertence a A.",
+    "trap": "Confundir subconjunto com pertencimento do conjunto unitário.",
+    "newExample": "Considere A={2,4,6} e B={2,4,6,8}. Temos 4∈A, A⊆B, {4}⊆A e ∅⊆A. Já B⊆A é falso porque 8∈B e 8∉A. E {4}∈A é falso: A contém o número 4, não o conjunto unitário {4}.",
+    "challenge": "Em A={1,{2}}, qual afirmação sobre 2 e {2} é correta?",
+    "concept": "A⊆B significa que cada elemento de A também pertence a B; A∈B significa que A é um elemento de B.",
+    "examTip": "Antes de decidir, olhe o objeto à esquerda: é elemento simples ou conjunto delimitado por chaves?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-001-02",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-001",
+    "topic": "Elementos, conjuntos e subconjuntos",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Considere A={1,{2},3}. Qual afirmação é correta?",
+    "options": [
+      "2∈A",
+      "{2}∈A",
+      "{2,3}⊆A",
+      "{1,2}⊆A"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O número 2 não é um elemento de A; o que aparece é o conjunto {2}.",
+      "Correta: O conjunto {2} foi listado como elemento de A, diferentemente do número 2, que não foi listado.",
+      "Incorreta: O número 2 não integra A, logo {2,3} não é subconjunto dele.",
+      "Incorreta: O número 2 não integra A, logo {1,2} não é subconjunto."
+    ],
+    "explanation": "O conjunto {2} foi listado como elemento de A, diferentemente do número 2, que não foi listado.",
+    "trap": "Ignorar o efeito das chaves ao listar elementos.",
+    "newExample": "Considere A={2,4,6} e B={2,4,6,8}. Temos 4∈A, A⊆B, {4}⊆A e ∅⊆A. Já B⊆A é falso porque 8∈B e 8∉A. E {4}∈A é falso: A contém o número 4, não o conjunto unitário {4}.",
+    "challenge": "Em A={1,{2}}, qual afirmação sobre 2 e {2} é correta?",
+    "concept": "A⊆B significa que cada elemento de A também pertence a B; A∈B significa que A é um elemento de B.",
+    "examTip": "Antes de decidir, olhe o objeto à esquerda: é elemento simples ou conjunto delimitado por chaves?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-001-03",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-001",
+    "topic": "Elementos, conjuntos e subconjuntos",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Se B={a,b}, julgue: I. ∅⊆B. II. B⊆B. III. {a}∈B. Quais são verdadeiras?",
+    "options": [
+      "Somente I",
+      "Somente I e II",
+      "Somente II e III",
+      "I, II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O próprio B também é subconjunto de B, portanto a II deve ser incluída.",
+      "Correta: O conjunto vazio é subconjunto de qualquer conjunto, e todo conjunto contém a si mesmo; {a} não é elemento listado em B.",
+      "Incorreta: A III é falsa: a letra a pertence, mas o conjunto {a} não foi listado como elemento.",
+      "Incorreta: A III é falsa porque B tem a e b, não o conjunto unitário {a}."
+    ],
+    "explanation": "O conjunto vazio é subconjunto de qualquer conjunto, e todo conjunto contém a si mesmo; {a} não é elemento listado em B.",
+    "trap": "Substituir indevidamente a∈B por {a}∈B.",
+    "newExample": "Considere A={2,4,6} e B={2,4,6,8}. Temos 4∈A, A⊆B, {4}⊆A e ∅⊆A. Já B⊆A é falso porque 8∈B e 8∉A. E {4}∈A é falso: A contém o número 4, não o conjunto unitário {4}.",
+    "challenge": "Em A={1,{2}}, qual afirmação sobre 2 e {2} é correta?",
+    "concept": "A⊆B significa que cada elemento de A também pertence a B; A∈B significa que A é um elemento de B.",
+    "examTip": "Antes de decidir, olhe o objeto à esquerda: é elemento simples ou conjunto delimitado por chaves?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-001-04",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-001",
+    "topic": "Elementos, conjuntos e subconjuntos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "No inventário, A={notebook,impressora} e B={notebook,impressora,scanner}. Qual conclusão decorre das listas?",
+    "options": [
+      "A∈B, pois as listas têm itens comuns.",
+      "B⊆A, pois scanner pertence a B.",
+      "A⊆B, mas B não é subconjunto de A.",
+      "A=B, porque ambos possuem notebook."
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: A é um conjunto de equipamentos, não foi listado como elemento de B.",
+      "Incorreta: Scanner é contraexemplo à alegação de B⊆A.",
+      "Correta: Todos os dois elementos de A pertencem a B, mas scanner pertence a B e não pertence a A.",
+      "Incorreta: Ter elementos em comum não torna dois conjuntos iguais."
+    ],
+    "explanation": "Todos os dois elementos de A pertencem a B, mas scanner pertence a B e não pertence a A.",
+    "trap": "Confundir compartilhar elementos com igualdade ou inclusão.",
+    "newExample": "Considere A={2,4,6} e B={2,4,6,8}. Temos 4∈A, A⊆B, {4}⊆A e ∅⊆A. Já B⊆A é falso porque 8∈B e 8∉A. E {4}∈A é falso: A contém o número 4, não o conjunto unitário {4}.",
+    "challenge": "Em A={1,{2}}, qual afirmação sobre 2 e {2} é correta?",
+    "concept": "A⊆B significa que cada elemento de A também pertence a B; A∈B significa que A é um elemento de B.",
+    "examTip": "Antes de decidir, olhe o objeto à esquerda: é elemento simples ou conjunto delimitado por chaves?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-002-01",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-002",
+    "topic": "União, interseção e diferença",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Para A={1,2,3} e B={3,4}, a interseção A∩B é {1,2,3,4}.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Os quatro elementos aparecem na união, mas apenas o elemento 3 aparece nos dois conjuntos.",
+      "Correta: A interseção reúne somente os elementos comuns, ou seja, A∩B={3}; {1,2,3,4} é a união."
+    ],
+    "explanation": "A interseção reúne somente os elementos comuns, ou seja, A∩B={3}; {1,2,3,4} é a união.",
+    "trap": "Trocar interseção por união.",
+    "newExample": "A={1,2,3,5}, B={3,4,5,6}. Então A∩B={3,5}; A∪B={1,2,3,4,5,6}; A−B={1,2}; B−A={4,6}. A união tem seis, e não oito elementos, pois os comuns não são duplicados.",
+    "challenge": "Se A={a,b,c} e B={b,d}, determine A−B e A∩B.",
+    "concept": "A∩B={x:x∈A E x∈B}; A∪B={x:x∈A OU x∈B}; A−B={x:x∈A E x∉B}.",
+    "examTip": "Para contar uma união, some os tamanhos e subtraia uma vez o tamanho da interseção.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-002-02",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-002",
+    "topic": "União, interseção e diferença",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Para A={1,2,4}, B={2,3,4}, complete: A∩B=__ e A−B=__.",
+    "options": [
+      "{1,2,3,4}; {3}",
+      "{2,4}; {1}",
+      "{1,3}; {2,4}",
+      "{2,4}; {3}"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Essa primeira parte é união, não interseção; a diferença também está invertida.",
+      "Correta: 2 e 4 pertencem simultaneamente a A e B; o número 1 pertence a A, mas não a B.",
+      "Incorreta: 1 e 3 não são comuns aos dois conjuntos.",
+      "Incorreta: O 3 pertence apenas a B, não à diferença A−B."
+    ],
+    "explanation": "2 e 4 pertencem simultaneamente a A e B; o número 1 pertence a A, mas não a B.",
+    "trap": "Inverter A−B com B−A.",
+    "newExample": "A={1,2,3,5}, B={3,4,5,6}. Então A∩B={3,5}; A∪B={1,2,3,4,5,6}; A−B={1,2}; B−A={4,6}. A união tem seis, e não oito elementos, pois os comuns não são duplicados.",
+    "challenge": "Se A={a,b,c} e B={b,d}, determine A−B e A∩B.",
+    "concept": "A∩B={x:x∈A E x∈B}; A∪B={x:x∈A OU x∈B}; A−B={x:x∈A E x∉B}.",
+    "examTip": "Para contar uma união, some os tamanhos e subtraia uma vez o tamanho da interseção.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-002-03",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-002",
+    "topic": "União, interseção e diferença",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Para A={a,b,c} e B={b,c,d}, analise: I. A∩B={b,c}. II. A−B={a}. III. B−A={a}. Indique a sequência V/F.",
+    "options": [
+      "V, V, F",
+      "V, F, V",
+      "F, V, F",
+      "V, V, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A interseção é {b,c}; a diferença A−B é {a}; mas B−A é {d}, de modo que a III é falsa.",
+      "Incorreta: A segunda afirmação é verdadeira porque somente a está em A sem estar em B.",
+      "Incorreta: A primeira afirmação é verdadeira: b e c são os elementos comuns.",
+      "Incorreta: A terceira afirmação é falsa: a pertence apenas a A, enquanto d pertence apenas a B."
+    ],
+    "explanation": "A interseção é {b,c}; a diferença A−B é {a}; mas B−A é {d}, de modo que a III é falsa.",
+    "trap": "Supor a diferença comutativa.",
+    "newExample": "A={1,2,3,5}, B={3,4,5,6}. Então A∩B={3,5}; A∪B={1,2,3,4,5,6}; A−B={1,2}; B−A={4,6}. A união tem seis, e não oito elementos, pois os comuns não são duplicados.",
+    "challenge": "Se A={a,b,c} e B={b,d}, determine A−B e A∩B.",
+    "concept": "A∩B={x:x∈A E x∈B}; A∪B={x:x∈A OU x∈B}; A−B={x:x∈A E x∉B}.",
+    "examTip": "Para contar uma união, some os tamanhos e subtraia uma vez o tamanho da interseção.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-002-04",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-002",
+    "topic": "União, interseção e diferença",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "A={1,2,3,5}, B={2,4,5}. Associe 1.A∩B 2.A∪B 3.A−B às listas A){1,3} B){1,2,3,4,5} C){2,5}.",
+    "options": [
+      "1-A, 2-B, 3-C",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-A, 3-C",
+      "1-C, 2-A, 3-B"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A lista A contém exclusivos de A, e não os comuns.",
+      "Correta: Os comuns são {2,5}=C; a união reúne cinco elementos=B; exclusivos de A são {1,3}=A.",
+      "Incorreta: B reúne a união, não a interseção.",
+      "Incorreta: A lista A é a diferença A−B, enquanto B é a união."
+    ],
+    "explanation": "Os comuns são {2,5}=C; a união reúne cinco elementos=B; exclusivos de A são {1,3}=A.",
+    "trap": "Trocar interseção, união e diferença pela ordem da lista.",
+    "newExample": "A={1,2,3,5}, B={3,4,5,6}. Então A∩B={3,5}; A∪B={1,2,3,4,5,6}; A−B={1,2}; B−A={4,6}. A união tem seis, e não oito elementos, pois os comuns não são duplicados.",
+    "challenge": "Se A={a,b,c} e B={b,d}, determine A−B e A∩B.",
+    "concept": "A∩B={x:x∈A E x∈B}; A∪B={x:x∈A OU x∈B}; A−B={x:x∈A E x∉B}.",
+    "examTip": "Para contar uma união, some os tamanhos e subtraia uma vez o tamanho da interseção.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-003-01",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-003",
+    "topic": "Complementar de conjuntos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Se U={1,2,3,4} e A={1,3}, o complementar de A em U é {2,4}.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O complemento Aᶜ contém exatamente os elementos do universo que não pertencem a A: 2 e 4.",
+      "Incorreta: Os números 2 e 4 pertencem a U, mas não pertencem a A; a afirmativa está correta."
+    ],
+    "explanation": "O complemento Aᶜ contém exatamente os elementos do universo que não pertencem a A: 2 e 4.",
+    "trap": "Buscar complemento fora do universo informado.",
+    "newExample": "Se U={1,2,3,4,5,6}, A={1,2,4} e B={2,3}, temos (A∪B)ᶜ={5,6}. Também Aᶜ={3,5,6} e Bᶜ={1,4,5,6}; a interseção Aᶜ∩Bᶜ={5,6} confirma De Morgan.",
+    "challenge": "Com U={a,b,c,d} e A={a,c}, qual é Aᶜ?",
+    "concept": "Se A⊆U, seu complementar Aᶜ contém os elementos de U que não pertencem a A.",
+    "examTip": "A primeira informação a identificar é o universo U; negue o pertencimento somente dentro dele.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-003-02",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-003",
+    "topic": "Complementar de conjuntos",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "U={a,b,c,d,e}, A={a,c,e}. Qual é Aᶜ em U?",
+    "options": [
+      "{a,c,e}",
+      "{b,d}",
+      "{a,b,c,d,e}",
+      "∅"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Essa lista descreve o próprio A, não seu complemento.",
+      "Correta: b e d são os únicos elementos de U que não aparecem em A, compondo o complemento relativo.",
+      "Incorreta: O universo completo inclui elementos de A, que não podem estar em Aᶜ.",
+      "Incorreta: A não coincide com U, portanto seu complemento não está vazio."
+    ],
+    "explanation": "b e d são os únicos elementos de U que não aparecem em A, compondo o complemento relativo.",
+    "trap": "Esquecer que complemento é universo menos A.",
+    "newExample": "Se U={1,2,3,4,5,6}, A={1,2,4} e B={2,3}, temos (A∪B)ᶜ={5,6}. Também Aᶜ={3,5,6} e Bᶜ={1,4,5,6}; a interseção Aᶜ∩Bᶜ={5,6} confirma De Morgan.",
+    "challenge": "Com U={a,b,c,d} e A={a,c}, qual é Aᶜ?",
+    "concept": "Se A⊆U, seu complementar Aᶜ contém os elementos de U que não pertencem a A.",
+    "examTip": "A primeira informação a identificar é o universo U; negue o pertencimento somente dentro dele.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-003-03",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-003",
+    "topic": "Complementar de conjuntos",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Num universo U, julgue: I. (A∪B)ᶜ=Aᶜ∩Bᶜ. II. (A∩B)ᶜ=Aᶜ∪Bᶜ. III. A∩Aᶜ=U. Quais estão corretas?",
+    "options": [
+      "Somente I",
+      "Somente I e II",
+      "Somente II e III",
+      "I, II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A segunda lei de De Morgan também é verdadeira.",
+      "Correta: As duas primeiras são as leis de De Morgan; A e seu complemento são disjuntos, então A∩Aᶜ=∅.",
+      "Incorreta: A primeira é verdadeira; a terceira falha porque a interseção é vazia.",
+      "Incorreta: A terceira é falsa: nenhum elemento pertence simultaneamente a A e ao seu complemento."
+    ],
+    "explanation": "As duas primeiras são as leis de De Morgan; A e seu complemento são disjuntos, então A∩Aᶜ=∅.",
+    "trap": "Trocar união pelo universo na interseção de conjunto e complemento.",
+    "newExample": "Se U={1,2,3,4,5,6}, A={1,2,4} e B={2,3}, temos (A∪B)ᶜ={5,6}. Também Aᶜ={3,5,6} e Bᶜ={1,4,5,6}; a interseção Aᶜ∩Bᶜ={5,6} confirma De Morgan.",
+    "challenge": "Com U={a,b,c,d} e A={a,c}, qual é Aᶜ?",
+    "concept": "Se A⊆U, seu complementar Aᶜ contém os elementos de U que não pertencem a A.",
+    "examTip": "A primeira informação a identificar é o universo U; negue o pertencimento somente dentro dele.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-003-04",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-003",
+    "topic": "Complementar de conjuntos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Em U={1,2,3,4,5,6,7}, A={1,2,4,6}, B={2,3,6}. Quais elementos não pertencem nem a A nem a B?",
+    "options": [
+      "{2,6}",
+      "{1,3,4}",
+      "{5,7}",
+      "{3,5,7}"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 2 e 6 pertencem aos dois, não à região externa.",
+      "Incorreta: 1,3 e 4 pertencem a pelo menos um dos conjuntos.",
+      "Correta: A∪B={1,2,3,4,6}; o complemento da união no universo é {5,7}.",
+      "Incorreta: O número 3 pertence a B, portanto não está fora da união."
+    ],
+    "explanation": "A∪B={1,2,3,4,6}; o complemento da união no universo é {5,7}.",
+    "trap": "Confundir complemento da união com diferença de apenas um conjunto.",
+    "newExample": "Se U={1,2,3,4,5,6}, A={1,2,4} e B={2,3}, temos (A∪B)ᶜ={5,6}. Também Aᶜ={3,5,6} e Bᶜ={1,4,5,6}; a interseção Aᶜ∩Bᶜ={5,6} confirma De Morgan.",
+    "challenge": "Com U={a,b,c,d} e A={a,c}, qual é Aᶜ?",
+    "concept": "Se A⊆U, seu complementar Aᶜ contém os elementos de U que não pertencem a A.",
+    "examTip": "A primeira informação a identificar é o universo U; negue o pertencimento somente dentro dele.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-004-01",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-004",
+    "topic": "Diagramas de Venn com duas e três classes",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Se 9 pessoas estão em A∩B e 3 também estão em C, então exatamente 9 pertencem a A e B, mas não a C.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A contagem nove inclui a interseção tripla, que deve ser removida quando se diz exatamente A e B.",
+      "Correta: Exatamente A e B, sem C, corresponde a 9−3=6 pessoas, e não às nove da interseção inclusiva."
+    ],
+    "explanation": "Exatamente A e B, sem C, corresponde a 9−3=6 pessoas, e não às nove da interseção inclusiva.",
+    "trap": "Ignorar a região central de três conjuntos.",
+    "newExample": "Numa pesquisa, |A∩B|=12 e |A∩B∩C|=5. A região somente A∩B, excluindo C, possui 12−5=7 pessoas. Se também existem 3 somente A, 4 somente B e 6 somente C, conte cada grupo apenas na região específica correspondente.",
+    "challenge": "Se 14 estão em A e B, incluindo 4 que também estão em C, quantos estão em exatamente A e B?",
+    "concept": "Um diagrama de Venn com três classes possui oito regiões quando se inclui a área externa aos três conjuntos.",
+    "examTip": "Comece pelo centro: o valor de A∩B∩C é retirado das interseções aos pares antes de completar o desenho.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-004-02",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-004",
+    "topic": "Diagramas de Venn com duas e três classes",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Uma turma tem 18 alunos em X, 14 em Y e 6 em ambos. Quantos frequentam somente X?",
+    "options": [
+      "6",
+      "8",
+      "12",
+      "26"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Seis é a interseção, não a parte exclusiva de X.",
+      "Incorreta: Oito corresponde a 14−6, isto é, somente Y.",
+      "Correta: Somente X é o total de X menos aqueles também em Y: 18−6=12.",
+      "Incorreta: Vinte e seis é a união, e não somente X."
+    ],
+    "explanation": "Somente X é o total de X menos aqueles também em Y: 18−6=12.",
+    "trap": "Confundir valor da união com valor de uma região exclusiva.",
+    "newExample": "Numa pesquisa, |A∩B|=12 e |A∩B∩C|=5. A região somente A∩B, excluindo C, possui 12−5=7 pessoas. Se também existem 3 somente A, 4 somente B e 6 somente C, conte cada grupo apenas na região específica correspondente.",
+    "challenge": "Se 14 estão em A e B, incluindo 4 que também estão em C, quantos estão em exatamente A e B?",
+    "concept": "Um diagrama de Venn com três classes possui oito regiões quando se inclui a área externa aos três conjuntos.",
+    "examTip": "Comece pelo centro: o valor de A∩B∩C é retirado das interseções aos pares antes de completar o desenho.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-004-03",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-004",
+    "topic": "Diagramas de Venn com duas e três classes",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Uma pesquisa registrou |A|=20, |B|=18, |C|=15, |A∩B|=7, |A∩C|=6, |B∩C|=5 e |A∩B∩C|=2. Julgue: I. |A∪B∪C|=37. II. Exatamente A e B =5. III. Exatamente B e C =3. Quais estão certas?",
+    "options": [
+      "Somente I",
+      "Somente II e III",
+      "I, II e III",
+      "Somente I e II"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: A segunda e a terceira afirmações também são verdadeiras após retirar a interseção tripla.",
+      "Incorreta: A união da primeira afirmação também vale 37 pela inclusão-exclusão.",
+      "Correta: A união é 20+18+15−7−6−5+2=37; exatamente A e B são 7−2=5, e exatamente B e C são 5−2=3.",
+      "Incorreta: A terceira é verdadeira: 5 em B∩C, sendo 2 também em A, deixam 3 exclusivos."
+    ],
+    "explanation": "A união é 20+18+15−7−6−5+2=37; exatamente A e B são 7−2=5, e exatamente B e C são 5−2=3.",
+    "trap": "Esquecer o + da interseção tripla na inclusão-exclusão.",
+    "newExample": "Numa pesquisa, |A∩B|=12 e |A∩B∩C|=5. A região somente A∩B, excluindo C, possui 12−5=7 pessoas. Se também existem 3 somente A, 4 somente B e 6 somente C, conte cada grupo apenas na região específica correspondente.",
+    "challenge": "Se 14 estão em A e B, incluindo 4 que também estão em C, quantos estão em exatamente A e B?",
+    "concept": "Um diagrama de Venn com três classes possui oito regiões quando se inclui a área externa aos três conjuntos.",
+    "examTip": "Comece pelo centro: o valor de A∩B∩C é retirado das interseções aos pares antes de completar o desenho.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-004-04",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-004",
+    "topic": "Diagramas de Venn com duas e três classes",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Em 40 candidatos, 19 fizeram curso A, 16 curso B e 13 curso C; 7 fizeram A e B, 5 A e C, 4 B e C, e 2 os três. Quantos não fizeram nenhum dos cursos?",
+    "options": [
+      "0",
+      "4",
+      "6",
+      "8"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: A união não cobre os 40 candidatos; resta uma região externa.",
+      "Incorreta: Quatro é o tamanho de B∩C, não da região externa.",
+      "Correta: Pela inclusão-exclusão, a união vale 19+16+13−7−5−4+2=34; fora dos três há 40−34=6.",
+      "Incorreta: Oito corresponde a subtrair a região tripla na fórmula em vez de somá-la."
+    ],
+    "explanation": "Pela inclusão-exclusão, a união vale 19+16+13−7−5−4+2=34; fora dos três há 40−34=6.",
+    "trap": "Usar as interseções aos pares sem reintroduzir a tripla.",
+    "newExample": "Numa pesquisa, |A∩B|=12 e |A∩B∩C|=5. A região somente A∩B, excluindo C, possui 12−5=7 pessoas. Se também existem 3 somente A, 4 somente B e 6 somente C, conte cada grupo apenas na região específica correspondente.",
+    "challenge": "Se 14 estão em A e B, incluindo 4 que também estão em C, quantos estão em exatamente A e B?",
+    "concept": "Um diagrama de Venn com três classes possui oito regiões quando se inclui a área externa aos três conjuntos.",
+    "examTip": "Comece pelo centro: o valor de A∩B∩C é retirado das interseções aos pares antes de completar o desenho.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-005-01",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-005",
+    "topic": "Problemas com quantificadores e contagem de elementos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Se 25 pessoas usam A, 20 usam B e 8 usam ambos, então 37 usam ao menos um dos sistemas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Pela inclusão-exclusão, |A∪B|=25+20−8=37, sem duplicar os oito participantes comuns.",
+      "Incorreta: A interseção de oito precisa ser retirada uma vez, o que leva exatamente a 37."
+    ],
+    "explanation": "Pela inclusão-exclusão, |A∪B|=25+20−8=37, sem duplicar os oito participantes comuns.",
+    "trap": "Somar A+B e duplicar a interseção.",
+    "newExample": "Em uma turma de 50, 27 estudam inglês, 21 espanhol e 8 ambos. A união vale 27+21−8=40. Logo, dez não estudam nenhum dos dois; apenas inglês são 19 e apenas espanhol são 13.",
+    "challenge": "Com 40 entrevistados, 22 em A, 15 em B e 7 em ambos, quantos não estão em nenhum?",
+    "concept": "Para dois conjuntos finitos, |A∪B|=|A|+|B|−|A∩B|.",
+    "examTip": "Traduza palavras-chave: pelo menos um=união; ambos=interseção; nenhum=total menos união.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-005-02",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-005",
+    "topic": "Problemas com quantificadores e contagem de elementos",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Entre 70 servidores, 36 usam A, 28 usam B e 12 usam ambos. Quantos não usam nenhum dos sistemas?",
+    "options": [
+      "6",
+      "18",
+      "52",
+      "24"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Seis não corresponde à região externa; os dois sistemas têm união maior.",
+      "Correta: A união possui 36+28−12=52 usuários; os que não usam nenhum são 70−52=18.",
+      "Incorreta: Cinquenta e dois é a quantidade que usa ao menos um, não nenhum.",
+      "Incorreta: Vinte e quatro ignora parte da sobreposição e não corresponde à inclusão-exclusão."
+    ],
+    "explanation": "A união possui 36+28−12=52 usuários; os que não usam nenhum são 70−52=18.",
+    "trap": "Trocar união com complementar da união.",
+    "newExample": "Em uma turma de 50, 27 estudam inglês, 21 espanhol e 8 ambos. A união vale 27+21−8=40. Logo, dez não estudam nenhum dos dois; apenas inglês são 19 e apenas espanhol são 13.",
+    "challenge": "Com 40 entrevistados, 22 em A, 15 em B e 7 em ambos, quantos não estão em nenhum?",
+    "concept": "Para dois conjuntos finitos, |A∪B|=|A|+|B|−|A∩B|.",
+    "examTip": "Traduza palavras-chave: pelo menos um=união; ambos=interseção; nenhum=total menos união.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-005-03",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-005",
+    "topic": "Problemas com quantificadores e contagem de elementos",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "stem": "Em uma classe, |A|=31, |B|=24 e |A∩B|=9. Complete: somente A=__; exatamente um dos dois=__.",
+    "options": [
+      "22; 37",
+      "31; 46",
+      "22; 46",
+      "9; 37"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Somente A=31−9=22; somente B=24−9=15; exatamente um dos dois=22+15=37.",
+      "Incorreta: 31 inclui os nove comuns e por isso não é somente A; 46 é a soma das partes totais menos a interseção.",
+      "Incorreta: 46 é a união, que ainda inclui as nove pessoas em ambos.",
+      "Incorreta: Nove corresponde à interseção, e não à região exclusiva de A."
+    ],
+    "explanation": "Somente A=31−9=22; somente B=24−9=15; exatamente um dos dois=22+15=37.",
+    "trap": "Confundir exatamente um com ao menos um.",
+    "newExample": "Em uma turma de 50, 27 estudam inglês, 21 espanhol e 8 ambos. A união vale 27+21−8=40. Logo, dez não estudam nenhum dos dois; apenas inglês são 19 e apenas espanhol são 13.",
+    "challenge": "Com 40 entrevistados, 22 em A, 15 em B e 7 em ambos, quantos não estão em nenhum?",
+    "concept": "Para dois conjuntos finitos, |A∪B|=|A|+|B|−|A∩B|.",
+    "examTip": "Traduza palavras-chave: pelo menos um=união; ambos=interseção; nenhum=total menos união.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-07-005-04",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-005",
+    "topic": "Problemas com quantificadores e contagem de elementos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Em uma equipe de 100 pessoas, 62 conhecem Excel, 47 conhecem Power BI e 25 conhecem ambos. Quantas conhecem exatamente uma das duas ferramentas?",
+    "options": [
+      "84",
+      "59",
+      "25",
+      "16"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Oitenta e quatro é a união e inclui as 25 pessoas que conhecem as duas ferramentas.",
+      "Correta: Somente Excel=62−25=37; somente Power BI=47−25=22; exatamente uma =37+22=59.",
+      "Incorreta: Vinte e cinco é a quantidade em ambos, excluída de exatamente uma.",
+      "Incorreta: Dezesseis é a quantidade que não conhece nenhuma, não exatamente uma."
+    ],
+    "explanation": "Somente Excel=62−25=37; somente Power BI=47−25=22; exatamente uma =37+22=59.",
+    "trap": "Aplicar |A∪B| sem retirar também a interseção ao perguntar exatamente uma.",
+    "newExample": "Em uma turma de 50, 27 estudam inglês, 21 espanhol e 8 ambos. A união vale 27+21−8=40. Logo, dez não estudam nenhum dos dois; apenas inglês são 19 e apenas espanhol são 13.",
+    "challenge": "Com 40 entrevistados, 22 em A, 15 em B e 7 em ambos, quantos não estão em nenhum?",
+    "concept": "Para dois conjuntos finitos, |A∪B|=|A|+|B|−|A∩B|.",
+    "examTip": "Traduza palavras-chave: pelo menos um=união; ambos=interseção; nenhum=total menos união.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-001-01",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-001",
+    "topic": "Sequências aritméticas e relações alternadas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Na sequência 2,10,4,20,6,30,8,40, os termos das posições ímpares crescem de 4 em 4.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A diferença entre os termos de posições ímpares é 2, não 4, embora seus índices cresçam de dois em dois.",
+      "Correta: Os termos ímpares são 2,4,6,8, cuja diferença é +2; a afirmação de acréscimo de 4 está incorreta."
+    ],
+    "explanation": "Os termos ímpares são 2,4,6,8, cuja diferença é +2; a afirmação de acréscimo de 4 está incorreta.",
+    "trap": "Confundir a distância entre índices com a diferença numérica.",
+    "newExample": "Considere 3, 20, 6, 18, 9, 16, 12, ... A subsequência de índices ímpares é 3,6,9,12, crescendo de 3 em 3; a de índices pares é 20,18,16,..., decrescendo de 2 em 2. O oitavo termo é 14.",
+    "challenge": "Complete 5, 30, 10, 25, 15, 20, 20, __ mantendo as duas regras.",
+    "concept": "Sequência alternada utiliza regras distintas nas posições ímpares e nas pares.",
+    "examTip": "Se diferenças sucessivas parecem incoerentes, investigue duas sequências intercaladas.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-001-02",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-001",
+    "topic": "Sequências aritméticas e relações alternadas",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Complete 4, 21, 8, 18, 12, 15, 16, __, sabendo que as posições ímpares somam 4 e as pares diminuem 3.",
+    "options": [
+      "9",
+      "12",
+      "19",
+      "24"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Nove seria um termo posterior da subsequência dos pares.",
+      "Correta: Os termos pares são 21,18,15,12; o oitavo termo deve ser 12, mantendo a diminuição de três.",
+      "Incorreta: Dezenove mistura indevidamente as duas regras alternadas.",
+      "Incorreta: Vinte e quatro prolonga a progressão dos ímpares em posição par."
+    ],
+    "explanation": "Os termos pares são 21,18,15,12; o oitavo termo deve ser 12, mantendo a diminuição de três.",
+    "trap": "Aplicar o padrão da posição errada.",
+    "newExample": "Considere 3, 20, 6, 18, 9, 16, 12, ... A subsequência de índices ímpares é 3,6,9,12, crescendo de 3 em 3; a de índices pares é 20,18,16,..., decrescendo de 2 em 2. O oitavo termo é 14.",
+    "challenge": "Complete 5, 30, 10, 25, 15, 20, 20, __ mantendo as duas regras.",
+    "concept": "Sequência alternada utiliza regras distintas nas posições ímpares e nas pares.",
+    "examTip": "Se diferenças sucessivas parecem incoerentes, investigue duas sequências intercaladas.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-001-03",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-001",
+    "topic": "Sequências aritméticas e relações alternadas",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Para a sequência 3,16,6,14,9,12,12,10, julgue: I. A subsequência ímpar é PA de razão 3. II. A subsequência par diminui 2. III. O décimo termo é 5. Qual a sequência V/F?",
+    "options": [
+      "V, V, F",
+      "V, F, V",
+      "F, V, F",
+      "V, V, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: As posições ímpares são 3,6,9,12; as pares são 16,14,12,10 e o décimo termo é 8, não 5.",
+      "Incorreta: A segunda afirmativa é verdadeira; o salto nas posições pares é −2.",
+      "Incorreta: A primeira é verdadeira, pois a diferença nos índices ímpares é +3.",
+      "Incorreta: A III é falsa: os pares seguintes são 8 no 10º termo, não 5."
+    ],
+    "explanation": "As posições ímpares são 3,6,9,12; as pares são 16,14,12,10 e o décimo termo é 8, não 5.",
+    "trap": "Contar incorretamente a posição do próximo termo de cada subsequência.",
+    "newExample": "Considere 3, 20, 6, 18, 9, 16, 12, ... A subsequência de índices ímpares é 3,6,9,12, crescendo de 3 em 3; a de índices pares é 20,18,16,..., decrescendo de 2 em 2. O oitavo termo é 14.",
+    "challenge": "Complete 5, 30, 10, 25, 15, 20, 20, __ mantendo as duas regras.",
+    "concept": "Sequência alternada utiliza regras distintas nas posições ímpares e nas pares.",
+    "examTip": "Se diferenças sucessivas parecem incoerentes, investigue duas sequências intercaladas.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-001-04",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-001",
+    "topic": "Sequências aritméticas e relações alternadas",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "A fila de senhas intercala uma sequência crescente de múltiplos de 5 e uma decrescente de dezenas: 5,90,10,80,15,70,20,60. Quais são os próximos dois termos?",
+    "options": [
+      "25,50",
+      "30,50",
+      "25,70",
+      "50,25"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: As posições ímpares seguem 5,10,15,20,25 e as pares seguem 90,80,70,60,50.",
+      "Incorreta: Trinta pula o próximo múltiplo de cinco esperado.",
+      "Incorreta: Setenta volta ao valor da posição par anterior.",
+      "Incorreta: A ordem de alternância é crescente ímpar, depois decrescente par."
+    ],
+    "explanation": "As posições ímpares seguem 5,10,15,20,25 e as pares seguem 90,80,70,60,50.",
+    "trap": "Acertar os valores mas inverter sua ordem.",
+    "newExample": "Considere 3, 20, 6, 18, 9, 16, 12, ... A subsequência de índices ímpares é 3,6,9,12, crescendo de 3 em 3; a de índices pares é 20,18,16,..., decrescendo de 2 em 2. O oitavo termo é 14.",
+    "challenge": "Complete 5, 30, 10, 25, 15, 20, 20, __ mantendo as duas regras.",
+    "concept": "Sequência alternada utiliza regras distintas nas posições ímpares e nas pares.",
+    "examTip": "Se diferenças sucessivas parecem incoerentes, investigue duas sequências intercaladas.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-002-01",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-002",
+    "topic": "Sequências por diferenças e razões",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A sequência 2,5,10,17,26 apresenta diferenças consecutivas 3,5,7,9.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Subtraindo cada termo de seu sucessor obtemos 3,5,7,9, números ímpares consecutivos.",
+      "Incorreta: As diferenças são obtidas por subtração, não por divisão, e correspondem ao padrão indicado."
+    ],
+    "explanation": "Subtraindo cada termo de seu sucessor obtemos 3,5,7,9, números ímpares consecutivos.",
+    "trap": "Confundir diferenças com razões.",
+    "newExample": "Na sequência 1,4,9,16,25, as diferenças consecutivas são 3,5,7,9 e a próxima é 11; o sexto termo vale 36. Isso também corresponde a quadrados perfeitos 1²,2²,3²,..., reforçando a regra.",
+    "challenge": "Na série 2, 6, 12, 20, 30, qual é o próximo termo?",
+    "concept": "Diferença a(n+1)−a(n) e razão a(n+1)/a(n) são testes diferentes de regularidade.",
+    "examTip": "Calcule diferenças; depois razões; em seguida, diferenças das diferenças, sempre verificando tudo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-002-02",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-002",
+    "topic": "Sequências por diferenças e razões",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Na sequência geométrica 3,9,27,81,... com razão 3, qual é o próximo termo?",
+    "options": [
+      "108",
+      "162",
+      "243",
+      "729"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Cento e oito resulta de adicionar 27, o que não é a regra geométrica.",
+      "Incorreta: Cento e sessenta e dois multiplica por 2, alterando a razão.",
+      "Correta: Razão três significa multiplicar cada termo por 3; depois de 81 vem 81×3=243.",
+      "Incorreta: Setecentos e vinte e nove equivale a pular um termo, multiplicando por 9."
+    ],
+    "explanation": "Razão três significa multiplicar cada termo por 3; depois de 81 vem 81×3=243.",
+    "trap": "Somar a razão ou aplicá-la duas vezes.",
+    "newExample": "Na sequência 1,4,9,16,25, as diferenças consecutivas são 3,5,7,9 e a próxima é 11; o sexto termo vale 36. Isso também corresponde a quadrados perfeitos 1²,2²,3²,..., reforçando a regra.",
+    "challenge": "Na série 2, 6, 12, 20, 30, qual é o próximo termo?",
+    "concept": "Diferença a(n+1)−a(n) e razão a(n+1)/a(n) são testes diferentes de regularidade.",
+    "examTip": "Calcule diferenças; depois razões; em seguida, diferenças das diferenças, sempre verificando tudo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-002-03",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-002",
+    "topic": "Sequências por diferenças e razões",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "stem": "Se uma sequência começa 1,4,9,16,25 e o incremento seguinte é 11, complete: sexto termo=__; sétimo termo, com incremento seguinte 13=__.",
+    "options": [
+      "36; 47",
+      "36; 49",
+      "35; 48",
+      "49; 64"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Depois de 36, o próximo acréscimo é 13, e não 11.",
+      "Correta: Somamos 11 a 25, obtendo 36; depois somamos 13, obtendo 49, como os quadrados 6² e 7².",
+      "Incorreta: Vinte e cinco mais onze não é 35.",
+      "Incorreta: Quarenta e nove é o sétimo termo, não o sexto."
+    ],
+    "explanation": "Somamos 11 a 25, obtendo 36; depois somamos 13, obtendo 49, como os quadrados 6² e 7².",
+    "trap": "Reutilizar o incremento anterior quando os incrementos crescem.",
+    "newExample": "Na sequência 1,4,9,16,25, as diferenças consecutivas são 3,5,7,9 e a próxima é 11; o sexto termo vale 36. Isso também corresponde a quadrados perfeitos 1²,2²,3²,..., reforçando a regra.",
+    "challenge": "Na série 2, 6, 12, 20, 30, qual é o próximo termo?",
+    "concept": "Diferença a(n+1)−a(n) e razão a(n+1)/a(n) são testes diferentes de regularidade.",
+    "examTip": "Calcule diferenças; depois razões; em seguida, diferenças das diferenças, sempre verificando tudo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-002-04",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-002",
+    "topic": "Sequências por diferenças e razões",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma sequência obedece à regra “as diferenças sucessivas começam em 2 e aumentam 3 a cada passo”. Partindo de 4, os próximos termos são 6,11,19. Qual vem depois?",
+    "options": [
+      "27",
+      "30",
+      "33",
+      "35"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Oito foi o incremento anterior, e não o próximo.",
+      "Correta: As diferenças são +2,+5,+8 e agora +11, de modo que 19+11=30.",
+      "Incorreta: Trinta e três corresponderia a adicionar 14 e pular um incremento.",
+      "Incorreta: Trinta e cinco não segue os incrementos informados de 2 em 2 mais 3."
+    ],
+    "explanation": "As diferenças são +2,+5,+8 e agora +11, de modo que 19+11=30.",
+    "trap": "Aplicar acréscimos crescentes ao termo errado.",
+    "newExample": "Na sequência 1,4,9,16,25, as diferenças consecutivas são 3,5,7,9 e a próxima é 11; o sexto termo vale 36. Isso também corresponde a quadrados perfeitos 1²,2²,3²,..., reforçando a regra.",
+    "challenge": "Na série 2, 6, 12, 20, 30, qual é o próximo termo?",
+    "concept": "Diferença a(n+1)−a(n) e razão a(n+1)/a(n) são testes diferentes de regularidade.",
+    "examTip": "Calcule diferenças; depois razões; em seguida, diferenças das diferenças, sempre verificando tudo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-003-01",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-003",
+    "topic": "Padrões com letras, símbolos e códigos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Com A=1, B=2, ..., Z=26, a sequência B, E, H, K avança duas posições a cada etapa.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A conversão das letras em números mostra diferença três em cada par consecutivo.",
+      "Correta: As letras ocupam as posições 2,5,8 e 11, com deslocamento constante +3, não +2."
+    ],
+    "explanation": "As letras ocupam as posições 2,5,8 e 11, com deslocamento constante +3, não +2.",
+    "trap": "Contar as letras sem usar seus índices.",
+    "newExample": "Com A=1,...,Z=26 e sem reinício, a sequência C,F,J,O,... corresponde às posições 3,6,10,15 com saltos 3,4,5. O próximo salto 6 leva a posição 21, letra U.",
+    "challenge": "No alfabeto A=1 a Z=26, qual segue após A,C,F,J,O se os saltos crescem uma unidade?",
+    "concept": "A posição ordinal das letras pode traduzir um padrão textual em sequência numérica.",
+    "examTip": "Sempre escreva o índice numérico da letra; isso facilita detectar diferenças e verificar a regra.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-003-02",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-003",
+    "topic": "Padrões com letras, símbolos e códigos",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Com o alfabeto A=1 até Z=26, complete C, F, J, O, __, se os saltos são +3,+4,+5,+6.",
+    "options": [
+      "T",
+      "U",
+      "V",
+      "Z"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: T é a posição 20, um salto de cinco e não seis.",
+      "Correta: C=3, F=6, J=10, O=15; o salto seguinte +6 produz 21, que corresponde à letra U.",
+      "Incorreta: V é a posição 22, um salto de sete e não seis.",
+      "Incorreta: Z é a posição 26, maior do que o salto definido."
+    ],
+    "explanation": "C=3, F=6, J=10, O=15; o salto seguinte +6 produz 21, que corresponde à letra U.",
+    "trap": "Contar o salto incluindo a letra inicial novamente.",
+    "newExample": "Com A=1,...,Z=26 e sem reinício, a sequência C,F,J,O,... corresponde às posições 3,6,10,15 com saltos 3,4,5. O próximo salto 6 leva a posição 21, letra U.",
+    "challenge": "No alfabeto A=1 a Z=26, qual segue após A,C,F,J,O se os saltos crescem uma unidade?",
+    "concept": "A posição ordinal das letras pode traduzir um padrão textual em sequência numérica.",
+    "examTip": "Sempre escreva o índice numérico da letra; isso facilita detectar diferenças e verificar a regra.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-003-03",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-003",
+    "topic": "Padrões com letras, símbolos e códigos",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Com A=1 a Z=26, associe os códigos ao resultado: 1. deslocar C em +2; 2. deslocar J em +4; 3. deslocar M em −3. A) J; B) E; C) N.",
+    "options": [
+      "1-A, 2-B, 3-C",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-B, 2-A, 3-C"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: C+2 resulta em E e não em J.",
+      "Correta: C é 3, mais 2 dá E; J é 10, mais 4 dá N; M é 13, menos 3 dá J.",
+      "Incorreta: O segundo deslocamento chega a N, não a J.",
+      "Incorreta: J+4 é N; o código E corresponde ao primeiro deslocamento."
+    ],
+    "explanation": "C é 3, mais 2 dá E; J é 10, mais 4 dá N; M é 13, menos 3 dá J.",
+    "trap": "Trocar a letra de partida com a letra obtida.",
+    "newExample": "Com A=1,...,Z=26 e sem reinício, a sequência C,F,J,O,... corresponde às posições 3,6,10,15 com saltos 3,4,5. O próximo salto 6 leva a posição 21, letra U.",
+    "challenge": "No alfabeto A=1 a Z=26, qual segue após A,C,F,J,O se os saltos crescem uma unidade?",
+    "concept": "A posição ordinal das letras pode traduzir um padrão textual em sequência numérica.",
+    "examTip": "Sempre escreva o índice numérico da letra; isso facilita detectar diferenças e verificar a regra.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-003-04",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-003",
+    "topic": "Padrões com letras, símbolos e códigos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Em um código, A=1 até Z=26 e a regra é avançar 2, depois 3, depois 4, depois 5 posições. Partindo de D, a sequência é D,F,I,M,___. Qual é a próxima letra?",
+    "options": [
+      "P",
+      "Q",
+      "R",
+      "S"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: P é a posição 16, correspondente a um salto de três.",
+      "Incorreta: Q é a posição 17, salto de quatro e não cinco.",
+      "Correta: As posições são 4,6,9,13,18; o último salto é +5, chegando ao índice 18, correspondente a R.",
+      "Incorreta: S é a posição 19, salto de seis e não cinco."
+    ],
+    "explanation": "As posições são 4,6,9,13,18; o último salto é +5, chegando ao índice 18, correspondente a R.",
+    "trap": "Repetir o último deslocamento em vez de aumentar uma unidade.",
+    "newExample": "Com A=1,...,Z=26 e sem reinício, a sequência C,F,J,O,... corresponde às posições 3,6,10,15 com saltos 3,4,5. O próximo salto 6 leva a posição 21, letra U.",
+    "challenge": "No alfabeto A=1 a Z=26, qual segue após A,C,F,J,O se os saltos crescem uma unidade?",
+    "concept": "A posição ordinal das letras pode traduzir um padrão textual em sequência numérica.",
+    "examTip": "Sempre escreva o índice numérico da letra; isso facilita detectar diferenças e verificar a regra.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-004-01",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-004",
+    "topic": "Regularidades em quadros e matrizes",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Num quadro em que cada linha (a,b,c) obedece a c=a×(b+1), a linha (3,4,15) respeita a regra.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Basta substituir a=3 e b=4: c=3×(4+1)=15, exatamente o terceiro valor mostrado.",
+      "Incorreta: Os parênteses exigem somar um ao segundo número antes da multiplicação."
+    ],
+    "explanation": "Basta substituir a=3 e b=4: c=3×(4+1)=15, exatamente o terceiro valor mostrado.",
+    "trap": "Esquecer os parênteses na regra da linha.",
+    "newExample": "Quadro: linha 1 (2,3,8), linha 2 (4,2,12), linha 3 (5,4,?). A regra terceiro = primeiro×(segundo+1) dá 2×4=8, 4×3=12 e 5×5=25. Assim, o termo faltante é 25.",
+    "challenge": "Se cada linha (a,b,c) satisfaz c=a×(b+1), calcule c para (6,3,c).",
+    "concept": "Matrizes lógicas são problemas de regularidade em que uma regra vincula entradas de linhas ou colunas.",
+    "examTip": "Valide a regra com todas as linhas conhecidas; destaque parênteses antes de calcular.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-004-02",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-004",
+    "topic": "Regularidades em quadros e matrizes",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Em todas as linhas do quadro vale c=a×(b+1). Se uma linha começa com a=5 e b=3, quanto vale c?",
+    "options": [
+      "15",
+      "18",
+      "20",
+      "25"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Quinze seria apenas 5×3, sem adicionar 1 no parêntese.",
+      "Incorreta: Dezoito soma 3 após multiplicar, sem respeitar a regra.",
+      "Correta: Aplicando c=5×(3+1), temos c=5×4=20.",
+      "Incorreta: Vinte e cinco resultaria de usar b+2 em vez de b+1."
+    ],
+    "explanation": "Aplicando c=5×(3+1), temos c=5×4=20.",
+    "trap": "Aplicar uma regra não fornecida ou ignorar parênteses.",
+    "newExample": "Quadro: linha 1 (2,3,8), linha 2 (4,2,12), linha 3 (5,4,?). A regra terceiro = primeiro×(segundo+1) dá 2×4=8, 4×3=12 e 5×5=25. Assim, o termo faltante é 25.",
+    "challenge": "Se cada linha (a,b,c) satisfaz c=a×(b+1), calcule c para (6,3,c).",
+    "concept": "Matrizes lógicas são problemas de regularidade em que uma regra vincula entradas de linhas ou colunas.",
+    "examTip": "Valide a regra com todas as linhas conhecidas; destaque parênteses antes de calcular.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-004-03",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-004",
+    "topic": "Regularidades em quadros e matrizes",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "stem": "Em cada linha (a,b,c), c=2a+b. Complete: (3,4,__); (5,1,__); (7,2,__).",
+    "options": [
+      "10; 11; 16",
+      "7; 6; 9",
+      "10; 12; 16",
+      "14; 11; 16"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Pela regra c=2a+b, os resultados são 2×3+4=10; 2×5+1=11; 2×7+2=16.",
+      "Incorreta: Os valores 7,6,9 seriam a+b, ignorando o fator 2.",
+      "Incorreta: Na segunda linha, 2×5+1 é 11, não 12.",
+      "Incorreta: Na primeira linha, 2×3+4 é 10, não 14."
+    ],
+    "explanation": "Pela regra c=2a+b, os resultados são 2×3+4=10; 2×5+1=11; 2×7+2=16.",
+    "trap": "Aplicar a fórmula de forma inconsistente em linhas diferentes.",
+    "newExample": "Quadro: linha 1 (2,3,8), linha 2 (4,2,12), linha 3 (5,4,?). A regra terceiro = primeiro×(segundo+1) dá 2×4=8, 4×3=12 e 5×5=25. Assim, o termo faltante é 25.",
+    "challenge": "Se cada linha (a,b,c) satisfaz c=a×(b+1), calcule c para (6,3,c).",
+    "concept": "Matrizes lógicas são problemas de regularidade em que uma regra vincula entradas de linhas ou colunas.",
+    "examTip": "Valide a regra com todas as linhas conhecidas; destaque parênteses antes de calcular.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-004-04",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-004",
+    "topic": "Regularidades em quadros e matrizes",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma planilha contém linhas (2,5,12), (3,4,15), (4,6,__). Em cada linha, o último campo é o primeiro multiplicado pelo segundo acrescido de 1. Qual o campo faltante?",
+    "options": [
+      "24",
+      "28",
+      "30",
+      "32"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Vinte e quatro é 4×6, sem o acréscimo de 1.",
+      "Correta: A regra explícita é c=a×(b+1); na última linha, 4×(6+1)=28.",
+      "Incorreta: Trinta é 5×6, usando o multiplicador da linha errada.",
+      "Incorreta: Trinta e dois equivale a 4×8, somando 2 ao segundo valor."
+    ],
+    "explanation": "A regra explícita é c=a×(b+1); na última linha, 4×(6+1)=28.",
+    "trap": "Inferir outra regra em vez de seguir a operação informada.",
+    "newExample": "Quadro: linha 1 (2,3,8), linha 2 (4,2,12), linha 3 (5,4,?). A regra terceiro = primeiro×(segundo+1) dá 2×4=8, 4×3=12 e 5×5=25. Assim, o termo faltante é 25.",
+    "challenge": "Se cada linha (a,b,c) satisfaz c=a×(b+1), calcule c para (6,3,c).",
+    "concept": "Matrizes lógicas são problemas de regularidade em que uma regra vincula entradas de linhas ou colunas.",
+    "examTip": "Valide a regra com todas as linhas conhecidas; destaque parênteses antes de calcular.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-005-01",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-005",
+    "topic": "Seleção da continuação logicamente consistente",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Se uma sequência começa em 2 e alterna ×2 e +3, os termos iniciais são 2,4,7,14,16.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O último passo deve acrescentar três, de modo que dezesseis viola a regra declarada.",
+      "Correta: A alternância produz 2→4→7→14→17: após 14 deve somar 3, obtendo 17, não 16."
+    ],
+    "explanation": "A alternância produz 2→4→7→14→17: após 14 deve somar 3, obtendo 17, não 16.",
+    "trap": "Aplicar acréscimo diferente da regra no último passo.",
+    "newExample": "Uma sequência começa em 2 e alterna as operações ×2 e +3. Obtemos 2→4→7→14→17→34. O termo seguinte será 37, porque após multiplicar por 2 deve-se acrescentar 3; 68 seria seguir repetindo ×2 e violar a alternância.",
+    "challenge": "Partindo de 3 e alternando +4 e ×2, quais são os próximos termos após 3,7,14,18,36?",
+    "concept": "Uma hipótese de padrão precisa ser coerente com todos os dados, não apenas com o último par.",
+    "examTip": "Identifique a regra, confira todos os passos e verifique se a alternativa mantém a mesma operação na posição correta.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-005-02",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-005",
+    "topic": "Seleção da continuação logicamente consistente",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Partindo de 3, aplique repetidamente a regra alternada “+4, ×2”. Qual termo sucede 3,7,14,18,36?",
+    "options": [
+      "40",
+      "43",
+      "72",
+      "32"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Depois de 36, retorna a operação +4, obtendo 40; ×2 será usada somente no passo seguinte.",
+      "Incorreta: Quarenta e três seria somar 7, operação não prevista.",
+      "Incorreta: Setenta e dois aplica ×2 duas vezes seguidas na alternância.",
+      "Incorreta: Trinta e dois diminui 4, em vez de acrescentar."
+    ],
+    "explanation": "Depois de 36, retorna a operação +4, obtendo 40; ×2 será usada somente no passo seguinte.",
+    "trap": "Repetir a multiplicação do passo anterior.",
+    "newExample": "Uma sequência começa em 2 e alterna as operações ×2 e +3. Obtemos 2→4→7→14→17→34. O termo seguinte será 37, porque após multiplicar por 2 deve-se acrescentar 3; 68 seria seguir repetindo ×2 e violar a alternância.",
+    "challenge": "Partindo de 3 e alternando +4 e ×2, quais são os próximos termos após 3,7,14,18,36?",
+    "concept": "Uma hipótese de padrão precisa ser coerente com todos os dados, não apenas com o último par.",
+    "examTip": "Identifique a regra, confira todos os passos e verifique se a alternativa mantém a mesma operação na posição correta.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-005-03",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-005",
+    "topic": "Seleção da continuação logicamente consistente",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Dada a regra explícita “comece em 1 e alterne ×3, +2”, julgue: I. Os termos iniciais são 1,3,5,15. II. O quinto termo é 17. III. O sexto termo é 51. Indique a sequência V/F.",
+    "options": [
+      "V, V, V",
+      "V, V, F",
+      "V, F, V",
+      "F, V, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: As operações geram 1→3→5→15→17→51, confirmando respectivamente todas as três afirmações.",
+      "Incorreta: O sexto termo é 17×3=51, portanto a III é verdadeira.",
+      "Incorreta: O quinto termo é 15+2=17, então a II é verdadeira.",
+      "Incorreta: A primeira afirmação descreve corretamente as quatro posições iniciais."
+    ],
+    "explanation": "As operações geram 1→3→5→15→17→51, confirmando respectivamente todas as três afirmações.",
+    "trap": "Deslocar a alternância uma etapa após ler o quarto termo.",
+    "newExample": "Uma sequência começa em 2 e alterna as operações ×2 e +3. Obtemos 2→4→7→14→17→34. O termo seguinte será 37, porque após multiplicar por 2 deve-se acrescentar 3; 68 seria seguir repetindo ×2 e violar a alternância.",
+    "challenge": "Partindo de 3 e alternando +4 e ×2, quais são os próximos termos após 3,7,14,18,36?",
+    "concept": "Uma hipótese de padrão precisa ser coerente com todos os dados, não apenas com o último par.",
+    "examTip": "Identifique a regra, confira todos os passos e verifique se a alternativa mantém a mesma operação na posição correta.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-08-005-04",
+    "moduleId": "RAC-08",
+    "subtopicId": "RAC-08-005",
+    "topic": "Seleção da continuação logicamente consistente",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma sequência inicia em 5 e repete o ciclo “somar 2, depois multiplicar por 2”. Os termos são 5,7,14,16,32. Qual é o sexto termo?",
+    "options": [
+      "34",
+      "36",
+      "64",
+      "30"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O quinto termo 32 foi obtido por multiplicação; o próximo passo do ciclo é somar 2, chegando a 34.",
+      "Incorreta: Trinta e seis somaria quatro, operação inexistente na regra.",
+      "Incorreta: Sessenta e quatro repete a multiplicação em vez de alternar.",
+      "Incorreta: Trinta corresponderia a subtrair dois, contrariando a regra."
+    ],
+    "explanation": "O quinto termo 32 foi obtido por multiplicação; o próximo passo do ciclo é somar 2, chegando a 34.",
+    "trap": "Inverter as operações ou pular uma etapa do ciclo.",
+    "newExample": "Uma sequência começa em 2 e alterna as operações ×2 e +3. Obtemos 2→4→7→14→17→34. O termo seguinte será 37, porque após multiplicar por 2 deve-se acrescentar 3; 68 seria seguir repetindo ×2 e violar a alternância.",
+    "challenge": "Partindo de 3 e alternando +4 e ×2, quais são os próximos termos após 3,7,14,18,36?",
+    "concept": "Uma hipótese de padrão precisa ser coerente com todos os dados, não apenas com o último par.",
+    "examTip": "Identifique a regra, confira todos os passos e verifique se a alternativa mantém a mesma operação na posição correta.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }

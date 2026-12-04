@@ -1,4 +1,4 @@
-/** Fases D13–D15 — diagnóstico de um cartão por subtópico RAC */
+/** Fases D13–D16 — diagnóstico de um cartão por subtópico RAC */
 export const RAC_DIAGNOSTICS = Object.freeze({
   "RAC-01": [
     {
@@ -160,6 +160,60 @@ export const RAC_DIAGNOSTICS = Object.freeze({
       "subtopicId": "RAC-06-005",
       "front": "O que precisa acontecer para demonstrar que um argumento dedutivo é inválido?",
       "back": "Encontrar uma atribuição com todas as premissas verdadeiras e conclusão falsa."
+    }
+  ],
+  "RAC-07": [
+    {
+      "subtopicId": "RAC-07-001",
+      "front": "Qual a diferença entre pertencer a um conjunto e estar contido nele?",
+      "back": "Pertencimento relaciona elemento e conjunto (x∈A); inclusão relaciona conjuntos (A⊆B)."
+    },
+    {
+      "subtopicId": "RAC-07-002",
+      "front": "Quando um elemento pertence a A∩B e quando pertence a A∪B?",
+      "back": "A∩B exige pertencer aos dois; A∪B admite pertencer a pelo menos um. A−B exige A e não B."
+    },
+    {
+      "subtopicId": "RAC-07-003",
+      "front": "De que depende o complementar de um conjunto A?",
+      "back": "Depende do universo U: Aᶜ=U−A. Sem definir U, não se determina o complemento."
+    },
+    {
+      "subtopicId": "RAC-07-004",
+      "front": "Como representar corretamente três conjuntos num diagrama de Venn?",
+      "back": "Preencha a interseção tripla primeiro; depois as interseções exclusivas de dois; por fim as regiões únicas."
+    },
+    {
+      "subtopicId": "RAC-07-005",
+      "front": "Qual fórmula conta pessoas que pertencem a A ou a B?",
+      "back": "|A∪B|=|A|+|B|−|A∩B|; a interseção deve ser subtraída para não contar duas vezes."
+    }
+  ],
+  "RAC-08": [
+    {
+      "subtopicId": "RAC-08-001",
+      "front": "Como identificar uma sequência que alterna duas regras?",
+      "back": "Separe as posições ímpares e pares; cada subsequência pode ter sua própria progressão."
+    },
+    {
+      "subtopicId": "RAC-08-002",
+      "front": "O que distingue sequência por diferenças da sequência por razões?",
+      "back": "Diferenças constantes indicam PA; razões constantes (não nulas) indicam PG, quando isso vale para todos os termos."
+    },
+    {
+      "subtopicId": "RAC-08-003",
+      "front": "Como interpretar padrões de letras em questões de raciocínio lógico?",
+      "back": "Converta as letras em posições explícitas de um alfabeto previamente definido e confira saltos ou alternância."
+    },
+    {
+      "subtopicId": "RAC-08-004",
+      "front": "Como encontrar um valor faltante em uma matriz de números?",
+      "back": "Procure uma operação que funcione em todas as linhas ou colunas completas e aplique-a à lacuna."
+    },
+    {
+      "subtopicId": "RAC-08-005",
+      "front": "Como escolher a continuação mais consistente de uma sequência em concurso?",
+      "back": "Prefira a regra simples que explica todos os termos, respeitando qualquer condição expressa no enunciado."
     }
   ]
 });

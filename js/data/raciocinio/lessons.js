@@ -1,4 +1,4 @@
-/** Fases D13–D15 — aulas RAC-01 a RAC-06 */
+/** Fases D13–D16 — aulas RAC-01 a RAC-08 */
 export const RAC_LESSONS = Object.freeze({
   "RAC-01-001": {
     "objective": "Distinguir proposição, sentença aberta, comando, pergunta e expressão com referência indefinida.",
@@ -299,5 +299,105 @@ export const RAC_LESSONS = Object.freeze({
     "summary": "Um único contraexemplo prova invalidade; validade exige ausência de contraexemplos.",
     "reviewQuestion": "Teste p∨q e ¬p, concluindo q: essa inferência é válida?",
     "reviewAnswer": "Sim. Com ¬p verdadeira temos p falsa; para p∨q permanecer verdadeira, q precisa ser verdadeira."
+  },
+  "RAC-07-001": {
+    "objective": "Distinguir elemento, conjunto, subconjunto, conjunto vazio e relações ∈ e ⊆.",
+    "concept": "A⊆B significa que cada elemento de A também pertence a B; A∈B significa que A é um elemento de B.",
+    "explanation": "Um conjunto é uma coleção definida de elementos. Use ∈ quando a expressão à esquerda é tratada como elemento: 3∈{1,3,5}. Use ⊆ para comparar conjuntos: {1,3}⊆{1,3,5}. O conjunto vazio ∅ é subconjunto de todo conjunto; não confunda ∅⊆A com ∅∈A, pois o vazio só pertence a A se estiver listado como elemento. Um conjunto está sempre contido em si mesmo. Para provar A⊆B, verifique cada elemento de A; para refutar a inclusão basta um elemento de A que não esteja em B. Se A={1,2}, então {1} é um subconjunto, enquanto 1 é elemento; as duas afirmações usam relações diferentes. Em concursos, atenção especial às chaves: {3} é um conjunto, 3 é um número.",
+    "example": "Considere A={2,4,6} e B={2,4,6,8}. Temos 4∈A, A⊆B, {4}⊆A e ∅⊆A. Já B⊆A é falso porque 8∈B e 8∉A. E {4}∈A é falso: A contém o número 4, não o conjunto unitário {4}.",
+    "examTip": "Antes de decidir, olhe o objeto à esquerda: é elemento simples ou conjunto delimitado por chaves?",
+    "summary": "Pertencimento usa ∈; inclusão usa ⊆. Um único contraexemplo derruba uma inclusão universal.",
+    "reviewQuestion": "Em A={1,{2}}, qual afirmação sobre 2 e {2} é correta?",
+    "reviewAnswer": "{2}∈A, mas 2∉A; o conjunto {2} é elemento explicitamente listado em A."
+  },
+  "RAC-07-002": {
+    "objective": "Calcular união, interseção e diferença por enumeração e por condições lógicas.",
+    "concept": "A∩B={x:x∈A E x∈B}; A∪B={x:x∈A OU x∈B}; A−B={x:x∈A E x∉B}.",
+    "explanation": "A união reúne todos os elementos que pertencem a A ou a B, sem repetição. A interseção contém somente os comuns. A diferença A−B mantém elementos exclusivos de A; em geral A−B não é igual a B−A. A palavra OU em união é inclusiva: um elemento que está nos dois conjuntos pertence à união. É possível uma interseção vazia, quando os conjuntos são disjuntos. A união deve contar cada elemento apenas uma vez, mesmo quando aparece em ambas as listas. A propriedade comutativa vale para ∪ e ∩, mas não vale para diferença. Para representar por diagrama, marque primeiro a região comum e depois as partes exclusivas. Em provas, cuidado com o símbolo de diferença e com a falsa ideia de que a interseção reúne elementos de apenas um conjunto.",
+    "example": "A={1,2,3,5}, B={3,4,5,6}. Então A∩B={3,5}; A∪B={1,2,3,4,5,6}; A−B={1,2}; B−A={4,6}. A união tem seis, e não oito elementos, pois os comuns não são duplicados.",
+    "examTip": "Para contar uma união, some os tamanhos e subtraia uma vez o tamanho da interseção.",
+    "summary": "Interseção = E; união = OU inclusivo; diferença A−B = A e não B.",
+    "reviewQuestion": "Se A={a,b,c} e B={b,d}, determine A−B e A∩B.",
+    "reviewAnswer": "A−B={a,c} e A∩B={b}; b não entra na diferença por estar em ambos."
+  },
+  "RAC-07-003": {
+    "objective": "Aplicar complemento relativo ao universo e leis de De Morgan para conjuntos.",
+    "concept": "Se A⊆U, seu complementar Aᶜ contém os elementos de U que não pertencem a A.",
+    "explanation": "Para encontrar o complemento é indispensável saber qual é o universo U. Se U={1,2,3,4,5} e A={1,3}, então Aᶜ={2,4,5}. Mudar o universo altera o complemento, ainda que A seja o mesmo. Um elemento fora de U não faz parte de Aᶜ. Valem A∪Aᶜ=U e A∩Aᶜ=∅. As leis de De Morgan conectam conjuntos e proposições: (A∪B)ᶜ=Aᶜ∩Bᶜ, enquanto (A∩B)ᶜ=Aᶜ∪Bᶜ, sempre relativos ao mesmo universo. Interpretar “não está em A OU não está em B” como complemento de uma união é um erro: o complemento de união exige não estar em nenhum deles. Em problemas de concursos, delimite o universo antes de preencher regiões ou negar propriedades.",
+    "example": "Se U={1,2,3,4,5,6}, A={1,2,4} e B={2,3}, temos (A∪B)ᶜ={5,6}. Também Aᶜ={3,5,6} e Bᶜ={1,4,5,6}; a interseção Aᶜ∩Bᶜ={5,6} confirma De Morgan.",
+    "examTip": "A primeira informação a identificar é o universo U; negue o pertencimento somente dentro dele.",
+    "summary": "Complemento é relativo a U. Complemento da união é interseção dos complementos.",
+    "reviewQuestion": "Com U={a,b,c,d} e A={a,c}, qual é Aᶜ?",
+    "reviewAnswer": "Aᶜ={b,d}, porque são os dois elementos de U que não pertencem a A."
+  },
+  "RAC-07-004": {
+    "objective": "Resolver contagens em diagramas com duas e três classes, evitando dupla contagem.",
+    "concept": "Um diagrama de Venn com três classes possui oito regiões quando se inclui a área externa aos três conjuntos.",
+    "explanation": "Diagramas de Venn organizam as combinações de pertencimento. Com duas classes, há A somente, B somente, ambos e nenhum. Com três classes, separe primeiro a região dos três conjuntos (A∩B∩C), depois cada interseção de exatamente dois, em seguida as regiões exclusivas e, finalmente, quem está fora da união. Uma contagem informada como “A e B” normalmente inclui os elementos que também estão em C, salvo indicação de exclusividade; por isso subtraia a interseção tripla ao encontrar “somente A e B”. A inclusão-exclusão para três conjuntos é |A∪B∪C|=|A|+|B|+|C|−|A∩B|−|A∩C|−|B∩C|+|A∩B∩C|. Verifique se a soma das sete regiões internas e da região externa é igual ao total pesquisado.",
+    "example": "Numa pesquisa, |A∩B|=12 e |A∩B∩C|=5. A região somente A∩B, excluindo C, possui 12−5=7 pessoas. Se também existem 3 somente A, 4 somente B e 6 somente C, conte cada grupo apenas na região específica correspondente.",
+    "examTip": "Comece pelo centro: o valor de A∩B∩C é retirado das interseções aos pares antes de completar o desenho.",
+    "summary": "No Venn de três conjuntos, “A e B” pode incluir C; exatamente A e B exclui C.",
+    "reviewQuestion": "Se 14 estão em A e B, incluindo 4 que também estão em C, quantos estão em exatamente A e B?",
+    "reviewAnswer": "Dez pessoas: 14 da interseção A∩B menos 4 da interseção tripla."
+  },
+  "RAC-07-005": {
+    "objective": "Resolver questões de quantificadores e contagem por inclusão-exclusão com universos finitos.",
+    "concept": "Para dois conjuntos finitos, |A∪B|=|A|+|B|−|A∩B|.",
+    "explanation": "Em pesquisas, “pelo menos uma opção” indica união, “ambas” indica interseção e “nenhuma” é o complemento da união dentro do total de entrevistados. Se uma instituição tem 60 pessoas, 35 usam sistema A, 28 usam B e 12 usam ambos, então 35+28−12=51 utilizam ao menos um e 60−51=9 não utilizam nenhum. Somente A: 35−12=23; somente B: 28−12=16; os quatro grupos somam 23+12+16+9=60. Quantificadores complementam a leitura: “todos A são B” significa A⊆B; “algum A não é B” pede pelo menos um elemento em A−B. Não confunda “exatamente um dos dois” com “pelo menos um”: exatamente um exclui a interseção. Teste sempre se a quantidade final cabe no universo fornecido.",
+    "example": "Em uma turma de 50, 27 estudam inglês, 21 espanhol e 8 ambos. A união vale 27+21−8=40. Logo, dez não estudam nenhum dos dois; apenas inglês são 19 e apenas espanhol são 13.",
+    "examTip": "Traduza palavras-chave: pelo menos um=união; ambos=interseção; nenhum=total menos união.",
+    "summary": "Na soma das quantidades de A e B, os elementos comuns foram contados duas vezes.",
+    "reviewQuestion": "Com 40 entrevistados, 22 em A, 15 em B e 7 em ambos, quantos não estão em nenhum?",
+    "reviewAnswer": "Há 40−(22+15−7)=10 pessoas fora de ambos os conjuntos."
+  },
+  "RAC-08-001": {
+    "objective": "Reconhecer progressões simples e padrões alternados, justificando a continuação.",
+    "concept": "Sequência alternada utiliza regras distintas nas posições ímpares e nas pares.",
+    "explanation": "Em questões de sequência, a primeira tentativa é observar diferenças e razões entre termos consecutivos. Entretanto, sequências alternadas intercalam duas leis de formação, de modo que a lista inteira pode parecer irregular. Separe 1º, 3º, 5º... e 2º, 4º, 6º...; cada lista pode seguir uma progressão aritmética ou geométrica. Exemplo: 2,10,4,20,6,30,... possui ímpares 2,4,6,... e pares 10,20,30,..., portanto o termo seguinte é 8. O fato de uma sequência admitir várias regras matemáticas artificiais não significa que elas sejam igualmente apropriadas em prova: prefira a regra simples, uniforme e explicitamente sustentada por todos os termos e pelas condições do enunciado. Sempre teste a hipótese contra toda a série e indique a posição do termo solicitado.",
+    "example": "Considere 3, 20, 6, 18, 9, 16, 12, ... A subsequência de índices ímpares é 3,6,9,12, crescendo de 3 em 3; a de índices pares é 20,18,16,..., decrescendo de 2 em 2. O oitavo termo é 14.",
+    "examTip": "Se diferenças sucessivas parecem incoerentes, investigue duas sequências intercaladas.",
+    "summary": "Separe ímpares/pares e encontre uma regra simples para cada grupo.",
+    "reviewQuestion": "Complete 5, 30, 10, 25, 15, 20, 20, __ mantendo as duas regras.",
+    "reviewAnswer": "O próximo termo é 15: as posições pares formam 30,25,20,15, decrescendo de 5 em 5."
+  },
+  "RAC-08-002": {
+    "objective": "Identificar padrões aritméticos, geométricos e de segundas diferenças.",
+    "concept": "Diferença a(n+1)−a(n) e razão a(n+1)/a(n) são testes diferentes de regularidade.",
+    "explanation": "Uma progressão aritmética acrescenta sempre a mesma diferença; uma geométrica multiplica sempre pelo mesmo fator. A sequência 4,7,10,13 tem diferença 3; 3,6,12,24 tem razão 2. Algumas provas apresentam diferenças crescentes em progressão simples: 2,5,10,17,26 gera diferenças 3,5,7,9 e o próximo incremento 11, produzindo 37. Outra técnica consiste em comparar segundas diferenças: quando elas são constantes, uma regra quadrática simples pode explicar a série, mas exige verificação de todos os termos. Tome cuidado com termos zero, pois a divisão pode ser inválida, e não presuma razão constante a partir apenas dos dois primeiros termos. Se o enunciado informa a regra explicitamente, ela prevalece sobre qualquer padrão suposto.",
+    "example": "Na sequência 1,4,9,16,25, as diferenças consecutivas são 3,5,7,9 e a próxima é 11; o sexto termo vale 36. Isso também corresponde a quadrados perfeitos 1²,2²,3²,..., reforçando a regra.",
+    "examTip": "Calcule diferenças; depois razões; em seguida, diferenças das diferenças, sempre verificando tudo.",
+    "summary": "Diferenças constantes sugerem PA; razões constantes sugerem PG; segundas diferenças revelam outros padrões.",
+    "reviewQuestion": "Na série 2, 6, 12, 20, 30, qual é o próximo termo?",
+    "reviewAnswer": "O próximo é 42: as diferenças 4,6,8,10 passam a 12."
+  },
+  "RAC-08-003": {
+    "objective": "Resolver séries alfabéticas, codificações e padrões de símbolos com regras fornecidas.",
+    "concept": "A posição ordinal das letras pode traduzir um padrão textual em sequência numérica.",
+    "explanation": "Códigos de letras frequentemente usam as posições A=1, B=2,..., Z=26 no alfabeto latino de 26 letras sem acentos. Porém a regra deve ser definida ou inferível: séries podem usar apenas vogais, revezamento de letras ou deslocamentos crescentes. Na sequência B,D,G,K,P,... os índices 2,4,7,11,16 têm diferenças 2,3,4,5, exigindo diferença 6 para chegar ao índice 22, letra V. Em outras questões, números, símbolos e cores obedecem ciclos repetitivos; nesse caso o resto da divisão pelo comprimento do ciclo ajuda a identificar a posição. Verifique limites do alfabeto e eventual retorno ao início: não presuma automaticamente que depois de Z vem A sem essa condição. Para não criar ambiguidade, o enunciado pode fixar o alfabeto e informar explicitamente se há retorno cíclico.",
+    "example": "Com A=1,...,Z=26 e sem reinício, a sequência C,F,J,O,... corresponde às posições 3,6,10,15 com saltos 3,4,5. O próximo salto 6 leva a posição 21, letra U.",
+    "examTip": "Sempre escreva o índice numérico da letra; isso facilita detectar diferenças e verificar a regra.",
+    "summary": "Sequências de letras pedem convenção explícita e teste da regularidade dos deslocamentos.",
+    "reviewQuestion": "No alfabeto A=1 a Z=26, qual segue após A,C,F,J,O se os saltos crescem uma unidade?",
+    "reviewAnswer": "Segue U: índices 1,3,6,10,15 recebem o salto 6 e passam a 21."
+  },
+  "RAC-08-004": {
+    "objective": "Identificar relações estáveis em quadros, matrizes e tabelas numéricas de raciocínio.",
+    "concept": "Matrizes lógicas são problemas de regularidade em que uma regra vincula entradas de linhas ou colunas.",
+    "explanation": "Problemas com quadros podem relacionar primeiro e segundo números ao terceiro por soma, multiplicação, diferença, razão ou operação composta. Não escolha regra olhando apenas uma linha: teste-a em ao menos outra linha completa. Por exemplo, linhas (2,5,12) e (3,4,15) seguem a regra terceiro = primeiro×(segundo+1). A linha (4,6,?) produz 4×7=28. Se a mesma tabela também permitisse outra regra, a redação de um bom item deveria informar o vínculo ou fornecer linhas suficientes para torná-la inequívoca. Também podem aparecer quadrados mágicos, linhas com somas iguais e progressões por coluna. Desenhe uma pequena tabela ao resolver e mantenha o sentido esquerda-direita; inverter a ordem da subtração é um erro recorrente.",
+    "example": "Quadro: linha 1 (2,3,8), linha 2 (4,2,12), linha 3 (5,4,?). A regra terceiro = primeiro×(segundo+1) dá 2×4=8, 4×3=12 e 5×5=25. Assim, o termo faltante é 25.",
+    "examTip": "Valide a regra com todas as linhas conhecidas; destaque parênteses antes de calcular.",
+    "summary": "Uma relação no quadro precisa explicar simultaneamente todas as linhas completas.",
+    "reviewQuestion": "Se cada linha (a,b,c) satisfaz c=a×(b+1), calcule c para (6,3,c).",
+    "reviewAnswer": "c=6×(3+1)=24; o acréscimo de 1 ocorre antes da multiplicação."
+  },
+  "RAC-08-005": {
+    "objective": "Analisar hipóteses de padrões, testar regularidades e rejeitar alternativas por contraexemplo.",
+    "concept": "Uma hipótese de padrão precisa ser coerente com todos os dados, não apenas com o último par.",
+    "explanation": "Resolver uma sequência envolve formular uma regra, verificar sua aplicação termo a termo e só então prever a continuação. Uma simples coincidência nos dois últimos números não prova que o padrão está correto. Se o enunciado declara que os acréscimos formam números ímpares consecutivos, a sequência 1,4,9,16,25 segue com 36, não com um valor arbitrário que poderia ser obtido por uma fórmula inventada. Algumas sequências repetem blocos ou aplicam alternadamente duas operações, como ×2 e +3; outras usam diferenças que aumentam uniformemente. Em questões textuais, traduza a regra explicitamente antes de efetuar a conta. Nas alternativas, verifique qual mantém a invariância proposta e descarte as que ajustam apenas um trecho. Cuidado com generalizações excessivas: qualquer lista finita poderia ser interpolada por muitas fórmulas, por isso a adequação depende de simplicidade e das condições dadas.",
+    "example": "Uma sequência começa em 2 e alterna as operações ×2 e +3. Obtemos 2→4→7→14→17→34. O termo seguinte será 37, porque após multiplicar por 2 deve-se acrescentar 3; 68 seria seguir repetindo ×2 e violar a alternância.",
+    "examTip": "Identifique a regra, confira todos os passos e verifique se a alternativa mantém a mesma operação na posição correta.",
+    "summary": "Padrão é uma hipótese que precisa sobreviver ao teste de todos os termos fornecidos.",
+    "reviewQuestion": "Partindo de 3 e alternando +4 e ×2, quais são os próximos termos após 3,7,14,18,36?",
+    "reviewAnswer": "O próximo termo é 40 (somar 4); o termo seguinte seria 80 (multiplicar por 2)."
   }
 });
