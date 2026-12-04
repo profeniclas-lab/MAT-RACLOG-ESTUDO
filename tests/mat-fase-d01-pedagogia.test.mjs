@@ -23,9 +23,9 @@ const count=(pool,p)=>pool.filter(p).length;
 const root=()=>({innerHTML:'',querySelector(){return null;},querySelectorAll(){return[];}});
 const backup=state=>({format:BACKUP_FORMAT,backupVersion:1,createdAt:new Date().toISOString(),storageKey:STORAGE_KEY,schemaVersion:3,state});
 
-test('D01: valida MAT-01 a MAT-10; mantém demais 28 planejados',()=>{
- assert.deepEqual(MODULES.map(m=>m.id),[...ids,'MAT-05','MAT-06','MAT-07','MAT-08','MAT-09','MAT-10']);
- assert.equal(PENDING_MODULES.length,28);
+test('D01: valida MAT-01 a MAT-12; mantém demais 26 planejados',()=>{
+ assert.deepEqual(MODULES.map(m=>m.id),[...ids,'MAT-05','MAT-06','MAT-07','MAT-08','MAT-09','MAT-10','MAT-11','MAT-12']);
+ assert.equal(PENDING_MODULES.length,26);
  assert.equal(ALL_PLANNED_MODULES.length,38);
  assert.equal(CURRICULUM_READY,true);
  assert.ok(MODULES.every(isPublishedModuleReady));
@@ -43,7 +43,7 @@ test('D02: um diagnóstico e uma aula completa por subtópico',()=>{
    for(const f of fields)assert.ok(l?.[f]?.length>25,`${t.id} campo ${f} demasiado curto`);
   }
  }
- assert.equal(Object.keys(LESSONS).length,50);
+ assert.equal(Object.keys(LESSONS).length,60);
 });
 
 test('D03: quatro questões autorais por subtópico, níveis exatos e sete formatos',()=>{
@@ -74,7 +74,7 @@ test('D03: quatro questões autorais por subtópico, níveis exatos e sete forma
   }
  }
  assert.deepEqual([...formats].sort(),['afirmacoes','associacao','caso','ce','classica','lacunas','vfseq'].sort());
- assert.equal(QUESTIONS.length,200);
+ assert.equal(QUESTIONS.length,240);
 });
 
 test('D04: sessões de exercícios usam TODAS as médias e seis difíceis sorteadas',()=>{
@@ -159,7 +159,7 @@ test('D07: correção, autoavaliação e revisão completam uma tentativa',()=>{
 
 test('D08: Banco, Flashcards e Simulados exibem a nova disciplina',()=>{
  const state=createInitialState();
- for(const [render,label] of [[renderQuestionBank,/200/],[renderFlashcards,/50/],[renderSimulados,/200/]]){
+ for(const [render,label] of [[renderQuestionBank,/240/],[renderFlashcards,/60/],[renderSimulados,/240/]]){
   const target=root();render(target,state);
   assert.match(target.innerHTML,label);
   assert.doesNotMatch(target.innerHTML,/Q-POR|Q-RED/);

@@ -499,5 +499,105 @@ export const MAT_LESSONS = Object.freeze({
     "summary": "Valor futuro multiplica por (1+i)^n; valor presente divide. Fluxos em datas distintas devem ser tratados separadamente.",
     "reviewQuestion": "Qual é o valor presente de um pagamento único de R$ 2.205 em dois períodos, a 5% por período?",
     "reviewAnswer": "C=2.205/(1,05²)=2.205/1,1025=R$ 2.000."
+  },
+  "MAT-11-001": {
+    "objective": "Comparar fluxos isolados em datas diferentes usando valor presente e valor futuro no regime composto.",
+    "concept": "VF=VP×(1+i)^n; VP=VF/(1+i)^n; a taxa i e o prazo n devem ter unidades compatíveis.",
+    "explanation": "Valor presente (VP) é um valor trazido à data de referência; valor futuro (VF) é o valor transportado para uma data posterior mediante uma taxa e um regime declarados. Na capitalização composta, cada período multiplica o saldo pelo fator (1+i). Para deslocar o valor para o futuro, multiplique por (1+i)^n; para voltar n períodos, divida pelo mesmo fator. Se uma quantia de R$ 1.210 vencer em dois meses a 10% ao mês, seu VP é 1.210/1,10²=R$ 1.000. Esse procedimento não equivale a simplesmente subtrair 20% de R$ 1.210. A equivalência depende de taxa, data-base e regime; a mesma quantia nominal em datas diferentes não tem necessariamente o mesmo valor na comparação.",
+    "example": "R$ 2.000 hoje, a uma taxa hipotética de 5% ao mês por dois meses, correspondem a VF=2.000×1,05²=R$ 2.205. De volta à data de hoje: VP=2.205/1,05²=R$ 2.000.",
+    "examTip": "Observe a data solicitada e identifique o sentido da conversão. Para data futura, multiplique; para data anterior, divida pelo fator acumulado.",
+    "summary": "VP traz para hoje; VF leva para o futuro. O fator composto é (1+i)^n e o prazo deve coincidir com a unidade da taxa.",
+    "reviewQuestion": "Qual o VP de R$ 1.331 recebidos em três meses, a 10% ao mês no regime composto?",
+    "reviewAnswer": "VP=1.331/1,10³=1.331/1,331=R$ 1.000."
+  },
+  "MAT-11-002": {
+    "objective": "Ler um fluxo de caixa simples, identificar entradas e saídas e calcular saldo por período.",
+    "concept": "Fluxo líquido=entradas−saídas; saldo final=saldo inicial+fluxo líquido. Entradas são positivas e saídas negativas.",
+    "explanation": "Fluxo de caixa registra movimentações de dinheiro em momentos definidos. Recebimentos, arrecadações e outros ingressos são entradas; pagamentos de materiais, serviços e salários são saídas. Em um período sem outras operações, o saldo final corresponde ao saldo inicial somado às entradas e reduzido das saídas. É importante distinguir fluxo líquido do período e saldo final: um caixa que iniciou com R$ 800 e teve entradas de R$ 300 e saídas de R$ 500 apresenta fluxo líquido de −R$ 200, mas saldo final de R$ 600. Para fluxos em várias datas, mantenha o sinal e a cronologia de cada lançamento. Valores futuros não devem ser trazidos ao presente sem a taxa e o objetivo da comparação; aqui a operação é uma apuração nominal do caixa.",
+    "example": "Uma repartição inicia com R$ 1.200, recebe R$ 750 e paga R$ 430 e R$ 220. O fluxo líquido é 750−430−220=R$ 100; o saldo final é 1.200+100=R$ 1.300.",
+    "examTip": "Nunca confunda a variação do período com o saldo acumulado. Mantenha os sinais das movimentações.",
+    "summary": "Entrada (+), saída (−); fluxo líquido soma movimentações; saldo final adiciona o saldo inicial.",
+    "reviewQuestion": "Um caixa começa com R$ 500, recebe R$ 280 e paga R$ 620. Qual é o fluxo líquido e o saldo final?",
+    "reviewAnswer": "Fluxo líquido=280−620=−R$ 340; saldo final=500−340=R$ 160."
+  },
+  "MAT-11-003": {
+    "objective": "Comparar alternativas à vista e parceladas trazendo todos os pagamentos à mesma data.",
+    "concept": "Para prestações futuras P_k ao fim do período k, VP_total=entrada imediata+Σ[P_k/(1+i)^k] no regime composto.",
+    "explanation": "Comparar somente a soma nominal de pagamentos de datas diferentes é insuficiente quando há uma taxa de referência fornecida. Para tornar os planos comparáveis, escolha uma data-base (geralmente hoje), mantenha as entradas pagas hoje sem desconto e divida as parcelas futuras pelo fator correspondente ao vencimento. À taxa de 10% ao mês, duas parcelas de R$ 110 após um mês e R$ 121 após dois meses correspondem a R$ 100+R$ 100=R$ 200 hoje. Logo, esse parcelamento é equivalente a R$ 200 à vista na taxa informada. Em exercícios de concursos, as datas podem variar: duas prestações iguais não têm o mesmo valor presente quando vencem em meses distintos. O método é uma comparação matemática sob condições dadas, não uma recomendação de compra.",
+    "example": "Compare R$ 300 hoje com R$ 165 no fim de cada um dos próximos dois meses, a 10% ao mês: VP das parcelas=165/1,10+165/1,10²=150+136,36≈R$ 286,36.",
+    "examTip": "Desconte parcela por parcela, usando o período correto. Valores pagos hoje entram diretamente no valor presente.",
+    "summary": "Na comparação financeira, escolha a data-base e some os valores presentes, não apenas os valores nominais.",
+    "reviewQuestion": "A 10% ao mês, qual é o VP de R$ 121 pagos somente ao fim do segundo mês?",
+    "reviewAnswer": "VP=121/(1,10)²=121/1,21=R$ 100."
+  },
+  "MAT-11-004": {
+    "objective": "Interpretar a TIR como taxa que zera o valor presente líquido de um fluxo simples convencional.",
+    "concept": "TIR é a taxa r que satisfaz VPL(r)=0; para saída C hoje e entrada F em um período: −C+F/(1+r)=0.",
+    "explanation": "A taxa interna de retorno (TIR) é definida como uma taxa de desconto que iguala a zero o valor presente líquido de um fluxo de caixa. Em um fluxo com uma saída inicial de R$ 500 hoje e uma única entrada de R$ 550 ao fim de um período, escreva −500+550/(1+r)=0; daí 1+r=550/500=1,10 e TIR=10% por período. A palavra “interna” significa que a taxa é calculada a partir dos próprios fluxos, sem fornecer previamente uma taxa de desconto. Em uma interpretação básica, comparar a TIR com uma taxa mínima informada pode ser útil para avaliar matematicamente um fluxo convencional. Entretanto, fluxos que alternam o sinal mais de uma vez podem produzir múltiplas TIR ou nenhuma; portanto, não trate a TIR como sinônimo de lucro monetário nem como indicador suficiente para todas as decisões.",
+    "example": "Em um fluxo de −R$ 200 hoje e +R$ 242 após dois anos, resolva 200=242/(1+r)². Portanto (1+r)²=1,21 e, considerando taxa maior que −100%, r=10% ao ano.",
+    "examTip": "Para fluxo simples, escreva o VPL com os sinais e datas. Verifique qual período corresponde à TIR e se o fluxo é convencional.",
+    "summary": "TIR zera o VPL. Em uma saída hoje e entrada futura, iguale o VP da entrada ao desembolso inicial.",
+    "reviewQuestion": "Qual é a TIR por período de saída de R$ 400 hoje e entrada de R$ 440 no fim de um período?",
+    "reviewAnswer": "−400+440/(1+r)=0; 1+r=1,10 e r=10% no período."
+  },
+  "MAT-11-005": {
+    "objective": "Organizar custos fixos, custos variáveis e saldos de orçamento em situações administrativas.",
+    "concept": "Custo total CT=CF+CVu×q; saldo orçamentário nominal=limite−gastos previstos, sob hipóteses declaradas.",
+    "explanation": "Um orçamento reúne valores previstos para realizar determinada atividade, enquanto o fluxo de caixa acompanha quando o dinheiro entra e sai. Custo fixo, no intervalo analisado, independe da quantidade produzida ou atendida; custo variável acompanha o número de unidades. Se um setor tem custo fixo de R$ 800 e gasta R$ 12 por atendimento, prestar 25 atendimentos custa CT=800+12×25=R$ 1.100. Se a dotação hipotética é R$ 1.300 para esse serviço, restam R$ 200. Em problemas de concursos, diferencie custo total, custo unitário médio, receita, despesa paga e limite orçamentário. Nem todo gasto previsto representa dinheiro já pago. Quando a questão não oferece juros ou datas de vencimento, uma conta nominal de soma e subtração é suficiente.",
+    "example": "Um projeto prevê R$ 1.500 fixos, mais R$ 20 por pacote entregue. Para 30 pacotes, o custo é 1.500+20×30=R$ 2.100; se o teto é R$ 2.400, restam R$ 300.",
+    "examTip": "Identifique se a pergunta pede custo total, custo adicional por unidade, saldo disponível ou preço médio.",
+    "summary": "Custo fixo independe de q; variável é proporcional a q; saldo é teto menos gastos orçados.",
+    "reviewQuestion": "Com custo fixo de R$ 600 e custo variável de R$ 8 por unidade, qual o custo de 50 unidades?",
+    "reviewAnswer": "CT=600+8×50=600+400=R$ 1.000."
+  },
+  "MAT-12-001": {
+    "objective": "Traduzir enunciados verbais em expressões com incógnitas e calcular valores por substituição.",
+    "concept": "Uma variável representa um valor desconhecido ou que pode mudar. “O triplo de x menos 4” é 3x−4; “o triplo de (x menos 4)” é 3(x−4).",
+    "explanation": "Expressões algébricas representam relações com números e letras. Para traduzir um enunciado, escolha uma variável, defina o que ela representa e respeite a ordem das operações. O dobro de um número x, acrescido de sete, é 2x+7. Já o dobro da soma de um número com sete é 2(x+7), que difere da primeira expressão. Se x=5, as expressões resultam respectivamente em 17 e 24. Frases como “a diferença entre o triplo de x e quatro” tornam-se 3x−4. Uma expressão não é uma equação: somente a equação contém uma igualdade que pode ser resolvida para descobrir x. Na substituição, calcule primeiro o conteúdo de parênteses e depois produtos, potências e somas segundo a prioridade adequada.",
+    "example": "Se um almoxarifado possui 8 pacotes com x canetas cada e mais 6 canetas avulsas, a quantidade é 8x+6. Para x=12, o total é 102 canetas.",
+    "examTip": "Parênteses são decisivos: “a soma, multiplicada por três” é 3(x+5), não 3x+5.",
+    "summary": "Defina x; traduza relações com parênteses; substitua o valor apenas depois de montar a expressão.",
+    "reviewQuestion": "Escreva o quádruplo de um número diminuído de dois e avalie para x=3, interpretando como 4x−2.",
+    "reviewAnswer": "A expressão é 4x−2. Para x=3: 4×3−2=10."
+  },
+  "MAT-12-002": {
+    "objective": "Reduzir expressões algébricas somando coeficientes de termos semelhantes.",
+    "concept": "Termos semelhantes possuem a mesma parte literal com os mesmos expoentes; 3x−5x=−2x, mas x e x² não são semelhantes.",
+    "explanation": "Na adição e subtração de expressões, agrupe termos semelhantes. Uma variável representa uma quantidade e o seu coeficiente indica quantas vezes a quantidade aparece. Assim, 7x−3x+2x=(7−3+2)x=6x. Termos constantes são agrupados entre si: 4+9−2=11. Logo, 7x−3x+2x+4+9−2=6x+11. Os termos 3x e 3x² são diferentes, pois os expoentes são 1 e 2; não se pode transformá-los em 6x². O sinal pertence a cada termo: em 5a−(2a−3), é preciso distribuir o sinal negativo antes de reduzir, obtendo 5a−2a+3=3a+3. Para conferir, substitua um valor simples na expressão original e na forma reduzida; ambas devem produzir o mesmo resultado.",
+    "example": "Simplifique 8x−3+2x+7−5x: coeficientes 8+2−5=5 e constantes −3+7=4. Resultado: 5x+4.",
+    "examTip": "Organize os termos por parte literal e expoente. Não misture constantes com coeficientes ou x com x².",
+    "summary": "Combine coeficientes semelhantes e constantes separadamente; preserve os sinais das parcelas.",
+    "reviewQuestion": "Qual a forma reduzida de 4x+7−3x+2?",
+    "reviewAnswer": "4x−3x=x e 7+2=9; portanto, a forma reduzida é x+9."
+  },
+  "MAT-12-003": {
+    "objective": "Aplicar a propriedade distributiva e evidenciar fatores comuns em expressões.",
+    "concept": "a(b+c)=ab+ac; fatorar por evidência é o processo inverso: ab+ac=a(b+c).",
+    "explanation": "A propriedade distributiva multiplica o fator externo por cada termo dentro do parêntese. Por exemplo, 3(2x−5)=6x−15. Quando o fator é negativo, os sinais merecem atenção: −2(4x−7)=−8x+14. A fatoração por evidência trabalha na direção inversa: em 8x+12, o máximo fator comum inteiro é 4, então 8x+12=4(2x+3). Para verificar a fatoração, redistribua o 4. Em expressões como 6x²+9x, há também fator literal x comum aos dois termos, permitindo 3x(2x+3). Nem sempre é necessário fatorar pelo máximo fator comum, mas fazê-lo normalmente produz a forma mais simples. O cuidado central é procurar o fator comum a todos os termos, sem deixar algum termo de fora.",
+    "example": "Fatore 15x²−10x: os coeficientes têm MDC 5 e ambos os termos têm x; logo 15x²−10x=5x(3x−2).",
+    "examTip": "Após fatorar, expanda o produto para conferir os coeficientes e sinais do polinômio original.",
+    "summary": "Distributiva expande; fator comum coloca o fator multiplicando o parêntese. Conferir redistribuindo.",
+    "reviewQuestion": "Simplifique a expressão algébrica −3(2x−1)+2x.",
+    "reviewAnswer": "Distribuindo o fator, −6x+3+2x=−4x+3."
+  },
+  "MAT-12-004": {
+    "objective": "Reconhecer e expandir quadrado da soma, quadrado da diferença e diferença de quadrados.",
+    "concept": "(a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b²; (a+b)(a−b)=a²−b².",
+    "explanation": "Produtos notáveis são identidades obtidas da distributiva e tornam cálculos algébricos mais rápidos. O quadrado da soma (x+3)² não é apenas x²+9: ao multiplicar (x+3)(x+3), aparecem dois termos 3x, logo x²+6x+9. De modo análogo, (2x−5)²=4x²−20x+25. O produto da soma pela diferença apresenta cancelamento dos termos cruzados: (x+4)(x−4)=x²−16. Essas fórmulas funcionam para valores reais e não exigem conhecer x. A interpretação cuidadosa dos parênteses evita confundir −x² com (−x)². Para reconhecer qual identidade usar, procure dois termos separados por sinal dentro de um quadrado ou dois fatores conjugados.",
+    "example": "Expanda (3x+2)²: (3x)²+2×3x×2+2²=9x²+12x+4. Confira com x=1: 25 dos dois lados.",
+    "examTip": "Bancas omitem o termo central ou trocam o sinal; verifique os três termos do quadrado antes de marcar.",
+    "summary": "Quadrado da soma e diferença têm termo central ±2ab; conjugados geram a²−b².",
+    "reviewQuestion": "Expanda a expressão (x−6)² pela identidade do quadrado da diferença.",
+    "reviewAnswer": "(x−6)²=x²−12x+36, usando a fórmula do quadrado da diferença."
+  },
+  "MAT-12-005": {
+    "objective": "Fatorar quadráticos simples e simplificar frações algébricas preservando restrições do domínio.",
+    "concept": "a²−b²=(a−b)(a+b); a²±2ab+b²=(a±b)². É permitido cancelar fatores não nulos, jamais termos isolados.",
+    "explanation": "Fatorar uma expressão é escrevê-la como produto de fatores. Em x²−25, reconhecemos diferença de quadrados: (x−5)(x+5). Já x²+10x+25=(x+5)² porque corresponde ao quadrado da soma. Para simplificar a fração (x²−25)/(x−5), fatoramos o numerador e cancelamos o fator x−5, obtendo x+5, mas somente para x≠5: em x=5, a fração original tem denominador zero. Não se pode cancelar apenas um termo de uma soma, como “cancelar x” em (x+3)/x; o cancelamento matemático exige fator comum multiplicativo. Outra forma útil é procurar o fator comum: 4x²−8x=4x(x−2). Sempre verifique o resultado expandindo ou substituindo algum valor permitido.",
+    "example": "Simplifique (x²−16)/(x−4): como x²−16=(x−4)(x+4), para x≠4 o valor é x+4. Em x=4, a expressão original permanece indefinida.",
+    "examTip": "Antes de cancelar, fatorize numerador e denominador; anote valores que tornam o denominador original zero.",
+    "summary": "Diferença de quadrados vira produto de conjugados; trinômios quadrados perfeitos viram quadrados de binômio.",
+    "reviewQuestion": "Fatore x²−49 e diga para quais valores de x é possível simplificar (x²−49)/(x−7).",
+    "reviewAnswer": "x²−49=(x−7)(x+7). A fração simplifica para x+7 somente quando x≠7, pois o denominador inicial não pode ser zero."
   }
 });

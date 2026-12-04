@@ -5803,5 +5803,1167 @@ export const MAT_QUESTIONS = Object.freeze([
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }
+,
+
+  {
+    "id": "Q-MAT-11-001-01",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-001",
+    "topic": "Valor presente e valor futuro",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "No regime composto, o valor futuro de um capital C após n períodos de taxa i é C×(1+i)^n.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correto: A capitalização composta multiplica o capital inicial pelo fator (1+i) em cada período; após n períodos, o fator é (1+i)^n.",
+      "Incorreto: A capitalização composta multiplica o capital inicial pelo fator (1+i) em cada período; após n períodos, o fator é (1+i)^n."
+    ],
+    "explanation": "A capitalização composta multiplica o capital inicial pelo fator (1+i) em cada período; após n períodos, o fator é (1+i)^n.",
+    "concept": "VF=VP×(1+i)^n; VP=VF/(1+i)^n; a taxa i e o prazo n devem ter unidades compatíveis.",
+    "trap": "Não confundir a expressão de juros simples C×(1+i×n) com o fator composto.",
+    "examTip": "Observe a data solicitada e identifique o sentido da conversão. Para data futura, multiplique; para data anterior, divida pelo fator acumulado.",
+    "newExample": "R$ 2.000 hoje, a uma taxa hipotética de 5% ao mês por dois meses, correspondem a VF=2.000×1,05²=R$ 2.205. De volta à data de hoje: VP=2.205/1,05²=R$ 2.000.",
+    "challenge": "Qual é o VF de R$ 100 após dois períodos a 10% por período?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-001-02",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-001",
+    "topic": "Valor presente e valor futuro",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Uma quantia de R$ 1.210 será recebida após dois meses. Com taxa composta de comparação de 10% ao mês, qual é seu valor presente?",
+    "options": [
+      "R$ 1.000,00",
+      "R$ 968,00",
+      "R$ 1.100,00",
+      "R$ 1.331,00"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O valor presente é 1.210/(1,10²)=1.210/1,21=R$ 1.000. A data-base precede os dois períodos.",
+      "Incorreta: Subtrai 20% do valor futuro, em vez de dividir pelo fator 1,21.",
+      "Incorreta: Divide o valor futuro pelo fator de apenas um mês.",
+      "Incorreta: Leva o pagamento para o futuro, multiplicando por 1,10."
+    ],
+    "explanation": "O valor presente é 1.210/(1,10²)=1.210/1,21=R$ 1.000. A data-base precede os dois períodos.",
+    "concept": "VF=VP×(1+i)^n; VP=VF/(1+i)^n; a taxa i e o prazo n devem ter unidades compatíveis.",
+    "trap": "Para voltar à data presente, divida pelo fator acumulado.",
+    "examTip": "Observe a data solicitada e identifique o sentido da conversão. Para data futura, multiplique; para data anterior, divida pelo fator acumulado.",
+    "newExample": "R$ 2.000 hoje, a uma taxa hipotética de 5% ao mês por dois meses, correspondem a VF=2.000×1,05²=R$ 2.205. De volta à data de hoje: VP=2.205/1,05²=R$ 2.000.",
+    "challenge": "Calcule o valor futuro correspondente a R$ 2.000 após dois meses a 5%.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-001-03",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-001",
+    "topic": "Valor presente e valor futuro",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "stem": "Complete: Para trazer R$ 2.420 de daqui a dois períodos para hoje, à taxa composta de 10% por período, usamos ____ e obtemos ____.",
+    "options": [
+      "divisão por 1,10; R$ 2.200",
+      "divisão por 1,21; R$ 2.000",
+      "multiplicação por 1,21; R$ 2.928,20",
+      "subtração de 20%; R$ 1.936"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Conta somente um período quando são dois.",
+      "Correta: O fator de dois períodos é 1,10²=1,21. Trazer ao presente exige dividir 2.420 por 1,21, resultando em R$ 2.000.",
+      "Incorreta: Multiplica para a data futura, operação inversa à solicitada.",
+      "Incorreta: Aplica redução percentual linear à quantia futura, não o desconto composto."
+    ],
+    "explanation": "O fator de dois períodos é 1,10²=1,21. Trazer ao presente exige dividir 2.420 por 1,21, resultando em R$ 2.000.",
+    "concept": "VF=VP×(1+i)^n; VP=VF/(1+i)^n; a taxa i e o prazo n devem ter unidades compatíveis.",
+    "trap": "Valor presente não é desconto percentual aplicado diretamente ao valor futuro.",
+    "examTip": "Observe a data solicitada e identifique o sentido da conversão. Para data futura, multiplique; para data anterior, divida pelo fator acumulado.",
+    "newExample": "R$ 2.000 hoje, a uma taxa hipotética de 5% ao mês por dois meses, correspondem a VF=2.000×1,05²=R$ 2.205. De volta à data de hoje: VP=2.205/1,05²=R$ 2.000.",
+    "challenge": "Qual seria o VP de R$ 1.331 após três períodos a 10%?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-001-04",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-001",
+    "topic": "Valor presente e valor futuro",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma organização possui R$ 4.000 para um compromisso daqui a dois anos. A comparação matemática considera capitalização composta de 5% ao ano. Qual é o valor futuro equivalente, sem outros fluxos?",
+    "options": [
+      "R$ 4.200,00",
+      "R$ 4.630,50",
+      "R$ 4.410,00",
+      "R$ 4.400,00"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Conta apenas o primeiro ano da equivalência.",
+      "Incorreta: Aplica um terceiro período à taxa indicada.",
+      "Correta: O fator composto é 1,05²=1,1025. Multiplicando 4.000×1,1025, obtemos R$ 4.410 de valor futuro.",
+      "Incorreta: Usa juros simples de 10% em vez de capitalização composta."
+    ],
+    "explanation": "O fator composto é 1,05²=1,1025. Multiplicando 4.000×1,1025, obtemos R$ 4.410 de valor futuro.",
+    "concept": "VF=VP×(1+i)^n; VP=VF/(1+i)^n; a taxa i e o prazo n devem ter unidades compatíveis.",
+    "trap": "Fator composto de dois anos é 1,1025, não 1,10.",
+    "examTip": "Observe a data solicitada e identifique o sentido da conversão. Para data futura, multiplique; para data anterior, divida pelo fator acumulado.",
+    "newExample": "R$ 2.000 hoje, a uma taxa hipotética de 5% ao mês por dois meses, correspondem a VF=2.000×1,05²=R$ 2.205. De volta à data de hoje: VP=2.205/1,05²=R$ 2.000.",
+    "challenge": "Qual é o acréscimo absoluto entre o valor futuro e R$ 4.000?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-002-01",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-002",
+    "topic": "Fluxo de caixa: entradas, saídas e saldos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Se entradas de caixa totalizam R$ 500, saídas R$ 650 e o saldo inicial é R$ 300, o saldo final será negativo em R$ 150.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreto: O fluxo líquido do período é 500−650=−150, mas o saldo final inclui 300 iniciais e será 300−150=R$ 150 positivo.",
+      "Correto: O fluxo líquido do período é 500−650=−150, mas o saldo final inclui 300 iniciais e será 300−150=R$ 150 positivo."
+    ],
+    "explanation": "O fluxo líquido do período é 500−650=−150, mas o saldo final inclui 300 iniciais e será 300−150=R$ 150 positivo.",
+    "concept": "Fluxo líquido=entradas−saídas; saldo final=saldo inicial+fluxo líquido. Entradas são positivas e saídas negativas.",
+    "trap": "Não confunda o fluxo líquido negativo com o saldo final de caixa.",
+    "examTip": "Nunca confunda a variação do período com o saldo acumulado. Mantenha os sinais das movimentações.",
+    "newExample": "Uma repartição inicia com R$ 1.200, recebe R$ 750 e paga R$ 430 e R$ 220. O fluxo líquido é 750−430−220=R$ 100; o saldo final é 1.200+100=R$ 1.300.",
+    "challenge": "Qual seria o saldo final se o saldo inicial fosse zero?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-002-02",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-002",
+    "topic": "Fluxo de caixa: entradas, saídas e saldos",
+    "type": "vfseq",
+    "difficulty": "media",
+    "stem": "Julgue as afirmações: I. Uma saída de caixa reduz o saldo. II. Fluxo líquido de +R$ 200 significa necessariamente saldo final de R$ 200. III. Saldo final = saldo inicial + entradas − saídas. Qual a sequência?",
+    "options": [
+      "V, F, F",
+      "V, F, V",
+      "V, V, V",
+      "F, F, V"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: III é verdadeira e integra o saldo inicial à movimentação.",
+      "Correta: I é verdadeira: pagamentos reduzem caixa. II é falsa: o saldo final depende do saldo inicial. III é a equação básica de apuração.",
+      "Incorreta: A II é falsa porque ignora o saldo que já existia.",
+      "Incorreta: I é verdadeira, pois uma saída tem sinal negativo."
+    ],
+    "explanation": "I é verdadeira: pagamentos reduzem caixa. II é falsa: o saldo final depende do saldo inicial. III é a equação básica de apuração.",
+    "concept": "Fluxo líquido=entradas−saídas; saldo final=saldo inicial+fluxo líquido. Entradas são positivas e saídas negativas.",
+    "trap": "Fluxo do período e saldo acumulado são métricas diferentes.",
+    "examTip": "Nunca confunda a variação do período com o saldo acumulado. Mantenha os sinais das movimentações.",
+    "newExample": "Uma repartição inicia com R$ 1.200, recebe R$ 750 e paga R$ 430 e R$ 220. O fluxo líquido é 750−430−220=R$ 100; o saldo final é 1.200+100=R$ 1.300.",
+    "challenge": "Se o saldo inicial era R$ 80, qual o saldo após fluxo líquido de +R$ 200?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-002-03",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-002",
+    "topic": "Fluxo de caixa: entradas, saídas e saldos",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Uma conta inicia com R$ 1.000; registra entrada de R$ 350 e pagamentos de R$ 120 e R$ 280 no mesmo período. Qual é o saldo final?",
+    "options": [
+      "R$ 1.050,00",
+      "R$ 1.750,00",
+      "R$ 950,00",
+      "R$ 50,00"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Inverte o sinal do fluxo líquido negativo.",
+      "Incorreta: Soma os pagamentos como entradas.",
+      "Correta: Fluxo líquido=350−120−280=−50. Saldo final=1.000−50=R$ 950.",
+      "Incorreta: É o módulo do fluxo líquido; esquece os R$ 1.000 iniciais."
+    ],
+    "explanation": "Fluxo líquido=350−120−280=−50. Saldo final=1.000−50=R$ 950.",
+    "concept": "Fluxo líquido=entradas−saídas; saldo final=saldo inicial+fluxo líquido. Entradas são positivas e saídas negativas.",
+    "trap": "Monte entradas e saídas com sinais antes de somar ao saldo inicial.",
+    "examTip": "Nunca confunda a variação do período com o saldo acumulado. Mantenha os sinais das movimentações.",
+    "newExample": "Uma repartição inicia com R$ 1.200, recebe R$ 750 e paga R$ 430 e R$ 220. O fluxo líquido é 750−430−220=R$ 100; o saldo final é 1.200+100=R$ 1.300.",
+    "challenge": "Qual é o fluxo líquido dessa operação, independentemente do saldo inicial?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-002-04",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-002",
+    "topic": "Fluxo de caixa: entradas, saídas e saldos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um caixa municipal inicia a semana com R$ 1.800, recebe R$ 1.200, paga R$ 650 e depois R$ 470. Quanto restará ao final da semana, sem outros lançamentos?",
+    "options": [
+      "R$ 80,00",
+      "R$ 1.280,00",
+      "R$ 2.920,00",
+      "R$ 1.880,00"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: É apenas a movimentação líquida semanal, não o saldo acumulado.",
+      "Incorreta: Subtrai indevidamente uma parte da entrada do período.",
+      "Incorreta: Soma os pagamentos em vez de reduzi-los.",
+      "Correta: O fluxo da semana é 1.200−650−470=+R$ 80. Somando o saldo inicial, 1.800+80=R$ 1.880."
+    ],
+    "explanation": "O fluxo da semana é 1.200−650−470=+R$ 80. Somando o saldo inicial, 1.800+80=R$ 1.880.",
+    "concept": "Fluxo líquido=entradas−saídas; saldo final=saldo inicial+fluxo líquido. Entradas são positivas e saídas negativas.",
+    "trap": "Inclua o saldo inicial apenas uma vez na apuração final.",
+    "examTip": "Nunca confunda a variação do período com o saldo acumulado. Mantenha os sinais das movimentações.",
+    "newExample": "Uma repartição inicia com R$ 1.200, recebe R$ 750 e paga R$ 430 e R$ 220. O fluxo líquido é 750−430−220=R$ 100; o saldo final é 1.200+100=R$ 1.300.",
+    "challenge": "Se houvesse mais um pagamento de R$ 900, qual seria o novo saldo?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-003-01",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-003",
+    "topic": "Comparação de pagamentos à vista e parcelados",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Para comparar prestações vencendo em datas diferentes, a uma taxa de referência positiva, basta somar os valores nominais sem levar em conta as datas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreto: Pagamentos de datas distintas devem ser trazidos a uma data comum pela taxa e pelo regime fornecidos; a soma nominal pode distorcer a comparação.",
+      "Correto: Pagamentos de datas distintas devem ser trazidos a uma data comum pela taxa e pelo regime fornecidos; a soma nominal pode distorcer a comparação."
+    ],
+    "explanation": "Pagamentos de datas distintas devem ser trazidos a uma data comum pela taxa e pelo regime fornecidos; a soma nominal pode distorcer a comparação.",
+    "concept": "Para prestações futuras P_k ao fim do período k, VP_total=entrada imediata+Σ[P_k/(1+i)^k] no regime composto.",
+    "trap": "Não compare apenas soma nominal de parcelas com preço à vista.",
+    "examTip": "Desconte parcela por parcela, usando o período correto. Valores pagos hoje entram diretamente no valor presente.",
+    "newExample": "Compare R$ 300 hoje com R$ 165 no fim de cada um dos próximos dois meses, a 10% ao mês: VP das parcelas=165/1,10+165/1,10²=150+136,36≈R$ 286,36.",
+    "challenge": "A 10% ao mês, qual o valor presente de R$ 110 pagos ao fim de um mês?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-003-02",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-003",
+    "topic": "Comparação de pagamentos à vista e parcelados",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Um item custa R$ 200 à vista ou duas parcelas: R$ 110 no fim do primeiro mês e R$ 121 no fim do segundo. A taxa composta de comparação é 10% ao mês. Qual o VP do parcelamento?",
+    "options": [
+      "R$ 210,00",
+      "R$ 190,00",
+      "R$ 200,00",
+      "R$ 231,00"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Desconta incorretamente somente uma das parcelas.",
+      "Incorreta: Desconta com taxa ou número de períodos incompatíveis.",
+      "Correta: VP=110/1,10+121/1,10²=100+100=R$ 200, exatamente igual ao preço à vista na taxa informada.",
+      "Incorreta: É a soma nominal futura, não o valor presente."
+    ],
+    "explanation": "VP=110/1,10+121/1,10²=100+100=R$ 200, exatamente igual ao preço à vista na taxa informada.",
+    "concept": "Para prestações futuras P_k ao fim do período k, VP_total=entrada imediata+Σ[P_k/(1+i)^k] no regime composto.",
+    "trap": "A segunda parcela exige dois períodos de desconto.",
+    "examTip": "Desconte parcela por parcela, usando o período correto. Valores pagos hoje entram diretamente no valor presente.",
+    "newExample": "Compare R$ 300 hoje com R$ 165 no fim de cada um dos próximos dois meses, a 10% ao mês: VP das parcelas=165/1,10+165/1,10²=150+136,36≈R$ 286,36.",
+    "challenge": "Qual plano é matematicamente mais barato na taxa fornecida?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-003-03",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-003",
+    "topic": "Comparação de pagamentos à vista e parcelados",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Há três planos hipotéticos para o mesmo serviço, com taxa composta de 10% ao mês. I. R$ 110 após um mês equivalem a R$ 100 hoje. II. R$ 121 após dois meses equivalem a R$ 100 hoje. III. Duas parcelas nessas datas têm VP de R$ 231. Quais afirmações são verdadeiras?",
+    "options": [
+      "Somente I e III",
+      "Somente II e III",
+      "I, II e III",
+      "Somente I e II"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: III é falsa porque trata o total nominal como valor presente.",
+      "Incorreta: I é verdadeira: 110/1,10=100, e III é falsa.",
+      "Incorreta: III é falsa; a data-base exige dois fatores distintos.",
+      "Correta: I e II são verdadeiras pelo desconto 110/1,1 e 121/1,1². III é falsa: R$ 231 é soma nominal, e VP das duas parcelas é R$ 200."
+    ],
+    "explanation": "I e II são verdadeiras pelo desconto 110/1,1 e 121/1,1². III é falsa: R$ 231 é soma nominal, e VP das duas parcelas é R$ 200.",
+    "concept": "Para prestações futuras P_k ao fim do período k, VP_total=entrada imediata+Σ[P_k/(1+i)^k] no regime composto.",
+    "trap": "Não some valores de vencimentos distintos sem convertê-los para a mesma data.",
+    "examTip": "Desconte parcela por parcela, usando o período correto. Valores pagos hoje entram diretamente no valor presente.",
+    "newExample": "Compare R$ 300 hoje com R$ 165 no fim de cada um dos próximos dois meses, a 10% ao mês: VP das parcelas=165/1,10+165/1,10²=150+136,36≈R$ 286,36.",
+    "challenge": "E se ambas as parcelas fossem pagas no fim do segundo mês?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-003-04",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-003",
+    "topic": "Comparação de pagamentos à vista e parcelados",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma compra hipotética custa R$ 300 à vista ou duas parcelas de R$ 165, vencendo ao fim do primeiro e do segundo mês. A taxa de comparação é 10% ao mês, composta. Qual o VP aproximado do parcelamento?",
+    "options": [
+      "R$ 286,36",
+      "R$ 330,00",
+      "R$ 300,00",
+      "R$ 272,73"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A primeira parcela tem VP=165/1,10=150; a segunda, 165/1,21≈136,36. A soma é aproximadamente R$ 286,36.",
+      "Incorreta: Soma nominal das parcelas, ignorando as datas.",
+      "Incorreta: Confunde o valor à vista com o VP calculado do parcelamento.",
+      "Incorreta: Desconta indevidamente as duas parcelas por dois períodos."
+    ],
+    "explanation": "A primeira parcela tem VP=165/1,10=150; a segunda, 165/1,21≈136,36. A soma é aproximadamente R$ 286,36.",
+    "concept": "Para prestações futuras P_k ao fim do período k, VP_total=entrada imediata+Σ[P_k/(1+i)^k] no regime composto.",
+    "trap": "Parcelas iguais com vencimentos diferentes têm valores presentes diferentes.",
+    "examTip": "Desconte parcela por parcela, usando o período correto. Valores pagos hoje entram diretamente no valor presente.",
+    "newExample": "Compare R$ 300 hoje com R$ 165 no fim de cada um dos próximos dois meses, a 10% ao mês: VP das parcelas=165/1,10+165/1,10²=150+136,36≈R$ 286,36.",
+    "challenge": "Qual a diferença aproximada entre R$ 300 à vista e o VP parcelado?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-004-01",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-004",
+    "topic": "Taxa interna de retorno (TIR): interpretação básica",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em um fluxo convencional de R$ 100 pagos hoje e R$ 110 recebidos após um período, a TIR do único período é 10%.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correto: A equação do VPL nulo é −100+110/(1+r)=0. Isso implica 1+r=1,10 e r=10% por período.",
+      "Incorreto: A equação do VPL nulo é −100+110/(1+r)=0. Isso implica 1+r=1,10 e r=10% por período."
+    ],
+    "explanation": "A equação do VPL nulo é −100+110/(1+r)=0. Isso implica 1+r=1,10 e r=10% por período.",
+    "concept": "TIR é a taxa r que satisfaz VPL(r)=0; para saída C hoje e entrada F em um período: −C+F/(1+r)=0.",
+    "trap": "A taxa de 10% é por período; a TIR não informa diretamente o lucro monetário.",
+    "examTip": "Para fluxo simples, escreva o VPL com os sinais e datas. Verifique qual período corresponde à TIR e se o fluxo é convencional.",
+    "newExample": "Em um fluxo de −R$ 200 hoje e +R$ 242 após dois anos, resolva 200=242/(1+r)². Portanto (1+r)²=1,21 e, considerando taxa maior que −100%, r=10% ao ano.",
+    "challenge": "Qual seria a TIR se o recebimento futuro fosse R$ 120?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-004-02",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-004",
+    "topic": "Taxa interna de retorno (TIR): interpretação básica",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Uma taxa interna de retorno (TIR) é, por definição, a taxa que torna o ____ do fluxo igual a ____.",
+    "options": [
+      "fluxo nominal total; valor inicial",
+      "saldo final de caixa; taxa de inflação",
+      "lucro acumulado; valor futuro",
+      "valor presente líquido (VPL); zero"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: A soma nominal não considera a passagem do tempo nem as taxas.",
+      "Incorreta: O saldo final nominal não é o critério matemático de TIR.",
+      "Incorreta: Lucro e valor futuro não são objetos que a TIR iguala por definição.",
+      "Correta: Por definição, calcula-se a taxa r que satisfaz VPL(r)=soma dos valores presentes das entradas e saídas=0."
+    ],
+    "explanation": "Por definição, calcula-se a taxa r que satisfaz VPL(r)=soma dos valores presentes das entradas e saídas=0.",
+    "concept": "TIR é a taxa r que satisfaz VPL(r)=0; para saída C hoje e entrada F em um período: −C+F/(1+r)=0.",
+    "trap": "TIR não é a taxa de inflação nem o resultado de somar fluxos.",
+    "examTip": "Para fluxo simples, escreva o VPL com os sinais e datas. Verifique qual período corresponde à TIR e se o fluxo é convencional.",
+    "newExample": "Em um fluxo de −R$ 200 hoje e +R$ 242 após dois anos, resolva 200=242/(1+r)². Portanto (1+r)²=1,21 e, considerando taxa maior que −100%, r=10% ao ano.",
+    "challenge": "Escreva o VPL de uma saída de R$ 200 hoje e entrada de R$ 220 em um ano.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-004-03",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-004",
+    "topic": "Taxa interna de retorno (TIR): interpretação básica",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Um fluxo simples tem saída de R$ 500 hoje e uma única entrada de R$ 605 após dois períodos. Qual a TIR por período, considerando taxa maior que −100%?",
+    "options": [
+      "10%",
+      "21%",
+      "5%",
+      "20%"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A equação −500+605/(1+r)²=0 implica (1+r)²=605/500=1,21; logo 1+r=1,10 e r=10%.",
+      "Incorreta: É a taxa total acumulada de dois períodos, e não a TIR por período.",
+      "Incorreta: Não recompõe o fator 1,21 em dois períodos.",
+      "Incorreta: Uma taxa de 20% por período produziria fator 1,44, excessivo."
+    ],
+    "explanation": "A equação −500+605/(1+r)²=0 implica (1+r)²=605/500=1,21; logo 1+r=1,10 e r=10%.",
+    "concept": "TIR é a taxa r que satisfaz VPL(r)=0; para saída C hoje e entrada F em um período: −C+F/(1+r)=0.",
+    "trap": "Para dois períodos, tire a raiz quadrada do fator acumulado.",
+    "examTip": "Para fluxo simples, escreva o VPL com os sinais e datas. Verifique qual período corresponde à TIR e se o fluxo é convencional.",
+    "newExample": "Em um fluxo de −R$ 200 hoje e +R$ 242 após dois anos, resolva 200=242/(1+r)². Portanto (1+r)²=1,21 e, considerando taxa maior que −100%, r=10% ao ano.",
+    "challenge": "Qual é a taxa acumulada total desse fluxo em dois períodos?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-004-04",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-004",
+    "topic": "Taxa interna de retorno (TIR): interpretação básica",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue: I. A TIR zera o VPL do fluxo. II. Em qualquer fluxo, a TIR é sempre única. III. Uma saída de R$ 400 hoje seguida de entrada de R$ 440 após um período tem TIR de 10%. Qual sequência?",
+    "options": [
+      "V, F, F",
+      "V, F, V",
+      "V, V, V",
+      "F, F, V"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: III é correta porque 440/400−1=10%.",
+      "Correta: I é verdadeira pela definição. II é falsa: fluxos não convencionais podem ter múltiplas TIR. III é verdadeira: 440/400−1=0,10.",
+      "Incorreta: A II é falsa: a TIR nem sempre é única em fluxos complexos.",
+      "Incorreta: A definição I é correta, não falsa."
+    ],
+    "explanation": "I é verdadeira pela definição. II é falsa: fluxos não convencionais podem ter múltiplas TIR. III é verdadeira: 440/400−1=0,10.",
+    "concept": "TIR é a taxa r que satisfaz VPL(r)=0; para saída C hoje e entrada F em um período: −C+F/(1+r)=0.",
+    "trap": "A unicidade da TIR não vale para todo fluxo imaginável.",
+    "examTip": "Para fluxo simples, escreva o VPL com os sinais e datas. Verifique qual período corresponde à TIR e se o fluxo é convencional.",
+    "newExample": "Em um fluxo de −R$ 200 hoje e +R$ 242 após dois anos, resolva 200=242/(1+r)². Portanto (1+r)²=1,21 e, considerando taxa maior que −100%, r=10% ao ano.",
+    "challenge": "Qual o significado de um VPL igual a zero à taxa de TIR?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-005-01",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-005",
+    "topic": "Custos e orçamento em problemas administrativos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Com custo fixo de R$ 500 e custo variável de R$ 8 por unidade, o custo total de 20 unidades é R$ 660.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correto: CT=CF+CVu×q=500+8×20=R$ 660. O custo fixo é somado apenas uma vez à parcela variável.",
+      "Incorreto: CT=CF+CVu×q=500+8×20=R$ 660. O custo fixo é somado apenas uma vez à parcela variável."
+    ],
+    "explanation": "CT=CF+CVu×q=500+8×20=R$ 660. O custo fixo é somado apenas uma vez à parcela variável.",
+    "concept": "Custo total CT=CF+CVu×q; saldo orçamentário nominal=limite−gastos previstos, sob hipóteses declaradas.",
+    "trap": "Não multiplique também o custo fixo pelo número de unidades.",
+    "examTip": "Identifique se a pergunta pede custo total, custo adicional por unidade, saldo disponível ou preço médio.",
+    "newExample": "Um projeto prevê R$ 1.500 fixos, mais R$ 20 por pacote entregue. Para 30 pacotes, o custo é 1.500+20×30=R$ 2.100; se o teto é R$ 2.400, restam R$ 300.",
+    "challenge": "Quanto custa acrescentar mais cinco unidades, mantendo a estrutura de custos?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-005-02",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-005",
+    "topic": "Custos e orçamento em problemas administrativos",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Um serviço tem custo fixo de R$ 600 e custo variável de R$ 15 por atendimento. Qual o custo total de 20 atendimentos?",
+    "options": [
+      "R$ 900,00",
+      "R$ 300,00",
+      "R$ 12.300,00",
+      "R$ 620,00"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Custo variável total=15×20=R$ 300. Somando o custo fixo uma vez, CT=600+300=R$ 900.",
+      "Incorreta: Esquece os R$ 600 fixos da operação.",
+      "Incorreta: Multiplica indevidamente a soma dos dois custos pelo total de atendimentos.",
+      "Incorreta: Adiciona apenas 20 ao fixo, ignorando o custo unitário."
+    ],
+    "explanation": "Custo variável total=15×20=R$ 300. Somando o custo fixo uma vez, CT=600+300=R$ 900.",
+    "concept": "Custo total CT=CF+CVu×q; saldo orçamentário nominal=limite−gastos previstos, sob hipóteses declaradas.",
+    "trap": "Custo unitário deve multiplicar a quantidade, mas custo fixo não.",
+    "examTip": "Identifique se a pergunta pede custo total, custo adicional por unidade, saldo disponível ou preço médio.",
+    "newExample": "Um projeto prevê R$ 1.500 fixos, mais R$ 20 por pacote entregue. Para 30 pacotes, o custo é 1.500+20×30=R$ 2.100; se o teto é R$ 2.400, restam R$ 300.",
+    "challenge": "Se a verba disponível fosse R$ 1.000, quanto sobraria?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-005-03",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-005",
+    "topic": "Custos e orçamento em problemas administrativos",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe: 1. Custo fixo; 2. Custo variável total; 3. Saldo orçamentário. Valores: (a) Teto de despesas menos gastos previstos; (b) Gasto que se mantém no intervalo independentemente da quantidade; (c) Custo variável por unidade multiplicado pela quantidade. Qual associação?",
+    "options": [
+      "1-a, 2-c, 3-b",
+      "1-b, 2-c, 3-a",
+      "1-c, 2-b, 3-a",
+      "1-b, 2-a, 3-c"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Trata saldo de orçamento como custo fixo.",
+      "Correta: Custo fixo corresponde a b; custo variável total a c; saldo restante do orçamento a a.",
+      "Incorreta: Troca as definições de custos fixos e variáveis.",
+      "Incorreta: Troca a fórmula do saldo com a do custo variável."
+    ],
+    "explanation": "Custo fixo corresponde a b; custo variável total a c; saldo restante do orçamento a a.",
+    "concept": "Custo total CT=CF+CVu×q; saldo orçamentário nominal=limite−gastos previstos, sob hipóteses declaradas.",
+    "trap": "Não confundir custo total e saldo restante da verba.",
+    "examTip": "Identifique se a pergunta pede custo total, custo adicional por unidade, saldo disponível ou preço médio.",
+    "newExample": "Um projeto prevê R$ 1.500 fixos, mais R$ 20 por pacote entregue. Para 30 pacotes, o custo é 1.500+20×30=R$ 2.100; se o teto é R$ 2.400, restam R$ 300.",
+    "challenge": "Qual o saldo se o teto for R$ 4.000 e os gastos previstos R$ 3.250?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-11-005-04",
+    "moduleId": "MAT-11",
+    "subtopicId": "MAT-11-005",
+    "topic": "Custos e orçamento em problemas administrativos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um setor possui orçamento de R$ 2.400 para um serviço, com custo fixo de R$ 1.500 e custo variável de R$ 20 por pacote. Se produzir 30 pacotes, quanto do orçamento ficará disponível?",
+    "options": [
+      "R$ 900,00",
+      "R$ 2.100,00",
+      "R$ 300,00",
+      "R$ 600,00"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Subtrai só o custo fixo, esquecendo os pacotes.",
+      "Incorreta: É o custo total previsto, não o saldo do orçamento.",
+      "Correta: CT=1.500+20×30=R$ 2.100. Saldo do orçamento=2.400−2.100=R$ 300.",
+      "Incorreta: É apenas o custo variável total, não o saldo restante."
+    ],
+    "explanation": "CT=1.500+20×30=R$ 2.100. Saldo do orçamento=2.400−2.100=R$ 300.",
+    "concept": "Custo total CT=CF+CVu×q; saldo orçamentário nominal=limite−gastos previstos, sob hipóteses declaradas.",
+    "trap": "O problema pede saldo disponível, não despesa total.",
+    "examTip": "Identifique se a pergunta pede custo total, custo adicional por unidade, saldo disponível ou preço médio.",
+    "newExample": "Um projeto prevê R$ 1.500 fixos, mais R$ 20 por pacote entregue. Para 30 pacotes, o custo é 1.500+20×30=R$ 2.100; se o teto é R$ 2.400, restam R$ 300.",
+    "challenge": "Quantos pacotes adicionais caberiam no saldo de R$ 300?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-001-01",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-001",
+    "topic": "Variáveis e tradução algébrica de problemas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A expressão “o dobro de um número x, acrescido de cinco” pode ser escrita como 2x+5.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correto: Primeiro obtenha o dobro do número, 2x; em seguida acrescente cinco unidades, chegando a 2x+5.",
+      "Incorreto: Primeiro obtenha o dobro do número, 2x; em seguida acrescente cinco unidades, chegando a 2x+5."
+    ],
+    "explanation": "Primeiro obtenha o dobro do número, 2x; em seguida acrescente cinco unidades, chegando a 2x+5.",
+    "concept": "Uma variável representa um valor desconhecido ou que pode mudar. “O triplo de x menos 4” é 3x−4; “o triplo de (x menos 4)” é 3(x−4).",
+    "trap": "A expressão 2(x+5) significa dobrar também o acréscimo de cinco.",
+    "examTip": "Parênteses são decisivos: “a soma, multiplicada por três” é 3(x+5), não 3x+5.",
+    "newExample": "Se um almoxarifado possui 8 pacotes com x canetas cada e mais 6 canetas avulsas, a quantidade é 8x+6. Para x=12, o total é 102 canetas.",
+    "challenge": "Qual é o valor de 2x+5 quando x=4?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-001-02",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-001",
+    "topic": "Variáveis e tradução algébrica de problemas",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Uma caixa contém x lápis. Há três caixas idênticas e mais 7 lápis avulsos. Qual expressão representa o total?",
+    "options": [
+      "3(x+7)",
+      "x+21",
+      "7x+3",
+      "3x+7"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: Multiplica também os sete lápis avulsos por três indevidamente.",
+      "Incorreta: Confunde quantidade de caixas com valor a somar após x.",
+      "Incorreta: Troca os papéis dos coeficientes e das parcelas.",
+      "Correta: Três caixas com x lápis cada geram 3x unidades; os 7 avulsos entram como soma: 3x+7."
+    ],
+    "explanation": "Três caixas com x lápis cada geram 3x unidades; os 7 avulsos entram como soma: 3x+7.",
+    "concept": "Uma variável representa um valor desconhecido ou que pode mudar. “O triplo de x menos 4” é 3x−4; “o triplo de (x menos 4)” é 3(x−4).",
+    "trap": "Identifique quais quantidades se repetem e quais são acrescentadas uma única vez.",
+    "examTip": "Parênteses são decisivos: “a soma, multiplicada por três” é 3(x+5), não 3x+5.",
+    "newExample": "Se um almoxarifado possui 8 pacotes com x canetas cada e mais 6 canetas avulsas, a quantidade é 8x+6. Para x=12, o total é 102 canetas.",
+    "challenge": "Calcule a quantidade total se x=12.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-001-03",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-001",
+    "topic": "Variáveis e tradução algébrica de problemas",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "stem": "Se x é o preço de um caderno, o custo de quatro cadernos e duas canetas de R$ 3 cada é ____. Para x=R$ 7, o valor total é ____.",
+    "options": [
+      "4x+6; R$ 34",
+      "4(x+6); R$ 52",
+      "x+12; R$ 19",
+      "4x+3; R$ 31"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Quatro cadernos custam 4x; duas canetas custam 2×3=R$ 6. Logo 4x+6 e, para x=7, 28+6=R$ 34.",
+      "Incorreta: Multiplica todo o gasto com canetas por quatro indevidamente.",
+      "Incorreta: Não multiplica o preço do caderno pela quantidade de quatro.",
+      "Incorreta: Conta apenas uma caneta, quando foram compradas duas."
+    ],
+    "explanation": "Quatro cadernos custam 4x; duas canetas custam 2×3=R$ 6. Logo 4x+6 e, para x=7, 28+6=R$ 34.",
+    "concept": "Uma variável representa um valor desconhecido ou que pode mudar. “O triplo de x menos 4” é 3x−4; “o triplo de (x menos 4)” é 3(x−4).",
+    "trap": "A quantidade multiplica o preço correspondente, não o total de itens diferentes.",
+    "examTip": "Parênteses são decisivos: “a soma, multiplicada por três” é 3(x+5), não 3x+5.",
+    "newExample": "Se um almoxarifado possui 8 pacotes com x canetas cada e mais 6 canetas avulsas, a quantidade é 8x+6. Para x=12, o total é 102 canetas.",
+    "challenge": "Qual seria o custo para cinco cadernos e três canetas?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-001-04",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-001",
+    "topic": "Variáveis e tradução algébrica de problemas",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um depósito guarda 5 caixas com a mesma quantidade x de envelopes e mais 12 envelopes soltos. Depois de distribuir 17 envelopes, quantos restam, em função de x?",
+    "options": [
+      "5(x−5)",
+      "5x−5",
+      "5x+29",
+      "5x−17"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Multiplica por cinco a redução de cinco, distorcendo a quantidade inicial.",
+      "Correta: Quantidade inicial=5x+12. Após distribuir 17, o restante é 5x+12−17=5x−5.",
+      "Incorreta: Soma indevidamente os 17 envelopes distribuídos aos do depósito.",
+      "Incorreta: Desconsidera os 12 envelopes soltos que existiam inicialmente."
+    ],
+    "explanation": "Quantidade inicial=5x+12. Após distribuir 17, o restante é 5x+12−17=5x−5.",
+    "concept": "Uma variável representa um valor desconhecido ou que pode mudar. “O triplo de x menos 4” é 3x−4; “o triplo de (x menos 4)” é 3(x−4).",
+    "trap": "Some os envelopes soltos antes de subtrair o que foi distribuído.",
+    "examTip": "Parênteses são decisivos: “a soma, multiplicada por três” é 3(x+5), não 3x+5.",
+    "newExample": "Se um almoxarifado possui 8 pacotes com x canetas cada e mais 6 canetas avulsas, a quantidade é 8x+6. Para x=12, o total é 102 canetas.",
+    "challenge": "Quantos restariam se cada caixa tivesse 10 envelopes?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-002-01",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-002",
+    "topic": "Operações e redução de termos semelhantes",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Os termos 3x e 4x são semelhantes e podem ser somados resultando em 7x.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correto: Ambos possuem a mesma parte literal x com expoente 1; os coeficientes 3 e 4 somam 7, resultando em 7x.",
+      "Incorreto: Ambos possuem a mesma parte literal x com expoente 1; os coeficientes 3 e 4 somam 7, resultando em 7x."
+    ],
+    "explanation": "Ambos possuem a mesma parte literal x com expoente 1; os coeficientes 3 e 4 somam 7, resultando em 7x.",
+    "concept": "Termos semelhantes possuem a mesma parte literal com os mesmos expoentes; 3x−5x=−2x, mas x e x² não são semelhantes.",
+    "trap": "A soma de coeficientes só funciona se as partes literais e os expoentes coincidirem.",
+    "examTip": "Organize os termos por parte literal e expoente. Não misture constantes com coeficientes ou x com x².",
+    "newExample": "Simplifique 8x−3+2x+7−5x: coeficientes 8+2−5=5 e constantes −3+7=4. Resultado: 5x+4.",
+    "challenge": "Dê dois exemplos de termos semelhantes a −5x².",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-002-02",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-002",
+    "topic": "Operações e redução de termos semelhantes",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Qual a forma reduzida da expressão 8x−3+2x+7−5x?",
+    "options": [
+      "5x+4",
+      "5x−10",
+      "15x+4",
+      "5x+10"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Agrupe coeficientes de x: 8+2−5=5. Agrupe constantes: −3+7=4. Resultado 5x+4.",
+      "Incorreta: Subtrai constantes incorretamente ou troca seus sinais.",
+      "Incorreta: Soma todos os coeficientes ignorando o termo −5x.",
+      "Incorreta: Calcula constantes como se ambas fossem positivas."
+    ],
+    "explanation": "Agrupe coeficientes de x: 8+2−5=5. Agrupe constantes: −3+7=4. Resultado 5x+4.",
+    "concept": "Termos semelhantes possuem a mesma parte literal com os mesmos expoentes; 3x−5x=−2x, mas x e x² não são semelhantes.",
+    "trap": "Conserve os sinais próprios de cada termo durante a redução.",
+    "examTip": "Organize os termos por parte literal e expoente. Não misture constantes com coeficientes ou x com x².",
+    "newExample": "Simplifique 8x−3+2x+7−5x: coeficientes 8+2−5=5 e constantes −3+7=4. Resultado: 5x+4.",
+    "challenge": "Substitua x=2 na expressão original e na reduzida para conferir.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-002-03",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-002",
+    "topic": "Operações e redução de termos semelhantes",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue: I. 2a+5a=7a. II. 4x²−x²=3x². III. 3x+2x²=5x³. Qual sequência?",
+    "options": [
+      "V, V, V",
+      "V, V, F",
+      "V, F, V",
+      "F, V, V"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: III é falsa: a soma não gera x³.",
+      "Correta: I e II apenas somam coeficientes de termos semelhantes. III é falsa porque x e x² não são semelhantes e seus expoentes não se somam na adição.",
+      "Incorreta: II é verdadeira e III é falsa; não há multiplicação.",
+      "Incorreta: I é verdadeira, pois ambos os termos têm a mesma variável a."
+    ],
+    "explanation": "I e II apenas somam coeficientes de termos semelhantes. III é falsa porque x e x² não são semelhantes e seus expoentes não se somam na adição.",
+    "concept": "Termos semelhantes possuem a mesma parte literal com os mesmos expoentes; 3x−5x=−2x, mas x e x² não são semelhantes.",
+    "trap": "Expoentes somam em multiplicação de potências de mesma base, não em soma de termos.",
+    "examTip": "Organize os termos por parte literal e expoente. Não misture constantes com coeficientes ou x com x².",
+    "newExample": "Simplifique 8x−3+2x+7−5x: coeficientes 8+2−5=5 e constantes −3+7=4. Resultado: 5x+4.",
+    "challenge": "Simplifique 2x²+3x−x²+5x.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-002-04",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-002",
+    "topic": "Operações e redução de termos semelhantes",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma fórmula de estoque usa a expressão 3x²+5x−2x²+7−3x+1. Qual é sua forma reduzida?",
+    "options": [
+      "x²+2x+6",
+      "5x²+8x+8",
+      "x²+2x+8",
+      "x²+8x+8"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Ignora uma unidade na soma das constantes.",
+      "Incorreta: Ignora a subtração de 2x² no agrupamento.",
+      "Correta: Termos quadráticos: 3x²−2x²=x²; lineares: 5x−3x=2x; constantes: 7+1=8.",
+      "Incorreta: Soma coeficientes lineares sem considerar o sinal negativo."
+    ],
+    "explanation": "Termos quadráticos: 3x²−2x²=x²; lineares: 5x−3x=2x; constantes: 7+1=8.",
+    "concept": "Termos semelhantes possuem a mesma parte literal com os mesmos expoentes; 3x−5x=−2x, mas x e x² não são semelhantes.",
+    "trap": "Trate x², x e constantes como três grupos distintos.",
+    "examTip": "Organize os termos por parte literal e expoente. Não misture constantes com coeficientes ou x com x².",
+    "newExample": "Simplifique 8x−3+2x+7−5x: coeficientes 8+2−5=5 e constantes −3+7=4. Resultado: 5x+4.",
+    "challenge": "Quanto vale essa expressão simplificada em x=2?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-003-01",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-003",
+    "topic": "Distributiva e fator comum em evidência",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A expressão −2(3x−4) é equivalente a −6x−8.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreto: A distributiva correta produz −2×3x=−6x e −2×(−4)=+8; portanto o resultado é −6x+8.",
+      "Correto: A distributiva correta produz −2×3x=−6x e −2×(−4)=+8; portanto o resultado é −6x+8."
+    ],
+    "explanation": "A distributiva correta produz −2×3x=−6x e −2×(−4)=+8; portanto o resultado é −6x+8.",
+    "concept": "a(b+c)=ab+ac; fatorar por evidência é o processo inverso: ab+ac=a(b+c).",
+    "trap": "Produto de dois fatores negativos é positivo; atenção ao segundo termo.",
+    "examTip": "Após fatorar, expanda o produto para conferir os coeficientes e sinais do polinômio original.",
+    "newExample": "Fatore 15x²−10x: os coeficientes têm MDC 5 e ambos os termos têm x; logo 15x²−10x=5x(3x−2).",
+    "challenge": "Expanda −3(2x−5).",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-003-02",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-003",
+    "topic": "Distributiva e fator comum em evidência",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Qual a forma expandida de −3(2x−4)+x?",
+    "options": [
+      "−6x+12",
+      "−5x+12",
+      "−7x−12",
+      "−5x−12"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Esquece o +x após expandir o parêntese.",
+      "Correta: Distribua −3: −6x+12; ao somar x, obtemos −5x+12.",
+      "Incorreta: Erra o sinal da constante e subtrai x indevidamente.",
+      "Incorreta: Acerta o coeficiente, mas erra o sinal do produto −3×−4."
+    ],
+    "explanation": "Distribua −3: −6x+12; ao somar x, obtemos −5x+12.",
+    "concept": "a(b+c)=ab+ac; fatorar por evidência é o processo inverso: ab+ac=a(b+c).",
+    "trap": "Distribua o sinal negativo para todos os termos antes de reduzir.",
+    "examTip": "Após fatorar, expanda o produto para conferir os coeficientes e sinais do polinômio original.",
+    "newExample": "Fatore 15x²−10x: os coeficientes têm MDC 5 e ambos os termos têm x; logo 15x²−10x=5x(3x−2).",
+    "challenge": "Substitua x=2 na expressão original e expandida.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-003-03",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-003",
+    "topic": "Distributiva e fator comum em evidência",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe a expressão à forma equivalente: 1. 6x+9; 2. 8x²−12x; 3. 2(3x−5). Valores: (a) 6x−10; (b) 3(2x+3); (c) 4x(2x−3). Qual associação?",
+    "options": [
+      "1-b, 2-a, 3-c",
+      "1-a, 2-c, 3-b",
+      "1-b, 2-c, 3-a",
+      "1-c, 2-b, 3-a"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Troca o resultado da distributiva com o fator comum da segunda expressão.",
+      "Incorreta: A primeira expressão não é 6x−10 e a terceira não é 3(2x+3).",
+      "Correta: 6x+9=3(2x+3); 8x²−12x=4x(2x−3); 2(3x−5)=6x−10, portanto 1-b,2-c,3-a.",
+      "Incorreta: A fatoração de 6x+9 não contém o fator x de 8x²−12x."
+    ],
+    "explanation": "6x+9=3(2x+3); 8x²−12x=4x(2x−3); 2(3x−5)=6x−10, portanto 1-b,2-c,3-a.",
+    "concept": "a(b+c)=ab+ac; fatorar por evidência é o processo inverso: ab+ac=a(b+c).",
+    "trap": "Expanda cada fatoração para confirmar a equivalência.",
+    "examTip": "Após fatorar, expanda o produto para conferir os coeficientes e sinais do polinômio original.",
+    "newExample": "Fatore 15x²−10x: os coeficientes têm MDC 5 e ambos os termos têm x; logo 15x²−10x=5x(3x−2).",
+    "challenge": "Qual é o maior fator comum em 15x²+25x?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-003-04",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-003",
+    "topic": "Distributiva e fator comum em evidência",
+    "type": "lacunas",
+    "difficulty": "dificil",
+    "stem": "Complete, evidenciando o maior fator comum inteiro e literal: 12x²−18x = ____; após expandir a fatoração, recupera-se ____.",
+    "options": [
+      "6(2x−3); 12x−18",
+      "3x(4x−6); 12x²−18x",
+      "6x(2x+3); 12x²+18x",
+      "6x(2x−3); 12x²−18x"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: Esquece o fator x comum aos dois termos.",
+      "Incorreta: É uma fatoração válida, mas não evidencia o máximo fator comum solicitado pelo padrão do módulo.",
+      "Incorreta: Troca o sinal da parcela negativa e produz polinômio diferente.",
+      "Correta: O máximo fator comum é 6x, portanto 12x²−18x=6x(2x−3). A distributiva recupera os dois termos originais."
+    ],
+    "explanation": "O máximo fator comum é 6x, portanto 12x²−18x=6x(2x−3). A distributiva recupera os dois termos originais.",
+    "concept": "a(b+c)=ab+ac; fatorar por evidência é o processo inverso: ab+ac=a(b+c).",
+    "trap": "Procure simultaneamente o MDC dos coeficientes e a menor potência comum da variável.",
+    "examTip": "Após fatorar, expanda o produto para conferir os coeficientes e sinais do polinômio original.",
+    "newExample": "Fatore 15x²−10x: os coeficientes têm MDC 5 e ambos os termos têm x; logo 15x²−10x=5x(3x−2).",
+    "challenge": "Fatore 15x²−10x usando o máximo fator comum.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-004-01",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-004",
+    "topic": "Produtos notáveis fundamentais",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Para qualquer número real x, a igualdade (x+4)²=x²+16 é verdadeira.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreto: O quadrado de binômio possui termo misto 2×x×4=8x; a expansão correta é x²+8x+16.",
+      "Correto: O quadrado de binômio possui termo misto 2×x×4=8x; a expansão correta é x²+8x+16."
+    ],
+    "explanation": "O quadrado de binômio possui termo misto 2×x×4=8x; a expansão correta é x²+8x+16.",
+    "concept": "(a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b²; (a+b)(a−b)=a²−b².",
+    "trap": "Omitir o termo central 2ab no quadrado da soma.",
+    "examTip": "Bancas omitem o termo central ou trocam o sinal; verifique os três termos do quadrado antes de marcar.",
+    "newExample": "Expanda (3x+2)²: (3x)²+2×3x×2+2²=9x²+12x+4. Confira com x=1: 25 dos dois lados.",
+    "challenge": "Expanda (x−4)² e compare o sinal do termo central.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-004-02",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-004",
+    "topic": "Produtos notáveis fundamentais",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Qual a expansão correta de (2x−3)²?",
+    "options": [
+      "4x²+12x+9",
+      "2x²−12x+9",
+      "4x²−12x+9",
+      "4x²−9"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: O termo central deve ser negativo no quadrado da diferença.",
+      "Incorreta: Eleva 2x ao quadrado incorretamente como 2x².",
+      "Correta: Use (a−b)²=a²−2ab+b², com a=2x e b=3: 4x²−12x+9.",
+      "Incorreta: Omite o termo central e troca a operação final."
+    ],
+    "explanation": "Use (a−b)²=a²−2ab+b², com a=2x e b=3: 4x²−12x+9.",
+    "concept": "(a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b²; (a+b)(a−b)=a²−b².",
+    "trap": "O quadrado de 2x é 4x², e o termo central vale −12x.",
+    "examTip": "Bancas omitem o termo central ou trocam o sinal; verifique os três termos do quadrado antes de marcar.",
+    "newExample": "Expanda (3x+2)²: (3x)²+2×3x×2+2²=9x²+12x+4. Confira com x=1: 25 dos dois lados.",
+    "challenge": "Expanda (3x+2)².",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-004-03",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-004",
+    "topic": "Produtos notáveis fundamentais",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue: I. (a+b)(a−b)=a²−b². II. (x−5)²=x²−10x+25. III. (x+2)²=x²+4. Qual sequência?",
+    "options": [
+      "V, F, V",
+      "F, V, F",
+      "V, V, V",
+      "V, V, F"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: II é correta e III é falsa porque falta termo central.",
+      "Incorreta: I é verdadeira, pois os termos mistos se cancelam nos conjugados.",
+      "Incorreta: III é falsa: o termo 4x também aparece no quadrado da soma.",
+      "Correta: I é o produto dos conjugados. II usa a²−2ab+b². III omite 4x, que é o termo central de (x+2)²."
+    ],
+    "explanation": "I é o produto dos conjugados. II usa a²−2ab+b². III omite 4x, que é o termo central de (x+2)².",
+    "concept": "(a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b²; (a+b)(a−b)=a²−b².",
+    "trap": "Diferencie conjugados de quadrados de binômios.",
+    "examTip": "Bancas omitem o termo central ou trocam o sinal; verifique os três termos do quadrado antes de marcar.",
+    "newExample": "Expanda (3x+2)²: (3x)²+2×3x×2+2²=9x²+12x+4. Confira com x=1: 25 dos dois lados.",
+    "challenge": "Qual o resultado de (x+7)(x−7)?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-004-04",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-004",
+    "topic": "Produtos notáveis fundamentais",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um quadrado possui lado (x+3) metros. Qual expressão representa corretamente sua área?",
+    "options": [
+      "x²+6x+9",
+      "x²+9",
+      "2x+6",
+      "x²+3x+9"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A área é o lado ao quadrado: (x+3)²=x²+2×x×3+9=x²+6x+9.",
+      "Incorreta: Omite a área dos dois retângulos x×3 na decomposição.",
+      "Incorreta: Calcula o perímetro de apenas dois lados, não a área.",
+      "Incorreta: Conta um só termo misto, em vez dos dois que aparecem."
+    ],
+    "explanation": "A área é o lado ao quadrado: (x+3)²=x²+2×x×3+9=x²+6x+9.",
+    "concept": "(a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b²; (a+b)(a−b)=a²−b².",
+    "trap": "Área de quadrado requer potência 2 do lado inteiro, com termo central.",
+    "examTip": "Bancas omitem o termo central ou trocam o sinal; verifique os três termos do quadrado antes de marcar.",
+    "newExample": "Expanda (3x+2)²: (3x)²+2×3x×2+2²=9x²+12x+4. Confira com x=1: 25 dos dois lados.",
+    "challenge": "Qual a área desse quadrado se x=2 metros?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-005-01",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-005",
+    "topic": "Fatoração e simplificação de expressões",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A fração algébrica (x²−9)/(x−3) pode ser simplificada para x+3 para todo número real x, inclusive x=3.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreto: Fatora-se x²−9=(x−3)(x+3), mas o cancelamento exige x−3≠0. Em x=3, o denominador original é zero; a fração não está definida.",
+      "Correto: Fatora-se x²−9=(x−3)(x+3), mas o cancelamento exige x−3≠0. Em x=3, o denominador original é zero; a fração não está definida."
+    ],
+    "explanation": "Fatora-se x²−9=(x−3)(x+3), mas o cancelamento exige x−3≠0. Em x=3, o denominador original é zero; a fração não está definida.",
+    "concept": "a²−b²=(a−b)(a+b); a²±2ab+b²=(a±b)². É permitido cancelar fatores não nulos, jamais termos isolados.",
+    "trap": "A simplificação não apaga as restrições de domínio da expressão original.",
+    "examTip": "Antes de cancelar, fatorize numerador e denominador; anote valores que tornam o denominador original zero.",
+    "newExample": "Simplifique (x²−16)/(x−4): como x²−16=(x−4)(x+4), para x≠4 o valor é x+4. Em x=4, a expressão original permanece indefinida.",
+    "challenge": "Qual o valor da expressão simplificada para x=5?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-005-02",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-005",
+    "topic": "Fatoração e simplificação de expressões",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Para x diferente de 4, qual a forma simplificada de (x²−16)/(x−4)?",
+    "options": [
+      "x−4",
+      "x²+4",
+      "1",
+      "x+4"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: Cancela o fator incorreto da decomposição de diferença de quadrados.",
+      "Incorreta: Mistura termo quadrático com termo linear sem fatoração.",
+      "Incorreta: Cancela indevidamente ambos os fatores do numerador.",
+      "Correta: Fatore a diferença de quadrados: x²−16=(x−4)(x+4). Para x≠4, cancela-se x−4, sobrando x+4."
+    ],
+    "explanation": "Fatore a diferença de quadrados: x²−16=(x−4)(x+4). Para x≠4, cancela-se x−4, sobrando x+4.",
+    "concept": "a²−b²=(a−b)(a+b); a²±2ab+b²=(a±b)². É permitido cancelar fatores não nulos, jamais termos isolados.",
+    "trap": "Cancele fatores inteiros, jamais parcelas isoladas.",
+    "examTip": "Antes de cancelar, fatorize numerador e denominador; anote valores que tornam o denominador original zero.",
+    "newExample": "Simplifique (x²−16)/(x−4): como x²−16=(x−4)(x+4), para x≠4 o valor é x+4. Em x=4, a expressão original permanece indefinida.",
+    "challenge": "A expressão original existe em x=4? Justifique.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-005-03",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-005",
+    "topic": "Fatoração e simplificação de expressões",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe as fatorações: 1. x²−25; 2. x²+10x+25; 3. 6x²−9x. Formas: (a) 3x(2x−3); (b) (x+5)²; (c) (x−5)(x+5). Qual associação?",
+    "options": [
+      "1-c, 2-b, 3-a",
+      "1-b, 2-c, 3-a",
+      "1-c, 2-a, 3-b",
+      "1-a, 2-b, 3-c"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Diferença de quadrados 1=(x−5)(x+5), trinômio quadrado perfeito 2=(x+5)², evidência 3=3x(2x−3).",
+      "Incorreta: Troca a diferença de quadrados pelo trinômio quadrado perfeito.",
+      "Incorreta: A expressão 2 tem termo central 10x, não é 3x(2x−3).",
+      "Incorreta: A primeira não possui fator 3x e a terceira não é diferença de quadrados."
+    ],
+    "explanation": "Diferença de quadrados 1=(x−5)(x+5), trinômio quadrado perfeito 2=(x+5)², evidência 3=3x(2x−3).",
+    "concept": "a²−b²=(a−b)(a+b); a²±2ab+b²=(a±b)². É permitido cancelar fatores não nulos, jamais termos isolados.",
+    "trap": "Reconheça a estrutura antes de escolher uma fórmula de fatoração.",
+    "examTip": "Antes de cancelar, fatorize numerador e denominador; anote valores que tornam o denominador original zero.",
+    "newExample": "Simplifique (x²−16)/(x−4): como x²−16=(x−4)(x+4), para x≠4 o valor é x+4. Em x=4, a expressão original permanece indefinida.",
+    "challenge": "Fatore a diferença de quadrados x²−36 e confira sua expansão.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-12-005-04",
+    "moduleId": "MAT-12",
+    "subtopicId": "MAT-12-005",
+    "topic": "Fatoração e simplificação de expressões",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma razão algébrica é definida por R=(x²−49)/(x−7). Para x=10, qual é o valor de R?",
+    "options": [
+      "0",
+      "17",
+      "3",
+      "10"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Trata a diferença de quadrados como zero em x=10.",
+      "Correta: Como x²−49=(x−7)(x+7), para x≠7 a expressão equivale a x+7. Com x=10, R=17. Conferência: (100−49)/(10−7)=51/3=17.",
+      "Incorreta: Usa apenas o denominador 10−7 e ignora o numerador.",
+      "Incorreta: Supõe que cancelar tudo deixa apenas o valor de x."
+    ],
+    "explanation": "Como x²−49=(x−7)(x+7), para x≠7 a expressão equivale a x+7. Com x=10, R=17. Conferência: (100−49)/(10−7)=51/3=17.",
+    "concept": "a²−b²=(a−b)(a+b); a²±2ab+b²=(a±b)². É permitido cancelar fatores não nulos, jamais termos isolados.",
+    "trap": "Não substitua x=7, mas x=10 é permitido; compare com substituição direta.",
+    "examTip": "Antes de cancelar, fatorize numerador e denominador; anote valores que tornam o denominador original zero.",
+    "newExample": "Simplifique (x²−16)/(x−4): como x²−16=(x−4)(x+4), para x≠4 o valor é x+4. Em x=4, a expressão original permanece indefinida.",
+    "challenge": "Para qual valor de x a razão original não está definida?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  }
 
 ]);

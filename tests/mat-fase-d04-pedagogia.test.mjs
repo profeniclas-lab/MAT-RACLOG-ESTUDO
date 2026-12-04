@@ -43,11 +43,11 @@ const expected={
  'MAT-08-005':['Certo','20%','R$ 180,00','1-c, 2-a, 3-b']
 };
 
-test('D04-01: dez módulos publicados e vinte e oito ainda planejados',()=>{
+test('D04-01: doze módulos publicados e vinte e seis ainda planejados',()=>{
  assert.equal(ALL_PLANNED_MODULES.length,38);
- assert.equal(MODULES.length,10);
- assert.equal(PENDING_MODULES.length,28);
- assert.deepEqual(MODULES.map(m=>m.id),Array.from({length:10},(_,i)=>`MAT-${String(i+1).padStart(2,'0')}`));
+ assert.equal(MODULES.length,12);
+ assert.equal(PENDING_MODULES.length,26);
+ assert.deepEqual(MODULES.map(m=>m.id),Array.from({length:12},(_,i)=>`MAT-${String(i+1).padStart(2,'0')}`));
  assert.equal(CURRICULUM_READY,true);
  assert.ok(mods.every(isPublishedModuleReady));
 });
@@ -69,8 +69,8 @@ test('D04-03: dez aulas contêm os oito campos completos com explicação e reso
  }
 });
 test('D04-04: por subtópico 1 média C/E, 1 média variada, 2 difíceis e banco completo',()=>{
- assert.equal(QUESTIONS.length,200);
- assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,200);
+ assert.equal(QUESTIONS.length,240);
+ assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,240);
  assert.equal(newQ.length,40);
  for(const m of mods){assert.equal(questionsForModule(m.id).length,20);
   for(const sub of m.subtopics){const qs=questionsForModule(m.id).filter(q=>q.subtopicId===sub.id);
@@ -189,9 +189,9 @@ test('D04-10: os 120 itens, as 30 aulas e os 6 módulos de diagnóstico anterior
  assert.equal(hash(Object.fromEntries(Object.entries(MAT_LESSONS).filter(([k])=>k<'MAT-07'))),'28ce16bce00c9d52909077ddf40b0f765ed19ee5e29317c60779770ac9b0d15d');
  assert.equal(hash(Object.fromEntries(Object.entries(MAT_DIAGNOSTICS).filter(([k])=>k<'MAT-07'))),'adc68dc683506a90cde5e864835e212f8729a0cbfc89f6dea9d581b2d2beb313');
 });
-test('D04-11: interfaces globais mostram 200 questões e 50 cartões',()=>{
+test('D04-11: interfaces globais mostram 240 questões e 60 cartões',()=>{
  const s=createInitialState();
- for(const [render,pattern] of [[renderQuestionBank,/200/],[renderFlashcards,/50/],[renderSimulados,/200/]]){
+ for(const [render,pattern] of [[renderQuestionBank,/240/],[renderFlashcards,/60/],[renderSimulados,/240/]]){
   const el=root();render(el,s);assert.match(el.innerHTML,pattern);
  }
 });

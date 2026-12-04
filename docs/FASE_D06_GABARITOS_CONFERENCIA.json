@@ -1,0 +1,202 @@
+{
+  "Q-MAT-11-001-01": {
+    "type": "ce",
+    "gabarito": "Certo",
+    "dificuldade": "media"
+  },
+  "Q-MAT-11-001-02": {
+    "type": "classica",
+    "gabarito": "R$ 1.000,00",
+    "dificuldade": "media"
+  },
+  "Q-MAT-11-001-03": {
+    "type": "lacunas",
+    "gabarito": "divisão por 1,21; R$ 2.000",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-11-001-04": {
+    "type": "caso",
+    "gabarito": "R$ 4.410,00",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-11-002-01": {
+    "type": "ce",
+    "gabarito": "Errado",
+    "dificuldade": "media"
+  },
+  "Q-MAT-11-002-02": {
+    "type": "vfseq",
+    "gabarito": "V, F, V",
+    "dificuldade": "media"
+  },
+  "Q-MAT-11-002-03": {
+    "type": "classica",
+    "gabarito": "R$ 950,00",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-11-002-04": {
+    "type": "caso",
+    "gabarito": "R$ 1.880,00",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-11-003-01": {
+    "type": "ce",
+    "gabarito": "Errado",
+    "dificuldade": "media"
+  },
+  "Q-MAT-11-003-02": {
+    "type": "classica",
+    "gabarito": "R$ 200,00",
+    "dificuldade": "media"
+  },
+  "Q-MAT-11-003-03": {
+    "type": "afirmacoes",
+    "gabarito": "Somente I e II",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-11-003-04": {
+    "type": "caso",
+    "gabarito": "R$ 286,36",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-11-004-01": {
+    "type": "ce",
+    "gabarito": "Certo",
+    "dificuldade": "media"
+  },
+  "Q-MAT-11-004-02": {
+    "type": "lacunas",
+    "gabarito": "valor presente líquido (VPL); zero",
+    "dificuldade": "media"
+  },
+  "Q-MAT-11-004-03": {
+    "type": "classica",
+    "gabarito": "10%",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-11-004-04": {
+    "type": "vfseq",
+    "gabarito": "V, F, V",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-11-005-01": {
+    "type": "ce",
+    "gabarito": "Certo",
+    "dificuldade": "media"
+  },
+  "Q-MAT-11-005-02": {
+    "type": "classica",
+    "gabarito": "R$ 900,00",
+    "dificuldade": "media"
+  },
+  "Q-MAT-11-005-03": {
+    "type": "associacao",
+    "gabarito": "1-b, 2-c, 3-a",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-11-005-04": {
+    "type": "caso",
+    "gabarito": "R$ 300,00",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-12-001-01": {
+    "type": "ce",
+    "gabarito": "Certo",
+    "dificuldade": "media"
+  },
+  "Q-MAT-12-001-02": {
+    "type": "classica",
+    "gabarito": "3x+7",
+    "dificuldade": "media"
+  },
+  "Q-MAT-12-001-03": {
+    "type": "lacunas",
+    "gabarito": "4x+6; R$ 34",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-12-001-04": {
+    "type": "caso",
+    "gabarito": "5x−5",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-12-002-01": {
+    "type": "ce",
+    "gabarito": "Certo",
+    "dificuldade": "media"
+  },
+  "Q-MAT-12-002-02": {
+    "type": "classica",
+    "gabarito": "5x+4",
+    "dificuldade": "media"
+  },
+  "Q-MAT-12-002-03": {
+    "type": "vfseq",
+    "gabarito": "V, V, F",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-12-002-04": {
+    "type": "caso",
+    "gabarito": "x²+2x+8",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-12-003-01": {
+    "type": "ce",
+    "gabarito": "Errado",
+    "dificuldade": "media"
+  },
+  "Q-MAT-12-003-02": {
+    "type": "classica",
+    "gabarito": "−5x+12",
+    "dificuldade": "media"
+  },
+  "Q-MAT-12-003-03": {
+    "type": "associacao",
+    "gabarito": "1-b, 2-c, 3-a",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-12-003-04": {
+    "type": "lacunas",
+    "gabarito": "6x(2x−3); 12x²−18x",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-12-004-01": {
+    "type": "ce",
+    "gabarito": "Errado",
+    "dificuldade": "media"
+  },
+  "Q-MAT-12-004-02": {
+    "type": "classica",
+    "gabarito": "4x²−12x+9",
+    "dificuldade": "media"
+  },
+  "Q-MAT-12-004-03": {
+    "type": "vfseq",
+    "gabarito": "V, V, F",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-12-004-04": {
+    "type": "caso",
+    "gabarito": "x²+6x+9",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-12-005-01": {
+    "type": "ce",
+    "gabarito": "Errado",
+    "dificuldade": "media"
+  },
+  "Q-MAT-12-005-02": {
+    "type": "classica",
+    "gabarito": "x+4",
+    "dificuldade": "media"
+  },
+  "Q-MAT-12-005-03": {
+    "type": "associacao",
+    "gabarito": "1-c, 2-b, 3-a",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-12-005-04": {
+    "type": "caso",
+    "gabarito": "17",
+    "dificuldade": "dificil"
+  }
+}

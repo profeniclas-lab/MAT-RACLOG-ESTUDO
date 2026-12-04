@@ -269,5 +269,59 @@ export const MAT_DIAGNOSTICS = Object.freeze({
       "front": "O que é valor presente de um pagamento futuro hipotético? Se R$ 2.662 vencem em três meses e a taxa é 10% ao mês em regime composto, quanto representa hoje?",
       "back": "Valor presente é o capital equivalente na data inicial sob taxa e regime determinados. C=M/(1+i)^n=2.662/1,10³=2.662/1,331=R$ 2.000. Esse cálculo isolado não inclui impostos, tarifas ou risco; não é recomendação de investimento."
     }
+  ],
+  "MAT-11": [
+    {
+      "subtopicId": "MAT-11-001",
+      "front": "O que significam valor presente e valor futuro? Qual é o valor presente de R$ 1.210 a receber em dois períodos com taxa composta hipotética de 10% por período?",
+      "back": "O valor presente transporta o pagamento para a data inicial: VP=VF/(1+i)^n. Assim, VP=1.210/1,10²=1.210/1,21=R$ 1.000. O valor futuro é VF=VP×(1+i)^n. Não se comparam valores de datas distintas sem alinhá-las."
+    },
+    {
+      "subtopicId": "MAT-11-002",
+      "front": "Num fluxo de caixa, o que são entradas e saídas? Uma unidade inicia com R$ 400 e registra entrada de R$ 250 e saída de R$ 180. Qual o saldo final?",
+      "back": "Entradas aumentam o caixa; saídas diminuem. Saldo final=saldo inicial+entradas−saídas=400+250−180=R$ 470. O fluxo líquido do período é +R$ 70; o saldo final também inclui os R$ 400 iniciais."
+    },
+    {
+      "subtopicId": "MAT-11-003",
+      "front": "Como comparar um preço à vista de R$ 200 com duas parcelas de R$ 110 e R$ 121, ao fim de um e dois meses, se a taxa de comparação é 10% ao mês?",
+      "back": "Traga cada parcela à data de hoje: 110/1,10=R$ 100 e 121/1,10²=R$ 100. Valor presente do parcelamento=R$ 200. Assim, as duas condições são matematicamente equivalentes nessa taxa e nessas datas. A soma nominal R$ 231 não é um preço comparável na data de hoje."
+    },
+    {
+      "subtopicId": "MAT-11-004",
+      "front": "Qual é a ideia da taxa interna de retorno (TIR)? Se saem R$ 100 hoje e entram R$ 110 exatamente após um período, qual é a TIR desse fluxo simples?",
+      "back": "A TIR é a taxa por período que torna zero o valor presente líquido de um fluxo: −100+110/(1+r)=0. Então 1+r=1,10 e r=10% no período. Essa interpretação direta depende de fluxo convencional simples; fluxos com mudanças repetidas de sinal podem ter mais de uma TIR."
+    },
+    {
+      "subtopicId": "MAT-11-005",
+      "front": "Como diferenciar custo fixo e variável em um orçamento? Um serviço tem custo fixo de R$ 600 e custo variável de R$ 15 por unidade. Qual o custo de 20 unidades?",
+      "back": "Custo total=Custo fixo+(custo variável unitário × quantidade). Para 20 unidades, CT=600+15×20=R$ 900. O custo fixo independe da quantidade no intervalo considerado; o custo variável cresce com ela. Planejamento orçamentário também considera receitas e limites de gasto."
+    }
+  ],
+  "MAT-12": [
+    {
+      "subtopicId": "MAT-12-001",
+      "front": "Como traduzir “o dobro de um número, acrescido de cinco unidades”? Se o número for x, qual é a expressão, e quanto vale para x=7?",
+      "back": "Lendo “o dobro do número, mais cinco”, escrevemos 2x+5. Para x=7, 2×7+5=19. A frase “o dobro da soma do número com cinco” seria 2(x+5) e teria valor 24. Parênteses alteram o significado."
+    },
+    {
+      "subtopicId": "MAT-12-002",
+      "front": "Quais termos são semelhantes em 4x+3−2x+5? Como reduzir a expressão? É possível somar x a x² como se fossem termos iguais?",
+      "back": "Termos semelhantes possuem mesma parte literal e mesmos expoentes. 4x−2x=2x e 3+5=8; a forma reduzida é 2x+8. Já x e x² não são semelhantes e não se fundem em 2x²."
+    },
+    {
+      "subtopicId": "MAT-12-003",
+      "front": "Como aplicar a distributiva em −3(2x−4)? Como fatorar 6x+9 usando o maior fator comum inteiro?",
+      "back": "Distribuindo −3 pelos dois termos: −3×2x=−6x e −3×(−4)=+12; resulta −6x+12. Em 6x+9, o fator comum é 3: 6x+9=3(2x+3). Expandir e fatorar são processos inversos."
+    },
+    {
+      "subtopicId": "MAT-12-004",
+      "front": "Qual a fórmula de (a+b)² e de (a−b)(a+b)? A expressão (x+4)² é x²+16?",
+      "back": "(a+b)²=a²+2ab+b², logo (x+4)²=x²+8x+16. Já (a−b)(a+b)=a²−b². Esquecer o termo central 2ab é uma pegadinha frequente; (x+4)² não é x²+16."
+    },
+    {
+      "subtopicId": "MAT-12-005",
+      "front": "Como fatorar x²−9 e simplificar (x²−9)/(x−3)? O que acontece quando x=3?",
+      "back": "Pela diferença de quadrados: x²−9=(x−3)(x+3). Para x≠3, cancela-se o fator x−3 e obtém-se x+3. Em x=3, a expressão original tem denominador zero e é indefinida: a forma simplificada não elimina essa restrição."
+    }
   ]
 });

@@ -38,10 +38,10 @@ const expected={
  'Q-MAT-06-005-01':'Certo','Q-MAT-06-005-02':'R$ 450','Q-MAT-06-005-03':'I, II e III','Q-MAT-06-005-04':'R$ 1.000 e R$ 600'
 };
 
-test('D03-01: 38 módulos planejados, 10 disponíveis, 28 em preparação',()=>{
+test('D03-01: 38 módulos planejados, 12 disponíveis, 26 em preparação',()=>{
  assert.equal(ALL_PLANNED_MODULES.length,38);
- assert.deepEqual(MODULES.map(x=>x.id),['MAT-01','MAT-02','MAT-03','MAT-04',...target,'MAT-07','MAT-08','MAT-09','MAT-10']);
- assert.equal(PENDING_MODULES.length,28);assert.equal(CURRICULUM_READY,true);
+ assert.deepEqual(MODULES.map(x=>x.id),['MAT-01','MAT-02','MAT-03','MAT-04',...target,'MAT-07','MAT-08','MAT-09','MAT-10','MAT-11','MAT-12']);
+ assert.equal(PENDING_MODULES.length,26);assert.equal(CURRICULUM_READY,true);
  for(const id of target)assert.equal(isPublishedModuleReady(MODULES.find(m=>m.id===id)),true);
 });
 test('D03-02: um cartão diagnóstico e uma aula completa em cada novo subtópico',()=>{
@@ -56,7 +56,7 @@ test('D03-02: um cartão diagnóstico e uma aula completa em cada novo subtópic
  }
 });
 test('D03-03: por subtópico: 1 média C/E, 1 média variada, 2 difíceis',()=>{
- assert.equal(QUESTIONS.length,200);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,200);
+ assert.equal(QUESTIONS.length,240);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,240);
  for(const mid of target){const pool=questionsForModule(mid);assert.equal(pool.length,20);
   for(const t of MODULES.find(m=>m.id===mid).subtopics){const q=pool.filter(x=>x.subtopicId===t.id);
    assert.equal(q.length,4,t.id);
