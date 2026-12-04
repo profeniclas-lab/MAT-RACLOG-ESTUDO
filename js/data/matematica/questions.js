@@ -1,4 +1,4 @@
-/** Questões MAT: 4 autorais por subtópico. Lotes D01+D02. */
+/** Conteúdo original MAT. Lotes D01 a D03; preservação dos IDs e gabaritos. */
 export const MAT_QUESTIONS = Object.freeze([
   {
     "id": "Q-MAT-01-001-01",
@@ -2317,6 +2317,1166 @@ export const MAT_QUESTIONS = Object.freeze([
     "examTip": "Não decida só pela palavra “maior” ou “menor”: identifique se o resultado precisa ser múltiplo ou divisor dos números do enunciado.",
     "newExample": "MMC(6,15)×MDC(6,15)=30×3=90=6×15.",
     "challenge": "Se na III usássemos 12 e 18, a identidade continuaria verdadeira?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-001-01",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-001",
+    "topic": "Hierarquia das operações e agrupamentos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A expressão 24 ÷ 6 × 2 é igual a 2, porque multiplicações devem ser feitas antes das divisões.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A prioridade não estabelece que multiplicação preceda divisão; a expressão produz 8.",
+      "Correta: Multiplicação e divisão têm a mesma prioridade: 24÷6×2=4×2=8, e não 24÷(6×2)=2."
+    ],
+    "explanation": "Multiplicação e divisão têm a mesma prioridade: 24÷6×2=4×2=8, e não 24÷(6×2)=2.",
+    "concept": "Parênteses, colchetes e chaves determinam agrupamentos. Dentro de cada um, potências e raízes precedem multiplicação/divisão, que precedem adição/subtração.",
+    "trap": "Trocar a ordem de operações com a mesma prioridade.",
+    "examTip": "Questões costumam explorar multiplicação e divisão no mesmo nível e a remoção prematura de parênteses.",
+    "newExample": "Para 36÷3×2, o resultado é 24, pois 12×2=24.",
+    "challenge": "Calcule 45÷5×3 sem acrescentar parênteses.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-001-02",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-001",
+    "topic": "Hierarquia das operações e agrupamentos",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Qual é o valor de 18 − 2×(3+4)?",
+    "options": [
+      "112",
+      "4",
+      "16",
+      "32"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O número 112 não resulta da hierarquia válida dessas operações.",
+      "Correta: Parênteses: 3+4=7. Multiplicação: 2×7=14. Subtração: 18−14=4.",
+      "Incorreta: 16 surge de uma execução que ignora o agrupamento ou a multiplicação.",
+      "Incorreta: 32 corresponde à soma de 18 com 14, mas a operação indicada é subtração."
+    ],
+    "explanation": "Parênteses: 3+4=7. Multiplicação: 2×7=14. Subtração: 18−14=4.",
+    "concept": "Parênteses, colchetes e chaves determinam agrupamentos. Dentro de cada um, potências e raízes precedem multiplicação/divisão, que precedem adição/subtração.",
+    "trap": "Resolver a expressão da esquerda para a direita sem priorizar o agrupamento.",
+    "examTip": "Questões costumam explorar multiplicação e divisão no mesmo nível e a remoção prematura de parênteses.",
+    "newExample": "Em 20−3×(2+2), obtém-se 20−12=8.",
+    "challenge": "Resolva 25−3×(6−2) e justifique cada etapa.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-001-03",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-001",
+    "topic": "Hierarquia das operações e agrupamentos",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue: I. 36÷6×3=18. II. 40−(8+2)²÷5=20. III. 7+2×3²=81. Qual é a sequência V/F?",
+    "options": [
+      "V, V, F",
+      "F, V, V",
+      "V, F, F",
+      "F, F, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: I é verdadeira: 36÷6×3=6×3=18. II é verdadeira: 10²÷5=20; 40−20=20. III é falsa: 7+2×9=25.",
+      "Incorreta: I vale 18 e, portanto, não pode ser falsa; III vale 25.",
+      "Incorreta: II vale 20, portanto não pode ser falsa; III vale 25.",
+      "Incorreta: I e II são verdadeiras e III é falsa."
+    ],
+    "explanation": "I é verdadeira: 36÷6×3=6×3=18. II é verdadeira: 10²÷5=20; 40−20=20. III é falsa: 7+2×9=25.",
+    "concept": "Parênteses, colchetes e chaves determinam agrupamentos. Dentro de cada um, potências e raízes precedem multiplicação/divisão, que precedem adição/subtração.",
+    "trap": "Confundir prioridade das potências e divisão com a ordem de leitura.",
+    "examTip": "Questões costumam explorar multiplicação e divisão no mesmo nível e a remoção prematura de parênteses.",
+    "newExample": "Em 6+3×2², 2²=4 e a expressão vale 18.",
+    "challenge": "Calcule 64÷(2+2)²×3, preservando a ordem das operações.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-001-04",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-001",
+    "topic": "Hierarquia das operações e agrupamentos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um almoxarifado tinha 120 caixas. Enviou 3 lotes com (8+4) caixas cada e recebeu 2 lotes com 9 caixas. Quantas caixas restaram?",
+    "options": [
+      "66",
+      "102",
+      "138",
+      "84"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 66 subtrai lotes que deveriam ser recebidos.",
+      "Correta: Os três lotes enviados totalizam 3×(8+4)=36 caixas; os dois recebidos somam 18. Saldo: 120−36+18=102.",
+      "Incorreta: 138 considera apenas os envios ou confunde sinais no saldo.",
+      "Incorreta: 84 subtrai os 36 enviados e não incorpora as 18 recebidas."
+    ],
+    "explanation": "Os três lotes enviados totalizam 3×(8+4)=36 caixas; os dois recebidos somam 18. Saldo: 120−36+18=102.",
+    "concept": "Parênteses, colchetes e chaves determinam agrupamentos. Dentro de cada um, potências e raízes precedem multiplicação/divisão, que precedem adição/subtração.",
+    "trap": "Não respeitar a diferença entre saída e entrada nos dados narrados.",
+    "examTip": "Questões costumam explorar multiplicação e divisão no mesmo nível e a remoção prematura de parênteses.",
+    "newExample": "Com 50 itens, saída de 2×8 e entrada de 5, o saldo é 39.",
+    "challenge": "E se fossem enviados mais dois lotes de 6 caixas, qual seria o saldo final?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-002-01",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-002",
+    "topic": "Uso de sinais e valores absolutos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A expressão −|−7| é igual a 7.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O módulo vale +7, porém o sinal externo transforma o resultado em −7.",
+      "Correta: O módulo de −7 é 7, mas o sinal negativo que está fora das barras permanece: −|−7|=−7."
+    ],
+    "explanation": "O módulo de −7 é 7, mas o sinal negativo que está fora das barras permanece: −|−7|=−7.",
+    "concept": "O valor absoluto |a| é a distância de a até zero, sempre não negativa; −|a| pode ser negativo. Subtração de negativo equivale a soma do oposto.",
+    "trap": "Eliminar o sinal negativo situado fora do valor absoluto.",
+    "examTip": "Localize o sinal que está fora do módulo; subtrações sucessivas exigem atenção à mudança de sinais.",
+    "newExample": "−|−3|=−3, enquanto |−3|=3.",
+    "challenge": "Calcule −|−10|+|−4| e explique o sinal de cada parcela.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-002-02",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-002",
+    "topic": "Uso de sinais e valores absolutos",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Complete: |−12+5| = ___ e 6−(−4) = ___.",
+    "options": [
+      "−7 e 2",
+      "7 e 10",
+      "7 e 2",
+      "−7 e 10"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O módulo não pode ser negativo e subtrair −4 equivale a adicionar 4.",
+      "Correta: Dentro do módulo, −12+5=−7, cuja distância a zero é 7; 6−(−4)=6+4=10.",
+      "Incorreta: O primeiro resultado está correto, mas 6−(−4) não é 2.",
+      "Incorreta: O segundo resultado está certo, mas o módulo tem resultado não negativo."
+    ],
+    "explanation": "Dentro do módulo, −12+5=−7, cuja distância a zero é 7; 6−(−4)=6+4=10.",
+    "concept": "O valor absoluto |a| é a distância de a até zero, sempre não negativa; −|a| pode ser negativo. Subtração de negativo equivale a soma do oposto.",
+    "trap": "Confundir o sinal interno do módulo e a subtração de negativo.",
+    "examTip": "Localize o sinal que está fora do módulo; subtrações sucessivas exigem atenção à mudança de sinais.",
+    "newExample": "|−9+2|=7 e 4−(−3)=7.",
+    "challenge": "Calcule |−15+6|−(−2) de duas maneiras.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-002-03",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-002",
+    "topic": "Uso de sinais e valores absolutos",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Considere: I. |−4−3|=7. II. −|2−8|=6. III. 5−(−3+1)=7. Quais estão corretas?",
+    "options": [
+      "Somente I e II",
+      "Somente II e III",
+      "Somente I e III",
+      "Todas"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: II é falsa porque o sinal negativo fora das barras permanece.",
+      "Incorreta: II é falsa e I é verdadeira.",
+      "Correta: I é verdadeira: |−7|=7. II é falsa: −|−6|=−6. III é verdadeira: −3+1=−2 e 5−(−2)=7.",
+      "Incorreta: II é falsa e, portanto, não podem ser todas verdadeiras."
+    ],
+    "explanation": "I é verdadeira: |−7|=7. II é falsa: −|−6|=−6. III é verdadeira: −3+1=−2 e 5−(−2)=7.",
+    "concept": "O valor absoluto |a| é a distância de a até zero, sempre não negativa; −|a| pode ser negativo. Subtração de negativo equivale a soma do oposto.",
+    "trap": "Assumir que módulo torna positiva toda a expressão, inclusive sinais externos.",
+    "examTip": "Localize o sinal que está fora do módulo; subtrações sucessivas exigem atenção à mudança de sinais.",
+    "newExample": "−|1−5|=−4 e 3−(−4)=7.",
+    "challenge": "Avalie 8−|−2−5|−(−3) e identifique os sinais externos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-002-04",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-002",
+    "topic": "Uso de sinais e valores absolutos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um marcador começou em −8 pontos. Ganhou |−5| pontos, perdeu |3−9| pontos e depois recebeu 4 pontos. Qual foi a pontuação final?",
+    "options": [
+      "−5",
+      "−1",
+      "7",
+      "−17"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O ganho foi de 5 pontos, a perda de 6 e o acréscimo final de 4. Assim, −8+5−6+4=−5.",
+      "Incorreta: −1 ignora parte das perdas ou o saldo inicial.",
+      "Incorreta: 7 trata um saldo negativo como positivo no início.",
+      "Incorreta: −17 soma perdas sem considerar os pontos ganhos."
+    ],
+    "explanation": "O ganho foi de 5 pontos, a perda de 6 e o acréscimo final de 4. Assim, −8+5−6+4=−5.",
+    "concept": "O valor absoluto |a| é a distância de a até zero, sempre não negativa; −|a| pode ser negativo. Subtração de negativo equivale a soma do oposto.",
+    "trap": "Tratar o módulo de uma diferença como operação de ganho, independentemente do verbo.",
+    "examTip": "Localize o sinal que está fora do módulo; subtrações sucessivas exigem atenção à mudança de sinais.",
+    "newExample": "Partindo de −2, ganhando |−3| e perdendo |1−5|, termina em −3.",
+    "challenge": "Se o marcador ganhar mais |−7| pontos, qual será a nova pontuação?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-003-01",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-003",
+    "topic": "Estimativas e checagem da plausibilidade",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "O produto 198×51 é da ordem de 10.000, pois pode ser estimado por 200×50.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Os arredondamentos 198≈200 e 51≈50 levam a 200×50=10.000; o produto exato, 10.098, é compatível.",
+      "Incorreta: O produto exato 10.098 confirma que a estimativa de 10.000 tem ordem de grandeza adequada."
+    ],
+    "explanation": "Os arredondamentos 198≈200 e 51≈50 levam a 200×50=10.000; o produto exato, 10.098, é compatível.",
+    "concept": "Estimar significa substituir valores por números próximos e convenientes, mantendo a escala. A resposta exata deve ser confirmada quando solicitada.",
+    "trap": "Confundir aproximação útil com a exigência de igualdade exata.",
+    "examTip": "Use limites para descartar alternativas distantes sem perder de vista os valores exatos e as unidades.",
+    "newExample": "Para 101×29, 100×30≈3.000; o exato é 2.929.",
+    "challenge": "Estime e calcule exatamente 49×19, explicando se os valores são compatíveis.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-003-02",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-003",
+    "topic": "Estimativas e checagem da plausibilidade",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Uma escola compra 49 cadernos a R$ 21 cada. Qual valor aproximado é uma estimativa adequada?",
+    "options": [
+      "R$ 100",
+      "R$ 1.000",
+      "R$ 10.000",
+      "R$ 20"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: R$ 100 é dez vezes menor do que 50×20.",
+      "Correta: Arredondando 49 para 50 e 21 para 20, temos 50×20=1.000 reais, valor próximo do total exato de 1.029 reais.",
+      "Incorreta: R$ 10.000 é dez vezes maior do que 50×20.",
+      "Incorreta: R$ 20 representa aproximadamente o preço unitário, não o total."
+    ],
+    "explanation": "Arredondando 49 para 50 e 21 para 20, temos 50×20=1.000 reais, valor próximo do total exato de 1.029 reais.",
+    "concept": "Estimar significa substituir valores por números próximos e convenientes, mantendo a escala. A resposta exata deve ser confirmada quando solicitada.",
+    "trap": "Esquecer que o valor unitário deve ser multiplicado pelo número de itens.",
+    "examTip": "Use limites para descartar alternativas distantes sem perder de vista os valores exatos e as unidades.",
+    "newExample": "Para 98 kits a R$ 11, estime 100×10≈R$ 1.000.",
+    "challenge": "Qual é o total exato dos 49 cadernos e qual a diferença para a estimativa?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-003-03",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-003",
+    "topic": "Estimativas e checagem da plausibilidade",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue: I. 0,2×450 deve ser menor que 450. II. 975÷25=390 é plausível. III. 49×21 deve ser próximo de 1.000. Qual sequência?",
+    "options": [
+      "V, V, F",
+      "V, F, V",
+      "F, V, V",
+      "V, F, F"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: II é falsa porque 25×390=9.750, não 975.",
+      "Correta: I é verdadeira, pois multiplicar quantidade positiva por 0,2 reduz seu valor. II é falsa: 975÷25=39. III é verdadeira: 49×21=1.029.",
+      "Incorreta: I é verdadeira: o produto por 0,2 é 90.",
+      "Incorreta: III é verdadeira porque o produto exato está próximo de 1.000."
+    ],
+    "explanation": "I é verdadeira, pois multiplicar quantidade positiva por 0,2 reduz seu valor. II é falsa: 975÷25=39. III é verdadeira: 49×21=1.029.",
+    "concept": "Estimar significa substituir valores por números próximos e convenientes, mantendo a escala. A resposta exata deve ser confirmada quando solicitada.",
+    "trap": "Erro de fator dez em estimativas e multiplicações por decimais menores que um.",
+    "examTip": "Use limites para descartar alternativas distantes sem perder de vista os valores exatos e as unidades.",
+    "newExample": "0,5×200=100, e 990÷30=33.",
+    "challenge": "Qual seria uma faixa plausível para 198×51 antes de fazer a conta?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-003-04",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-003",
+    "topic": "Estimativas e checagem da plausibilidade",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Foram registrados 203 pacotes de 48 folhas. Um relatório indicou aproximadamente 974 folhas. Qual avaliação identifica o erro?",
+    "options": [
+      "O relatório está adequado porque 203≈200.",
+      "O valor deveria ficar perto de 10.000 folhas.",
+      "O valor deveria ficar perto de 1.000.000 de folhas.",
+      "Aproximar é impossível sem multiplicação exata."
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Falta considerar que cada pacote possui dezenas de folhas.",
+      "Correta: Estimando 203≈200 e 48≈50, o total deve ficar próximo de 200×50=10.000 folhas; o exato é 9.744.",
+      "Incorreta: Milhões exigiriam milhares de folhas por pacote, o que não foi dado.",
+      "Incorreta: Uma estimativa válida pode ser feita sem obter o produto exato primeiro."
+    ],
+    "explanation": "Estimando 203≈200 e 48≈50, o total deve ficar próximo de 200×50=10.000 folhas; o exato é 9.744.",
+    "concept": "Estimar significa substituir valores por números próximos e convenientes, mantendo a escala. A resposta exata deve ser confirmada quando solicitada.",
+    "trap": "Usar apenas um dos fatores ou deslocar a vírgula na ordem de grandeza.",
+    "examTip": "Use limites para descartar alternativas distantes sem perder de vista os valores exatos e as unidades.",
+    "newExample": "Se 150 caixas contêm 62 unidades, estime 150×60≈9.000.",
+    "challenge": "Calcule exatamente 203×48 e informe o desvio em relação à estimativa de 10.000.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-004-01",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-004",
+    "topic": "Tradução de enunciados em operações",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A frase “o dobro da soma de um número x com 3” é representada por 2x+3.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O enunciado exige multiplicar por dois também o número 3, usando 2(x+3).",
+      "Correta: O dobro recai sobre toda a soma: 2(x+3)=2x+6. A expressão 2x+3 duplica apenas x."
+    ],
+    "explanation": "O dobro recai sobre toda a soma: 2(x+3)=2x+6. A expressão 2x+3 duplica apenas x.",
+    "concept": "Expressões como dobro, metade, diferença e restante indicam operações; parênteses delimitam a parte do enunciado sobre a qual a operação age.",
+    "trap": "Aplicar “dobro” apenas a uma parcela quando a frase indica uma soma inteira.",
+    "examTip": "Sublinhe o alvo de “dobro”, “metade” e “restante” e use parênteses quando a operação envolve uma expressão inteira.",
+    "newExample": "O triplo de (x−2) é 3(x−2)=3x−6.",
+    "challenge": "Escreva a diferença entre “a metade da soma” e “a soma da metade”.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-004-02",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-004",
+    "topic": "Tradução de enunciados em operações",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Se n é uma quantidade, “cinco unidades a menos que o triplo de n” corresponde a ___; para n=7, vale ___.",
+    "options": [
+      "3(n−5) e 6",
+      "3n−5 e 16",
+      "5−3n e −16",
+      "3n+5 e 26"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 3(n−5) representa o triplo da diferença n−5.",
+      "Correta: O triplo é 3n; reduzir cinco unidades produz 3n−5. Com n=7, obtemos 21−5=16.",
+      "Incorreta: 5−3n inverte o sentido da expressão “a menos que o triplo”.",
+      "Incorreta: 3n+5 soma cinco unidades em vez de retirá-las."
+    ],
+    "explanation": "O triplo é 3n; reduzir cinco unidades produz 3n−5. Com n=7, obtemos 21−5=16.",
+    "concept": "Expressões como dobro, metade, diferença e restante indicam operações; parênteses delimitam a parte do enunciado sobre a qual a operação age.",
+    "trap": "Trocar a ordem de subtração ou a abrangência dos parênteses.",
+    "examTip": "Sublinhe o alvo de “dobro”, “metade” e “restante” e use parênteses quando a operação envolve uma expressão inteira.",
+    "newExample": "Para n=9, o dobro diminuído de três é 2×9−3=15.",
+    "challenge": "Qual seria a expressão se a frase dissesse “o triplo do número diminuído de cinco”?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-004-03",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-004",
+    "topic": "Tradução de enunciados em operações",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Com n=12, julgue: I. A metade do restante após retirar 4 é (n−4)/2=4. II. O triplo da diferença n−2 vale 3n−2=34. III. n−(3+2)=7. Quais estão corretas?",
+    "options": [
+      "Somente I",
+      "Somente II e III",
+      "Somente I e III",
+      "I, II e III"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: A afirmativa III também é verdadeira.",
+      "Incorreta: A II erra por não distribuir o fator 3 sobre a diferença.",
+      "Correta: I é verdadeira: (12−4)/2=4. II é falsa: o triplo de (12−2) é 30, não 34. III é verdadeira: 12−5=7.",
+      "Incorreta: A II é falsa porque 3(n−2)=30."
+    ],
+    "explanation": "I é verdadeira: (12−4)/2=4. II é falsa: o triplo de (12−2) é 30, não 34. III é verdadeira: 12−5=7.",
+    "concept": "Expressões como dobro, metade, diferença e restante indicam operações; parênteses delimitam a parte do enunciado sobre a qual a operação age.",
+    "trap": "Escrever 3(n−2) como 3n−2, sem distribuir o fator 3.",
+    "examTip": "Sublinhe o alvo de “dobro”, “metade” e “restante” e use parênteses quando a operação envolve uma expressão inteira.",
+    "newExample": "Com n=8, 2(n+1)=18, enquanto 2n+1=17.",
+    "challenge": "Explique por que metade do restante não equivale ao restante da metade.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-004-04",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-004",
+    "topic": "Tradução de enunciados em operações",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma biblioteca tem 72 livros. Separa 12 para reparo e distribui 1/3 dos restantes para uma sala. Quantos livros vão para a sala?",
+    "options": [
+      "24",
+      "20",
+      "28",
+      "60"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 24 corresponde a um terço do estoque inicial, ignorando os 12 livros retirados.",
+      "Correta: Os livros disponíveis após o reparo são 72−12=60. A terça parte dos restantes é 60÷3=20 livros.",
+      "Incorreta: 28 resulta de uma distribuição que não respeita o “restante” de 60.",
+      "Incorreta: 60 é o estoque restante, não a fração que vai à sala."
+    ],
+    "explanation": "Os livros disponíveis após o reparo são 72−12=60. A terça parte dos restantes é 60÷3=20 livros.",
+    "concept": "Expressões como dobro, metade, diferença e restante indicam operações; parênteses delimitam a parte do enunciado sobre a qual a operação age.",
+    "trap": "Aplicar a fração sobre a quantidade inicial quando o enunciado pede o restante.",
+    "examTip": "Sublinhe o alvo de “dobro”, “metade” e “restante” e use parênteses quando a operação envolve uma expressão inteira.",
+    "newExample": "Com 90 itens, retiro 30 e destino metade do restante: 30 itens.",
+    "challenge": "Se 1/4 do restante fosse destinado à sala, quantos livros seriam distribuídos?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-005-01",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-005",
+    "topic": "Problemas aritméticos contextualizados",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Um estoque de 100 unidades, após receber 4 pacotes de 10 e entregar 35 unidades, termina com 105 unidades.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O recebimento acrescenta 4×10=40; a entrega subtrai 35. Assim, 100+40−35=105 unidades.",
+      "Incorreta: O estoque aumenta quarenta e diminui trinta e cinco; o saldo líquido é +5."
+    ],
+    "explanation": "O recebimento acrescenta 4×10=40; a entrega subtrai 35. Assim, 100+40−35=105 unidades.",
+    "concept": "Operações aritméticas representam adição de entradas, subtração de saídas, multiplicação de grupos iguais e divisão de repartições.",
+    "trap": "Somar entregas ao estoque em vez de subtraí-las.",
+    "examTip": "A banca pode misturar unidades e movimentos; traduza cada verbo e teste a consistência do saldo final.",
+    "newExample": "50 unidades, entrada de 2×6 e saída de 8 resultam em 54.",
+    "challenge": "Qual seria o saldo se a entrega fosse de 45, em vez de 35 unidades?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-005-02",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-005",
+    "topic": "Problemas aritméticos contextualizados",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Um setor tinha 180 pastas, recebeu 4 pacotes de 25 e entregou 3 caixas de 40. Qual é o saldo?",
+    "options": [
+      "100 pastas",
+      "160 pastas",
+      "200 pastas",
+      "280 pastas"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 100 conta apenas as pastas recebidas, não o saldo completo.",
+      "Correta: O saldo é 180+4×25−3×40=180+100−120=160 pastas.",
+      "Incorreta: 200 ignora ou calcula incorretamente a saída de 120 pastas.",
+      "Incorreta: 280 soma o recebimento ao início, mas não subtrai a entrega."
+    ],
+    "explanation": "O saldo é 180+4×25−3×40=180+100−120=160 pastas.",
+    "concept": "Operações aritméticas representam adição de entradas, subtração de saídas, multiplicação de grupos iguais e divisão de repartições.",
+    "trap": "Omitir a saída ou confundir quantidade por pacote com quantidade total.",
+    "examTip": "A banca pode misturar unidades e movimentos; traduza cada verbo e teste a consistência do saldo final.",
+    "newExample": "20 itens +3×10 recebidos −2×5 entregues =40 itens.",
+    "challenge": "Se fossem entregues mais 25 pastas, qual seria o saldo?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-005-03",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-005",
+    "topic": "Problemas aritméticos contextualizados",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe os movimentos ao cálculo: 1. Receber 3 pacotes de 12. 2. Retirar 40 do estoque de 95. 3. Distribuir igualmente 84 itens entre 7 setores. Cálculos: (a) 95−40; (b) 84÷7; (c) 3×12.",
+    "options": [
+      "1-a, 2-c, 3-b",
+      "1-c, 2-a, 3-b",
+      "1-b, 2-a, 3-c",
+      "1-c, 2-b, 3-a"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Recebimento não é subtração, e retirada não multiplica pacotes.",
+      "Correta: Receber pacotes iguais corresponde a 3×12; retirar itens usa 95−40; distribuir igualmente exige 84÷7. A associação é 1-c, 2-a, 3-b.",
+      "Incorreta: A distribuição igual usa divisão, não multiplicação.",
+      "Incorreta: Retirar 40 de 95 é uma subtração; distribuir 84 por 7 requer divisão."
+    ],
+    "explanation": "Receber pacotes iguais corresponde a 3×12; retirar itens usa 95−40; distribuir igualmente exige 84÷7. A associação é 1-c, 2-a, 3-b.",
+    "concept": "Operações aritméticas representam adição de entradas, subtração de saídas, multiplicação de grupos iguais e divisão de repartições.",
+    "trap": "Reconhecer verbos isolados sem interpretar as quantidades a que se referem.",
+    "examTip": "A banca pode misturar unidades e movimentos; traduza cada verbo e teste a consistência do saldo final.",
+    "newExample": "Quatro caixas com seis itens totalizam 4×6=24.",
+    "challenge": "Escreva uma situação diferente que exija exatamente 72÷9.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-05-005-04",
+    "moduleId": "MAT-05",
+    "subtopicId": "MAT-05-005",
+    "topic": "Problemas aritméticos contextualizados",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma unidade tem 276 processos. Arquiva 4 lotes de 38 e recebe 3 lotes de 24. Depois reparte igualmente o saldo entre 7 servidores. Quantos processos cabem a cada servidor?",
+    "options": [
+      "28",
+      "56",
+      "35",
+      "49"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Arquivou 4×38=152, restando 124. Recebeu 3×24=72, totalizando 196. Dividindo 196 por 7, cada servidor recebe 28 processos.",
+      "Incorreta: 56 resulta de um erro de divisão ou de contagem de servidores.",
+      "Incorreta: 35 não é a divisão exata de 196 por sete.",
+      "Incorreta: 49 seria o resultado de repartir 196 por quatro, não por sete."
+    ],
+    "explanation": "Arquivou 4×38=152, restando 124. Recebeu 3×24=72, totalizando 196. Dividindo 196 por 7, cada servidor recebe 28 processos.",
+    "concept": "Operações aritméticas representam adição de entradas, subtração de saídas, multiplicação de grupos iguais e divisão de repartições.",
+    "trap": "Distribuir antes de terminar os recebimentos e arquivamentos, alterando o saldo.",
+    "examTip": "A banca pode misturar unidades e movimentos; traduza cada verbo e teste a consistência do saldo final.",
+    "newExample": "100 itens menos 20 mais 40, para seis pessoas, dá 20 por pessoa.",
+    "challenge": "Se o saldo de 196 fosse dividido entre 8 servidores, quantos caberiam a cada um?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-001-01",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-001",
+    "topic": "Razão entre grandezas e taxas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Uma equipe que conclui 48 processos em 4 horas tem taxa média de 12 processos por hora.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A taxa média é a quantidade pelo tempo: 48÷4=12 processos por hora, com a unidade identificada corretamente.",
+      "Incorreta: Dividindo 48 por 4, obtém-se 12 processos/hora, não um valor diferente."
+    ],
+    "explanation": "A taxa média é a quantidade pelo tempo: 48÷4=12 processos por hora, com a unidade identificada corretamente.",
+    "concept": "Razão é quociente a/b com b≠0; taxa relaciona grandezas com unidades distintas, como km/h, R$/kg e páginas/minuto.",
+    "trap": "Inverter a ordem da razão, confundindo processos por hora com horas por processo.",
+    "examTip": "Confirme a unidade resultante da divisão e converta minutos em horas antes de comparar velocidades ou produtividades.",
+    "newExample": "75 documentos em 5 horas representam 15 documentos por hora.",
+    "challenge": "Quantos documentos seriam concluídos em 6 horas mantendo 12 por hora?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-001-02",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-001",
+    "topic": "Razão entre grandezas e taxas",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Uma pessoa percorre 150 km em 3 horas. Qual é sua velocidade média?",
+    "options": [
+      "450 km/h",
+      "50 km/h",
+      "53 km/h",
+      "0,02 km/h"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 450 resulta de multiplicar, quando a taxa exige divisão.",
+      "Correta: Velocidade média é distância dividida pelo tempo: 150 km÷3 h=50 km/h, sem alterar as unidades.",
+      "Incorreta: 53 não corresponde à divisão de 150 por 3.",
+      "Incorreta: 0,02 inverte a razão e não representa quilômetros por hora."
+    ],
+    "explanation": "Velocidade média é distância dividida pelo tempo: 150 km÷3 h=50 km/h, sem alterar as unidades.",
+    "concept": "Razão é quociente a/b com b≠0; taxa relaciona grandezas com unidades distintas, como km/h, R$/kg e páginas/minuto.",
+    "trap": "Escrever a taxa invertida ou sem a unidade correspondente.",
+    "examTip": "Confirme a unidade resultante da divisão e converta minutos em horas antes de comparar velocidades ou produtividades.",
+    "newExample": "120 km em 2 h equivalem a 60 km/h.",
+    "challenge": "Na mesma velocidade média, quantos quilômetros percorreria em 4,5 horas?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-001-03",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-001",
+    "topic": "Razão entre grandezas e taxas",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe: 1. 180 páginas em 3 h. 2. R$ 84 por 7 kg. 3. 90 km em 1,5 h. Taxas: (a) 12 R$/kg; (b) 60 páginas/h; (c) 60 km/h.",
+    "options": [
+      "1-b, 2-a, 3-c",
+      "1-a, 2-b, 3-c",
+      "1-c, 2-a, 3-b",
+      "1-b, 2-c, 3-a"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: 180÷3=60 páginas/h; 84÷7=12 R$/kg; 90÷1,5=60 km/h. A sequência correta é 1-b, 2-a, 3-c.",
+      "Incorreta: As dimensões e os valores de 1 e 2 foram trocados indevidamente.",
+      "Incorreta: Página por hora não pode ser identificada como quilômetro por hora.",
+      "Incorreta: Preço por quilograma não é velocidade, e as unidades são incompatíveis."
+    ],
+    "explanation": "180÷3=60 páginas/h; 84÷7=12 R$/kg; 90÷1,5=60 km/h. A sequência correta é 1-b, 2-a, 3-c.",
+    "concept": "Razão é quociente a/b com b≠0; taxa relaciona grandezas com unidades distintas, como km/h, R$/kg e páginas/minuto.",
+    "trap": "Olhar apenas o número 60 e desconsiderar as unidades distintas.",
+    "examTip": "Confirme a unidade resultante da divisão e converta minutos em horas antes de comparar velocidades ou produtividades.",
+    "newExample": "300 palavras em 5 minutos dão 60 palavras/minuto.",
+    "challenge": "Se a taxa 3 fosse expressa em metros por segundo, qual conversão seria necessária?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-001-04",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-001",
+    "topic": "Razão entre grandezas e taxas",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um atendente resolve 27 solicitações em 45 minutos, mantendo ritmo constante. Quantas solicitações faria em 2 horas?",
+    "options": [
+      "54",
+      "60",
+      "72",
+      "81"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 54 duplica 27, mas o período final é maior que o dobro de 45 minutos.",
+      "Incorreta: 60 não decorre da taxa de 36 por hora.",
+      "Correta: 45 minutos correspondem a 3/4 de hora. A taxa é 27÷0,75=36 solicitações por hora. Em 2 horas são 72.",
+      "Incorreta: 81 seria o triplo de 27, mas 2 horas não são três períodos de 45 minutos."
+    ],
+    "explanation": "45 minutos correspondem a 3/4 de hora. A taxa é 27÷0,75=36 solicitações por hora. Em 2 horas são 72.",
+    "concept": "Razão é quociente a/b com b≠0; taxa relaciona grandezas com unidades distintas, como km/h, R$/kg e páginas/minuto.",
+    "trap": "Misturar minutos e horas sem convertê-los antes de calcular a taxa.",
+    "examTip": "Confirme a unidade resultante da divisão e converta minutos em horas antes de comparar velocidades ou produtividades.",
+    "newExample": "15 pedidos em 30 minutos correspondem a 30 pedidos por hora.",
+    "challenge": "Quantas solicitações faria em 1 hora e 15 minutos, à mesma taxa?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-002-01",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-002",
+    "topic": "Proporções e propriedade fundamental",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "As razões 4/6 e 10/15 são proporcionais porque 4×15 = 6×10.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Os dois produtos cruzados são 60, comprovando 4/6=10/15; os denominadores são diferentes de zero.",
+      "Incorreta: Os produtos cruzados são iguais a 60 e as duas razões equivalem a 2/3."
+    ],
+    "explanation": "Os dois produtos cruzados são 60, comprovando 4/6=10/15; os denominadores são diferentes de zero.",
+    "concept": "Se a/b=c/d, com b e d não nulos, então a×d=b×c. A igualdade cruzada permite encontrar o termo desconhecido.",
+    "trap": "Confundir igualdade de razões com igualdade de numeradores separados.",
+    "examTip": "Em provas, uma proporção escrita com razões invertidas pode parecer semelhante: confira que cada linha compara as mesmas grandezas.",
+    "newExample": "2/3=8/12, pois 2×12=3×8=24.",
+    "challenge": "As razões 7/10 e 21/30 são equivalentes? Justifique por duas estratégias.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-002-02",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-002",
+    "topic": "Proporções e propriedade fundamental",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Na proporção 5/8=x/24, temos x=___. Logo, 5/8 equivale a ___/24.",
+    "options": [
+      "12 e 12",
+      "15 e 15",
+      "18 e 18",
+      "20 e 20"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 12/24 equivale a 1/2, não a 5/8.",
+      "Correta: Multiplicação cruzada: 5×24=8x. Portanto 120=8x e x=15; 5/8=15/24.",
+      "Incorreta: 18/24 equivale a 3/4, não a 5/8.",
+      "Incorreta: 20/24 equivale a 5/6, não a 5/8."
+    ],
+    "explanation": "Multiplicação cruzada: 5×24=8x. Portanto 120=8x e x=15; 5/8=15/24.",
+    "concept": "Se a/b=c/d, com b e d não nulos, então a×d=b×c. A igualdade cruzada permite encontrar o termo desconhecido.",
+    "trap": "Multiplicar o numerador por um fator diferente do aplicado ao denominador.",
+    "examTip": "Em provas, uma proporção escrita com razões invertidas pode parecer semelhante: confira que cada linha compara as mesmas grandezas.",
+    "newExample": "3/7=9/21: numerador e denominador multiplicados por três.",
+    "challenge": "Resolva 9/12=x/20 e confirme a resposta por simplificação.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-002-03",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-002",
+    "topic": "Proporções e propriedade fundamental",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue: I. 9/12=3/4. II. Se 3/7=x/28, então x=12. III. 6/10=8/15. Qual sequência?",
+    "options": [
+      "V, F, V",
+      "F, V, F",
+      "V, V, F",
+      "V, V, V"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: II é verdadeira, pois 28=7×4 e x=3×4=12; III é falsa.",
+      "Incorreta: I também é verdadeira, e III permanece falsa.",
+      "Correta: I é verdadeira: 9/12 simplifica para 3/4. II é verdadeira: 3×28=7x, x=12. III é falsa: 6×15=90, mas 10×8=80.",
+      "Incorreta: III é falsa: os produtos cruzados são 90 e 80."
+    ],
+    "explanation": "I é verdadeira: 9/12 simplifica para 3/4. II é verdadeira: 3×28=7x, x=12. III é falsa: 6×15=90, mas 10×8=80.",
+    "concept": "Se a/b=c/d, com b e d não nulos, então a×d=b×c. A igualdade cruzada permite encontrar o termo desconhecido.",
+    "trap": "Declarar proporção apenas porque as frações possuem números parecidos.",
+    "examTip": "Em provas, uma proporção escrita com razões invertidas pode parecer semelhante: confira que cada linha compara as mesmas grandezas.",
+    "newExample": "4/9=12/27 porque a segunda fração é o triplo da primeira em numerador e denominador.",
+    "challenge": "Determine y em 7/12=y/36, verificando os produtos cruzados.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-002-04",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-002",
+    "topic": "Proporções e propriedade fundamental",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Para manter a mesma proporção entre etiquetas azuis e brancas, uma equipe utiliza 7 etiquetas azuis para 12 brancas. Se usar 35 azuis, quantas brancas precisará?",
+    "options": [
+      "42",
+      "48",
+      "60",
+      "84"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 42 não preserva a razão inicial de 7 para 12.",
+      "Incorreta: 48 é quatro vezes 12, mas o fator de escala é cinco.",
+      "Correta: A razão azul/branca é 7/12. Para 35 azuis, o fator é 35/7=5; brancas=12×5=60.",
+      "Incorreta: 84 supera o valor correto por não usar o fator de cinco."
+    ],
+    "explanation": "A razão azul/branca é 7/12. Para 35 azuis, o fator é 35/7=5; brancas=12×5=60.",
+    "concept": "Se a/b=c/d, com b e d não nulos, então a×d=b×c. A igualdade cruzada permite encontrar o termo desconhecido.",
+    "trap": "Multiplicar as quantidades de cada cor por fatores diferentes.",
+    "examTip": "Em provas, uma proporção escrita com razões invertidas pode parecer semelhante: confira que cada linha compara as mesmas grandezas.",
+    "newExample": "Se 4 envelopes vermelhos acompanham 9 verdes, 12 vermelhos exigem 27 verdes.",
+    "challenge": "Quantas azuis seriam necessárias para acompanhar 96 etiquetas brancas?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-003-01",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-003",
+    "topic": "Grandezas diretamente proporcionais",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Se o preço unitário permanece fixo, dobrar a quantidade de um produto dobra o preço total.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Com preço unitário p constante, o total é T=p×q. Se q dobra, T também dobra; trata-se de proporção direta.",
+      "Incorreta: Sem taxa fixa ou desconto, o total é quantidade vezes preço unitário; dobrá-la dobra o total."
+    ],
+    "explanation": "Com preço unitário p constante, o total é T=p×q. Se q dobra, T também dobra; trata-se de proporção direta.",
+    "concept": "Grandezas diretamente proporcionais satisfazem y=kx, com k constante. Ao multiplicar x por c, y é multiplicado pelo mesmo c.",
+    "trap": "Aplicar regra de proporção direta quando existe taxa fixa ou desconto variável.",
+    "examTip": "Procure expressões como “mesmo preço unitário”, “ritmo constante”, “sem taxa fixa” ou “sem desconto” antes de assumir proporcionalidade.",
+    "newExample": "Se dois livros custam R$ 30, quatro custam R$ 60 com preço constante.",
+    "challenge": "O que mudaria se houvesse uma taxa de entrega fixa de R$ 10?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-003-02",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-003",
+    "topic": "Grandezas diretamente proporcionais",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Quatro cadernos custam R$ 28. Quanto custam sete cadernos ao mesmo preço unitário?",
+    "options": [
+      "R$ 42",
+      "R$ 49",
+      "R$ 56",
+      "R$ 196"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: R$ 42 equivale a seis cadernos, não sete.",
+      "Correta: O valor por caderno é 28÷4=R$ 7. Logo, sete cadernos custam 7×7=R$ 49.",
+      "Incorreta: R$ 56 corresponde a oito cadernos nesse preço unitário.",
+      "Incorreta: R$ 196 multiplica totais sem encontrar o custo por unidade."
+    ],
+    "explanation": "O valor por caderno é 28÷4=R$ 7. Logo, sete cadernos custam 7×7=R$ 49.",
+    "concept": "Grandezas diretamente proporcionais satisfazem y=kx, com k constante. Ao multiplicar x por c, y é multiplicado pelo mesmo c.",
+    "trap": "Multiplicar valores totais sem identificar a taxa unitária.",
+    "examTip": "Procure expressões como “mesmo preço unitário”, “ritmo constante”, “sem taxa fixa” ou “sem desconto” antes de assumir proporcionalidade.",
+    "newExample": "Três unidades a R$ 9 cada custam R$ 27.",
+    "challenge": "Quanto custariam 11 cadernos na mesma condição?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-003-03",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-003",
+    "topic": "Grandezas diretamente proporcionais",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Considere: I. Se 3 kg custam R$ 24 e 6 kg custam R$ 48, há taxa unitária constante. II. Se uma taxa fixa de R$ 12 é acrescida ao preço por km, o total é diretamente proporcional à distância. III. A 15 documentos/h, a produção em 4 h é 60 documentos. Quais são verdadeiras?",
+    "options": [
+      "Somente I e II",
+      "Somente I e III",
+      "Somente II e III",
+      "I, II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: II é falsa porque a parcela fixa impede T=k×distância.",
+      "Correta: I é verdadeira: 24/3=48/6=8 reais/kg. II é falsa: a taxa fixa quebra a razão constante entre total e distância. III é verdadeira: 15×4=60.",
+      "Incorreta: II é falsa e I é verdadeira, independentemente da tarifa de deslocamento.",
+      "Incorreta: Como II é falsa, não podem ser todas verdadeiras."
+    ],
+    "explanation": "I é verdadeira: 24/3=48/6=8 reais/kg. II é falsa: a taxa fixa quebra a razão constante entre total e distância. III é verdadeira: 15×4=60.",
+    "concept": "Grandezas diretamente proporcionais satisfazem y=kx, com k constante. Ao multiplicar x por c, y é multiplicado pelo mesmo c.",
+    "trap": "Supor que duas grandezas crescentes são necessariamente diretamente proporcionais.",
+    "examTip": "Procure expressões como “mesmo preço unitário”, “ritmo constante”, “sem taxa fixa” ou “sem desconto” antes de assumir proporcionalidade.",
+    "newExample": "Uma corrida com R$ 5 fixos mais R$ 2/km custa R$ 5 mesmo com zero km.",
+    "challenge": "Construa duas linhas de uma tabela de custo com tarifa fixa e mostre a razão variável.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-003-04",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-003",
+    "topic": "Grandezas diretamente proporcionais",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma equipe arquiva 96 documentos em 4 horas, com produtividade constante. Outra tarefa exige 210 documentos no mesmo ritmo. Quantas horas e minutos serão necessários?",
+    "options": [
+      "8 h 15 min",
+      "8 h 30 min",
+      "8 h 45 min",
+      "9 h"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 8 h 15 min corresponderiam a 198 documentos, com taxa de 24 por hora.",
+      "Incorreta: 8 h 30 min corresponderiam a 204 documentos.",
+      "Correta: A taxa é 96÷4=24 documentos/h. Para 210 documentos: 210÷24=8,75 h, isto é, 8 horas e 45 minutos.",
+      "Incorreta: 9 h corresponderiam a 216 documentos, mais do que a tarefa exige."
+    ],
+    "explanation": "A taxa é 96÷4=24 documentos/h. Para 210 documentos: 210÷24=8,75 h, isto é, 8 horas e 45 minutos.",
+    "concept": "Grandezas diretamente proporcionais satisfazem y=kx, com k constante. Ao multiplicar x por c, y é multiplicado pelo mesmo c.",
+    "trap": "Interpretar 0,75 hora como 75 minutos; uma hora contém 60 minutos.",
+    "examTip": "Procure expressões como “mesmo preço unitário”, “ritmo constante”, “sem taxa fixa” ou “sem desconto” antes de assumir proporcionalidade.",
+    "newExample": "A taxa de 30 páginas/h exige 2,5 horas para 75 páginas.",
+    "challenge": "Quantos documentos seriam arquivados em 7h30min mantendo o mesmo ritmo?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-004-01",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-004",
+    "topic": "Grandezas inversamente proporcionais",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Se a tarefa e a produtividade individual são fixas, dobrar o número de trabalhadores reduz o prazo à metade.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O produto trabalhadores×tempo mantém-se constante; duplicar trabalhadores divide o tempo por dois.",
+      "Incorreta: Uma tarefa constante exige a mesma quantidade total de trabalhador-horas; o prazo cai pela metade."
+    ],
+    "explanation": "O produto trabalhadores×tempo mantém-se constante; duplicar trabalhadores divide o tempo por dois.",
+    "concept": "Em uma tarefa fixa com mesmo rendimento por pessoa, n×t=k. Se o número de trabalhadores aumenta por fator c, o tempo diminui por esse fator.",
+    "trap": "Inverter o raciocínio e tratar trabalhadores e prazo como grandezas diretamente proporcionais.",
+    "examTip": "Verifique se o produto das grandezas é constante e se o total de trabalho permanece fixo.",
+    "newExample": "Três trabalhadores em 10 dias equivalem a seis em 5 dias, sob as mesmas hipóteses.",
+    "challenge": "Se o rendimento de cada trabalhador cair, ainda será válida essa conclusão?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-004-02",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-004",
+    "topic": "Grandezas inversamente proporcionais",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Quatro trabalhadores executam uma tarefa em 12 dias, com produtividade igual. Quantos dias levam seis trabalhadores?",
+    "options": [
+      "6",
+      "8",
+      "18",
+      "24"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 6 dias corresponderiam a 36 trabalhador-dias, abaixo do necessário.",
+      "Correta: Trabalho total constante: 4×12=48 trabalhador-dias. Com 6 trabalhadores: 48÷6=8 dias.",
+      "Incorreta: 18 dias aumentaria o tempo, contrariando a relação inversa.",
+      "Incorreta: 24 dias dobraria o prazo, quando a equipe cresceu."
+    ],
+    "explanation": "Trabalho total constante: 4×12=48 trabalhador-dias. Com 6 trabalhadores: 48÷6=8 dias.",
+    "concept": "Em uma tarefa fixa com mesmo rendimento por pessoa, n×t=k. Se o número de trabalhadores aumenta por fator c, o tempo diminui por esse fator.",
+    "trap": "Usar proporção direta entre trabalhadores e tempo de conclusão.",
+    "examTip": "Verifique se o produto das grandezas é constante e se o total de trabalho permanece fixo.",
+    "newExample": "Oito trabalhadores em 3 dias realizam 24 trabalhador-dias.",
+    "challenge": "Quantos dias levariam três trabalhadores com o mesmo rendimento?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-004-03",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-004",
+    "topic": "Grandezas inversamente proporcionais",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue, com tarefas fixas e produtividades constantes: I. 4 máquinas em 9 h equivalem a 6 máquinas em 6 h. II. 5 pessoas em 8 dias equivalem a 10 pessoas em 16 dias. III. Dobrar a velocidade num trajeto fixo reduz o tempo pela metade. Sequência?",
+    "options": [
+      "F, F, V",
+      "V, V, F",
+      "V, F, V",
+      "F, V, V"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: I é verdadeira porque ambos os produtos valem 36.",
+      "Incorreta: II é falsa e III é verdadeira.",
+      "Correta: I é verdadeira: 4×9=6×6=36. II é falsa: 5×8=40, mas 10×16=160. III é verdadeira, pois tempo=distância/velocidade.",
+      "Incorreta: I é verdadeira e II é falsa."
+    ],
+    "explanation": "I é verdadeira: 4×9=6×6=36. II é falsa: 5×8=40, mas 10×16=160. III é verdadeira, pois tempo=distância/velocidade.",
+    "concept": "Em uma tarefa fixa com mesmo rendimento por pessoa, n×t=k. Se o número de trabalhadores aumenta por fator c, o tempo diminui por esse fator.",
+    "trap": "Aplicar igualdade de razões onde o correto é manter o produto constante.",
+    "examTip": "Verifique se o produto das grandezas é constante e se o total de trabalho permanece fixo.",
+    "newExample": "A 60 km/h, 120 km levam 2 h; a 120 km/h, levam 1 h.",
+    "challenge": "Quanto tempo a mesma tarefa exigiria com 12 máquinas, se 4 máquinas usam 9 horas?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-004-04",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-004",
+    "topic": "Grandezas inversamente proporcionais",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um lote é produzido por 8 máquinas idênticas em 15 horas. Após um reforço, 12 máquinas idênticas ficam disponíveis desde o início da tarefa. Qual será o tempo estimado?",
+    "options": [
+      "7 h 30 min",
+      "10 h",
+      "18 h",
+      "22 h 30 min"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 7h30min forneceriam apenas 90 máquina-horas, insuficientes.",
+      "Correta: A quantidade de trabalho é 8×15=120 máquina-horas. Com 12 máquinas, tempo=120÷12=10 horas.",
+      "Incorreta: 18 horas representariam 216 máquina-horas, trabalho excessivo.",
+      "Incorreta: 22h30min aumentaria o prazo apesar do reforço de máquinas."
+    ],
+    "explanation": "A quantidade de trabalho é 8×15=120 máquina-horas. Com 12 máquinas, tempo=120÷12=10 horas.",
+    "concept": "Em uma tarefa fixa com mesmo rendimento por pessoa, n×t=k. Se o número de trabalhadores aumenta por fator c, o tempo diminui por esse fator.",
+    "trap": "Calcular sobre o prazo original sem preservar a quantidade total de trabalho.",
+    "examTip": "Verifique se o produto das grandezas é constante e se o total de trabalho permanece fixo.",
+    "newExample": "Se seis máquinas levam 8 horas, doze levam 4 horas na mesma tarefa.",
+    "challenge": "E se apenas 10 máquinas estivessem disponíveis desde o início: qual seria o prazo?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-005-01",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-005",
+    "topic": "Divisão em partes proporcionais",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Dividir R$ 600 diretamente na razão 2:3 resulta em parcelas de R$ 240 e R$ 360.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Os pesos somam 5. Cada unidade vale 600÷5=120; as partes são 2×120=240 e 3×120=360 reais.",
+      "Incorreta: Os valores somam R$ 600 e a razão 240:360 simplifica para 2:3."
+    ],
+    "explanation": "Os pesos somam 5. Cada unidade vale 600÷5=120; as partes são 2×120=240 e 3×120=360 reais.",
+    "concept": "Divisão direta em pesos a,b,c: as partes são T·a/S, T·b/S, T·c/S, com S=a+b+c. Divisão inversa usa os recíprocos dos pesos.",
+    "trap": "Dividir o total por um peso individual em vez de pela soma dos pesos.",
+    "examTip": "Primeiro determine se o enunciado pede divisão direta ou inversa; faça sempre a conferência da soma dos valores.",
+    "newExample": "R$ 500 na razão 1:4 gera R$ 100 e R$ 400.",
+    "challenge": "Divida R$ 750 diretamente na proporção 2:3.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-005-02",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-005",
+    "topic": "Divisão em partes proporcionais",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Um prêmio de R$ 900 será dividido diretamente na razão 1:2:3. Qual é a maior parcela?",
+    "options": [
+      "R$ 150",
+      "R$ 300",
+      "R$ 450",
+      "R$ 600"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: R$ 150 é a menor parte, correspondente ao peso um.",
+      "Incorreta: R$ 300 é a parte intermediária, correspondente ao peso dois.",
+      "Correta: A soma dos pesos é 1+2+3=6. Cada unidade vale R$ 900÷6=R$ 150; a maior parte vale 3×150=R$ 450.",
+      "Incorreta: R$ 600 não preserva a soma das três parcelas proporcionalmente."
+    ],
+    "explanation": "A soma dos pesos é 1+2+3=6. Cada unidade vale R$ 900÷6=R$ 150; a maior parte vale 3×150=R$ 450.",
+    "concept": "Divisão direta em pesos a,b,c: as partes são T·a/S, T·b/S, T·c/S, com S=a+b+c. Divisão inversa usa os recíprocos dos pesos.",
+    "trap": "Escolher a segunda parcela por confundir peso com ordem das pessoas.",
+    "examTip": "Primeiro determine se o enunciado pede divisão direta ou inversa; faça sempre a conferência da soma dos valores.",
+    "newExample": "R$ 480 na razão 1:3 gera R$ 120 e R$ 360.",
+    "challenge": "Determine também as duas outras parcelas desse prêmio de R$ 900.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-005-03",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-005",
+    "topic": "Divisão em partes proporcionais",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Sobre dividir 840: I. Na razão direta 2:5, as partes são 240 e 600. II. Inversamente a 2 e 4, as partes são 560 e 280. III. Diretamente a 3 e 4, a maior parte é 480. Quais são verdadeiras?",
+    "options": [
+      "Somente I e II",
+      "Somente I e III",
+      "Somente II e III",
+      "I, II e III"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: III também é correta: a maior parcela da razão 3:4 vale 480.",
+      "Incorreta: II também é correta, pois dividir inversamente a 2 e 4 equivale à razão direta 2:1.",
+      "Incorreta: I é correta, pois 240+600=840 e as parcelas respeitam a razão 2:5.",
+      "Correta: I: 840×2/7=240 e 840×5/7=600. II: pesos inversos 1/2:1/4=2:1; partes 560 e 280. III: 840×4/7=480. Todas são verdadeiras."
+    ],
+    "explanation": "I: 840×2/7=240 e 840×5/7=600. II: pesos inversos 1/2:1/4=2:1; partes 560 e 280. III: 840×4/7=480. Todas são verdadeiras.",
+    "concept": "Divisão direta em pesos a,b,c: as partes são T·a/S, T·b/S, T·c/S, com S=a+b+c. Divisão inversa usa os recíprocos dos pesos.",
+    "trap": "Divisão inversa usa o inverso dos pesos, não a mesma proporção direta.",
+    "examTip": "Primeiro determine se o enunciado pede divisão direta ou inversa; faça sempre a conferência da soma dos valores.",
+    "newExample": "R$ 300 inversamente a 1 e 2 dão R$ 200 e R$ 100.",
+    "challenge": "Refaça a assertiva II partindo dos pesos fracionários 1/2 e 1/4.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-06-005-04",
+    "moduleId": "MAT-06",
+    "subtopicId": "MAT-06-005",
+    "topic": "Divisão em partes proporcionais",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma gratificação de R$ 2.400 é dividida entre três equipes na razão direta 3:4:5. Quanto recebem a equipe com maior peso e a com menor peso, respectivamente?",
+    "options": [
+      "R$ 1.000 e R$ 600",
+      "R$ 800 e R$ 600",
+      "R$ 1.200 e R$ 400",
+      "R$ 500 e R$ 300"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A soma 3+4+5=12 dá R$ 200 por unidade. A maior parcela é 5×200=R$ 1.000; a menor é 3×200=R$ 600.",
+      "Incorreta: R$ 800 é a parcela intermediária, não a maior.",
+      "Incorreta: R$ 1.200 e R$ 400 não correspondem aos pesos 5 e 3.",
+      "Incorreta: R$ 500 e R$ 300 ignoram que cada peso representa R$ 200."
+    ],
+    "explanation": "A soma 3+4+5=12 dá R$ 200 por unidade. A maior parcela é 5×200=R$ 1.000; a menor é 3×200=R$ 600.",
+    "concept": "Divisão direta em pesos a,b,c: as partes são T·a/S, T·b/S, T·c/S, com S=a+b+c. Divisão inversa usa os recíprocos dos pesos.",
+    "trap": "Usar o maior peso como se fosse diretamente um valor monetário.",
+    "examTip": "Primeiro determine se o enunciado pede divisão direta ou inversa; faça sempre a conferência da soma dos valores.",
+    "newExample": "R$ 1.200 divididos 2:4:6 dão R$ 200, R$ 400 e R$ 600.",
+    "challenge": "Quanto recebe a equipe intermediária e qual é a soma das três parcelas?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }

@@ -1,4 +1,4 @@
-/** Aulas MAT: texto autoral por subtópico. Lotes D01+D02. */
+/** Conteúdo original MAT. Lotes D01 a D03; preservação dos IDs e gabaritos. */
 export const MAT_LESSONS = Object.freeze({
   "MAT-01-001": {
     "objective": "Classificar números nos conjuntos N, Z, Q e R, distinguindo os irracionais.",
@@ -199,5 +199,105 @@ export const MAT_LESSONS = Object.freeze({
     "summary": "Ciclos/simultaneidade → MMC. Kits/grupos idênticos máximos sem sobras → MDC. Confira se o resultado tem a propriedade adequada.",
     "reviewQuestion": "Uma prova pede o maior comprimento de fita que pode dividir exatamente segmentos de 72 cm e 120 cm. Usa MMC ou MDC e qual o valor?",
     "reviewAnswer": "MDC, pois o comprimento deve dividir ambos os segmentos. MDC(72,120)=24 cm."
+  },
+  "MAT-05-001": {
+    "objective": "Aplicar a hierarquia de operações e os símbolos de agrupamento sem alterar resultados.",
+    "concept": "Parênteses, colchetes e chaves determinam agrupamentos. Dentro de cada um, potências e raízes precedem multiplicação/divisão, que precedem adição/subtração.",
+    "explanation": "Resolva primeiro o agrupamento mais interno, depois potências e raízes; multiplicações e divisões possuem a mesma prioridade e devem ser feitas na ordem em que aparecem, da esquerda para a direita. Adições e subtrações também compartilham prioridade. Por exemplo, 24÷6×2 = 8, não 2, porque a divisão vem antes na escrita. Em 20−2×(3+4), some o parêntese, multiplique por dois e só então subtraia. Não elimine parênteses antes de compreender se há um sinal negativo ou uma potência aplicada ao grupo.",
+    "example": "Calcule 30−3×(4+2)²÷6: (4+2)=6, 6²=36, 3×36÷6=18, 30−18=12; cada passo respeita a prioridade.",
+    "examTip": "Questões costumam explorar multiplicação e divisão no mesmo nível e a remoção prematura de parênteses.",
+    "summary": "Agrupamentos → potências/raízes → multiplicação/divisão → adição/subtração, preservando a ordem em cada nível.",
+    "reviewQuestion": "Qual é a diferença entre 18÷3×2 e 18÷(3×2)?",
+    "reviewAnswer": "A primeira expressão vale 12, pois 18÷3×2=6×2; a segunda vale 3, pois 18÷6=3."
+  },
+  "MAT-05-002": {
+    "objective": "Calcular módulos e expressões com sinais negativos, parênteses e subtração.",
+    "concept": "O valor absoluto |a| é a distância de a até zero, sempre não negativa; −|a| pode ser negativo. Subtração de negativo equivale a soma do oposto.",
+    "explanation": "O módulo considera o resultado da expressão interna: |4−9|=|−5|=5. Se houver sinal negativo antes das barras, ele permanece: −|4−9|=−5. Ao subtrair um número negativo, transforme a subtração em adição do oposto: 7−(−2)=9. Ao remover parênteses precedidos por menos, inverta todos os sinais internos: 10−(3−5)=10−3+5=12. Confundir −5² com (−5)² também é frequente: −5²=−25 e (−5)²=25. A identificação dos sinais evita erros mesmo quando as contas são simples.",
+    "example": "Calcule −|−8+3| + 2×|−4|: −8+3=−5, |−5|=5, |−4|=4, então −5+8=3.",
+    "examTip": "Localize o sinal que está fora do módulo; subtrações sucessivas exigem atenção à mudança de sinais.",
+    "summary": "|a|≥0; o menos externo não desaparece. A subtração de negativo vira soma.",
+    "reviewQuestion": "O que acontece com o valor de −|−6|+|2−7|?",
+    "reviewAnswer": "O resultado é −6+5=−1: o menos externo preserva o sinal negativo do primeiro termo."
+  },
+  "MAT-05-003": {
+    "objective": "Estimar resultados de operações para detectar erros de ordem de grandeza e de unidade.",
+    "concept": "Estimar significa substituir valores por números próximos e convenientes, mantendo a escala. A resposta exata deve ser confirmada quando solicitada.",
+    "explanation": "Em 198×51, arredondar para 200×50 produz cerca de 10.000; a conta exata é 10.098. Se uma divisão de 975 por 25 foi respondida como 390, uma checagem simples detecta o problema: 25×390=9.750, dez vezes mais que 975. Para frações e decimais, faça um teste de plausibilidade: multiplicar por 0,2 reduz uma quantidade positiva; dividir por 0,2 a aumenta. Uma estimativa útil preserva as unidades envolvidas e considera se o resultado deve ser maior ou menor que os números de partida.",
+    "example": "Um orçamento de 49 itens a R$ 21 deve ficar perto de 50×20=R$ 1.000. O valor exato é 49×21=R$ 1.029.",
+    "examTip": "Use limites para descartar alternativas distantes sem perder de vista os valores exatos e as unidades.",
+    "summary": "Arredonde conscientemente, estime a escala, confira com operação inversa e compare com o resultado exato.",
+    "reviewQuestion": "Uma compra de 51 itens a R$ 19 pode custar R$ 9.690? Justifique pela estimativa.",
+    "reviewAnswer": "Não: 50×20≈1.000, portanto R$ 9.690 está quase dez vezes acima da ordem de grandeza esperada."
+  },
+  "MAT-05-004": {
+    "objective": "Traduzir expressões verbais em operações e equações aritméticas simples.",
+    "concept": "Expressões como dobro, metade, diferença e restante indicam operações; parênteses delimitam a parte do enunciado sobre a qual a operação age.",
+    "explanation": "Leia o enunciado e identifique quantidade inicial, modificações e pedido final. “Três vezes um número mais quatro” pode ser ambíguo sem pontuação; prefira interpretar expressões com frases completas. “O triplo de um número, acrescido de quatro” indica 3n+4; “o triplo da soma do número com quatro” indica 3(n+4). “Metade do restante” exige calcular o restante antes de dividir. Um exercício de concurso pode exigir somente a expressão correta ou o resultado numérico. Teste a fórmula com um número simples para conferir se ela reproduz a narrativa.",
+    "example": "Uma equipe tem n=19 itens, entrega 5 e divide o restante entre dois setores: (n−5)/2=(19−5)/2=7 itens por setor.",
+    "examTip": "Sublinhe o alvo de “dobro”, “metade” e “restante” e use parênteses quando a operação envolve uma expressão inteira.",
+    "summary": "Traduza cada ação em sua ordem; distinga 3n−5 de 3(n−5) e a metade do total da metade do restante.",
+    "reviewQuestion": "Se n=10, quanto valem 3n−5 e 3(n−5)?",
+    "reviewAnswer": "3n−5=30−5=25, mas 3(n−5)=3×5=15; as expressões não são equivalentes."
+  },
+  "MAT-05-005": {
+    "objective": "Resolver problemas aritméticos de estoque, dinheiro e movimentação de quantidades.",
+    "concept": "Operações aritméticas representam adição de entradas, subtração de saídas, multiplicação de grupos iguais e divisão de repartições.",
+    "explanation": "Antes de calcular, organize as informações em uma pequena tabela com quantidade, unidade e sinal. Em inventário, recebimento aumenta o saldo e entrega o diminui; em custos, a ordem dos acontecimentos pode exigir multiplicar antes de somar. Por exemplo, 4 pacotes de 25 significam 4×25, não 4+25. Confira se o resultado é fisicamente possível: um saldo negativo de itens pode indicar falta de estoque ou dados de uma obrigação, mas não deve ser interpretado automaticamente como existência de objetos negativos. Ao dividir, interprete se uma sobra deve ser informada.",
+    "example": "Um arquivo possui 180 pastas, recebe 4×25=100 e distribui 3×40=120. O saldo é 180+100−120=160 pastas.",
+    "examTip": "A banca pode misturar unidades e movimentos; traduza cada verbo e teste a consistência do saldo final.",
+    "summary": "Entradas somam; saídas subtraem; grupos iguais multiplicam; repartição divide. Confira unidades e saldo.",
+    "reviewQuestion": "Se o estoque final é 160 e chegam mais 3 pacotes de 12, qual será o novo total?",
+    "reviewAnswer": "160+3×12=160+36=196 pastas."
+  },
+  "MAT-06-001": {
+    "objective": "Calcular razões, taxas e comparações entre quantidades com unidades iguais ou diferentes.",
+    "concept": "Razão é quociente a/b com b≠0; taxa relaciona grandezas com unidades distintas, como km/h, R$/kg e páginas/minuto.",
+    "explanation": "Escreva a razão seguindo a ordem pedida: 18 documentos para 3 setores significa 18/3=6 documentos por setor. Se as unidades forem iguais, a razão pode ser adimensional após a conversão; para grandezas diferentes, a unidade da taxa deve acompanhar o quociente. Uma velocidade de 90 km em 1,5 h é 60 km/h. Não divida 90 por 1,5 e diga apenas 60, pois a unidade é parte da informação. Para comparar 12 tarefas/30 minutos com 18 tarefas/hora, converta 12/30 para 24 tarefas/hora: a primeira equipe apresenta taxa maior, assumindo condições comparáveis.",
+    "example": "Uma equipe analisa 84 documentos em 7 horas: a taxa média é 84÷7=12 documentos por hora. Em meia hora, à mesma taxa, seriam 6 documentos.",
+    "examTip": "Confirme a unidade resultante da divisão e converta minutos em horas antes de comparar velocidades ou produtividades.",
+    "summary": "Razão a/b depende da ordem; taxa média deve indicar unidade e período; comparações exigem unidades homogêneas.",
+    "reviewQuestion": "Quem tem taxa maior: 15 páginas em 30 minutos ou 24 páginas por hora?",
+    "reviewAnswer": "15 páginas/30 minutos equivalem a 30 páginas/hora; portanto é maior que 24 páginas/hora."
+  },
+  "MAT-06-002": {
+    "objective": "Reconhecer razões equivalentes e resolver proporções usando a igualdade dos produtos cruzados.",
+    "concept": "Se a/b=c/d, com b e d não nulos, então a×d=b×c. A igualdade cruzada permite encontrar o termo desconhecido.",
+    "explanation": "Uma proporção compara duas razões escritas na mesma ordem de grandezas. Para 4/6 e 10/15, compare 4×15=60 com 6×10=60: elas são equivalentes. Para achar x em 5/8=x/24, multiplique 5×24=8x e isole x=15. A multiplicação cruzada exige denominadores diferentes de zero; não autoriza combinar valores de grandezas diferentes sem alinhá-los. Outra estratégia é identificar o fator de escala: 8 virou 24 multiplicando por 3, então 5 vira 15. A verificação final substitui o valor na igualdade original.",
+    "example": "Resolva 7/9=x/27: 7×27=9x, então x=21. Conferindo: 7/9=21/27, pois ambos simplificam para 7/9.",
+    "examTip": "Em provas, uma proporção escrita com razões invertidas pode parecer semelhante: confira que cada linha compara as mesmas grandezas.",
+    "summary": "Razões equivalentes formam proporção; produtos cruzados são iguais; verifique denominadores e ordem das grandezas.",
+    "reviewQuestion": "Qual valor de x torna 6/11=x/33 uma proporção verdadeira?",
+    "reviewAnswer": "x=18, porque 6×33=198 e 198÷11=18. Também se observa fator de escala três."
+  },
+  "MAT-06-003": {
+    "objective": "Identificar proporcionalidade direta e determinar valores mantendo uma taxa constante.",
+    "concept": "Grandezas diretamente proporcionais satisfazem y=kx, com k constante. Ao multiplicar x por c, y é multiplicado pelo mesmo c.",
+    "explanation": "Para decidir se existe proporcionalidade direta, verifique se o quociente das quantidades correspondentes se mantém constante. Se quatro cadernos custam 28 reais, cada caderno custa 7 reais; dez cadernos custariam 70, sem descontos ou taxas fixas. Dobrar a quantidade dobra o preço nesse modelo. Entretanto, uma tarifa formada por bandeirada fixa mais preço por quilômetro não é proporcional diretamente à distância, porque o total não é zero para distância zero. A condição de taxa constante é indispensável. Em uma tabela, compare y/x em todas as linhas antes de aplicar uma regra de três.",
+    "example": "Uma impressora, com produtividade constante, faz 45 cópias em 3 minutos. A taxa é 15 cópias/minuto; em 8 minutos, seriam 8×15=120 cópias.",
+    "examTip": "Procure expressões como “mesmo preço unitário”, “ritmo constante”, “sem taxa fixa” ou “sem desconto” antes de assumir proporcionalidade.",
+    "summary": "Proporcionalidade direta: y/x constante; a variação relativa de uma grandeza é replicada na outra.",
+    "reviewQuestion": "Se 6 caixas custam R$ 90, quanto custam 10 caixas ao mesmo preço unitário?",
+    "reviewAnswer": "Cada caixa custa 90÷6=R$ 15. Dez caixas custam 10×15=R$ 150."
+  },
+  "MAT-06-004": {
+    "objective": "Identificar relações inversamente proporcionais em tarefas de produção e prazos.",
+    "concept": "Em uma tarefa fixa com mesmo rendimento por pessoa, n×t=k. Se o número de trabalhadores aumenta por fator c, o tempo diminui por esse fator.",
+    "explanation": "Proporcionalidade inversa significa que o produto das medidas correspondentes permanece constante. Quatro trabalhadores em 12 horas representam 48 trabalhador-horas; seis trabalhadores de mesma produtividade completariam o mesmo serviço em 48/6=8 horas. A hipótese “mesma produtividade” é importante: se o trabalho não puder ser dividido ou houver interferência entre pessoas, o modelo pode falhar. Em distâncias fixas, velocidade média e tempo de percurso também são inversamente proporcionais, desde que não haja interrupções: dobrar a velocidade reduz o tempo à metade. Não aplique a razão constante da proporção direta a esses problemas.",
+    "example": "Uma máquina conclui um lote em 15 horas a 20 peças/hora. Com ritmo de 30 peças/hora, o lote de 300 peças leva 300÷30=10 horas.",
+    "examTip": "Verifique se o produto das grandezas é constante e se o total de trabalho permanece fixo.",
+    "summary": "Inversa: x×y constante. Mais trabalhadores de igual produtividade → menos tempo para mesma tarefa.",
+    "reviewQuestion": "Se 5 trabalhadores terminam em 18 dias, quanto tempo 9 trabalhadores levariam?",
+    "reviewAnswer": "5×18=90 trabalhador-dias; 90÷9=10 dias, se a produtividade individual permanecer a mesma."
+  },
+  "MAT-06-005": {
+    "objective": "Repartir uma quantidade em partes diretamente ou inversamente proporcionais a pesos dados.",
+    "concept": "Divisão direta em pesos a,b,c: as partes são T·a/S, T·b/S, T·c/S, com S=a+b+c. Divisão inversa usa os recíprocos dos pesos.",
+    "explanation": "Para dividir 1.200 em razão direta 2:3:5, some os pesos 10 e calcule 120 por parte de peso: o resultado é 240, 360 e 600. Confira somando todas as partes. Para divisão inversa a 2 e 4, forme pesos 1/2 e 1/4; multiplicando ambos por 4, a razão se torna 2:1. Com total 1.200, as partes serão 800 e 400. A pessoa com menor número de referência recebe mais na divisão inversa. Em concursos, expressões como “proporcional ao tempo trabalhado” indicam geralmente divisão direta; “inversamente proporcional ao tempo de execução” pede os pesos recíprocos. Observe se há hipótese adicional que altere os pesos.",
+    "example": "Divida R$ 840 diretamente na razão 2:5: soma 7; cada quota vale 840÷7=120. As partes são 2×120=240 e 5×120=600.",
+    "examTip": "Primeiro determine se o enunciado pede divisão direta ou inversa; faça sempre a conferência da soma dos valores.",
+    "summary": "Direta usa os pesos dados; inversa usa recíprocos; confira que as partes somam exatamente o total.",
+    "reviewQuestion": "Qual é a divisão de 900 diretamente proporcional a 1, 2 e 3?",
+    "reviewAnswer": "A soma dos pesos é 6; cada unidade vale 150; as partes são 150, 300 e 450."
   }
 });

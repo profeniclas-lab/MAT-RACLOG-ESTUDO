@@ -1,4 +1,4 @@
-/** Diagnóstico MAT: 1 cartão por subtópico. Lotes D01+D02. */
+/** Conteúdo original MAT. Lotes D01 a D03; preservação dos IDs e gabaritos. */
 export const MAT_DIAGNOSTICS = Object.freeze({
   "MAT-01": [
     {
@@ -106,6 +106,60 @@ export const MAT_DIAGNOSTICS = Object.freeze({
       "subtopicId": "MAT-04-005",
       "front": "Como decidir entre MMC e MDC em problemas de alarmes e de distribuição de objetos?",
       "back": "Ciclos que voltam a coincidir usam MMC; maior número de grupos idênticos sem sobras usa MDC. Por exemplo, períodos 8 e 12 coincidem em 24 minutos; 24 e 36 itens geram até 12 kits idênticos."
+    }
+  ],
+  "MAT-05": [
+    {
+      "subtopicId": "MAT-05-001",
+      "front": "Na expressão 30 − 3×(4+2)²÷6, o que deve ser resolvido primeiro e qual é o resultado final?",
+      "back": "Comece pelo agrupamento: 4+2=6. Calcule a potência: 6²=36. Faça multiplicação e divisão da esquerda para a direita: 3×36÷6=18. Subtraia 30−18=12. A prioridade não autoriza trocar a ordem de multiplicações e divisões."
+    },
+    {
+      "subtopicId": "MAT-05-002",
+      "front": "Como distinguir −|−5|, |−5| e |−5−3|? Quando um sinal de menos está fora do módulo?",
+      "back": "|−5|=5 e |−5−3|=|−8|=8. Já −|−5|=−5, porque o sinal externo permanece depois de calcular o valor absoluto. Módulo mede distância até zero; não é uma instrução para apagar sinais externos."
+    },
+    {
+      "subtopicId": "MAT-05-003",
+      "front": "Como usar arredondamento e ordem de grandeza para identificar erros em 198×51 ou em uma divisão? Estimar substitui a conta exata?",
+      "back": "198×51 é próximo de 200×50=10.000; o valor exato é 10.098. A estimativa detecta resultados absurdos (como 1.000 ou 100.000), mas não substitui a resposta exata quando ela é exigida."
+    },
+    {
+      "subtopicId": "MAT-05-004",
+      "front": "Como transformar “o triplo de um número, diminuído de cinco” em expressão? Qual a diferença para “o triplo da diferença entre o número e cinco”?",
+      "back": "Se o número for n, a primeira expressão é 3n−5; a segunda é 3(n−5). O alcance das palavras “triplo” e “diferença” determina os parênteses, que mudam o resultado."
+    },
+    {
+      "subtopicId": "MAT-05-005",
+      "front": "Um setor começa com 180 pastas, recebe 4 pacotes de 25 e distribui 3 caixas de 40. Como identificar a operação de cada movimento e o saldo?",
+      "back": "O recebimento soma 4×25=100 pastas; a distribuição retira 3×40=120. Saldo: 180+100−120=160. É essencial interpretar os verbos e manter a mesma unidade durante os cálculos."
+    }
+  ],
+  "MAT-06": [
+    {
+      "subtopicId": "MAT-06-001",
+      "front": "O que significa dizer que a razão entre 18 atendimentos e 3 horas é 6 atendimentos por hora? Por que a unidade importa?",
+      "back": "A taxa média é 18÷3=6 atendimentos/hora. A ordem da divisão define a unidade: 18 atendimentos por 3 horas é diferente de 3 horas por 18 atendimentos. Para comparar taxas, transforme as medidas em unidades compatíveis."
+    },
+    {
+      "subtopicId": "MAT-06-002",
+      "front": "O que caracteriza uma proporção? Como verificar se 3/5=12/20 e como encontrar o valor de x em 4/7=x/21?",
+      "back": "Uma proporção é uma igualdade de duas razões. Como 3×20=5×12=60, 3/5=12/20. Em 4/7=x/21, a multiplicação cruzada dá 4×21=7x; logo x=12. Denominadores não podem ser zero."
+    },
+    {
+      "subtopicId": "MAT-06-003",
+      "front": "Como identificar grandezas diretamente proporcionais? Se 4 cadernos custam R$ 28, quanto custam 7, mantendo o preço unitário?",
+      "back": "Duas grandezas são diretamente proporcionais quando sua razão é constante: se uma multiplica por k, a outra também. O preço unitário é R$ 28/4=R$ 7; sete cadernos custam 7×7=R$ 49."
+    },
+    {
+      "subtopicId": "MAT-06-004",
+      "front": "Por que, em uma tarefa fixa, aumentar o número de trabalhadores pode diminuir o tempo? Se quatro fazem uma tarefa em 12 horas, quanto tempo seis levam?",
+      "back": "Mantendo rendimento individual igual e tarefa fixa, trabalhadores e tempo são inversamente proporcionais: 4×12=6×t. Logo t=8 horas. O produto trabalhadores×tempo fica constante, não a razão."
+    },
+    {
+      "subtopicId": "MAT-06-005",
+      "front": "Como dividir R$ 1.200 em partes diretamente proporcionais a 2, 3 e 5? E como seria a divisão inversamente proporcional a 2 e 4?",
+      "back": "Na divisão direta, soma dos pesos 2+3+5=10: cada unidade pesa R$ 120; partes de R$ 240, R$ 360 e R$ 600. Na inversa a 2 e 4, pesos são 1/2 e 1/4, equivalentes a 2 e 1: partes R$ 800 e R$ 400."
     }
   ]
 });
