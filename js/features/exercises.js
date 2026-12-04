@@ -42,7 +42,8 @@ export function createExerciseSession(state,moduleId){
  if(!spec.ready)return false;
  const all=exercisePool(moduleId), module=getModuleById(moduleId);
  // Duas médias de cada subtópico, inclusive C/E; nenhuma média é omitida.
- const base=module.subtopics.flatMap(t=>all.filter(q=>q.subtopicId===t.id&&q.difficulty==='media'));
+ // Fase E03: mantém 2 médias por subtópico, mas evita sequência fixa de gabaritos C/E.
+ const base=shuffle(module.subtopics.flatMap(t=>all.filter(q=>q.subtopicId===t.id&&q.difficulty==='media')));
  const hard=all.filter(q=>q.difficulty==='dificil');
  // Primeira rodada: sorteia até uma difícil por subtópico.
  // Quando há mais de 6 subtópicos, escolhe aleatoriamente seis deles.
