@@ -160,7 +160,7 @@ test('D13-10: sessão completa registra correção, autoavaliação, erros e rev
  assert.equal(validateProgressBackup(backup(s)).valid,true);
 });
 test('D13-11: SHA-256 dos 480 itens MAT, 120 aulas e 24 grupos diagnósticos estável',()=>{
- assert.equal(MAT_QUESTIONS.length,480);assert.equal(hash(MAT_QUESTIONS),'ebf197ba94f5fa646c3271d390cbdea9b06cb8881ba35eebd44d8bef895fef55');
+ assert.equal(MAT_QUESTIONS.length,480);assert.equal(hash(MAT_QUESTIONS),'120e4f7be618b5287922944081b253a7f4371f1ccd81287ba108db0d9dc66829');
  assert.equal(Object.keys(MAT_LESSONS).length,120);assert.equal(hash(MAT_LESSONS),'5e378a7b379b378ebcb035515694230baeadb2c9f103a235b1ad6c9d2bb71771');
  assert.equal(Object.keys(MAT_DIAGNOSTICS).length,24);assert.equal(hash(MAT_DIAGNOSTICS),'e9724048c28a3010ace58e275e011292dd46eecc7d6db5db7162e1fcf0048db2');
 });

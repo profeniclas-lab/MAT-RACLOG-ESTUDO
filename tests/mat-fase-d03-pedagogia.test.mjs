@@ -143,7 +143,7 @@ test('D03-08: sessão de exercícios concluída faz correção, autoavaliação 
  assert.equal(validateProgressBackup(backup(s)).valid,true);
 });
 test('D03-09: conteúdo D01+D02 permanece idêntico, sem alteração de IDs ou gabaritos',()=>{
- assert.equal(digest(MAT_QUESTIONS.slice(0,80)),'1810825ed474154f6978b9e0cd95262767a2a49bb2e74da7884edfc02053caa0');
+ assert.equal(digest(MAT_QUESTIONS.slice(0,80)),'90433b85e12b18c850e9a0234f1ffc05c96f633a8307765dd63b859b9344e4ab');
  assert.equal(digest(Object.fromEntries(Object.entries(MAT_LESSONS).filter(([id])=>id<'MAT-05'))),'f729f87bb299367e72ad202fb6e5205d0b6b26193c489440aae4d3861e1c9f6a');
  assert.equal(digest(Object.fromEntries(Object.entries(MAT_DIAGNOSTICS).filter(([id])=>id<'MAT-05'))),'b628b73ced0842210aa72cc606076646d917a8f9f11371b08ebcb675259f3288');
 });

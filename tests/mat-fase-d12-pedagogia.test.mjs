@@ -154,7 +154,7 @@ test('D12-10: sessão completa de exercícios, autoclassificação, erro e revis
  assert.equal(validateProgressBackup(backup(s)).valid,true);
 });
 test('D12-11: hashes confirmam preservação dos 440 itens, 110 aulas e 110 diagnósticos anteriores',()=>{
- assert.equal(hash(MAT_QUESTIONS.slice(0,440)),'143c7dfd3b9903d8958a52b300e7762ca2d3c445ee3c97d083542ae4f50c153a');
+ assert.equal(hash(MAT_QUESTIONS.slice(0,440)),'3149a86d09483104ecc133087ff2a882bde0940fee17cf86001d0725f3d1d144');
  assert.equal(hash(Object.fromEntries(Object.entries(MAT_LESSONS).filter(([key])=>key<'MAT-23'))),'2a1e62dcc3483c3748990c2d8add187b28e44af25a1f9bbc52a12230527aade4');
  assert.equal(hash(Object.fromEntries(Object.entries(MAT_DIAGNOSTICS).filter(([key])=>key<'MAT-23'))),'8bdc495660ab60d02e7b4554fbab238ec5a9fffcc65a0d5e1d8b92b73f6e4e87');
 });

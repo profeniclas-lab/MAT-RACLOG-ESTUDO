@@ -166,7 +166,7 @@ test('D11-10: sessão completa, correção, erro, classificação e revisão',()
  assert.equal(validateProgressBackup(backup(s)).valid,true);
 });
 test('D11-11: hashes dos 400 itens, 100 aulas e 100 diagnósticos anteriores intactos',()=>{
- assert.equal(hash(MAT_QUESTIONS.slice(0,400)),'32d6211a3e2b60fab74f5ca06c6fabb8e55f67e3e2a4181f5d4109b4b6c8f527');
+ assert.equal(hash(MAT_QUESTIONS.slice(0,400)),'b3bf7b00b19ef4b1b833f81c5c1de6a6c5801a80d4e5c43a53fba1f595818c96');
  assert.equal(hash(Object.fromEntries(Object.entries(MAT_LESSONS).filter(([k])=>k<'MAT-21'))),'b9437389887ed22cb9725e185dc82bc938c66ecf70e6a09b8de0e49c09d2d154');
  assert.equal(hash(Object.fromEntries(Object.entries(MAT_DIAGNOSTICS).filter(([k])=>k<'MAT-21'))),'db1d205a381a1d9e5acbdef406f4fa020d4c4e80bc83c129ce093cf5b975334e');
 });

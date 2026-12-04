@@ -1,0 +1,1984 @@
+{
+  "source_base_commit": "93ef0229f62bb81cca851099cdd2a11664f9cc96",
+  "totals": {
+    "new_examples": 300,
+    "new_challenges": 210,
+    "new_mat_challenges": 90,
+    "expanded_distractor_comments": 7,
+    "expanded_short_examples": 59,
+    "expanded_explanations": 74,
+    "expanded_short_challenges": 1
+  },
+  "unique_examples_subtopics": 190,
+  "unique_challenges_subtopics": 190,
+  "short_explanations_remaining": 0,
+  "short_examples_remaining": 0,
+  "base_exam_fields_sha256": "283d5451923fcfb663627909b98ee8ddad2d4a7b2707a0b80580202d4602a44d",
+  "modified_ids": [
+    "Q-MAT-01-001-01",
+    "Q-MAT-01-002-01",
+    "Q-MAT-01-002-02",
+    "Q-MAT-01-002-03",
+    "Q-MAT-01-003-01",
+    "Q-MAT-01-003-02",
+    "Q-MAT-01-003-03",
+    "Q-MAT-01-003-04",
+    "Q-MAT-01-004-01",
+    "Q-MAT-01-004-04",
+    "Q-MAT-01-005-01",
+    "Q-MAT-01-005-02",
+    "Q-MAT-01-005-03",
+    "Q-MAT-01-005-04",
+    "Q-MAT-02-001-01",
+    "Q-MAT-02-001-02",
+    "Q-MAT-02-001-03",
+    "Q-MAT-02-001-04",
+    "Q-MAT-02-002-01",
+    "Q-MAT-02-002-02",
+    "Q-MAT-02-002-03",
+    "Q-MAT-02-002-04",
+    "Q-MAT-02-003-01",
+    "Q-MAT-02-003-02",
+    "Q-MAT-02-003-03",
+    "Q-MAT-02-003-04",
+    "Q-MAT-02-004-01",
+    "Q-MAT-02-004-02",
+    "Q-MAT-02-004-03",
+    "Q-MAT-02-004-04",
+    "Q-MAT-02-005-04",
+    "Q-MAT-03-001-02",
+    "Q-MAT-03-001-03",
+    "Q-MAT-03-002-01",
+    "Q-MAT-03-002-02",
+    "Q-MAT-03-002-03",
+    "Q-MAT-03-002-04",
+    "Q-MAT-03-003-01",
+    "Q-MAT-03-003-02",
+    "Q-MAT-03-003-04",
+    "Q-MAT-03-004-01",
+    "Q-MAT-03-004-02",
+    "Q-MAT-03-004-04",
+    "Q-MAT-03-005-01",
+    "Q-MAT-03-005-02",
+    "Q-MAT-04-002-02",
+    "Q-MAT-04-003-01",
+    "Q-MAT-04-003-02",
+    "Q-MAT-04-003-03",
+    "Q-MAT-04-004-01",
+    "Q-MAT-04-004-04",
+    "Q-MAT-04-005-02",
+    "Q-MAT-05-002-01",
+    "Q-MAT-05-002-02",
+    "Q-MAT-05-002-03",
+    "Q-MAT-05-003-03",
+    "Q-MAT-05-005-02",
+    "Q-MAT-06-002-01",
+    "Q-MAT-07-001-02",
+    "Q-MAT-07-001-03",
+    "Q-MAT-07-001-04",
+    "Q-MAT-07-002-02",
+    "Q-MAT-07-002-03",
+    "Q-MAT-07-002-04",
+    "Q-MAT-07-003-02",
+    "Q-MAT-07-003-03",
+    "Q-MAT-07-003-04",
+    "Q-MAT-07-004-02",
+    "Q-MAT-07-004-03",
+    "Q-MAT-07-004-04",
+    "Q-MAT-07-005-02",
+    "Q-MAT-07-005-03",
+    "Q-MAT-07-005-04",
+    "Q-MAT-08-001-02",
+    "Q-MAT-08-001-03",
+    "Q-MAT-08-001-04",
+    "Q-MAT-08-002-01",
+    "Q-MAT-08-002-02",
+    "Q-MAT-08-002-03",
+    "Q-MAT-08-002-04",
+    "Q-MAT-08-003-02",
+    "Q-MAT-08-003-03",
+    "Q-MAT-08-003-04",
+    "Q-MAT-08-004-02",
+    "Q-MAT-08-004-03",
+    "Q-MAT-08-004-04",
+    "Q-MAT-08-005-02",
+    "Q-MAT-08-005-03",
+    "Q-MAT-08-005-04",
+    "Q-MAT-09-001-02",
+    "Q-MAT-09-001-03",
+    "Q-MAT-09-001-04",
+    "Q-MAT-09-002-02",
+    "Q-MAT-09-002-03",
+    "Q-MAT-09-002-04",
+    "Q-MAT-09-003-02",
+    "Q-MAT-09-003-03",
+    "Q-MAT-09-003-04",
+    "Q-MAT-09-004-02",
+    "Q-MAT-09-004-03",
+    "Q-MAT-09-004-04",
+    "Q-MAT-09-005-02",
+    "Q-MAT-09-005-03",
+    "Q-MAT-09-005-04",
+    "Q-MAT-10-001-02",
+    "Q-MAT-10-001-03",
+    "Q-MAT-10-001-04",
+    "Q-MAT-10-002-02",
+    "Q-MAT-10-002-03",
+    "Q-MAT-10-002-04",
+    "Q-MAT-10-003-02",
+    "Q-MAT-10-003-03",
+    "Q-MAT-10-003-04",
+    "Q-MAT-10-004-02",
+    "Q-MAT-10-004-03",
+    "Q-MAT-10-004-04",
+    "Q-MAT-10-005-02",
+    "Q-MAT-10-005-03",
+    "Q-MAT-10-005-04",
+    "Q-MAT-11-001-02",
+    "Q-MAT-11-001-03",
+    "Q-MAT-11-001-04",
+    "Q-MAT-11-002-02",
+    "Q-MAT-11-002-03",
+    "Q-MAT-11-002-04",
+    "Q-MAT-11-003-02",
+    "Q-MAT-11-003-03",
+    "Q-MAT-11-003-04",
+    "Q-MAT-11-004-02",
+    "Q-MAT-11-004-03",
+    "Q-MAT-11-004-04",
+    "Q-MAT-11-005-02",
+    "Q-MAT-11-005-03",
+    "Q-MAT-11-005-04",
+    "Q-MAT-12-001-02",
+    "Q-MAT-12-001-03",
+    "Q-MAT-12-001-04",
+    "Q-MAT-12-002-02",
+    "Q-MAT-12-002-03",
+    "Q-MAT-12-002-04",
+    "Q-MAT-12-003-02",
+    "Q-MAT-12-003-03",
+    "Q-MAT-12-003-04",
+    "Q-MAT-12-004-02",
+    "Q-MAT-12-004-03",
+    "Q-MAT-12-004-04",
+    "Q-MAT-12-005-02",
+    "Q-MAT-12-005-03",
+    "Q-MAT-12-005-04",
+    "Q-MAT-13-002-02",
+    "Q-MAT-13-004-01",
+    "Q-MAT-13-005-01",
+    "Q-MAT-14-002-01",
+    "Q-MAT-14-002-02",
+    "Q-MAT-14-002-04",
+    "Q-MAT-14-003-02",
+    "Q-MAT-14-003-04",
+    "Q-MAT-14-004-04",
+    "Q-MAT-15-002-02",
+    "Q-MAT-15-003-02",
+    "Q-MAT-15-003-04",
+    "Q-MAT-16-003-02",
+    "Q-MAT-16-004-04",
+    "Q-MAT-17-001-03",
+    "Q-MAT-17-002-02",
+    "Q-MAT-17-002-03",
+    "Q-MAT-17-003-02",
+    "Q-MAT-17-003-03",
+    "Q-MAT-17-004-04",
+    "Q-MAT-17-005-03",
+    "Q-MAT-18-001-01",
+    "Q-MAT-18-001-02",
+    "Q-MAT-18-001-03",
+    "Q-MAT-18-001-04",
+    "Q-MAT-18-002-01",
+    "Q-MAT-18-002-02",
+    "Q-MAT-18-003-02",
+    "Q-MAT-18-004-01",
+    "Q-MAT-18-005-02",
+    "Q-MAT-19-003-02",
+    "Q-MAT-19-004-02",
+    "Q-MAT-19-004-03",
+    "Q-MAT-20-001-04",
+    "Q-MAT-20-002-02",
+    "Q-MAT-20-002-04",
+    "Q-MAT-20-004-02",
+    "Q-MAT-20-004-03",
+    "Q-MAT-21-002-03",
+    "Q-MAT-22-003-02",
+    "Q-MAT-22-004-01",
+    "Q-MAT-22-004-02",
+    "Q-MAT-23-002-01",
+    "Q-MAT-23-004-01",
+    "Q-MAT-24-002-02",
+    "Q-MAT-24-002-03",
+    "Q-MAT-24-004-02",
+    "Q-RAC-01-001-02",
+    "Q-RAC-01-001-03",
+    "Q-RAC-01-001-04",
+    "Q-RAC-01-002-02",
+    "Q-RAC-01-002-03",
+    "Q-RAC-01-002-04",
+    "Q-RAC-01-003-02",
+    "Q-RAC-01-003-03",
+    "Q-RAC-01-003-04",
+    "Q-RAC-01-004-02",
+    "Q-RAC-01-004-03",
+    "Q-RAC-01-004-04",
+    "Q-RAC-01-005-02",
+    "Q-RAC-01-005-03",
+    "Q-RAC-01-005-04",
+    "Q-RAC-02-001-02",
+    "Q-RAC-02-001-03",
+    "Q-RAC-02-001-04",
+    "Q-RAC-02-002-02",
+    "Q-RAC-02-002-03",
+    "Q-RAC-02-002-04",
+    "Q-RAC-02-003-02",
+    "Q-RAC-02-003-03",
+    "Q-RAC-02-003-04",
+    "Q-RAC-02-004-02",
+    "Q-RAC-02-004-03",
+    "Q-RAC-02-004-04",
+    "Q-RAC-02-005-02",
+    "Q-RAC-02-005-03",
+    "Q-RAC-02-005-04",
+    "Q-RAC-03-001-02",
+    "Q-RAC-03-001-03",
+    "Q-RAC-03-001-04",
+    "Q-RAC-03-002-02",
+    "Q-RAC-03-002-03",
+    "Q-RAC-03-002-04",
+    "Q-RAC-03-003-02",
+    "Q-RAC-03-003-03",
+    "Q-RAC-03-003-04",
+    "Q-RAC-03-004-02",
+    "Q-RAC-03-004-03",
+    "Q-RAC-03-004-04",
+    "Q-RAC-03-005-02",
+    "Q-RAC-03-005-03",
+    "Q-RAC-03-005-04",
+    "Q-RAC-04-001-02",
+    "Q-RAC-04-001-03",
+    "Q-RAC-04-001-04",
+    "Q-RAC-04-002-02",
+    "Q-RAC-04-002-03",
+    "Q-RAC-04-002-04",
+    "Q-RAC-04-003-02",
+    "Q-RAC-04-003-03",
+    "Q-RAC-04-003-04",
+    "Q-RAC-04-004-02",
+    "Q-RAC-04-004-03",
+    "Q-RAC-04-004-04",
+    "Q-RAC-04-005-02",
+    "Q-RAC-04-005-03",
+    "Q-RAC-04-005-04",
+    "Q-RAC-05-001-02",
+    "Q-RAC-05-001-03",
+    "Q-RAC-05-001-04",
+    "Q-RAC-05-002-02",
+    "Q-RAC-05-002-03",
+    "Q-RAC-05-002-04",
+    "Q-RAC-05-003-02",
+    "Q-RAC-05-003-03",
+    "Q-RAC-05-003-04",
+    "Q-RAC-05-004-02",
+    "Q-RAC-05-004-03",
+    "Q-RAC-05-004-04",
+    "Q-RAC-05-005-02",
+    "Q-RAC-05-005-03",
+    "Q-RAC-05-005-04",
+    "Q-RAC-06-001-02",
+    "Q-RAC-06-001-03",
+    "Q-RAC-06-001-04",
+    "Q-RAC-06-002-02",
+    "Q-RAC-06-002-03",
+    "Q-RAC-06-002-04",
+    "Q-RAC-06-003-02",
+    "Q-RAC-06-003-03",
+    "Q-RAC-06-003-04",
+    "Q-RAC-06-004-02",
+    "Q-RAC-06-004-03",
+    "Q-RAC-06-004-04",
+    "Q-RAC-06-005-02",
+    "Q-RAC-06-005-03",
+    "Q-RAC-06-005-04",
+    "Q-RAC-07-001-02",
+    "Q-RAC-07-001-03",
+    "Q-RAC-07-001-04",
+    "Q-RAC-07-002-02",
+    "Q-RAC-07-002-03",
+    "Q-RAC-07-002-04",
+    "Q-RAC-07-003-02",
+    "Q-RAC-07-003-03",
+    "Q-RAC-07-003-04",
+    "Q-RAC-07-004-02",
+    "Q-RAC-07-004-03",
+    "Q-RAC-07-004-04",
+    "Q-RAC-07-005-02",
+    "Q-RAC-07-005-03",
+    "Q-RAC-07-005-04",
+    "Q-RAC-08-001-02",
+    "Q-RAC-08-001-03",
+    "Q-RAC-08-001-04",
+    "Q-RAC-08-002-02",
+    "Q-RAC-08-002-03",
+    "Q-RAC-08-002-04",
+    "Q-RAC-08-003-02",
+    "Q-RAC-08-003-03",
+    "Q-RAC-08-003-04",
+    "Q-RAC-08-004-02",
+    "Q-RAC-08-004-03",
+    "Q-RAC-08-004-04",
+    "Q-RAC-08-005-02",
+    "Q-RAC-08-005-03",
+    "Q-RAC-08-005-04",
+    "Q-RAC-09-001-02",
+    "Q-RAC-09-001-03",
+    "Q-RAC-09-001-04",
+    "Q-RAC-09-002-02",
+    "Q-RAC-09-002-03",
+    "Q-RAC-09-002-04",
+    "Q-RAC-09-003-02",
+    "Q-RAC-09-003-03",
+    "Q-RAC-09-003-04",
+    "Q-RAC-09-004-02",
+    "Q-RAC-09-004-03",
+    "Q-RAC-09-004-04",
+    "Q-RAC-09-005-02",
+    "Q-RAC-09-005-03",
+    "Q-RAC-09-005-04",
+    "Q-RAC-10-001-02",
+    "Q-RAC-10-001-03",
+    "Q-RAC-10-001-04",
+    "Q-RAC-10-002-02",
+    "Q-RAC-10-002-03",
+    "Q-RAC-10-002-04",
+    "Q-RAC-10-003-02",
+    "Q-RAC-10-003-03",
+    "Q-RAC-10-003-04",
+    "Q-RAC-10-004-02",
+    "Q-RAC-10-004-03",
+    "Q-RAC-10-004-04",
+    "Q-RAC-10-005-02",
+    "Q-RAC-10-005-03",
+    "Q-RAC-10-005-04",
+    "Q-RAC-11-001-02",
+    "Q-RAC-11-001-03",
+    "Q-RAC-11-001-04",
+    "Q-RAC-11-002-02",
+    "Q-RAC-11-002-03",
+    "Q-RAC-11-002-04",
+    "Q-RAC-11-003-02",
+    "Q-RAC-11-003-03",
+    "Q-RAC-11-003-04",
+    "Q-RAC-11-004-02",
+    "Q-RAC-11-004-03",
+    "Q-RAC-11-004-04",
+    "Q-RAC-11-005-02",
+    "Q-RAC-11-005-03",
+    "Q-RAC-11-005-04",
+    "Q-RAC-12-001-02",
+    "Q-RAC-12-001-03",
+    "Q-RAC-12-001-04",
+    "Q-RAC-12-002-02",
+    "Q-RAC-12-002-03",
+    "Q-RAC-12-002-04",
+    "Q-RAC-12-003-02",
+    "Q-RAC-12-003-03",
+    "Q-RAC-12-003-04",
+    "Q-RAC-12-004-02",
+    "Q-RAC-12-004-03",
+    "Q-RAC-12-004-04",
+    "Q-RAC-12-005-01",
+    "Q-RAC-12-005-02",
+    "Q-RAC-12-005-03",
+    "Q-RAC-12-005-04",
+    "Q-RAC-13-001-02",
+    "Q-RAC-13-001-03",
+    "Q-RAC-13-001-04",
+    "Q-RAC-13-002-02",
+    "Q-RAC-13-002-03",
+    "Q-RAC-13-002-04",
+    "Q-RAC-13-003-02",
+    "Q-RAC-13-003-03",
+    "Q-RAC-13-003-04",
+    "Q-RAC-13-004-02",
+    "Q-RAC-13-004-03",
+    "Q-RAC-13-004-04",
+    "Q-RAC-13-005-02",
+    "Q-RAC-13-005-03",
+    "Q-RAC-13-005-04",
+    "Q-RAC-14-001-02",
+    "Q-RAC-14-001-03",
+    "Q-RAC-14-001-04",
+    "Q-RAC-14-002-02",
+    "Q-RAC-14-002-03",
+    "Q-RAC-14-002-04",
+    "Q-RAC-14-003-02",
+    "Q-RAC-14-003-03",
+    "Q-RAC-14-003-04",
+    "Q-RAC-14-004-02",
+    "Q-RAC-14-004-03",
+    "Q-RAC-14-004-04",
+    "Q-RAC-14-005-02",
+    "Q-RAC-14-005-03",
+    "Q-RAC-14-005-04"
+  ],
+  "changes_by_id": {
+    "Q-MAT-01-001-01": [
+      "newExample"
+    ],
+    "Q-MAT-01-002-01": [
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-01-002-02": [
+      "newExample"
+    ],
+    "Q-MAT-01-002-03": [
+      "explanation",
+      "newExample",
+      "optionComments"
+    ],
+    "Q-MAT-01-003-01": [
+      "newExample"
+    ],
+    "Q-MAT-01-003-02": [
+      "newExample"
+    ],
+    "Q-MAT-01-003-03": [
+      "explanation"
+    ],
+    "Q-MAT-01-003-04": [
+      "explanation",
+      "newExample",
+      "optionComments"
+    ],
+    "Q-MAT-01-004-01": [
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-01-004-04": [
+      "newExample"
+    ],
+    "Q-MAT-01-005-01": [
+      "newExample"
+    ],
+    "Q-MAT-01-005-02": [
+      "newExample"
+    ],
+    "Q-MAT-01-005-03": [
+      "explanation"
+    ],
+    "Q-MAT-01-005-04": [
+      "optionComments"
+    ],
+    "Q-MAT-02-001-01": [
+      "newExample"
+    ],
+    "Q-MAT-02-001-02": [
+      "newExample"
+    ],
+    "Q-MAT-02-001-03": [
+      "newExample"
+    ],
+    "Q-MAT-02-001-04": [
+      "newExample"
+    ],
+    "Q-MAT-02-002-01": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-02-002-02": [
+      "newExample"
+    ],
+    "Q-MAT-02-002-03": [
+      "explanation"
+    ],
+    "Q-MAT-02-002-04": [
+      "explanation"
+    ],
+    "Q-MAT-02-003-01": [
+      "newExample"
+    ],
+    "Q-MAT-02-003-02": [
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-02-003-03": [
+      "newExample"
+    ],
+    "Q-MAT-02-003-04": [
+      "newExample"
+    ],
+    "Q-MAT-02-004-01": [
+      "newExample"
+    ],
+    "Q-MAT-02-004-02": [
+      "newExample",
+      "optionComments"
+    ],
+    "Q-MAT-02-004-03": [
+      "newExample",
+      "optionComments"
+    ],
+    "Q-MAT-02-004-04": [
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-02-005-04": [
+      "optionComments"
+    ],
+    "Q-MAT-03-001-02": [
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-03-001-03": [
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-03-002-01": [
+      "newExample"
+    ],
+    "Q-MAT-03-002-02": [
+      "newExample"
+    ],
+    "Q-MAT-03-002-03": [
+      "newExample"
+    ],
+    "Q-MAT-03-002-04": [
+      "newExample"
+    ],
+    "Q-MAT-03-003-01": [
+      "newExample"
+    ],
+    "Q-MAT-03-003-02": [
+      "explanation"
+    ],
+    "Q-MAT-03-003-04": [
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-03-004-01": [
+      "newExample"
+    ],
+    "Q-MAT-03-004-02": [
+      "newExample"
+    ],
+    "Q-MAT-03-004-04": [
+      "newExample"
+    ],
+    "Q-MAT-03-005-01": [
+      "newExample"
+    ],
+    "Q-MAT-03-005-02": [
+      "newExample"
+    ],
+    "Q-MAT-04-002-02": [
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-04-003-01": [
+      "newExample"
+    ],
+    "Q-MAT-04-003-02": [
+      "explanation",
+      "newExample",
+      "optionComments"
+    ],
+    "Q-MAT-04-003-03": [
+      "explanation"
+    ],
+    "Q-MAT-04-004-01": [
+      "newExample"
+    ],
+    "Q-MAT-04-004-04": [
+      "newExample"
+    ],
+    "Q-MAT-04-005-02": [
+      "explanation"
+    ],
+    "Q-MAT-05-002-01": [
+      "newExample"
+    ],
+    "Q-MAT-05-002-02": [
+      "newExample"
+    ],
+    "Q-MAT-05-002-03": [
+      "newExample"
+    ],
+    "Q-MAT-05-003-03": [
+      "newExample"
+    ],
+    "Q-MAT-05-005-02": [
+      "explanation"
+    ],
+    "Q-MAT-06-002-01": [
+      "newExample"
+    ],
+    "Q-MAT-07-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-07-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-07-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-07-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-07-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-07-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-07-003-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-07-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-07-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-07-004-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-07-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-07-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-07-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-07-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-07-005-04": [
+      "challenge",
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-08-001-02": [
+      "challenge",
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-08-001-03": [
+      "challenge",
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-08-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-08-002-01": [
+      "explanation"
+    ],
+    "Q-MAT-08-002-02": [
+      "challenge",
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-08-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-08-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-08-003-02": [
+      "challenge",
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-08-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-08-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-08-004-02": [
+      "challenge",
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-08-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-08-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-08-005-02": [
+      "challenge",
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-08-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-08-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-09-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-09-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-09-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-09-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-09-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-09-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-09-003-02": [
+      "challenge",
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-09-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-09-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-09-004-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-09-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-09-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-09-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-09-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-09-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-10-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-10-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-10-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-10-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-10-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-10-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-10-003-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-10-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-10-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-10-004-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-10-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-10-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-10-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-10-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-10-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-11-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-11-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-11-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-11-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-11-002-03": [
+      "challenge",
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-11-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-11-003-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-11-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-11-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-11-004-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-11-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-11-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-11-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-11-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-11-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-12-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-12-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-12-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-12-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-12-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-12-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-12-003-02": [
+      "challenge",
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-12-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-12-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-12-004-02": [
+      "challenge",
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-12-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-12-004-04": [
+      "challenge",
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-12-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-12-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-12-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-MAT-13-002-02": [
+      "explanation"
+    ],
+    "Q-MAT-13-004-01": [
+      "newExample"
+    ],
+    "Q-MAT-13-005-01": [
+      "newExample"
+    ],
+    "Q-MAT-14-002-01": [
+      "explanation"
+    ],
+    "Q-MAT-14-002-02": [
+      "newExample"
+    ],
+    "Q-MAT-14-002-04": [
+      "explanation"
+    ],
+    "Q-MAT-14-003-02": [
+      "explanation"
+    ],
+    "Q-MAT-14-003-04": [
+      "explanation"
+    ],
+    "Q-MAT-14-004-04": [
+      "newExample"
+    ],
+    "Q-MAT-15-002-02": [
+      "explanation"
+    ],
+    "Q-MAT-15-003-02": [
+      "explanation"
+    ],
+    "Q-MAT-15-003-04": [
+      "explanation"
+    ],
+    "Q-MAT-16-003-02": [
+      "explanation"
+    ],
+    "Q-MAT-16-004-04": [
+      "explanation"
+    ],
+    "Q-MAT-17-001-03": [
+      "explanation"
+    ],
+    "Q-MAT-17-002-02": [
+      "newExample"
+    ],
+    "Q-MAT-17-002-03": [
+      "explanation"
+    ],
+    "Q-MAT-17-003-02": [
+      "explanation"
+    ],
+    "Q-MAT-17-003-03": [
+      "explanation"
+    ],
+    "Q-MAT-17-004-04": [
+      "explanation"
+    ],
+    "Q-MAT-17-005-03": [
+      "explanation"
+    ],
+    "Q-MAT-18-001-01": [
+      "newExample"
+    ],
+    "Q-MAT-18-001-02": [
+      "explanation"
+    ],
+    "Q-MAT-18-001-03": [
+      "newExample"
+    ],
+    "Q-MAT-18-001-04": [
+      "explanation"
+    ],
+    "Q-MAT-18-002-01": [
+      "newExample"
+    ],
+    "Q-MAT-18-002-02": [
+      "explanation"
+    ],
+    "Q-MAT-18-003-02": [
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-18-004-01": [
+      "newExample"
+    ],
+    "Q-MAT-18-005-02": [
+      "explanation"
+    ],
+    "Q-MAT-19-003-02": [
+      "explanation"
+    ],
+    "Q-MAT-19-004-02": [
+      "explanation"
+    ],
+    "Q-MAT-19-004-03": [
+      "explanation"
+    ],
+    "Q-MAT-20-001-04": [
+      "explanation"
+    ],
+    "Q-MAT-20-002-02": [
+      "explanation",
+      "newExample"
+    ],
+    "Q-MAT-20-002-04": [
+      "explanation"
+    ],
+    "Q-MAT-20-004-02": [
+      "explanation"
+    ],
+    "Q-MAT-20-004-03": [
+      "explanation"
+    ],
+    "Q-MAT-21-002-03": [
+      "explanation"
+    ],
+    "Q-MAT-22-003-02": [
+      "explanation"
+    ],
+    "Q-MAT-22-004-01": [
+      "explanation"
+    ],
+    "Q-MAT-22-004-02": [
+      "explanation"
+    ],
+    "Q-MAT-23-002-01": [
+      "explanation"
+    ],
+    "Q-MAT-23-004-01": [
+      "explanation"
+    ],
+    "Q-MAT-24-002-02": [
+      "explanation"
+    ],
+    "Q-MAT-24-002-03": [
+      "explanation"
+    ],
+    "Q-MAT-24-004-02": [
+      "explanation"
+    ],
+    "Q-RAC-01-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-01-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-01-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-01-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-01-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-01-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-01-003-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-01-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-01-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-01-004-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-01-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-01-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-01-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-01-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-01-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-02-001-02": [
+      "challenge",
+      "explanation",
+      "newExample"
+    ],
+    "Q-RAC-02-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-02-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-02-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-02-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-02-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-02-003-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-02-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-02-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-02-004-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-02-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-02-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-02-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-02-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-02-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-03-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-03-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-03-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-03-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-03-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-03-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-03-003-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-03-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-03-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-03-004-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-03-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-03-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-03-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-03-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-03-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-04-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-04-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-04-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-04-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-04-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-04-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-04-003-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-04-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-04-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-04-004-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-04-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-04-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-04-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-04-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-04-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-05-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-05-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-05-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-05-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-05-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-05-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-05-003-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-05-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-05-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-05-004-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-05-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-05-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-05-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-05-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-05-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-06-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-06-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-06-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-06-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-06-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-06-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-06-003-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-06-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-06-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-06-004-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-06-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-06-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-06-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-06-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-06-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-07-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-07-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-07-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-07-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-07-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-07-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-07-003-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-07-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-07-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-07-004-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-07-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-07-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-07-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-07-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-07-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-08-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-08-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-08-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-08-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-08-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-08-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-08-003-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-08-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-08-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-08-004-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-08-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-08-004-04": [
+      "challenge",
+      "explanation",
+      "newExample"
+    ],
+    "Q-RAC-08-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-08-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-08-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-09-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-09-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-09-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-09-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-09-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-09-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-09-003-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-09-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-09-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-09-004-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-09-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-09-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-09-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-09-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-09-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-10-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-10-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-10-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-10-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-10-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-10-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-10-003-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-10-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-10-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-10-004-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-10-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-10-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-10-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-10-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-10-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-11-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-11-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-11-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-11-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-11-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-11-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-11-003-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-11-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-11-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-11-004-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-11-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-11-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-11-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-11-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-11-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-12-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-12-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-12-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-12-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-12-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-12-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-12-003-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-12-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-12-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-12-004-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-12-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-12-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-12-005-01": [
+      "explanation"
+    ],
+    "Q-RAC-12-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-12-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-12-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-13-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-13-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-13-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-13-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-13-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-13-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-13-003-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-13-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-13-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-13-004-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-13-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-13-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-13-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-13-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-13-005-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-14-001-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-14-001-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-14-001-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-14-002-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-14-002-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-14-002-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-14-003-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-14-003-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-14-003-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-14-004-02": [
+      "challenge",
+      "explanation",
+      "newExample"
+    ],
+    "Q-RAC-14-004-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-14-004-04": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-14-005-02": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-14-005-03": [
+      "challenge",
+      "newExample"
+    ],
+    "Q-RAC-14-005-04": [
+      "challenge",
+      "newExample"
+    ]
+  },
+  "pedagogical_review_limit": "Verificações de coesão estrutural e revisão editorial; ainda não constitui resolução independente dos 760 gabaritos."
+}

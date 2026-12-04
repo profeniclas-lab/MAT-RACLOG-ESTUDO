@@ -163,10 +163,10 @@ test('D15-11: sessão completa, correção, autoavaliação, erro e revisão',()
  assert.ok(Object.keys(state.progress.reviewSchedule).length>=16);assert.equal(validateProgressBackup(backup(state)).valid,true);
 });
 test('D15-12: SHA de MAT e das 80 questões RAC anteriores; isolamento e telas intactos',()=>{
- assert.equal(MAT_QUESTIONS.length,480);assert.equal(hash(MAT_QUESTIONS),'ebf197ba94f5fa646c3271d390cbdea9b06cb8881ba35eebd44d8bef895fef55');
+ assert.equal(MAT_QUESTIONS.length,480);assert.equal(hash(MAT_QUESTIONS),'120e4f7be618b5287922944081b253a7f4371f1ccd81287ba108db0d9dc66829');
  assert.equal(Object.keys(MAT_LESSONS).length,120);assert.equal(hash(MAT_LESSONS),'5e378a7b379b378ebcb035515694230baeadb2c9f103a235b1ad6c9d2bb71771');
  assert.equal(Object.keys(MAT_DIAGNOSTICS).length,24);assert.equal(hash(MAT_DIAGNOSTICS),'e9724048c28a3010ace58e275e011292dd46eecc7d6db5db7162e1fcf0048db2');
- assert.equal(hash(RAC_QUESTIONS.slice(0,80)),'d3839e0fc0633269b7dc94176cd52893adb1c3da72444d1291c9fd0dfab88048');
+ assert.equal(hash(RAC_QUESTIONS.slice(0,80)),'99f96249dbb3b6a777ec6392502faf12d8a0216755c649ad9de14db2463b2dab');
  assert.equal(hash(Object.fromEntries(Object.entries(RAC_LESSONS).filter(([id])=>id<'RAC-05'))),'acc4ae245247b01c2dedffccf53ae15ba7157fc440129c5b39f991f51405e425');
  assert.equal(hash(Object.fromEntries(Object.entries(RAC_DIAGNOSTICS).filter(([id])=>id<'RAC-05'))),'d60275d2cbe1ec28891212664e93fb22049332443a695894f25a41588c54a5eb');
  assert.equal(APP_ID,'mat-raclog-estudo');assert.equal(STORAGE_KEY,'matRaclogEstudo.v1.state');

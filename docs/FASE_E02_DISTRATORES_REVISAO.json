@@ -1,0 +1,745 @@
+{
+  "tipo": "triagem editorial por comprimento — não comprova erro, implausibilidade ou gabarito incorreto",
+  "criterio": "comentários das alternativas incorretas com menos de 40 caracteres",
+  "totalDistratores": 1710,
+  "sinalizados": 92,
+  "faltandoComentarioMenorQue25": 0,
+  "itens": [
+    {
+      "id": "Q-MAT-01-001-02",
+      "moduleId": "MAT-01",
+      "optionIndex": 3,
+      "option": "I, II e III.",
+      "comment": "Inclui a falsa classificação de √3.",
+      "commentLength": 35
+    },
+    {
+      "id": "Q-MAT-01-001-03",
+      "moduleId": "MAT-01",
+      "optionIndex": 0,
+      "option": "1",
+      "comment": "Subconta: há três racionais.",
+      "commentLength": 28
+    },
+    {
+      "id": "Q-MAT-01-001-03",
+      "moduleId": "MAT-01",
+      "optionIndex": 3,
+      "option": "4",
+      "comment": "√7 não é racional; não são quatro.",
+      "commentLength": 34
+    },
+    {
+      "id": "Q-MAT-01-001-04",
+      "moduleId": "MAT-01",
+      "optionIndex": 3,
+      "option": "F, V, V",
+      "comment": "I é verdadeira e II é falsa.",
+      "commentLength": 28
+    },
+    {
+      "id": "Q-MAT-01-002-02",
+      "moduleId": "MAT-01",
+      "optionIndex": 1,
+      "option": "< e >",
+      "comment": "A primeira comparação está invertida.",
+      "commentLength": 37
+    },
+    {
+      "id": "Q-MAT-01-002-02",
+      "moduleId": "MAT-01",
+      "optionIndex": 2,
+      "option": "> e <",
+      "comment": "A segunda comparação está invertida.",
+      "commentLength": 36
+    },
+    {
+      "id": "Q-MAT-01-002-02",
+      "moduleId": "MAT-01",
+      "optionIndex": 3,
+      "option": "< e <",
+      "comment": "As duas comparações estão invertidas.",
+      "commentLength": 37
+    },
+    {
+      "id": "Q-MAT-01-002-03",
+      "moduleId": "MAT-01",
+      "optionIndex": 0,
+      "option": "Maior: −1,3; menor: −6/5.",
+      "comment": "−1,3 é o menor valor, não o maior.",
+      "commentLength": 34
+    },
+    {
+      "id": "Q-MAT-01-002-03",
+      "moduleId": "MAT-01",
+      "optionIndex": 2,
+      "option": "Maior: −1,25; menor: −6/5.",
+      "comment": "−1,25 fica entre −1,3 e −1,2.",
+      "commentLength": 29
+    },
+    {
+      "id": "Q-MAT-01-002-04",
+      "moduleId": "MAT-01",
+      "optionIndex": 1,
+      "option": "F, V, V",
+      "comment": "I é verdadeira e II é falsa.",
+      "commentLength": 28
+    },
+    {
+      "id": "Q-MAT-01-003-02",
+      "moduleId": "MAT-01",
+      "optionIndex": 0,
+      "option": "−9",
+      "comment": "−9 resulta de tratar −(−3) como −3.",
+      "commentLength": 35
+    },
+    {
+      "id": "Q-MAT-01-003-02",
+      "moduleId": "MAT-01",
+      "optionIndex": 3,
+      "option": "9",
+      "comment": "9 ignora parte do débito de 18.",
+      "commentLength": 31
+    },
+    {
+      "id": "Q-MAT-01-003-03",
+      "moduleId": "MAT-01",
+      "optionIndex": 1,
+      "option": "−R$ 5",
+      "comment": "O saldo final é positivo, não negativo.",
+      "commentLength": 39
+    },
+    {
+      "id": "Q-MAT-01-003-04",
+      "moduleId": "MAT-01",
+      "optionIndex": 2,
+      "option": "II e III apenas.",
+      "comment": "I é verdadeira e III é falsa.",
+      "commentLength": 29
+    },
+    {
+      "id": "Q-MAT-01-004-02",
+      "moduleId": "MAT-01",
+      "optionIndex": 1,
+      "option": "6, −6, −12",
+      "comment": "Troca os sinais dos dois quocientes.",
+      "commentLength": 36
+    },
+    {
+      "id": "Q-MAT-01-004-02",
+      "moduleId": "MAT-01",
+      "optionIndex": 3,
+      "option": "6, 6, 12",
+      "comment": "Todos os sinais estão invertidos.",
+      "commentLength": 33
+    },
+    {
+      "id": "Q-MAT-01-004-03",
+      "moduleId": "MAT-01",
+      "optionIndex": 1,
+      "option": "V, F, V",
+      "comment": "II é verdadeira; III é falsa.",
+      "commentLength": 29
+    },
+    {
+      "id": "Q-MAT-01-004-03",
+      "moduleId": "MAT-01",
+      "optionIndex": 3,
+      "option": "F, V, V",
+      "comment": "I é verdadeira e III é falsa.",
+      "commentLength": 29
+    },
+    {
+      "id": "Q-MAT-01-004-04",
+      "moduleId": "MAT-01",
+      "optionIndex": 0,
+      "option": "30",
+      "comment": "Ignora que há três fatores negativos.",
+      "commentLength": 37
+    },
+    {
+      "id": "Q-MAT-01-004-04",
+      "moduleId": "MAT-01",
+      "optionIndex": 2,
+      "option": "−15",
+      "comment": "Confunde produto com soma e magnitude.",
+      "commentLength": 38
+    },
+    {
+      "id": "Q-MAT-01-004-04",
+      "moduleId": "MAT-01",
+      "optionIndex": 3,
+      "option": "15",
+      "comment": "Não considera todos os multiplicadores.",
+      "commentLength": 39
+    },
+    {
+      "id": "Q-MAT-01-005-03",
+      "moduleId": "MAT-01",
+      "optionIndex": 2,
+      "option": "R$ 60",
+      "comment": "É o total gasto, não o troco.",
+      "commentLength": 29
+    },
+    {
+      "id": "Q-MAT-01-005-04",
+      "moduleId": "MAT-01",
+      "optionIndex": 2,
+      "option": "Somente II e III.",
+      "comment": "III é falsa e I verdadeira.",
+      "commentLength": 27
+    },
+    {
+      "id": "Q-MAT-02-001-02",
+      "moduleId": "MAT-02",
+      "optionIndex": 1,
+      "option": "3/4",
+      "comment": "3/4 não é equivalente a 24/36.",
+      "commentLength": 30
+    },
+    {
+      "id": "Q-MAT-02-001-02",
+      "moduleId": "MAT-02",
+      "optionIndex": 3,
+      "option": "6/8",
+      "comment": "6/8 corresponde a 3/4, não 2/3.",
+      "commentLength": 31
+    },
+    {
+      "id": "Q-MAT-02-001-03",
+      "moduleId": "MAT-02",
+      "optionIndex": 2,
+      "option": "1-b, 2-a, 3-c",
+      "comment": "27/45 não vale 2/5, nem 16/40 vale 3/5.",
+      "commentLength": 39
+    },
+    {
+      "id": "Q-MAT-02-001-04",
+      "moduleId": "MAT-02",
+      "optionIndex": 0,
+      "option": "A primeira taxa é maior.",
+      "comment": "18/30 = 3/5, igual à segunda taxa.",
+      "commentLength": 34
+    },
+    {
+      "id": "Q-MAT-02-001-04",
+      "moduleId": "MAT-02",
+      "optionIndex": 1,
+      "option": "A segunda taxa é maior.",
+      "comment": "42/70 = 3/5, igual à primeira taxa.",
+      "commentLength": 35
+    },
+    {
+      "id": "Q-MAT-02-001-04",
+      "moduleId": "MAT-02",
+      "optionIndex": 3,
+      "option": "As taxas são iguais e equivalem a 2/3.",
+      "comment": "Ambas valem 3/5, não 2/3.",
+      "commentLength": 25
+    },
+    {
+      "id": "Q-MAT-02-002-02",
+      "moduleId": "MAT-02",
+      "optionIndex": 1,
+      "option": "3/2",
+      "comment": "É o inverso do resultado correto.",
+      "commentLength": 33
+    },
+    {
+      "id": "Q-MAT-02-002-02",
+      "moduleId": "MAT-02",
+      "optionIndex": 3,
+      "option": "30/14",
+      "comment": "Denominador incorreto: 5×9=45, não 14.",
+      "commentLength": 38
+    },
+    {
+      "id": "Q-MAT-02-002-03",
+      "moduleId": "MAT-02",
+      "optionIndex": 0,
+      "option": "5; 15/7",
+      "comment": "2 1/3 equivale a 7/3, não a 5/3.",
+      "commentLength": 32
+    },
+    {
+      "id": "Q-MAT-02-002-04",
+      "moduleId": "MAT-02",
+      "optionIndex": 3,
+      "option": "8",
+      "comment": "8 lotes também excederiam a farinha.",
+      "commentLength": 36
+    },
+    {
+      "id": "Q-MAT-02-003-04",
+      "moduleId": "MAT-02",
+      "optionIndex": 1,
+      "option": "V, V, F",
+      "comment": "II é falsa, pois 2,04 ≠ 2,4.",
+      "commentLength": 28
+    },
+    {
+      "id": "Q-MAT-02-003-04",
+      "moduleId": "MAT-02",
+      "optionIndex": 3,
+      "option": "F, V, V",
+      "comment": "I é verdadeira e II é falsa.",
+      "commentLength": 28
+    },
+    {
+      "id": "Q-MAT-02-004-02",
+      "moduleId": "MAT-02",
+      "optionIndex": 1,
+      "option": "1/4",
+      "comment": "1/4 = 0,25, dobro de 0,125.",
+      "commentLength": 27
+    },
+    {
+      "id": "Q-MAT-02-004-02",
+      "moduleId": "MAT-02",
+      "optionIndex": 3,
+      "option": "1/125",
+      "comment": "1/125 = 0,008, valor diferente.",
+      "commentLength": 31
+    },
+    {
+      "id": "Q-MAT-02-004-03",
+      "moduleId": "MAT-02",
+      "optionIndex": 2,
+      "option": "Apenas II e III.",
+      "comment": "I é verdadeira e III falsa.",
+      "commentLength": 27
+    },
+    {
+      "id": "Q-MAT-02-004-04",
+      "moduleId": "MAT-02",
+      "optionIndex": 3,
+      "option": "4/9",
+      "comment": "4/9 = 0,444..., período 4.",
+      "commentLength": 26
+    },
+    {
+      "id": "Q-MAT-02-005-02",
+      "moduleId": "MAT-02",
+      "optionIndex": 3,
+      "option": "60",
+      "comment": "60 é a parte concluída, não a pendente.",
+      "commentLength": 39
+    },
+    {
+      "id": "Q-MAT-02-005-03",
+      "moduleId": "MAT-02",
+      "optionIndex": 3,
+      "option": "120",
+      "comment": "120 ignora uma das etapas.",
+      "commentLength": 26
+    },
+    {
+      "id": "Q-MAT-02-005-04",
+      "moduleId": "MAT-02",
+      "optionIndex": 1,
+      "option": "V, F, V",
+      "comment": "II é verdadeira e III falsa.",
+      "commentLength": 28
+    },
+    {
+      "id": "Q-MAT-02-005-04",
+      "moduleId": "MAT-02",
+      "optionIndex": 2,
+      "option": "F, V, V",
+      "comment": "I é verdadeira, III falsa.",
+      "commentLength": 26
+    },
+    {
+      "id": "Q-MAT-03-002-02",
+      "moduleId": "MAT-03",
+      "optionIndex": 3,
+      "option": "−4",
+      "comment": "−4 inverte o resultado de −5+9.",
+      "commentLength": 31
+    },
+    {
+      "id": "Q-MAT-03-002-03",
+      "moduleId": "MAT-03",
+      "optionIndex": 1,
+      "option": "F, F, V",
+      "comment": "I é verdadeira, pois √900=30.",
+      "commentLength": 29
+    },
+    {
+      "id": "Q-MAT-03-003-03",
+      "moduleId": "MAT-03",
+      "optionIndex": 1,
+      "option": "1-b, 2-a, 3-c",
+      "comment": "72.000 é 7,2×10⁴, não 4,5×10⁻¹.",
+      "commentLength": 31
+    },
+    {
+      "id": "Q-MAT-03-004-03",
+      "moduleId": "MAT-03",
+      "optionIndex": 2,
+      "option": "Somente I e II.",
+      "comment": "II é falsa; III é verdadeira.",
+      "commentLength": 29
+    },
+    {
+      "id": "Q-MAT-03-004-04",
+      "moduleId": "MAT-03",
+      "optionIndex": 1,
+      "option": "3",
+      "comment": "3 não corresponde ao quociente 28÷7.",
+      "commentLength": 36
+    },
+    {
+      "id": "Q-MAT-04-003-02",
+      "moduleId": "MAT-04",
+      "optionIndex": 1,
+      "option": "90",
+      "comment": "90 não é múltiplo de 8 e nem de 12.",
+      "commentLength": 35
+    },
+    {
+      "id": "Q-MAT-04-003-04",
+      "moduleId": "MAT-04",
+      "optionIndex": 1,
+      "option": "8 e 9h18",
+      "comment": "8 é o MDC(16,24), não o MMC.",
+      "commentLength": 28
+    },
+    {
+      "id": "Q-MAT-04-003-04",
+      "moduleId": "MAT-04",
+      "optionIndex": 3,
+      "option": "96 e 10h46",
+      "comment": "96 é múltiplo comum, mas não é o menor.",
+      "commentLength": 39
+    },
+    {
+      "id": "Q-MAT-04-004-04",
+      "moduleId": "MAT-04",
+      "optionIndex": 2,
+      "option": "Somente II e III.",
+      "comment": "III é falsa e I é verdadeira.",
+      "commentLength": 29
+    },
+    {
+      "id": "Q-MAT-04-005-02",
+      "moduleId": "MAT-04",
+      "optionIndex": 0,
+      "option": "8h30",
+      "comment": "30 minutos não são múltiplos de 20.",
+      "commentLength": 35
+    },
+    {
+      "id": "Q-MAT-04-005-02",
+      "moduleId": "MAT-04",
+      "optionIndex": 1,
+      "option": "8h40",
+      "comment": "40 minutos não são múltiplos de 30.",
+      "commentLength": 35
+    },
+    {
+      "id": "Q-MAT-04-005-04",
+      "moduleId": "MAT-04",
+      "optionIndex": 1,
+      "option": "F, V, V",
+      "comment": "I é verdadeira: MMC(9,12)=36.",
+      "commentLength": 29
+    },
+    {
+      "id": "Q-MAT-05-002-03",
+      "moduleId": "MAT-05",
+      "optionIndex": 1,
+      "option": "Somente II e III",
+      "comment": "Incorreta: II é falsa e I é verdadeira.",
+      "commentLength": 39
+    },
+    {
+      "id": "Q-MAT-06-004-03",
+      "moduleId": "MAT-06",
+      "optionIndex": 3,
+      "option": "F, V, V",
+      "comment": "Incorreta: I é verdadeira e II é falsa.",
+      "commentLength": 39
+    },
+    {
+      "id": "Q-MAT-07-001-04",
+      "moduleId": "MAT-07",
+      "optionIndex": 2,
+      "option": "F, V, V",
+      "comment": "Incorreta: I é verdadeira e II é falsa.",
+      "commentLength": 39
+    },
+    {
+      "id": "Q-MAT-07-002-03",
+      "moduleId": "MAT-07",
+      "optionIndex": 1,
+      "option": "10 dias",
+      "comment": "Incorreta: Exagera a redução do tempo.",
+      "commentLength": 38
+    },
+    {
+      "id": "Q-MAT-07-002-04",
+      "moduleId": "MAT-07",
+      "optionIndex": 0,
+      "option": "I, II e III",
+      "comment": "Incorreta: Inclui II, que é falsa.",
+      "commentLength": 34
+    },
+    {
+      "id": "Q-MAT-08-001-02",
+      "moduleId": "MAT-08",
+      "optionIndex": 2,
+      "option": "32",
+      "comment": "Incorreta: Calcula 10%, e não 7,5%.",
+      "commentLength": 35
+    },
+    {
+      "id": "Q-MAT-08-002-04",
+      "moduleId": "MAT-08",
+      "optionIndex": 1,
+      "option": "I, II e III",
+      "comment": "Incorreta: Inclui III, que é falsa.",
+      "commentLength": 35
+    },
+    {
+      "id": "Q-MAT-08-004-03",
+      "moduleId": "MAT-08",
+      "optionIndex": 0,
+      "option": "F, F, V",
+      "comment": "Incorreta: I é verdadeira: 0,8²=0,64.",
+      "commentLength": 37
+    },
+    {
+      "id": "Q-MAT-08-004-03",
+      "moduleId": "MAT-08",
+      "optionIndex": 3,
+      "option": "V, V, F",
+      "comment": "Incorreta: II é falsa e III verdadeira.",
+      "commentLength": 39
+    },
+    {
+      "id": "Q-MAT-08-005-04",
+      "moduleId": "MAT-08",
+      "optionIndex": 3,
+      "option": "1-c, 2-b, 3-a",
+      "comment": "Incorreta: Inverte margem e prejuízo.",
+      "commentLength": 37
+    },
+    {
+      "id": "Q-MAT-14-002-02",
+      "moduleId": "MAT-14",
+      "optionIndex": 0,
+      "option": "(3,5)",
+      "comment": "Incorreta: (3,5) dá 2×3+5=11, não 14.",
+      "commentLength": 37
+    },
+    {
+      "id": "Q-MAT-14-002-03",
+      "moduleId": "MAT-14",
+      "optionIndex": 1,
+      "option": "V, F, V",
+      "comment": "Incorreta: II é verdadeira: 2×3+1=7.",
+      "commentLength": 36
+    },
+    {
+      "id": "Q-MAT-14-003-02",
+      "moduleId": "MAT-14",
+      "optionIndex": 0,
+      "option": "3x=12; 4",
+      "comment": "Incorreta: O lado direito é 18, não 12.",
+      "commentLength": 39
+    },
+    {
+      "id": "Q-MAT-15-003-02",
+      "moduleId": "MAT-15",
+      "optionIndex": 2,
+      "option": "{−5, 1}",
+      "comment": "Incorreta: O primeiro ramo é 5, não −5.",
+      "commentLength": 39
+    },
+    {
+      "id": "Q-MAT-15-003-04",
+      "moduleId": "MAT-15",
+      "optionIndex": 1,
+      "option": "{−3, −1/2}",
+      "comment": "Incorreta: O ramo maior é 3, não −3.",
+      "commentLength": 36
+    },
+    {
+      "id": "Q-MAT-16-003-02",
+      "moduleId": "MAT-16",
+      "optionIndex": 3,
+      "option": "6",
+      "comment": "Incorreta: x=6 produz y=6, e não zero.",
+      "commentLength": 38
+    },
+    {
+      "id": "Q-MAT-19-004-02",
+      "moduleId": "MAT-19",
+      "optionIndex": 1,
+      "option": "10 cm",
+      "comment": "Incorreta: 10 não satisfaz 5²+10²=13².",
+      "commentLength": 38
+    },
+    {
+      "id": "Q-MAT-19-005-03",
+      "moduleId": "MAT-19",
+      "optionIndex": 1,
+      "option": "√269 cm",
+      "comment": "Incorreta: √269 não é igual a 81+196.",
+      "commentLength": 37
+    },
+    {
+      "id": "Q-MAT-21-003-04",
+      "moduleId": "MAT-21",
+      "optionIndex": 3,
+      "option": "1-B, 2-C, 3-A",
+      "comment": "Incorreta: O cilindro mede 24π, não 8π.",
+      "commentLength": 39
+    },
+    {
+      "id": "Q-MAT-22-002-04",
+      "moduleId": "MAT-22",
+      "optionIndex": 0,
+      "option": "75 e 5",
+      "comment": "Incorreta: 75 é a soma de A, não de B.",
+      "commentLength": 38
+    },
+    {
+      "id": "Q-MAT-22-005-04",
+      "moduleId": "MAT-22",
+      "optionIndex": 1,
+      "option": "V, F, F",
+      "comment": "Incorreta: II é verdadeira: 35+25=60.",
+      "commentLength": 37
+    },
+    {
+      "id": "Q-MAT-22-005-04",
+      "moduleId": "MAT-22",
+      "optionIndex": 3,
+      "option": "F, V, F",
+      "comment": "Incorreta: I é verdadeira: 15+85−60=40.",
+      "commentLength": 39
+    },
+    {
+      "id": "Q-MAT-23-002-02",
+      "moduleId": "MAT-23",
+      "optionIndex": 2,
+      "option": "8,0 e 5",
+      "comment": "Incorreta: 8,0 não corresponde a 39/5.",
+      "commentLength": 38
+    },
+    {
+      "id": "Q-MAT-24-002-02",
+      "moduleId": "MAT-24",
+      "optionIndex": 3,
+      "option": "20 e 30",
+      "comment": "Incorreta: 20 é C(6,3), não C(6,2).",
+      "commentLength": 35
+    },
+    {
+      "id": "Q-RAC-01-003-02",
+      "moduleId": "RAC-01",
+      "optionIndex": 1,
+      "option": "V e F",
+      "comment": "Incorreta: p∨¬p é V, pois ¬p vale V.",
+      "commentLength": 36
+    },
+    {
+      "id": "Q-RAC-01-005-03",
+      "moduleId": "RAC-01",
+      "optionIndex": 2,
+      "option": "Apenas II e III",
+      "comment": "Incorreta: II é falsa, pois V⊕V=F.",
+      "commentLength": 34
+    },
+    {
+      "id": "Q-RAC-08-003-03",
+      "moduleId": "RAC-08",
+      "optionIndex": 0,
+      "option": "1-A, 2-B, 3-C",
+      "comment": "Incorreta: C+2 resulta em E e não em J.",
+      "commentLength": 39
+    },
+    {
+      "id": "Q-RAC-11-004-02",
+      "moduleId": "RAC-11",
+      "optionIndex": 0,
+      "option": "7",
+      "comment": "Incorreta: 3×7+7=28, não 34.",
+      "commentLength": 28
+    },
+    {
+      "id": "Q-RAC-11-004-02",
+      "moduleId": "RAC-11",
+      "optionIndex": 1,
+      "option": "8",
+      "comment": "Incorreta: 3×8+7=31, não 34.",
+      "commentLength": 28
+    },
+    {
+      "id": "Q-RAC-11-004-02",
+      "moduleId": "RAC-11",
+      "optionIndex": 3,
+      "option": "11",
+      "comment": "Incorreta: 3×11+7=40, não 34.",
+      "commentLength": 29
+    },
+    {
+      "id": "Q-RAC-11-004-04",
+      "moduleId": "RAC-11",
+      "optionIndex": 0,
+      "option": "19",
+      "comment": "Incorreta: (19−3)/2+7=15, não 16.",
+      "commentLength": 33
+    },
+    {
+      "id": "Q-RAC-11-004-04",
+      "moduleId": "RAC-11",
+      "optionIndex": 2,
+      "option": "23",
+      "comment": "Incorreta: (23−3)/2+7=17, não 16.",
+      "commentLength": 33
+    },
+    {
+      "id": "Q-RAC-11-004-04",
+      "moduleId": "RAC-11",
+      "optionIndex": 3,
+      "option": "25",
+      "comment": "Incorreta: (25−3)/2+7=18, não 16.",
+      "commentLength": 33
+    },
+    {
+      "id": "Q-RAC-11-005-04",
+      "moduleId": "RAC-11",
+      "optionIndex": 2,
+      "option": "x=6, y=14",
+      "comment": "Incorreta: x=6 não é maior que y=14.",
+      "commentLength": 36
+    },
+    {
+      "id": "Q-RAC-13-001-03",
+      "moduleId": "RAC-13",
+      "optionIndex": 0,
+      "option": "Apenas I",
+      "comment": "Incorreta: II também decorre de p→r.",
+      "commentLength": 36
+    },
+    {
+      "id": "Q-RAC-13-001-03",
+      "moduleId": "RAC-13",
+      "optionIndex": 1,
+      "option": "Apenas II",
+      "comment": "Incorreta: I também decorre de p→r.",
+      "commentLength": 35
+    },
+    {
+      "id": "Q-RAC-14-005-03",
+      "moduleId": "RAC-14",
+      "optionIndex": 3,
+      "option": "V, V, V",
+      "comment": "Incorreta: A saída não é 4, e sim 9.",
+      "commentLength": 36
+    }
+  ]
+}

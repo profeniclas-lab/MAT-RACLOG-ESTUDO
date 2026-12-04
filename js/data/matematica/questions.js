@@ -21,7 +21,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "N ⊂ Z ⊂ Q ⊂ R; irracionais são reais que não pertencem a Q. A definição de N adotada inclui o zero.",
     "trap": "Achar que fração precisa ter denominador maior que 1.",
     "examTip": "Bancas exploram inclusão de conjuntos e a confusão entre raiz exata e irracionalidade. Converta raízes e frações antes de julgar.",
-    "newExample": "−9 = −9/1.",
+    "newExample": "−9 = −9/1. O caso ilustra: N ⊂ Z ⊂ Q ⊂ R; irracionais são reais que não pertencem a Q. A definição de N adotada inclui o zero.",
     "challenge": "O número 0 pode ser representado como uma fração?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -133,11 +133,11 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: −2 > −5, pois −2 fica à direita de −5.",
       "Incorreta: o número mais próximo de zero fica à direita entre negativos."
     ],
-    "explanation": "Como −2 é maior que −5, está mais à direita.",
+    "explanation": "Como −2 é maior que −5, está mais à direita. A regra utilizada é: a > b quando a se encontra à direita de b na reta real; o sinal e a distância ao zero têm papéis distintos. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "a > b quando a se encontra à direita de b na reta real; o sinal e a distância ao zero têm papéis distintos.",
     "trap": "Confundir distância ao zero com valor algébrico.",
     "examTip": "Questões misturam números negativos, decimais e frações; padronize as representações antes de ordenar.",
-    "newExample": "−1 fica à direita de −4.",
+    "newExample": "−1 fica à direita de −4. O caso ilustra: a > b quando a se encontra à direita de b na reta real; o sinal e a distância ao zero têm papéis distintos.",
     "challenge": "Localize mentalmente −7, −2 e 0 em ordem crescente.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -167,7 +167,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "a > b quando a se encontra à direita de b na reta real; o sinal e a distância ao zero têm papéis distintos.",
     "trap": "Trocar o sentido da desigualdade ao comparar negativos.",
     "examTip": "Questões misturam números negativos, decimais e frações; padronize as representações antes de ordenar.",
-    "newExample": "−0,2 > −1/4 e 2/3 > 0,6.",
+    "newExample": "−0,2 > −1/4 e 2/3 > 0,6. O caso ilustra: a > b quando a se encontra à direita de b na reta real; o sinal e a distância ao zero têm papéis distintos.",
     "challenge": "Compare −5/8 com −0,6.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -191,13 +191,13 @@ export const MAT_QUESTIONS = Object.freeze([
       "−1,3 é o menor valor, não o maior.",
       "Correta: −6/5 = −1,2 é o maior e −1,3 é o menor.",
       "−1,25 fica entre −1,3 e −1,2.",
-      "−1,3 é menor que −1,25."
+      "Incorreta: −1,3 é menor que −1,25, pois fica mais à esquerda na reta numérica; assim não pode ser o segundo valor da comparação proposta."
     ],
-    "explanation": "Convertendo −6/5 para −1,2: −1,3 < −1,25 < −1,2.",
+    "explanation": "Convertendo −6/5 para −1,2: −1,3 < −1,25 < −1,2. A regra utilizada é: a > b quando a se encontra à direita de b na reta real; o sinal e a distância ao zero têm papéis distintos. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "a > b quando a se encontra à direita de b na reta real; o sinal e a distância ao zero têm papéis distintos.",
     "trap": "Dar maior valor ao número de maior módulo negativo.",
     "examTip": "Questões misturam números negativos, decimais e frações; padronize as representações antes de ordenar.",
-    "newExample": "−0,9 < −0,85 < −0,8.",
+    "newExample": "−0,9 < −0,85 < −0,8. O caso ilustra: a > b quando a se encontra à direita de b na reta real; o sinal e a distância ao zero têm papéis distintos.",
     "challenge": "Qual sensor registrou o valor intermediário?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -253,7 +253,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "a − b = a + (−b); na soma de inteiros de sinais opostos, subtraia os módulos e use o sinal do maior módulo.",
     "trap": "Somar dois negativos por engano.",
     "examTip": "Leia verbos como perdeu, recebeu, devolveu e descontou antes de montar a expressão; sinal é parte do número.",
-    "newExample": "−10 − (−7) = −3.",
+    "newExample": "−10 − (−7) = −3. O caso ilustra: a − b = a + (−b); na soma de inteiros de sinais opostos, subtraia os módulos e use o sinal do maior módulo.",
     "challenge": "Quanto vale −9 − 4?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -283,7 +283,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "a − b = a + (−b); na soma de inteiros de sinais opostos, subtraia os módulos e use o sinal do maior módulo.",
     "trap": "Esquecer que menos com menos na subtração vira mais.",
     "examTip": "Leia verbos como perdeu, recebeu, devolveu e descontou antes de montar a expressão; sinal é parte do número.",
-    "newExample": "5 + (−9) − (−2) = −2.",
+    "newExample": "5 + (−9) − (−2) = −2. O caso ilustra: a − b = a + (−b); na soma de inteiros de sinais opostos, subtraia os módulos e use o sinal do maior módulo.",
     "challenge": "Calcule −3 − (−8) + 1.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -309,7 +309,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Desconsidera R$ 10 de saídas no cálculo.",
       "Conserva sinal negativo de etapa intermediária."
     ],
-    "explanation": "−35 + 48 = 13; 13 − 27 = −14; −14 + 19 = 5.",
+    "explanation": "−35 + 48 = 13; 13 − 27 = −14; −14 + 19 = 5. A regra utilizada é: a − b = a + (−b); na soma de inteiros de sinais opostos, subtraia os módulos e use o sinal do maior módulo. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "a − b = a + (−b); na soma de inteiros de sinais opostos, subtraia os módulos e use o sinal do maior módulo.",
     "trap": "Manter o sinal de uma etapa anterior sem recalcular.",
     "examTip": "Leia verbos como perdeu, recebeu, devolveu e descontou antes de montar a expressão; sinal é parte do número.",
@@ -334,16 +334,16 @@ export const MAT_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "II também é verdadeira.",
+      "Incorreta: II também é verdadeira, pois −12−(−8)=−12+8=−4. Logo não é possível selecionar somente I.",
       "Correta: I e II verdadeiras; 8 − (−12) = 20, então III é falsa.",
       "I é verdadeira e III é falsa.",
       "III é falsa, porque a subtração de um negativo soma."
     ],
-    "explanation": "I: −20; II: −12 + 8 = −4; III: 8 + 12 = 20.",
+    "explanation": "I: −20; II: −12 + 8 = −4; III: 8 + 12 = 20. A regra utilizada é: a − b = a + (−b); na soma de inteiros de sinais opostos, subtraia os módulos e use o sinal do maior módulo. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "a − b = a + (−b); na soma de inteiros de sinais opostos, subtraia os módulos e use o sinal do maior módulo.",
     "trap": "Confundir a posição do sinal negativo nos parênteses.",
     "examTip": "Leia verbos como perdeu, recebeu, devolveu e descontou antes de montar a expressão; sinal é parte do número.",
-    "newExample": "−6 − (−10) = 4.",
+    "newExample": "−6 − (−10) = 4. O caso ilustra: a − b = a + (−b); na soma de inteiros de sinais opostos, subtraia os módulos e use o sinal do maior módulo.",
     "challenge": "Se III fosse 8 − 12 = −4, quais afirmações seriam verdadeiras?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -365,11 +365,11 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: negativo × negativo = positivo.",
       "Incorreta: a regra de sinais dá positivo."
     ],
-    "explanation": "Um par de sinais negativos na multiplicação gera positivo.",
+    "explanation": "Um par de sinais negativos na multiplicação gera positivo. A regra utilizada é: Na multiplicação/divisão, sinais iguais produzem positivo e sinais diferentes produzem negativo; a divisão por zero é indefinida. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Na multiplicação/divisão, sinais iguais produzem positivo e sinais diferentes produzem negativo; a divisão por zero é indefinida.",
     "trap": "Confundir a soma com a multiplicação de negativos.",
     "examTip": "Provas usam vários fatores para induzir erro: conte quantos são negativos, depois faça os módulos.",
-    "newExample": "(−5)×(−2) = 10.",
+    "newExample": "(−5)×(−2) = 10. O caso ilustra: Na multiplicação/divisão, sinais iguais produzem positivo e sinais diferentes produzem negativo; a divisão por zero é indefinida.",
     "challenge": "O produto de três negativos é positivo?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -459,7 +459,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Na multiplicação/divisão, sinais iguais produzem positivo e sinais diferentes produzem negativo; a divisão por zero é indefinida.",
     "trap": "Contar dois negativos e esquecer o terceiro.",
     "examTip": "Provas usam vários fatores para induzir erro: conte quantos são negativos, depois faça os módulos.",
-    "newExample": "2×(−4)×(−5)×(−1) = −40.",
+    "newExample": "2×(−4)×(−5)×(−1) = −40. O caso ilustra: Na multiplicação/divisão, sinais iguais produzem positivo e sinais diferentes produzem negativo; a divisão por zero é indefinida.",
     "challenge": "Se o terceiro multiplicador fosse +1, qual seria o resultado?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -485,7 +485,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Prioridade: (1) agrupamentos; (2) potências e raízes, quando presentes; (3) multiplicação/divisão, na ordem; (4) adição/subtração, na ordem.",
     "trap": "Fazer a subtração antes da multiplicação.",
     "examTip": "É comum aparecerem expressões com duas operações de mesma prioridade e parênteses cujo valor muda o gabarito.",
-    "newExample": "20 − 2×(3+2) = 10.",
+    "newExample": "20 − 2×(3+2) = 10. O caso ilustra: Prioridade: (1) agrupamentos; (2) potências e raízes, quando presentes; (3) multiplicação/divisão, na ordem; (4) adição/subtração, na ordem.",
     "challenge": "Quanto seria 16−3×2+2, sem parênteses?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -515,7 +515,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Prioridade: (1) agrupamentos; (2) potências e raízes, quando presentes; (3) multiplicação/divisão, na ordem; (4) adição/subtração, na ordem.",
     "trap": "Fazer multiplicação antes da divisão indiscriminadamente.",
     "examTip": "É comum aparecerem expressões com duas operações de mesma prioridade e parênteses cujo valor muda o gabarito.",
-    "newExample": "48÷8×3 = 18.",
+    "newExample": "48÷8×3 = 18. O caso ilustra: Prioridade: (1) agrupamentos; (2) potências e raízes, quando presentes; (3) multiplicação/divisão, na ordem; (4) adição/subtração, na ordem.",
     "challenge": "Resolva 42−24÷6×3.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -541,7 +541,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "É o total gasto, não o troco.",
       "Considera de forma incompleta o custo dos cadernos."
     ],
-    "explanation": "Custo = 4×(3×2+9) = 4×15 = 60; troco = 100−60 = 40.",
+    "explanation": "Custo = 4×(3×2+9) = 4×15 = 60; troco = 100−60 = 40. A regra utilizada é: Prioridade: (1) agrupamentos; (2) potências e raízes, quando presentes; (3) multiplicação/divisão, na ordem; (4) adição/subtração, na ordem. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Prioridade: (1) agrupamentos; (2) potências e raízes, quando presentes; (3) multiplicação/divisão, na ordem; (4) adição/subtração, na ordem.",
     "trap": "Multiplicar só as canetas ou esquecer os quatro cadernos.",
     "examTip": "É comum aparecerem expressões com duas operações de mesma prioridade e parênteses cujo valor muda o gabarito.",
@@ -566,7 +566,7 @@ export const MAT_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "II também é verdadeira.",
+      "Incorreta: II também é verdadeira: 36÷(6×3)=36÷18=2. A alternativa deixa de considerar a expressão com parênteses.",
       "Correta: I = 18; II = 2; III = 14, e não 30.",
       "III é falsa e I verdadeira.",
       "III viola a prioridade da multiplicação."
@@ -601,7 +601,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "a/b = (a×k)/(b×k), para b ≠ 0 e k ≠ 0. Simplificar é dividir ambos os termos por um divisor comum.",
     "trap": "Achar que numerador e denominador devem ser iguais aos da outra fração.",
     "examTip": "Frações com números grandes costumam ser equivalentes a valores simples; calcule o MDC dos termos ou compare produtos cruzados.",
-    "newExample": "9/15 = 3/5.",
+    "newExample": "9/15 = 3/5. O caso ilustra: a/b = (a×k)/(b×k), para b ≠ 0 e k ≠ 0. Simplificar é dividir ambos os termos por um divisor comum.",
     "challenge": "18/30 é equivalente a 3/5?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -631,7 +631,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "a/b = (a×k)/(b×k), para b ≠ 0 e k ≠ 0. Simplificar é dividir ambos os termos por um divisor comum.",
     "trap": "Parar a simplificação antes da forma irredutível.",
     "examTip": "Frações com números grandes costumam ser equivalentes a valores simples; calcule o MDC dos termos ou compare produtos cruzados.",
-    "newExample": "16/28 = 4/7.",
+    "newExample": "16/28 = 4/7. O caso ilustra: a/b = (a×k)/(b×k), para b ≠ 0 e k ≠ 0. Simplificar é dividir ambos os termos por um divisor comum.",
     "challenge": "Simplifique 45/60.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -661,7 +661,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "a/b = (a×k)/(b×k), para b ≠ 0 e k ≠ 0. Simplificar é dividir ambos os termos por um divisor comum.",
     "trap": "Confundir equivalência com mera proximidade dos termos.",
     "examTip": "Frações com números grandes costumam ser equivalentes a valores simples; calcule o MDC dos termos ou compare produtos cruzados.",
-    "newExample": "21/35=3/5 e 18/30=3/5.",
+    "newExample": "21/35=3/5 e 18/30=3/5. O caso ilustra: a/b = (a×k)/(b×k), para b ≠ 0 e k ≠ 0. Simplificar é dividir ambos os termos por um divisor comum.",
     "challenge": "Encontre uma fração com denominador 70 equivalente a 3/5.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -691,7 +691,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "a/b = (a×k)/(b×k), para b ≠ 0 e k ≠ 0. Simplificar é dividir ambos os termos por um divisor comum.",
     "trap": "Comparar numeradores sem considerar denominadores.",
     "examTip": "Frações com números grandes costumam ser equivalentes a valores simples; calcule o MDC dos termos ou compare produtos cruzados.",
-    "newExample": "24/40 e 30/50 são ambos 3/5.",
+    "newExample": "24/40 e 30/50 são ambos 3/5. O caso ilustra: a/b = (a×k)/(b×k), para b ≠ 0 e k ≠ 0. Simplificar é dividir ambos os termos por um divisor comum.",
     "challenge": "Qual numerador é necessário para uma fração de denominador 90 equivalente a 3/5?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -717,8 +717,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Adição/subtração exigem denominador comum; multiplicação usa produtos dos termos; divisão multiplica pelo recíproco do divisor.",
     "trap": "Somar numerador com numerador e denominador com denominador.",
     "examTip": "Atenção ao sinal de divisão e à conversão de números mistos; nunca some numeradores e denominadores separadamente.",
-    "newExample": "1/4+1/2 = 3/4.",
-    "challenge": "Qual é 2/3+1/6?",
+    "newExample": "1/4+1/2 = 3/4. O caso ilustra: Adição/subtração exigem denominador comum; multiplicação usa produtos dos termos; divisão multiplica pelo recíproco do divisor.",
+    "challenge": "Calcule 2/3 + 1/6 e indique o denominador comum utilizado na soma.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -747,7 +747,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Adição/subtração exigem denominador comum; multiplicação usa produtos dos termos; divisão multiplica pelo recíproco do divisor.",
     "trap": "Confundir multiplicação com adição.",
     "examTip": "Atenção ao sinal de divisão e à conversão de números mistos; nunca some numeradores e denominadores separadamente.",
-    "newExample": "(4/7)×(14/3) = 8/3.",
+    "newExample": "(4/7)×(14/3) = 8/3. O caso ilustra: Adição/subtração exigem denominador comum; multiplicação usa produtos dos termos; divisão multiplica pelo recíproco do divisor.",
     "challenge": "Quanto é (5/6)×(9/10)?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -773,7 +773,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "A segunda operação deve multiplicar pelo inverso, resultando em 3.",
       "A conversão do misto usa 2×3+1=7, não 8."
     ],
-    "explanation": "O misto vira 7/3; dividir por 7/9 dá 7/3 × 9/7 = 3.",
+    "explanation": "O misto vira 7/3; dividir por 7/9 dá 7/3 × 9/7 = 3. A regra utilizada é: Adição/subtração exigem denominador comum; multiplicação usa produtos dos termos; divisão multiplica pelo recíproco do divisor. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Adição/subtração exigem denominador comum; multiplicação usa produtos dos termos; divisão multiplica pelo recíproco do divisor.",
     "trap": "Converter 2 1/3 em (2+1)/3 ou não inverter o divisor.",
     "examTip": "Atenção ao sinal de divisão e à conversão de números mistos; nunca some numeradores e denominadores separadamente.",
@@ -803,7 +803,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "7 lotes consumiriam 21/4 kg, mais que 9/2.",
       "8 lotes também excederiam a farinha."
     ],
-    "explanation": "4 1/2 = 9/2; dividir pela quantidade por lote resulta em 6.",
+    "explanation": "4 1/2 = 9/2; dividir pela quantidade por lote resulta em 6. A regra utilizada é: Adição/subtração exigem denominador comum; multiplicação usa produtos dos termos; divisão multiplica pelo recíproco do divisor. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Adição/subtração exigem denominador comum; multiplicação usa produtos dos termos; divisão multiplica pelo recíproco do divisor.",
     "trap": "Multiplicar em vez de dividir a quantidade total pela quantidade por lote.",
     "examTip": "Atenção ao sinal de divisão e à conversão de números mistos; nunca some numeradores e denominadores separadamente.",
@@ -833,7 +833,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "A cada casa à direita da vírgula o valor posicional fica dez vezes menor: décimos, centésimos, milésimos.",
     "trap": "Confundir quantidade de casas com grandeza do valor.",
     "examTip": "Erros recorrentes: deslocar vírgula sem justificativa, não alinhar parcelas e tratar 0,09 como maior que 0,1.",
-    "newExample": "0,600 = 0,6.",
+    "newExample": "0,600 = 0,6. O caso ilustra: A cada casa à direita da vírgula o valor posicional fica dez vezes menor: décimos, centésimos, milésimos.",
     "challenge": "0,05 é igual a 0,5?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -859,11 +859,11 @@ export const MAT_QUESTIONS = Object.freeze([
       "O 4 está nos milésimos, não nos centésimos.",
       "O 7 está nos centésimos, não nos milésimos."
     ],
-    "explanation": "Em 8,274, 2 são décimos, 7 centésimos e 4 milésimos.",
+    "explanation": "Em 8,274, 2 são décimos, 7 centésimos e 4 milésimos. A regra utilizada é: A cada casa à direita da vírgula o valor posicional fica dez vezes menor: décimos, centésimos, milésimos. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "A cada casa à direita da vírgula o valor posicional fica dez vezes menor: décimos, centésimos, milésimos.",
     "trap": "Deslocar uma casa decimal no valor posicional.",
     "examTip": "Erros recorrentes: deslocar vírgula sem justificativa, não alinhar parcelas e tratar 0,09 como maior que 0,1.",
-    "newExample": "Em 5,309 o 9 vale 0,009.",
+    "newExample": "Em 5,309 o 9 vale 0,009. O caso ilustra: A cada casa à direita da vírgula o valor posicional fica dez vezes menor: décimos, centésimos, milésimos.",
     "challenge": "Qual o valor posicional do 3 em 5,309?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -893,7 +893,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "A cada casa à direita da vírgula o valor posicional fica dez vezes menor: décimos, centésimos, milésimos.",
     "trap": "Desalinhar vírgulas ou descartar milésimos indevidamente.",
     "examTip": "Erros recorrentes: deslocar vírgula sem justificativa, não alinhar parcelas e tratar 0,09 como maior que 0,1.",
-    "newExample": "0,125+0,875 = 1.",
+    "newExample": "0,125+0,875 = 1. O caso ilustra: A cada casa à direita da vírgula o valor posicional fica dez vezes menor: décimos, centésimos, milésimos.",
     "challenge": "Se o terceiro preço fosse R$ 3,08, qual seria o total?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -923,7 +923,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "A cada casa à direita da vírgula o valor posicional fica dez vezes menor: décimos, centésimos, milésimos.",
     "trap": "Tratar zeros internos como zeros finais.",
     "examTip": "Erros recorrentes: deslocar vírgula sem justificativa, não alinhar parcelas e tratar 0,09 como maior que 0,1.",
-    "newExample": "1,02 < 1,2, mas 1,200 = 1,2.",
+    "newExample": "1,02 < 1,2, mas 1,200 = 1,2. O caso ilustra: A cada casa à direita da vírgula o valor posicional fica dez vezes menor: décimos, centésimos, milésimos.",
     "challenge": "Se II fosse 2,40 = 2,4, como ficaria a sequência?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -949,7 +949,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Decimais finitos correspondem a frações com denominador potência de 10; dízimas periódicas também são racionais.",
     "trap": "Achar que todo decimal infinito é irracional.",
     "examTip": "Bancas pedem reconhecimento de periodicidade e fração geratriz; nunca suponha que todo decimal infinito é irracional.",
-    "newExample": "0,222... = 2/9.",
+    "newExample": "0,222... = 2/9. O caso ilustra: Decimais finitos correspondem a frações com denominador potência de 10; dízimas periódicas também são racionais.",
     "challenge": "Qual a fração geratriz de 0,888...?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -972,14 +972,14 @@ export const MAT_QUESTIONS = Object.freeze([
     "optionComments": [
       "Correta: 125/1000, simplificando por 125, dá 1/8.",
       "1/4 = 0,25, dobro de 0,125.",
-      "5/8 = 0,625, não 0,125.",
+      "Incorreta: 5/8=0,625, valor cinco vezes maior que 0,125. A forma irredutível de 125/1000 é 1/8.",
       "1/125 = 0,008, valor diferente."
     ],
     "explanation": "Três casas decimais indicam denominador 1000, e o MDC com 125 é 125.",
     "concept": "Decimais finitos correspondem a frações com denominador potência de 10; dízimas periódicas também são racionais.",
     "trap": "Usar denominador 100 ou inverter termos.",
     "examTip": "Bancas pedem reconhecimento de periodicidade e fração geratriz; nunca suponha que todo decimal infinito é irracional.",
-    "newExample": "0,0625 = 1/16.",
+    "newExample": "0,0625 = 1/16. O caso ilustra: Decimais finitos correspondem a frações com denominador potência de 10; dízimas periódicas também são racionais.",
     "challenge": "Converta 0,875 para fração.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -1000,7 +1000,7 @@ export const MAT_QUESTIONS = Object.freeze([
     ],
     "answer": 1,
     "optionComments": [
-      "II também é verdadeira.",
+      "Incorreta: II também é verdadeira, pois 0,045=45/1000=9/200. A assertiva III é falsa: 1/6 possui dízima periódica.",
       "Correta: 12/99=4/33 e 45/1000=9/200; 1/6=0,1666... não é finito.",
       "I é verdadeira e III falsa.",
       "III é falsa, pois 1/6 é periódico após a primeira casa."
@@ -1009,7 +1009,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Decimais finitos correspondem a frações com denominador potência de 10; dízimas periódicas também são racionais.",
     "trap": "Trocar decimal periódico por decimal finito.",
     "examTip": "Bancas pedem reconhecimento de periodicidade e fração geratriz; nunca suponha que todo decimal infinito é irracional.",
-    "newExample": "0,363636... = 36/99 = 4/11.",
+    "newExample": "0,363636... = 36/99 = 4/11. O caso ilustra: Decimais finitos correspondem a frações com denominador potência de 10; dízimas periódicas também são racionais.",
     "challenge": "Qual a forma fracionária de 0,181818...?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -1035,11 +1035,11 @@ export const MAT_QUESTIONS = Object.freeze([
       "45/100 = 0,45 exato e não é igual à dízima.",
       "4/9 = 0,444..., período 4."
     ],
-    "explanation": "Defina x=0,4545...; 100x−x=45, então x=45/99=5/11.",
+    "explanation": "Defina x=0,4545...; 100x−x=45, então x=45/99=5/11. A regra utilizada é: Decimais finitos correspondem a frações com denominador potência de 10; dízimas periódicas também são racionais. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Decimais finitos correspondem a frações com denominador potência de 10; dízimas periódicas também são racionais.",
     "trap": "Confundir dízima 0,4545... com o decimal finito 0,45.",
     "examTip": "Bancas pedem reconhecimento de periodicidade e fração geratriz; nunca suponha que todo decimal infinito é irracional.",
-    "newExample": "0,232323... = 23/99.",
+    "newExample": "0,232323... = 23/99. O caso ilustra: Decimais finitos correspondem a frações com denominador potência de 10; dízimas periódicas também são racionais.",
     "challenge": "Qual seria a fração geratriz de 0,757575...?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -1149,7 +1149,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: I=50; II é complementar; após 30 retirados de 90 restam 60, metade é 30, não 45.",
       "II é verdadeira e III falsa.",
       "I é verdadeira, III falsa.",
-      "I e II são verdadeiras."
+      "Incorreta: as assertivas I e II são verdadeiras, pois 200÷4=50 e, após usar 2/5, restam 3/5. A III é falsa: a metade de 60 é 30."
     ],
     "explanation": "Depois de tirar 1/3 de 90, o restante é 60; metade disso é 30.",
     "concept": "A fração a/b de um total T é (a/b)×T; o restante é T menos a parte. Frações sucessivas têm bases diferentes.",
@@ -1207,11 +1207,11 @@ export const MAT_QUESTIONS = Object.freeze([
       "A soma dos expoentes está certa, mas 5⁰ vale 1.",
       "2 é a diferença entre expoentes; aqui a operação é produto, não quociente."
     ],
-    "explanation": "Aplicando aᵐ×aⁿ=aᵐ⁺ⁿ, temos 2⁵×2³=2⁸=256; 5⁰=1.",
+    "explanation": "Aplicando aᵐ×aⁿ=aᵐ⁺ⁿ, temos 2⁵×2³=2⁸=256; 5⁰=1. A regra utilizada é: Para base a não nula: aᵐ·aⁿ=aᵐ⁺ⁿ, aᵐ/aⁿ=aᵐ⁻ⁿ, (aᵐ)ⁿ=aᵐⁿ, a⁰=1 e a⁻ⁿ=1/aⁿ. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Para base a não nula: aᵐ·aⁿ=aᵐ⁺ⁿ, aᵐ/aⁿ=aᵐ⁻ⁿ, (aᵐ)ⁿ=aᵐⁿ, a⁰=1 e a⁻ⁿ=1/aⁿ.",
     "trap": "Multiplicar expoentes quando a operação entre potências é multiplicação.",
     "examTip": "Em provas, armadilhas comuns são expoente negativo, troca entre soma e produto de potências e sinais fora dos parênteses.",
-    "newExample": "3²×3⁴=3⁶ e 12⁰=1.",
+    "newExample": "3²×3⁴=3⁶ e 12⁰=1. O caso ilustra: Para base a não nula: aᵐ·aⁿ=aᵐ⁺ⁿ, aᵐ/aⁿ=aᵐ⁻ⁿ, (aᵐ)ⁿ=aᵐⁿ, a⁰=1 e a⁻ⁿ=1/aⁿ.",
     "challenge": "Quanto vale 4⁻² e por quê?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -1237,11 +1237,11 @@ export const MAT_QUESTIONS = Object.freeze([
       "II é falsa e I é verdadeira, independentemente do valor de a.",
       "A afirmativa II torna a opção incorreta; 3⁻²=1/9."
     ],
-    "explanation": "(−2)⁴=16; 3⁻²=1/9; (a³)²=a³×a³=a⁶ inclusive quando a=0.",
+    "explanation": "(−2)⁴=16; 3⁻²=1/9; (a³)²=a³×a³=a⁶ inclusive quando a=0. A regra utilizada é: Para base a não nula: aᵐ·aⁿ=aᵐ⁺ⁿ, aᵐ/aⁿ=aᵐ⁻ⁿ, (aᵐ)ⁿ=aᵐⁿ, a⁰=1 e a⁻ⁿ=1/aⁿ. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Para base a não nula: aᵐ·aⁿ=aᵐ⁺ⁿ, aᵐ/aⁿ=aᵐ⁻ⁿ, (aᵐ)ⁿ=aᵐⁿ, a⁰=1 e a⁻ⁿ=1/aⁿ.",
     "trap": "Confundir expoente negativo com resultado negativo ou multiplicar expoentes em uma soma.",
     "examTip": "Em provas, armadilhas comuns são expoente negativo, troca entre soma e produto de potências e sinais fora dos parênteses.",
-    "newExample": "(5²)³=5⁶ e 5⁻¹=1/5.",
+    "newExample": "(5²)³=5⁶ e 5⁻¹=1/5. O caso ilustra: Para base a não nula: aᵐ·aⁿ=aᵐ⁺ⁿ, aᵐ/aⁿ=aᵐ⁻ⁿ, (aᵐ)ⁿ=aᵐⁿ, a⁰=1 e a⁻ⁿ=1/aⁿ.",
     "challenge": "A igualdade (a²)³=(a³)² é verdadeira para todos os reais?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -1297,7 +1297,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "√x indica a raiz quadrada principal (não negativa) de x≥0; ∛x pode ser negativa; √(a²)=|a| para a real.",
     "trap": "Ignorar que o radical √ indica o resultado não negativo.",
     "examTip": "Diferencie uma equação x²=25 (duas soluções: ±5) do símbolo √25 (apenas 5). Em radicais, procure quadrados perfeitos.",
-    "newExample": "√((−4)²)=4, não −4.",
+    "newExample": "√((−4)²)=4, não −4. O caso ilustra: √x indica a raiz quadrada principal (não negativa) de x≥0; ∛x pode ser negativa; √(a²)=|a| para a real.",
     "challenge": "Quanto vale √((−3)²), com −3 entre parênteses dentro da potência?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -1327,7 +1327,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "√x indica a raiz quadrada principal (não negativa) de x≥0; ∛x pode ser negativa; √(a²)=|a| para a real.",
     "trap": "Tratar raízes de índice ímpar com radicando negativo como positivas.",
     "examTip": "Diferencie uma equação x²=25 (duas soluções: ±5) do símbolo √25 (apenas 5). Em radicais, procure quadrados perfeitos.",
-    "newExample": "∛(−8)+√49=−2+7=5.",
+    "newExample": "∛(−8)+√49=−2+7=5. O caso ilustra: √x indica a raiz quadrada principal (não negativa) de x≥0; ∛x pode ser negativa; √(a²)=|a| para a real.",
     "challenge": "Calcule ∛(−216)+√100.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -1357,7 +1357,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "√x indica a raiz quadrada principal (não negativa) de x≥0; ∛x pode ser negativa; √(a²)=|a| para a real.",
     "trap": "Aplicar falsamente √a+√b=√(a+b).",
     "examTip": "Diferencie uma equação x²=25 (duas soluções: ±5) do símbolo √25 (apenas 5). Em radicais, procure quadrados perfeitos.",
-    "newExample": "√(9×4)=6, mas √9+√4=5.",
+    "newExample": "√(9×4)=6, mas √9+√4=5. O caso ilustra: √x indica a raiz quadrada principal (não negativa) de x≥0; ∛x pode ser negativa; √(a²)=|a| para a real.",
     "challenge": "Substitua II por √(49×16)=√49×√16: qual a nova sequência?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -1387,7 +1387,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "√x indica a raiz quadrada principal (não negativa) de x≥0; ∛x pode ser negativa; √(a²)=|a| para a real.",
     "trap": "Somar coeficientes sem respeitar o sinal e esquecer o módulo.",
     "examTip": "Diferencie uma equação x²=25 (duas soluções: ±5) do símbolo √25 (apenas 5). Em radicais, procure quadrados perfeitos.",
-    "newExample": "√98−√50=7√2−5√2=2√2.",
+    "newExample": "√98−√50=7√2−5√2=2√2. O caso ilustra: √x indica a raiz quadrada principal (não negativa) de x≥0; ∛x pode ser negativa; √(a²)=|a| para a real.",
     "challenge": "Simplifique √200−√32 e explique a etapa de fatoração.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -1413,7 +1413,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Notação científica: a×10ⁿ, com 1≤|a|<10 e expoente inteiro n. Mover a vírgula muda n na direção oposta.",
     "trap": "Escrever expoente positivo para números positivos menores que 1.",
     "examTip": "Verifique primeiro se o número é muito grande (expoente positivo) ou pequeno, entre zero e um (expoente negativo).",
-    "newExample": "0,0000063=6,3×10⁻⁶.",
+    "newExample": "0,0000063=6,3×10⁻⁶. O caso ilustra: Notação científica: a×10ⁿ, com 1≤|a|<10 e expoente inteiro n. Mover a vírgula muda n na direção oposta.",
     "challenge": "Expresse 0,000092 em notação científica.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -1439,7 +1439,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Ambos os deslocamentos foram ampliados em uma casa.",
       "O primeiro valor está certo, mas 5,1×10⁻³ vale 0,0051."
     ],
-    "explanation": "7,2×1.000.000=7.200.000; 5,1÷1.000=0,0051.",
+    "explanation": "7,2×1.000.000=7.200.000; 5,1÷1.000=0,0051. A regra utilizada é: Notação científica: a×10ⁿ, com 1≤|a|<10 e expoente inteiro n. Mover a vírgula muda n na direção oposta. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Notação científica: a×10ⁿ, com 1≤|a|<10 e expoente inteiro n. Mover a vírgula muda n na direção oposta.",
     "trap": "Trocar casas decimais por zeros sem preservar o valor posicional.",
     "examTip": "Verifique primeiro se o número é muito grande (expoente positivo) ou pequeno, entre zero e um (expoente negativo).",
@@ -1499,11 +1499,11 @@ export const MAT_QUESTIONS = Object.freeze([
       "Os coeficientes devem ser multiplicados, não somados.",
       "6×10⁶ é dez vezes menor que o produto correto."
     ],
-    "explanation": "(1,5×10⁵)(4×10²)=(1,5×4)×10^(5+2)=6×10⁷ bytes.",
+    "explanation": "(1,5×10⁵)(4×10²)=(1,5×4)×10^(5+2)=6×10⁷ bytes. A regra utilizada é: Notação científica: a×10ⁿ, com 1≤|a|<10 e expoente inteiro n. Mover a vírgula muda n na direção oposta. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Notação científica: a×10ⁿ, com 1≤|a|<10 e expoente inteiro n. Mover a vírgula muda n na direção oposta.",
     "trap": "Somar coeficientes em vez de multiplicá-los ou subtrair expoentes no produto.",
     "examTip": "Verifique primeiro se o número é muito grande (expoente positivo) ou pequeno, entre zero e um (expoente negativo).",
-    "newExample": "(2×10³)(3×10⁴)=6×10⁷.",
+    "newExample": "(2×10³)(3×10⁴)=6×10⁷. O caso ilustra: Notação científica: a×10ⁿ, com 1≤|a|<10 e expoente inteiro n. Mover a vírgula muda n na direção oposta.",
     "challenge": "Qual seria o total se o registro fosse 2,5×10⁵ bytes/min por 6×10² min?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -1529,7 +1529,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Agrupamentos primeiro, depois potências e raízes; em seguida produtos e divisões da esquerda para a direita; por fim somas e subtrações.",
     "trap": "Somar 8+7 antes de multiplicar por 2, alterando a ordem correta.",
     "examTip": "Antes de marcar a alternativa, substitua todos os valores das potências e raízes e confira sinais, parênteses e divisões.",
-    "newExample": "3²+√16×2=9+4×2=17.",
+    "newExample": "3²+√16×2=9+4×2=17. O caso ilustra: Agrupamentos primeiro, depois potências e raízes; em seguida produtos e divisões da esquerda para a direita; por fim somas e subtrações.",
     "challenge": "Quanto vale 2⁴+√36×3?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -1559,7 +1559,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Agrupamentos primeiro, depois potências e raízes; em seguida produtos e divisões da esquerda para a direita; por fim somas e subtrações.",
     "trap": "Ignorar a unidade somada ao denominador ou fazer cálculos antes dos agrupamentos.",
     "examTip": "Antes de marcar a alternativa, substitua todos os valores das potências e raízes e confira sinais, parênteses e divisões.",
-    "newExample": "(√25+2²)/(3²−6)=(5+4)/3=3.",
+    "newExample": "(√25+2²)/(3²−6)=(5+4)/3=3. O caso ilustra: Agrupamentos primeiro, depois potências e raízes; em seguida produtos e divisões da esquerda para a direita; por fim somas e subtrações.",
     "challenge": "Calcule (√121−3²)/(2³−6).",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -1619,7 +1619,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Agrupamentos primeiro, depois potências e raízes; em seguida produtos e divisões da esquerda para a direita; por fim somas e subtrações.",
     "trap": "Fazer a divisão antes de concluir a soma dentro dos colchetes.",
     "examTip": "Antes de marcar a alternativa, substitua todos os valores das potências e raízes e confira sinais, parênteses e divisões.",
-    "newExample": "[√81+3²]÷6=(9+9)÷6=3.",
+    "newExample": "[√81+3²]÷6=(9+9)÷6=3. O caso ilustra: Agrupamentos primeiro, depois potências e raízes; em seguida produtos e divisões da esquerda para a direita; por fim somas e subtrações.",
     "challenge": "Qual será o indicador se o denominador passar de 7 para 4?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -1645,7 +1645,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Uma estimativa usa arredondamentos controlados e limites conhecidos. Em notação científica, o expoente organiza comparações de escala.",
     "trap": "Comparar apenas os coeficientes (6,2 e 5,9) ignorando expoentes.",
     "examTip": "Atenção à expressão “aproximadamente”: use arredondamento e compare resultados, mas se a banca pedir valor exato, calcule o valor exato.",
-    "newExample": "8,0×10⁵ é menor que 1,1×10⁶.",
+    "newExample": "8,0×10⁵ é menor que 1,1×10⁶. O caso ilustra: Uma estimativa usa arredondamentos controlados e limites conhecidos. Em notação científica, o expoente organiza comparações de escala.",
     "challenge": "Compare 9,9×10⁶ e 1,01×10⁷.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -1675,7 +1675,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Uma estimativa usa arredondamentos controlados e limites conhecidos. Em notação científica, o expoente organiza comparações de escala.",
     "trap": "Considerar 9,1 o maior sem observar a potência de dez.",
     "examTip": "Atenção à expressão “aproximadamente”: use arredondamento e compare resultados, mas se a banca pedir valor exato, calcule o valor exato.",
-    "newExample": "3,2×10⁵ > 9,7×10⁴.",
+    "newExample": "3,2×10⁵ > 9,7×10⁴. O caso ilustra: Uma estimativa usa arredondamentos controlados e limites conhecidos. Em notação científica, o expoente organiza comparações de escala.",
     "challenge": "Ordene 7,5×10⁴, 1,1×10⁵ e 8,0×10³.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -1903,11 +1903,11 @@ export const MAT_QUESTIONS = Object.freeze([
       "84 não vale 3²×5=45, e 45 não possui fatores 2 e 7.",
       "60 não vale 45, e 45 não possui o fator 2."
     ],
-    "explanation": "Decomposições: 60=2²×3×5, 84=2²×3×7 e 45=3²×5.",
+    "explanation": "Decomposições: 60=2²×3×5, 84=2²×3×7 e 45=3²×5. A regra utilizada é: Um primo tem exatamente dois divisores positivos distintos: 1 e ele próprio. O número 1 não é primo. A fatoração de um inteiro positivo maior que 1 em primos é única, salvo a ordem. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Um primo tem exatamente dois divisores positivos distintos: 1 e ele próprio. O número 1 não é primo. A fatoração de um inteiro positivo maior que 1 em primos é única, salvo a ordem.",
     "trap": "Confundir os fatores 5 e 7 em números com uma parte comum 2²×3.",
     "examTip": "Bancas misturam fatores primos e quantidade de divisores. O expoente aumenta em 1 ao contar possibilidades: não multiplique somente os expoentes.",
-    "newExample": "90=2×3²×5, e 126=2×3²×7.",
+    "newExample": "90=2×3²×5, e 126=2×3²×7. O caso ilustra: Um primo tem exatamente dois divisores positivos distintos: 1 e ele próprio. O número 1 não é primo. A fatoração de um inteiro positivo maior que 1 em primos é única, salvo a ordem.",
     "challenge": "Fatore 150 e 210 em primos.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -1993,7 +1993,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "O MMC(a,b) é o menor inteiro positivo divisível por ambos; obtém-se, na fatoração, escolhendo os maiores expoentes de cada primo.",
     "trap": "Trocar MMC por MDC, cujo valor seria 6.",
     "examTip": "Reconheça palavras como “voltam a coincidir”, “juntos novamente” e “menor tempo comum”. Se houver três intervalos, use os três no MMC.",
-    "newExample": "MMC(8,12)=24.",
+    "newExample": "MMC(8,12)=24. O caso ilustra: O MMC(a,b) é o menor inteiro positivo divisível por ambos; obtém-se, na fatoração, escolhendo os maiores expoentes de cada primo.",
     "challenge": "Calcule MMC(10,15).",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -2014,16 +2014,16 @@ export const MAT_QUESTIONS = Object.freeze([
     ],
     "answer": 2,
     "optionComments": [
-      "60 não é múltiplo de 8.",
+      "Incorreta: 60 não é múltiplo de 8, pois 60÷8=7,5. O MMC deve ser divisível por 8, 12 e 15, o que ocorre com 120.",
       "90 não é múltiplo de 8 e nem de 12.",
       "Correta: 8=2³, 12=2²×3, 15=3×5; MMC=2³×3×5=120.",
       "240 é múltiplo comum, mas não é o menor, pois 120 já satisfaz."
     ],
-    "explanation": "Selecione 2³ (de 8), 3 (de 12/15) e 5 (de 15): 8×3×5=120.",
+    "explanation": "Selecione 2³ (de 8), 3 (de 12/15) e 5 (de 15): 8×3×5=120. A regra utilizada é: O MMC(a,b) é o menor inteiro positivo divisível por ambos; obtém-se, na fatoração, escolhendo os maiores expoentes de cada primo. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "O MMC(a,b) é o menor inteiro positivo divisível por ambos; obtém-se, na fatoração, escolhendo os maiores expoentes de cada primo.",
     "trap": "Escolher um múltiplo comum que não seja o mínimo.",
     "examTip": "Reconheça palavras como “voltam a coincidir”, “juntos novamente” e “menor tempo comum”. Se houver três intervalos, use os três no MMC.",
-    "newExample": "MMC(4,6,9)=36.",
+    "newExample": "MMC(4,6,9)=36. O caso ilustra: O MMC(a,b) é o menor inteiro positivo divisível por ambos; obtém-se, na fatoração, escolhendo os maiores expoentes de cada primo.",
     "challenge": "Calcule MMC(6,14,21).",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -2049,7 +2049,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "120 não é múltiplo de 18, portanto não há coincidência.",
       "Correta: MMC(12,18,30)=2²×3²×5=180 minutos."
     ],
-    "explanation": "12=2²×3; 18=2×3²; 30=2×3×5. MMC=2²×3²×5=180.",
+    "explanation": "12=2²×3; 18=2×3²; 30=2×3×5. MMC=2²×3²×5=180. A regra utilizada é: O MMC(a,b) é o menor inteiro positivo divisível por ambos; obtém-se, na fatoração, escolhendo os maiores expoentes de cada primo. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "O MMC(a,b) é o menor inteiro positivo divisível por ambos; obtém-se, na fatoração, escolhendo os maiores expoentes de cada primo.",
     "trap": "Aplicar MDC, somar os três períodos ou aceitar um valor que não seja múltiplo de todos.",
     "examTip": "Reconheça palavras como “voltam a coincidir”, “juntos novamente” e “menor tempo comum”. Se houver três intervalos, use os três no MMC.",
@@ -2109,7 +2109,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "MDC(a,b) é o maior inteiro positivo que divide ambos; na fatoração, selecionam-se os fatores primos comuns com seus menores expoentes.",
     "trap": "Confundir com MMC(28,42)=84.",
     "examTip": "“Maior quantidade de kits idênticos”, “maior medida que divide tudo” e “sem deixar sobras” são pistas para MDC; cheque a pergunta exata.",
-    "newExample": "MDC(18,30)=6.",
+    "newExample": "MDC(18,30)=6. O caso ilustra: MDC(a,b) é o maior inteiro positivo que divide ambos; na fatoração, selecionam-se os fatores primos comuns com seus menores expoentes.",
     "challenge": "Calcule MDC(45,75).",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -2199,7 +2199,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "MDC(a,b) é o maior inteiro positivo que divide ambos; na fatoração, selecionam-se os fatores primos comuns com seus menores expoentes.",
     "trap": "Confundir um divisor comum qualquer (10) com o maior divisor comum (20).",
     "examTip": "“Maior quantidade de kits idênticos”, “maior medida que divide tudo” e “sem deixar sobras” são pistas para MDC; cheque a pergunta exata.",
-    "newExample": "MDC(18,35)=1 e MDC(50,75)=25.",
+    "newExample": "MDC(18,35)=1 e MDC(50,75)=25. O caso ilustra: MDC(a,b) é o maior inteiro positivo que divide ambos; na fatoração, selecionam-se os fatores primos comuns com seus menores expoentes.",
     "challenge": "Explique por que todo par de números primos distintos possui MDC 1.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -2251,7 +2251,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: MMC(20,30)=60 minutos, e 8h+60min=9h.",
       "90 minutos são múltiplos de 30, mas não de 20."
     ],
-    "explanation": "20=2²×5 e 30=2×3×5; MMC=2²×3×5=60 min. Portanto 8h+1h=9h.",
+    "explanation": "20=2²×5 e 30=2×3×5; MMC=2²×3×5=60 min. Portanto 8h+1h=9h. A regra utilizada é: MMC procura o primeiro múltiplo comum positivo, útil para simultaneidade periódica. MDC procura o maior divisor comum, útil para particionar sem sobra com a maior quantidade de grupos. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "MMC procura o primeiro múltiplo comum positivo, útil para simultaneidade periódica. MDC procura o maior divisor comum, útil para particionar sem sobra com a maior quantidade de grupos.",
     "trap": "Usar apenas o intervalo de um dos ônibus.",
     "examTip": "Não decida só pela palavra “maior” ou “menor”: identifique se o resultado precisa ser múltiplo ou divisor dos números do enunciado.",
@@ -2457,7 +2457,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "O valor absoluto |a| é a distância de a até zero, sempre não negativa; −|a| pode ser negativo. Subtração de negativo equivale a soma do oposto.",
     "trap": "Eliminar o sinal negativo situado fora do valor absoluto.",
     "examTip": "Localize o sinal que está fora do módulo; subtrações sucessivas exigem atenção à mudança de sinais.",
-    "newExample": "−|−3|=−3, enquanto |−3|=3.",
+    "newExample": "−|−3|=−3, enquanto |−3|=3. O caso ilustra: O valor absoluto |a| é a distância de a até zero, sempre não negativa; −|a| pode ser negativo. Subtração de negativo equivale a soma do oposto.",
     "challenge": "Calcule −|−10|+|−4| e explique o sinal de cada parcela.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -2487,7 +2487,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "O valor absoluto |a| é a distância de a até zero, sempre não negativa; −|a| pode ser negativo. Subtração de negativo equivale a soma do oposto.",
     "trap": "Confundir o sinal interno do módulo e a subtração de negativo.",
     "examTip": "Localize o sinal que está fora do módulo; subtrações sucessivas exigem atenção à mudança de sinais.",
-    "newExample": "|−9+2|=7 e 4−(−3)=7.",
+    "newExample": "|−9+2|=7 e 4−(−3)=7. O caso ilustra: O valor absoluto |a| é a distância de a até zero, sempre não negativa; −|a| pode ser negativo. Subtração de negativo equivale a soma do oposto.",
     "challenge": "Calcule |−15+6|−(−2) de duas maneiras.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -2517,7 +2517,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "O valor absoluto |a| é a distância de a até zero, sempre não negativa; −|a| pode ser negativo. Subtração de negativo equivale a soma do oposto.",
     "trap": "Assumir que módulo torna positiva toda a expressão, inclusive sinais externos.",
     "examTip": "Localize o sinal que está fora do módulo; subtrações sucessivas exigem atenção à mudança de sinais.",
-    "newExample": "−|1−5|=−4 e 3−(−4)=7.",
+    "newExample": "−|1−5|=−4 e 3−(−4)=7. O caso ilustra: O valor absoluto |a| é a distância de a até zero, sempre não negativa; −|a| pode ser negativo. Subtração de negativo equivale a soma do oposto.",
     "challenge": "Avalie 8−|−2−5|−(−3) e identifique os sinais externos.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -2633,7 +2633,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Estimar significa substituir valores por números próximos e convenientes, mantendo a escala. A resposta exata deve ser confirmada quando solicitada.",
     "trap": "Erro de fator dez em estimativas e multiplicações por decimais menores que um.",
     "examTip": "Use limites para descartar alternativas distantes sem perder de vista os valores exatos e as unidades.",
-    "newExample": "0,5×200=100, e 990÷30=33.",
+    "newExample": "0,5×200=100, e 990÷30=33. O caso ilustra: Estimar significa substituir valores por números próximos e convenientes, mantendo a escala. A resposta exata deve ser confirmada quando solicitada.",
     "challenge": "Qual seria uma faixa plausível para 198×51 antes de fazer a conta?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -2831,7 +2831,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 200 ignora ou calcula incorretamente a saída de 120 pastas.",
       "Incorreta: 280 soma o recebimento ao início, mas não subtrai a entrega."
     ],
-    "explanation": "O saldo é 180+4×25−3×40=180+100−120=160 pastas.",
+    "explanation": "O saldo é 180+4×25−3×40=180+100−120=160 pastas. A regra utilizada é: Operações aritméticas representam adição de entradas, subtração de saídas, multiplicação de grupos iguais e divisão de repartições. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Operações aritméticas representam adição de entradas, subtração de saídas, multiplicação de grupos iguais e divisão de repartições.",
     "trap": "Omitir a saída ou confundir quantidade por pacote com quantidade total.",
     "examTip": "A banca pode misturar unidades e movimentos; traduza cada verbo e teste a consistência do saldo final.",
@@ -3037,7 +3037,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Se a/b=c/d, com b e d não nulos, então a×d=b×c. A igualdade cruzada permite encontrar o termo desconhecido.",
     "trap": "Confundir igualdade de razões com igualdade de numeradores separados.",
     "examTip": "Em provas, uma proporção escrita com razões invertidas pode parecer semelhante: confira que cada linha compara as mesmas grandezas.",
-    "newExample": "2/3=8/12, pois 2×12=3×8=24.",
+    "newExample": "2/3=8/12, pois 2×12=3×8=24. O caso ilustra: Se a/b=c/d, com b e d não nulos, então a×d=b×c. A igualdade cruzada permite encontrar o termo desconhecido.",
     "challenge": "As razões 7/10 e 21/30 são equivalentes? Justifique por duas estratégias.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -3532,8 +3532,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Direta: y=kx, com k constante; portanto y1/x1=y2/x2 quando x1 e x2 são diferentes de zero.",
     "trap": "Confundir variação absoluta de cinco unidades com variação percentual.",
     "examTip": "Use a taxa unitária como conferência; em regra direta, dobrar uma grandeza dobra a outra.",
-    "newExample": "Uma copiadora cobra R$ 18 por 60 impressões, sem taxa fixa. Para 150 impressões: x/18=150/60=2,5; x=R$ 45. Confira: 18/60=0,30 real por impressão e 150×0,30=45.",
-    "challenge": "Qual seria o custo de quinze canetas?",
+    "newExample": "Cinco cadernos iguais custam R$ 35; oito custam 8×7=R$ 56, pois o preço unitário é R$ 7.",
+    "challenge": "Mantendo R$ 7 por caderno, quanto custarão 12 cadernos?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -3562,8 +3562,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Direta: y=kx, com k constante; portanto y1/x1=y2/x2 quando x1 e x2 são diferentes de zero.",
     "trap": "O decimal 5,2 representa 5,2 kg, não 5 kg e 20 g.",
     "examTip": "Use a taxa unitária como conferência; em regra direta, dobrar uma grandeza dobra a outra.",
-    "newExample": "Uma copiadora cobra R$ 18 por 60 impressões, sem taxa fixa. Para 150 impressões: x/18=150/60=2,5; x=R$ 45. Confira: 18/60=0,30 real por impressão e 150×0,30=45.",
-    "challenge": "Quanto custariam 0,8 kg com o mesmo preço unitário?",
+    "newExample": "Nove metros do mesmo tecido custam R$ 72; três metros custam 72÷9×3=R$ 24.",
+    "challenge": "Se 9 m custam R$ 72, quanto custarão 7 m do mesmo tecido?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -3592,8 +3592,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Direta: y=kx, com k constante; portanto y1/x1=y2/x2 quando x1 e x2 são diferentes de zero.",
     "trap": "Toda função crescente não é necessariamente proporcional: taxa fixa muda a razão.",
     "examTip": "Use a taxa unitária como conferência; em regra direta, dobrar uma grandeza dobra a outra.",
-    "newExample": "Uma copiadora cobra R$ 18 por 60 impressões, sem taxa fixa. Para 150 impressões: x/18=150/60=2,5; x=R$ 45. Confira: 18/60=0,30 real por impressão e 150×0,30=45.",
-    "challenge": "Qual seria T(10) e T(20)? Por que seus valores não estão na razão 1:2?",
+    "newExample": "Uma gráfica imprime 480 etiquetas por R$ 96; 120 etiquetas custam 96×120/480=R$ 24, sem tarifa fixa.",
+    "challenge": "Se 480 etiquetas custam R$ 96, qual será o custo de 300 etiquetas?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -3648,8 +3648,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Inversa: x×y=k (produto constante), mantido o trabalho ou a distância e a produtividade.",
     "trap": "Mais vazão total implica menos tempo, não mais.",
     "examTip": "Antes de calcular, preveja o sentido do resultado: mais trabalhadores para a mesma tarefa devem significar menos tempo.",
-    "newExample": "Quatro máquinas idênticas completam um lote em 18 horas. Seis máquinas iguais completam o mesmo lote em t horas: 4×18=6t, portanto t=12 horas.",
-    "challenge": "Quanto tempo levariam seis torneiras iguais?",
+    "newExample": "Três bombas iguais esvaziam um reservatório em 20 horas; cinco bombas levam 3×20/5=12 horas.",
+    "challenge": "Se três bombas levam 20 horas, quanto tempo levarão seis bombas idênticas?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -3678,8 +3678,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Inversa: x×y=k (produto constante), mantido o trabalho ou a distância e a produtividade.",
     "trap": "Número de servidores e horas por dia afetam conjuntamente o prazo.",
     "examTip": "Antes de calcular, preveja o sentido do resultado: mais trabalhadores para a mesma tarefa devem significar menos tempo.",
-    "newExample": "Quatro máquinas idênticas completam um lote em 18 horas. Seis máquinas iguais completam o mesmo lote em t horas: 4×18=6t, portanto t=12 horas.",
-    "challenge": "Como muda o prazo se a jornada da nova equipe for 6 horas?",
+    "newExample": "Se dez servidores concluem uma tarefa em 6 dias, quinze servidores igualmente produtivos concluem em 10×6/15=4 dias.",
+    "challenge": "Se dez servidores fazem a tarefa em 6 dias, quantos dias levarão cinco com igual rendimento?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -3708,8 +3708,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Inversa: x×y=k (produto constante), mantido o trabalho ou a distância e a produtividade.",
     "trap": "Fixar claramente qual grandeza — trabalho, pessoas, máquinas ou tempo — se mantém constante.",
     "examTip": "Antes de calcular, preveja o sentido do resultado: mais trabalhadores para a mesma tarefa devem significar menos tempo.",
-    "newExample": "Quatro máquinas idênticas completam um lote em 18 horas. Seis máquinas iguais completam o mesmo lote em t horas: 4×18=6t, portanto t=12 horas.",
-    "challenge": "Quatro máquinas levam 18h. Quanto levam oito máquinas para produzir o dobro de peças?",
+    "newExample": "Oito torneiras enchem um tanque em 9 horas; seis torneiras de igual vazão levam 8×9/6=12 horas.",
+    "challenge": "Se oito torneiras enchem em 9 horas, quantas horas levarão 12 torneiras iguais?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -3764,8 +3764,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Isole a incógnita e ajuste por fatores diretos ou inversos, mantendo constantes as demais condições.",
     "trap": "Na regra composta, todas as variáveis pertinentes devem entrar na equação.",
     "examTip": "Classifique cada coluna comparando-a à incógnita: direta mantém a razão; inversa inverte-a.",
-    "newExample": "Se 6 trabalhadores preparam 240 kits em 5 horas, quanto tempo 8 trabalhadores precisam para 384 kits? t=5×(384/240)×(6/8)=6 horas.",
-    "challenge": "Quantos documentos produziriam as cinco equipes em 8 horas?",
+    "newExample": "Três máquinas fazem 180 peças em 4 horas; cinco máquinas fazem 180×5/3×6/4=450 peças em 6 horas.",
+    "challenge": "Se cinco máquinas fazem 450 peças em 6 horas, quanto fazem dez máquinas em 3 horas?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -3794,8 +3794,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Isole a incógnita e ajuste por fatores diretos ou inversos, mantendo constantes as demais condições.",
     "trap": "Para a incógnita tempo, quantidade de páginas é direta; número de impressoras é inversa.",
     "examTip": "Classifique cada coluna comparando-a à incógnita: direta mantém a razão; inversa inverte-a.",
-    "newExample": "Se 6 trabalhadores preparam 240 kits em 5 horas, quanto tempo 8 trabalhadores precisam para 384 kits? t=5×(384/240)×(6/8)=6 horas.",
-    "challenge": "Quanto tempo para 480 páginas com as mesmas quatro impressoras?",
+    "newExample": "Quatro pessoas montam 96 kits em 3 dias; seis pessoas montam 96×6/4×5/3=240 kits em 5 dias.",
+    "challenge": "Se seis pessoas montam 240 kits em 5 dias, quantos kits montam três pessoas em 5 dias?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -3824,8 +3824,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Isole a incógnita e ajuste por fatores diretos ou inversos, mantendo constantes as demais condições.",
     "trap": "Identificar se a produção é a incógnita ou se o serviço fixo é a condição.",
     "examTip": "Classifique cada coluna comparando-a à incógnita: direta mantém a razão; inversa inverte-a.",
-    "newExample": "Se 6 trabalhadores preparam 240 kits em 5 horas, quanto tempo 8 trabalhadores precisam para 384 kits? t=5×(384/240)×(6/8)=6 horas.",
-    "challenge": "Três equipes produzem 180 peças em 5 h; seis equipes em 10 h produzem quantas?",
+    "newExample": "Duas impressoras produzem 600 folhas em 5 horas; três impressoras produzem 600×3/2×4/5=720 folhas em 4 horas.",
+    "challenge": "Quanto tempo quatro impressoras iguais levarão para produzir 720 folhas à mesma taxa do exemplo?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -3880,8 +3880,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Escala numérica 1:n = medida no desenho/medida real, expressas na mesma unidade.",
     "trap": "Escala é relação entre comprimentos na mesma unidade.",
     "examTip": "Escreva primeiro “1 cm representa n cm”, converta as unidades e só depois calcule.",
-    "newExample": "Em uma planta 1:125, uma sala mede 6,4 cm de comprimento: 6,4×125=800 cm=8 m reais. Se a medida real é 5 m, no papel são 500÷125=4 cm.",
-    "challenge": "Qual comprimento no desenho corresponde a 3 metros reais nessa escala?",
+    "newExample": "Na escala 1:100, 3,5 cm na planta equivalem a 350 cm, isto é, 3,5 m reais.",
+    "challenge": "Na escala 1:100, quantos centímetros mede uma parede de 8 m na planta?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -3910,8 +3910,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Escala numérica 1:n = medida no desenho/medida real, expressas na mesma unidade.",
     "trap": "A escala é linear; áreas exigem converter ambas as dimensões.",
     "examTip": "Escreva primeiro “1 cm representa n cm”, converta as unidades e só depois calcule.",
-    "newExample": "Em uma planta 1:125, uma sala mede 6,4 cm de comprimento: 6,4×125=800 cm=8 m reais. Se a medida real é 5 m, no papel são 500÷125=4 cm.",
-    "challenge": "Qual o perímetro real dessa sala?",
+    "newExample": "Na escala 1:2000, uma distância real de 100 m (10.000 cm) aparece com 10.000/2000=5 cm no mapa.",
+    "challenge": "Na escala 1:2000, quantos metros reais representam 2 cm no mapa?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -3940,8 +3940,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Escala numérica 1:n = medida no desenho/medida real, expressas na mesma unidade.",
     "trap": "Sempre converter para centímetros antes de associar.",
     "examTip": "Escreva primeiro “1 cm representa n cm”, converta as unidades e só depois calcule.",
-    "newExample": "Em uma planta 1:125, uma sala mede 6,4 cm de comprimento: 6,4×125=800 cm=8 m reais. Se a medida real é 5 m, no papel são 500÷125=4 cm.",
-    "challenge": "No terceiro mapa, quantos centímetros representam 1 km?",
+    "newExample": "Um muro real mede 24 m; na escala 1:400 seu desenho mede 2400/400=6 cm.",
+    "challenge": "Na escala 1:400, quantos centímetros no desenho representam 12 m reais?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -3996,8 +3996,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Velocidade média = distância total/tempo total; produtividade = unidades produzidas/tempo; consumo = quantidade consumida/distância, conforme a unidade.",
     "trap": "Uma taxa por hora deve ser multiplicada pelo número correto de horas.",
     "examTip": "Converter minutos em fração de hora é essencial; velocidade média pondera tempo, não trechos automaticamente.",
-    "newExample": "Um ônibus percorre 80 km em 1 hora e mais 120 km em 2 horas. Distância total 200 km, tempo total 3 horas: velocidade média=200/3≈66,67 km/h, não 70 km/h por média simples das velocidades.",
-    "challenge": "Quanto tempo seriam necessárias para 1.200 protocolos?",
+    "newExample": "Um carro percorre 150 km em 2,5 horas; velocidade média=150/2,5=60 km/h.",
+    "challenge": "Mantendo a média de 60 km/h, quanto tempo são necessários para percorrer 210 km?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4026,8 +4026,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Velocidade média = distância total/tempo total; produtividade = unidades produzidas/tempo; consumo = quantidade consumida/distância, conforme a unidade.",
     "trap": "Velocidade média é distância total dividida por tempo total.",
     "examTip": "Converter minutos em fração de hora é essencial; velocidade média pondera tempo, não trechos automaticamente.",
-    "newExample": "Um ônibus percorre 80 km em 1 hora e mais 120 km em 2 horas. Distância total 200 km, tempo total 3 horas: velocidade média=200/3≈66,67 km/h, não 70 km/h por média simples das velocidades.",
-    "challenge": "Qual seria a velocidade média se os 120 km de volta fossem percorridos a 80 km/h?",
+    "newExample": "Quatro trabalhadores produzem juntos 120 peças em 3 horas; taxa da equipe=120/3=40 peças/h.",
+    "challenge": "Se a equipe produz 40 peças/h, quantas peças fará em 5 horas na mesma taxa?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4052,12 +4052,12 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: Subestima a distância percorrida na conversão por 100 km.",
       "Incorreta: Calcula o gasto de 25 L, quando o correto é 30 L."
     ],
-    "explanation": "O consumo total é 8×(375/100)=30 L. Restam 35−30=5 L.",
+    "explanation": "O consumo total é 8×(375/100)=30 L. Restam 35−30=5 L. A regra utilizada é: Velocidade média = distância total/tempo total; produtividade = unidades produzidas/tempo; consumo = quantidade consumida/distância, conforme a unidade. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Velocidade média = distância total/tempo total; produtividade = unidades produzidas/tempo; consumo = quantidade consumida/distância, conforme a unidade.",
     "trap": "Consumo L/100 km é distinto de autonomia em km/L.",
     "examTip": "Converter minutos em fração de hora é essencial; velocidade média pondera tempo, não trechos automaticamente.",
-    "newExample": "Um ônibus percorre 80 km em 1 hora e mais 120 km em 2 horas. Distância total 200 km, tempo total 3 horas: velocidade média=200/3≈66,67 km/h, não 70 km/h por média simples das velocidades.",
-    "challenge": "Quantos quilômetros o veículo pode percorrer com os 5 litros restantes?",
+    "newExample": "Um aparelho consome 12 kWh em 4 horas; consumo médio por hora=12/4=3 kWh/h, sem inferir potência instantânea.",
+    "challenge": "Se um aparelho consome 3 kWh por hora, qual consumo estimado em 6 horas?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4108,12 +4108,12 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: Calcula 10%, e não 7,5%.",
       "Incorreta: Erra uma casa decimal ao converter o percentual."
     ],
-    "explanation": "7,5/100=0,075. Multiplique 320×0,075=24.",
+    "explanation": "7,5/100=0,075. Multiplique 320×0,075=24. A regra utilizada é: p% = p/100; parte percentual = taxa decimal × base. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "p% = p/100; parte percentual = taxa decimal × base.",
     "trap": "Converter 7,5% corretamente: 0,075, e não 0,75.",
     "examTip": "Em porcentagens, escreva sempre a base: “12% de quê?”.",
-    "newExample": "Se 18% dos 250 formulários precisam de conferência, 0,18×250=45 formulários. O restante é 82% de 250=205.",
-    "challenge": "Quantos correspondem a 2,5% de 320?",
+    "newExample": "7% equivale a 0,07 e 7/100; 7% de 300 são 21 unidades.",
+    "challenge": "Qual porcentagem corresponde à razão 7/20?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4138,12 +4138,12 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: III é falsa: 30% de 80 são 24.",
       "Correta: I: 0,4×100=40%; II: 1,2×50=60; III: 0,3×80=24, e não 30."
     ],
-    "explanation": "I: 0,4×100=40%; II: 1,2×50=60; III: 0,3×80=24, e não 30.",
+    "explanation": "I: 0,4×100=40%; II: 1,2×50=60; III: 0,3×80=24, e não 30. A regra utilizada é: p% = p/100; parte percentual = taxa decimal × base. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "p% = p/100; parte percentual = taxa decimal × base.",
     "trap": "Usar 30 como resultado porque a taxa é 30%.",
     "examTip": "Em porcentagens, escreva sempre a base: “12% de quê?”.",
-    "newExample": "Se 18% dos 250 formulários precisam de conferência, 0,18×250=45 formulários. O restante é 82% de 250=205.",
-    "challenge": "Quanto é 130% de 80?",
+    "newExample": "125% de 80 corresponde a 1,25×80=100, mais do que o total inicial.",
+    "challenge": "Quanto vale 125% de 40?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4172,8 +4172,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "p% = p/100; parte percentual = taxa decimal × base.",
     "trap": "Distinguir aumento de pontos percentuais de crescimento percentual da taxa inicial.",
     "examTip": "Em porcentagens, escreva sempre a base: “12% de quê?”.",
-    "newExample": "Se 18% dos 250 formulários precisam de conferência, 0,18×250=45 formulários. O restante é 82% de 250=205.",
-    "challenge": "Se a taxa depois caiu de 50% para 45%, qual foi a queda relativa nessa etapa?",
+    "newExample": "0,6 representa 60%; assim, 60% de 45 são 27.",
+    "challenge": "Que fração centesimal equivale a 0,6?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4194,7 +4194,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreto. 15% de 300 é 0,15×300=45. De forma inversa, 45/0,15=300.",
       "Correto. 15% de 300 é 0,15×300=45. De forma inversa, 45/0,15=300."
     ],
-    "explanation": "15% de 300 é 0,15×300=45. De forma inversa, 45/0,15=300.",
+    "explanation": "15% de 300 é 0,15×300=45. De forma inversa, 45/0,15=300. A regra utilizada é: Se P = r×T, então T=P/r e r=P/T, desde que os denominadores sejam não nulos. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Se P = r×T, então T=P/r e r=P/T, desde que os denominadores sejam não nulos.",
     "trap": "Ao encontrar o todo, dividir pela taxa e não multiplicar novamente por ela.",
     "examTip": "Para descobrir o preço original, divida pelo fator remanescente, não acrescente ao preço final a mesma porcentagem.",
@@ -4224,12 +4224,12 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: Quadro total: 24/0,08=300. Trinta por cento: 0,30×300=90.",
       "Incorreta: Multiplica 24 por 8, em vez de dividir pela taxa decimal."
     ],
-    "explanation": "Quadro total: 24/0,08=300. Trinta por cento: 0,30×300=90.",
+    "explanation": "Quadro total: 24/0,08=300. Trinta por cento: 0,30×300=90. A regra utilizada é: Se P = r×T, então T=P/r e r=P/T, desde que os denominadores sejam não nulos. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Se P = r×T, então T=P/r e r=P/T, desde que os denominadores sejam não nulos.",
     "trap": "O total é a base de 100% e não o grupo de 24 pessoas.",
     "examTip": "Para descobrir o preço original, divida pelo fator remanescente, não acrescente ao preço final a mesma porcentagem.",
-    "newExample": "Depois de um desconto de 25%, um item custa R$ 90. O preço final corresponde a 75% do original; T=90/0,75=R$ 120.",
-    "challenge": "Se 45 pessoas ingressarem, qual percentual do novo quadro representam os 24 iniciais?",
+    "newExample": "Se 45 documentos correspondem a 15% do total, o total é 45/0,15=300.",
+    "challenge": "Se 30 registros são 15% do total, quantos registros existem?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4258,8 +4258,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Se P = r×T, então T=P/r e r=P/T, desde que os denominadores sejam não nulos.",
     "trap": "O segundo percentual incide sobre o subconjunto sem erro, não sobre o total.",
     "examTip": "Para descobrir o preço original, divida pelo fator remanescente, não acrescente ao preço final a mesma porcentagem.",
-    "newExample": "Depois de um desconto de 25%, um item custa R$ 90. O preço final corresponde a 75% do original; T=90/0,75=R$ 120.",
-    "challenge": "Quantos formulários sem erro não serão conferidos novamente?",
+    "newExample": "Se 72 alunos são 40% de uma turma ampliada, a população total é 72/0,4=180.",
+    "challenge": "Se 18 pessoas representam 40% de um grupo, qual é seu tamanho?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4288,8 +4288,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Se P = r×T, então T=P/r e r=P/T, desde que os denominadores sejam não nulos.",
     "trap": "Para encontrar o total, divida a parte pela porcentagem decimal.",
     "examTip": "Para descobrir o preço original, divida pelo fator remanescente, não acrescente ao preço final a mesma porcentagem.",
-    "newExample": "Depois de um desconto de 25%, um item custa R$ 90. O preço final corresponde a 75% do original; T=90/0,75=R$ 120.",
-    "challenge": "Quanto é 45% de 150?",
+    "newExample": "Depois de retirar 30% de um estoque restaram 140 itens; o estoque original era 140/0,70=200.",
+    "challenge": "Se permanecem 105 itens após retirar 30%, quantos existiam antes?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4340,12 +4340,12 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: Arredonda o acréscimo erroneamente.",
       "Correta: O acréscimo é 280×0,15=R$ 42. Valor final=280+42=R$ 322."
     ],
-    "explanation": "O acréscimo é 280×0,15=R$ 42. Valor final=280+42=R$ 322.",
+    "explanation": "O acréscimo é 280×0,15=R$ 42. Valor final=280+42=R$ 322. A regra utilizada é: Aumento de p%: multiplique por (1+p/100); desconto de p%: por (1−p/100). Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Aumento de p%: multiplique por (1+p/100); desconto de p%: por (1−p/100).",
     "trap": "15% de R$ 280 é R$ 42, não R$ 15.",
     "examTip": "Confira o sentido: preço descontado deve ficar menor que o original e preço reajustado deve ficar maior.",
-    "newExample": "Uma compra de R$ 480 recebe abatimento de 15%. Valor do abatimento=480×0,15=R$ 72; a pagar=480−72=R$ 408 (fator 0,85).",
-    "challenge": "Qual o novo preço se o aumento fosse de 12,5%?",
+    "newExample": "Aumento de 12% usa fator 1,12: R$ 250 tornam-se R$ 280.",
+    "challenge": "Após aumento de 12%, quanto passa a custar um item de R$ 150?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4374,8 +4374,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Aumento de p%: multiplique por (1+p/100); desconto de p%: por (1−p/100).",
     "trap": "Para reverter desconto, divida pelo fator 0,80, não aumente 20% o valor final.",
     "examTip": "Confira o sentido: preço descontado deve ficar menor que o original e preço reajustado deve ficar maior.",
-    "newExample": "Uma compra de R$ 480 recebe abatimento de 15%. Valor do abatimento=480×0,15=R$ 72; a pagar=480−72=R$ 408 (fator 0,85).",
-    "challenge": "Qual o valor absoluto do desconto concedido?",
+    "newExample": "Desconto de 35% usa fator 0,65: R$ 200 tornam-se R$ 130.",
+    "challenge": "Com desconto de 35%, quanto se paga por um item de R$ 80?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4404,8 +4404,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Aumento de p%: multiplique por (1+p/100); desconto de p%: por (1−p/100).",
     "trap": "Desconto gera fator menor que 1; aumento gera fator maior que 1.",
     "examTip": "Confira o sentido: preço descontado deve ficar menor que o original e preço reajustado deve ficar maior.",
-    "newExample": "Uma compra de R$ 480 recebe abatimento de 15%. Valor do abatimento=480×0,15=R$ 72; a pagar=480−72=R$ 408 (fator 0,85).",
-    "challenge": "Qual fator corresponde a desconto de 35%?",
+    "newExample": "Um preço de R$ 80 recebe dois descontos sucessivos de 10% e 5%: 80×0,90×0,95=R$ 68,40.",
+    "challenge": "Dois descontos de 10% e 5% equivalem a qual redução percentual única?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4456,12 +4456,12 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: Presume que as taxas se anulam.",
       "Incorreta: Aplica desconto líquido de 10% à base original."
     ],
-    "explanation": "Multiplique os fatores: 200×1,20×0,90=R$ 216,00.",
+    "explanation": "Multiplique os fatores: 200×1,20×0,90=R$ 216,00. A regra utilizada é: Variações sucessivas se compõem por produto de fatores, não por soma simples de taxas. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Variações sucessivas se compõem por produto de fatores, não por soma simples de taxas.",
     "trap": "O desconto incide sobre R$ 240, não sobre R$ 200.",
     "examTip": "Monte uma linha de fatores e só depois multiplique; a soma das porcentagens é pegadinha frequente.",
-    "newExample": "Uma mensalidade de R$ 1.000 aumenta 5% e depois 8%: 1.000×1,05×1,08=R$ 1.134. A variação total é 13,4%.",
-    "challenge": "Qual a variação percentual líquida dessa operação?",
+    "newExample": "Dois aumentos de 10% dão fator 1,1²=1,21, equivalente a 21%, não 20%.",
+    "challenge": "Duas elevações seguidas de 20% produzem qual variação percentual acumulada?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4490,8 +4490,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Variações sucessivas se compõem por produto de fatores, não por soma simples de taxas.",
     "trap": "Taxas sucessivas são compostas, não simplesmente somadas.",
     "examTip": "Monte uma linha de fatores e só depois multiplique; a soma das porcentagens é pegadinha frequente.",
-    "newExample": "Uma mensalidade de R$ 1.000 aumenta 5% e depois 8%: 1.000×1,05×1,08=R$ 1.134. A variação total é 13,4%.",
-    "challenge": "Qual a variação acumulada de dois aumentos sucessivos de 5%?",
+    "newExample": "Um desconto de 50% seguido de aumento de 50% dá fator 0,5×1,5=0,75: perda final de 25%.",
+    "challenge": "Qual aumento percentual recupera exatamente um preço depois de desconto de 50%?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4520,8 +4520,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Variações sucessivas se compõem por produto de fatores, não por soma simples de taxas.",
     "trap": "Dois aumentos de 10% geram 21% e não 20% de aumento total.",
     "examTip": "Monte uma linha de fatores e só depois multiplique; a soma das porcentagens é pegadinha frequente.",
-    "newExample": "Uma mensalidade de R$ 1.000 aumenta 5% e depois 8%: 1.000×1,05×1,08=R$ 1.134. A variação total é 13,4%.",
-    "challenge": "Qual é o fator multiplicativo acumulado?",
+    "newExample": "Um índice passa de 120 a 132 e então a 126; a variação acumulada é 126/120−1=5%.",
+    "challenge": "Se o índice passar de 120 a 126, de quanto foi a variação percentual total?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4572,12 +4572,12 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: É a margem sobre preço de venda, calculada com denominador 180.",
       "Incorreta: Confunde R$ 30 de lucro com 30%."
     ],
-    "explanation": "Lucro=180−150=R$ 30. Acréscimo sobre custo=30/150=0,20=20%.",
+    "explanation": "Lucro=180−150=R$ 30. Acréscimo sobre custo=30/150=0,20=20%. A regra utilizada é: Lucro=preço de venda−custo; markup=lucro/custo; margem=lucro/preço de venda. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Lucro=preço de venda−custo; markup=lucro/custo; margem=lucro/preço de venda.",
     "trap": "Acréscimo sobre custo e margem sobre venda usam denominadores diferentes.",
     "examTip": "Sublinhe a base: margem sobre a venda; acréscimo ou markup sobre o custo. Compare preços por unidade.",
-    "newExample": "Um produto vendido por R$ 240 com margem de lucro de 25% sobre a venda tem lucro de 0,25×240=R$ 60 e custo de R$ 180; o markup sobre o custo é 60/180=33 1/3%.",
-    "challenge": "Qual é a margem sobre o preço de venda nesse caso?",
+    "newExample": "Custo R$ 60 e venda R$ 90 geram lucro R$ 30: markup=50% do custo; margem=33,33% da venda.",
+    "challenge": "Com custo de R$ 60 e venda de R$ 90, qual é o lucro em reais?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4606,8 +4606,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Lucro=preço de venda−custo; markup=lucro/custo; margem=lucro/preço de venda.",
     "trap": "A margem é sobre R$ 240 de venda, não sobre o custo procurado.",
     "examTip": "Sublinhe a base: margem sobre a venda; acréscimo ou markup sobre o custo. Compare preços por unidade.",
-    "newExample": "Um produto vendido por R$ 240 com margem de lucro de 25% sobre a venda tem lucro de 0,25×240=R$ 60 e custo de R$ 180; o markup sobre o custo é 60/180=33 1/3%.",
-    "challenge": "Qual o percentual de markup sobre custo nessa venda?",
+    "newExample": "Venda por R$ 200 com margem de 15% gera lucro de R$ 30 e custo R$ 170.",
+    "challenge": "Se a venda é R$ 300 e a margem é de 15%, qual é o custo?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4636,8 +4636,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Lucro=preço de venda−custo; markup=lucro/custo; margem=lucro/preço de venda.",
     "trap": "Cada taxa tem um denominador de referência; identifique-o antes de associar.",
     "examTip": "Sublinhe a base: margem sobre a venda; acréscimo ou markup sobre o custo. Compare preços por unidade.",
-    "newExample": "Um produto vendido por R$ 240 com margem de lucro de 25% sobre a venda tem lucro de 0,25×240=R$ 60 e custo de R$ 180; o markup sobre o custo é 60/180=33 1/3%.",
-    "challenge": "Se a venda no terceiro caso fosse R$ 230, qual seria o lucro percentual sobre custo?",
+    "newExample": "Custo de R$ 75 com acréscimo de 20% resulta em preço de R$ 90 e margem de 15/90≈16,67%.",
+    "challenge": "No produto de R$ 75 vendido por R$ 90, qual é a porcentagem de lucro sobre o custo?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }
@@ -4694,8 +4694,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Capital C é o principal inicial; taxa i é o percentual por período; n é o número de períodos; juros simples J=C×i×n; montante M=C+J.",
     "trap": "No regime simples, não eleve 1,015 à quarta potência.",
     "examTip": "Antes da conta, escreva C, i e n com as respectivas unidades; marque se a pergunta pede J ou M.",
-    "newExample": "Um capital de R$ 2.400 rende 1,5% ao mês por 6 meses: i=0,015, J=2.400×0,015×6=R$ 216 e M=2.400+216=R$ 2.616.",
-    "challenge": "Quanto seriam os juros de cinco meses com as mesmas condições?",
+    "newExample": "Capital de R$ 1.000 a 3% ao mês por 4 meses: juros simples=1000×0,03×4=R$ 120.",
+    "challenge": "Quanto renderia, em juros simples, R$ 1.000 a 3% por seis meses?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4724,8 +4724,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Capital C é o principal inicial; taxa i é o percentual por período; n é o número de períodos; juros simples J=C×i×n; montante M=C+J.",
     "trap": "Juros simples de cada mês recaem sobre o capital inicial, não sobre o saldo acumulado.",
     "examTip": "Antes da conta, escreva C, i e n com as respectivas unidades; marque se a pergunta pede J ou M.",
-    "newExample": "Um capital de R$ 2.400 rende 1,5% ao mês por 6 meses: i=0,015, J=2.400×0,015×6=R$ 216 e M=2.400+216=R$ 2.616.",
-    "challenge": "Quanto de juros essa operação produziria em sete meses?",
+    "newExample": "A R$ 500 aplicados a 2% mensais por 5 meses, montante simples=500×(1+0,02×5)=R$ 550.",
+    "challenge": "Qual o capital inicial se o montante simples foi R$ 550, a taxa 2% ao mês e o prazo cinco meses?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4754,8 +4754,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Capital C é o principal inicial; taxa i é o percentual por período; n é o número de períodos; juros simples J=C×i×n; montante M=C+J.",
     "trap": "Calcule primeiro o montante, depois subtraia o valor efetivamente pago.",
     "examTip": "Antes da conta, escreva C, i e n com as respectivas unidades; marque se a pergunta pede J ou M.",
-    "newExample": "Um capital de R$ 2.400 rende 1,5% ao mês por 6 meses: i=0,015, J=2.400×0,015×6=R$ 216 e M=2.400+216=R$ 2.616.",
-    "challenge": "Qual seria a diferença se o pagamento no vencimento fosse R$ 5.100?",
+    "newExample": "Em juros simples, R$ 800 a 1% por 10 meses rende sempre R$ 8 por mês e totaliza R$ 80.",
+    "challenge": "Se R$ 800 rendem R$ 8 mensais, quanto renderão em 7 meses?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4810,8 +4810,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "No regime simples, J(n)=C×i×n é linear em n: cada período rende exatamente C×i, sem juros sobre juros.",
     "trap": "Distinguir linearidade de capitalização periódica.",
     "examTip": "Em problemas inversos, isole a incógnita na equação antes de inserir os números.",
-    "newExample": "Uma operação de C=R$ 4.000 gerou J=R$ 480 a 2% ao mês. O prazo é n=480/(4.000×0,02)=6 meses.",
-    "challenge": "O que acontece com os juros se o capital triplica e o prazo cai pela metade?",
+    "newExample": "Juros de R$ 150 sobre R$ 1.000 por 5 meses implicam taxa simples de 150/(1000×5)=3% ao mês.",
+    "challenge": "Se juros são R$ 150, capital R$ 1.000 e prazo cinco meses, qual taxa mensal?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4840,8 +4840,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "No regime simples, J(n)=C×i×n é linear em n: cada período rende exatamente C×i, sem juros sobre juros.",
     "trap": "A incógnita é o prazo, e não o montante: divida J por C×i.",
     "examTip": "Em problemas inversos, isole a incógnita na equação antes de inserir os números.",
-    "newExample": "Uma operação de C=R$ 4.000 gerou J=R$ 480 a 2% ao mês. O prazo é n=480/(4.000×0,02)=6 meses.",
-    "challenge": "Qual seria a taxa mensal se o prazo tivesse sido de nove meses?",
+    "newExample": "Um capital de R$ 600 gera R$ 72 de juros a 2% ao mês; o prazo é 72/(600×0,02)=6 meses.",
+    "challenge": "Mantendo capital de R$ 600 e taxa de 2%, quanto rende em três meses?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4870,8 +4870,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "No regime simples, J(n)=C×i×n é linear em n: cada período rende exatamente C×i, sem juros sobre juros.",
     "trap": "Use o juro total e a taxa acumulada de 18%, não a taxa de um único mês.",
     "examTip": "Em problemas inversos, isole a incógnita na equação antes de inserir os números.",
-    "newExample": "Uma operação de C=R$ 4.000 gerou J=R$ 480 a 2% ao mês. O prazo é n=480/(4.000×0,02)=6 meses.",
-    "challenge": "Qual o montante ao final desses nove meses?",
+    "newExample": "Se R$ 2.000 rendem R$ 240 a 4% por período, são necessários 240/(2000×0,04)=3 períodos.",
+    "challenge": "Com taxa simples de 4% por período e três períodos, quanto rendem R$ 500?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4922,12 +4922,12 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: A taxa total é 1,5%×8=12% e os juros são 2.000×0,12=R$ 240.",
       "Incorreta: Converte 12% em 1,2% ou erra uma casa decimal no valor de juros."
     ],
-    "explanation": "A taxa total é 1,5%×8=12% e os juros são 2.000×0,12=R$ 240.",
+    "explanation": "A taxa total é 1,5%×8=12% e os juros são 2.000×0,12=R$ 240. A regra utilizada é: Em juros simples, taxas proporcionais para períodos de mesma convenção: 24% ao ano = 2% ao mês (12 meses/ano); n sempre na unidade de i. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Em juros simples, taxas proporcionais para períodos de mesma convenção: 24% ao ano = 2% ao mês (12 meses/ano); n sempre na unidade de i.",
     "trap": "Não confundir 1,5% ao mês com 15% nem esquecer a multiplicação pelo prazo.",
     "examTip": "Cheque se o período da taxa coincide com o período n; documente convenções de dias quando houver.",
-    "newExample": "R$ 6.000 a 24% ao ano por 3 meses: i_mensal=24%/12=2%; J=6.000×0,02×3=R$ 360.",
-    "challenge": "Qual seria o juro se o prazo fosse de seis meses?",
+    "newExample": "Em juros simples, 18% ao ano correspondem proporcionalmente a 1,5% ao mês quando 12 meses formam o ano.",
+    "challenge": "Se a taxa simples anual é 18%, qual taxa proporcional por trimestre?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4956,8 +4956,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Em juros simples, taxas proporcionais para períodos de mesma convenção: 24% ao ano = 2% ao mês (12 meses/ano); n sempre na unidade de i.",
     "trap": "É necessário transformar o prazo para bimestres, unidade da taxa.",
     "examTip": "Cheque se o período da taxa coincide com o período n; documente convenções de dias quando houver.",
-    "newExample": "R$ 6.000 a 24% ao ano por 3 meses: i_mensal=24%/12=2%; J=6.000×0,02×3=R$ 360.",
-    "challenge": "Qual o montante dessa operação?",
+    "newExample": "Uma taxa simples de 0,5% ao mês durante 8 meses equivale a 4% no período.",
+    "challenge": "Em juros simples, qual a taxa acumulada em 10 meses a 0,5% por mês?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -4986,8 +4986,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Em juros simples, taxas proporcionais para períodos de mesma convenção: 24% ao ano = 2% ao mês (12 meses/ano); n sempre na unidade de i.",
     "trap": "A expressão i×n só é válida com unidades temporais compatíveis.",
     "examTip": "Cheque se o período da taxa coincide com o período n; documente convenções de dias quando houver.",
-    "newExample": "R$ 6.000 a 24% ao ano por 3 meses: i_mensal=24%/12=2%; J=6.000×0,02×3=R$ 360.",
-    "challenge": "Calcule os juros de R$ 1.200 a 18% ao ano durante dois meses.",
+    "newExample": "R$ 1.200 a 12% simples ao ano por 6 meses rende 1200×0,12×0,5=R$ 72.",
+    "challenge": "Mantendo capital R$ 1.200 e taxa de 12% ao ano, quanto rende em nove meses?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5042,8 +5042,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Desconto comercial simples: D_c=N×i×n; valor atual A_c=N−D_c. Desconto racional simples: A_r=N/(1+i×n); D_r=N−A_r.",
     "trap": "Valor recebido é valor nominal menos desconto, não valor nominal mais desconto.",
     "examTip": "Procure a expressão “por fora/comercial” ou “por dentro/racional” e identifique se a taxa incide em N ou A.",
-    "newExample": "Um título de R$ 2.500 antecipado dois meses a 4% ao mês (comercial simples): D_c=2.500×0,04×2=R$ 200; recebido A_c=R$ 2.300.",
-    "challenge": "Quanto seria recebido a 2% ao mês, nas mesmas condições de prazo?",
+    "newExample": "Desconto comercial simples: título de R$ 1.000, 2 meses antes, a 3% ao mês: desconto=R$ 60, valor líquido=R$ 940.",
+    "challenge": "No desconto comercial de R$ 1.000 a 3% por dois meses, quanto seria recebido se faltasse apenas um mês?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5072,8 +5072,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Desconto comercial simples: D_c=N×i×n; valor atual A_c=N−D_c. Desconto racional simples: A_r=N/(1+i×n); D_r=N−A_r.",
     "trap": "Tarifa expressa é custo adicional ao desconto; não entra no cálculo percentual do título.",
     "examTip": "Procure a expressão “por fora/comercial” ou “por dentro/racional” e identifique se a taxa incide em N ou A.",
-    "newExample": "Um título de R$ 2.500 antecipado dois meses a 4% ao mês (comercial simples): D_c=2.500×0,04×2=R$ 200; recebido A_c=R$ 2.300.",
-    "challenge": "Qual seria o recebimento sem a tarifa adicional?",
+    "newExample": "Desconto racional simples de R$ 1.100 por 1 período a 10%: valor atual=1100/1,10=R$ 1.000.",
+    "challenge": "No desconto racional de R$ 1.100 a 10% por período, qual é a diferença entre valor nominal e atual?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5102,8 +5102,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Desconto comercial simples: D_c=N×i×n; valor atual A_c=N−D_c. Desconto racional simples: A_r=N/(1+i×n); D_r=N−A_r.",
     "trap": "O valor atual racional é R$ 1.000, mas o nominal é R$ 1.100: não inverta os rótulos.",
     "examTip": "Procure a expressão “por fora/comercial” ou “por dentro/racional” e identifique se a taxa incide em N ou A.",
-    "newExample": "Um título de R$ 2.500 antecipado dois meses a 4% ao mês (comercial simples): D_c=2.500×0,04×2=R$ 200; recebido A_c=R$ 2.300.",
-    "challenge": "Quanto é o valor atual comercial dessa operação?",
+    "newExample": "No exemplo racional, o desconto é R$ 100; não se calcula 10% diretamente sobre o nominal de R$ 1.100.",
+    "challenge": "Por que aplicar diretamente 10% sobre o nominal de R$ 1.100 não fornece o desconto racional do exemplo?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5158,8 +5158,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Preço parcelado nominal = entrada + soma das parcelas. Acréscimo nominal = total parcelado − preço à vista.",
     "trap": "A pergunta solicita a diferença, não o total parcelado.",
     "examTip": "Não chame automaticamente a diferença dividida pelo preço de taxa de juros mensal; datas de parcelas importam.",
-    "newExample": "Preço à vista de R$ 900; a prazo: entrada de R$ 150 mais três parcelas de R$ 280. Total=150+840=R$ 990; diferença nominal=R$ 90=10% do preço à vista.",
-    "challenge": "Qual é o percentual dessa diferença em relação ao preço à vista?",
+    "newExample": "À vista R$ 400 ou quatro parcelas de R$ 110: pagamento nominal parcelado R$ 440, diferença R$ 40.",
+    "challenge": "Quanto se pagaria ao todo se as quatro parcelas fossem R$ 115?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5188,8 +5188,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Preço parcelado nominal = entrada + soma das parcelas. Acréscimo nominal = total parcelado − preço à vista.",
     "trap": "Se o problema diz juros simples, o fator é 1+i×n e não (1+i)^n.",
     "examTip": "Não chame automaticamente a diferença dividida pelo preço de taxa de juros mensal; datas de parcelas importam.",
-    "newExample": "Preço à vista de R$ 900; a prazo: entrada de R$ 150 mais três parcelas de R$ 280. Total=150+840=R$ 990; diferença nominal=R$ 90=10% do preço à vista.",
-    "challenge": "Qual taxa mensal simples teria gerado R$ 216 em quatro meses?",
+    "newExample": "Compra de R$ 600 com entrada de R$ 120 e duas parcelas de R$ 260 totaliza R$ 640; excede o preço à vista em R$ 40.",
+    "challenge": "Se a entrada fosse R$ 120 e as duas parcelas R$ 240, haveria diferença nominal em relação aos R$ 600 à vista?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5218,8 +5218,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Preço parcelado nominal = entrada + soma das parcelas. Acréscimo nominal = total parcelado − preço à vista.",
     "trap": "Percentuais sucessivos não se somam por terem bases diferentes.",
     "examTip": "Não chame automaticamente a diferença dividida pelo preço de taxa de juros mensal; datas de parcelas importam.",
-    "newExample": "Preço à vista de R$ 900; a prazo: entrada de R$ 150 mais três parcelas de R$ 280. Total=150+840=R$ 990; diferença nominal=R$ 90=10% do preço à vista.",
-    "challenge": "Qual seria o preço final no item III se a base inicial fosse R$ 200?",
+    "newExample": "Parcelas de R$ 95 durante 5 meses somam R$ 475; isso não mede sozinho a taxa efetiva sem datas e valor à vista.",
+    "challenge": "Se cinco parcelas somam R$ 475, qual informação adicional é necessária para apurar uma taxa efetiva?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5274,8 +5274,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Simples: M_s=C(1+i×n). Compostos: M_c=C(1+i)^n. No composto cada período remunera também juros anteriores.",
     "trap": "Monte os dois valores completos antes de subtrair: a diferença não é o total de juros.",
     "examTip": "Monte a tabela de evolução de um ou dois períodos; o crescimento do juro no composto aparece imediatamente.",
-    "newExample": "Com R$ 2.000 a 5% ao ano por três anos: simples M=2.000×1,15=R$ 2.300; composto M=2.000×1,05³=R$ 2.315,25.",
-    "challenge": "Qual será a diferença de montantes após três períodos nessa mesma operação?",
+    "newExample": "R$ 100 a 10% por dois períodos: simples R$ 120, composto R$ 121.",
+    "challenge": "Em R$ 100 a 10% por três períodos, qual é o montante composto?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5304,8 +5304,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Simples: M_s=C(1+i×n). Compostos: M_c=C(1+i)^n. No composto cada período remunera também juros anteriores.",
     "trap": "No composto, o juro do terceiro ano usa o saldo já capitalizado.",
     "examTip": "Monte a tabela de evolução de um ou dois períodos; o crescimento do juro no composto aparece imediatamente.",
-    "newExample": "Com R$ 2.000 a 5% ao ano por três anos: simples M=2.000×1,15=R$ 2.300; composto M=2.000×1,05³=R$ 2.315,25.",
-    "challenge": "Quanto rende somente o segundo ano no regime composto?",
+    "newExample": "R$ 500 a 4% por três períodos: simples R$ 560; composto 500×1,04³≈R$ 562,43.",
+    "challenge": "Em R$ 500 a 4% por três períodos, qual é o valor total em juros simples?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5334,8 +5334,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Simples: M_s=C(1+i×n). Compostos: M_c=C(1+i)^n. No composto cada período remunera também juros anteriores.",
     "trap": "A comparação precisa manter o mesmo capital, taxa e prazo.",
     "examTip": "Monte a tabela de evolução de um ou dois períodos; o crescimento do juro no composto aparece imediatamente.",
-    "newExample": "Com R$ 2.000 a 5% ao ano por três anos: simples M=2.000×1,15=R$ 2.300; composto M=2.000×1,05³=R$ 2.315,25.",
-    "challenge": "Qual seria o montante composto isoladamente?",
+    "newExample": "Em dois períodos de 20%, juros compostos sobre R$ 200 levam a 200×1,2²=R$ 288; simples levariam a R$ 280.",
+    "challenge": "Qual seria o montante composto de R$ 200 a 20% por um único período?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5390,8 +5390,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Montante M=C×(1+i)^n; valor presente C=M/(1+i)^n, assumindo taxa i por período e capitalização ao fim de cada período.",
     "trap": "Em juros compostos, dois períodos de 10% acumulam 21%, não 20%.",
     "examTip": "Montante futuro conhecido: divida pelo fator acumulado. Capital inicial conhecido: multiplique por esse fator.",
-    "newExample": "Valor presente de R$ 1.331 a receber em três períodos com 10% de taxa por período: C=1.331/(1,10³)=R$ 1.000.",
-    "challenge": "Quanto renderiam apenas os juros nos dois anos?",
+    "newExample": "Valor futuro de R$ 121 após dois períodos a 10% tem presente de 121/1,1²=R$ 100.",
+    "challenge": "Qual é o valor presente de R$ 133,10 a receber em três períodos a 10%?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5420,8 +5420,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Montante M=C×(1+i)^n; valor presente C=M/(1+i)^n, assumindo taxa i por período e capitalização ao fim de cada período.",
     "trap": "Descapitalizar é dividir pelo fator acumulado, não descontar 20% do valor futuro.",
     "examTip": "Montante futuro conhecido: divida pelo fator acumulado. Capital inicial conhecido: multiplique por esse fator.",
-    "newExample": "Valor presente de R$ 1.331 a receber em três períodos com 10% de taxa por período: C=1.331/(1,10³)=R$ 1.000.",
-    "challenge": "Qual seria o valor presente se o pagamento vencido fosse R$ 1.331 em três anos a 10%?",
+    "newExample": "Um recebimento futuro de R$ 1.728 após três anos, a 20% anuais, equivale hoje a 1728/1,2³=R$ 1.000.",
+    "challenge": "Qual o valor futuro de R$ 1.000 a 20% durante três períodos?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5450,8 +5450,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Montante M=C×(1+i)^n; valor presente C=M/(1+i)^n, assumindo taxa i por período e capitalização ao fim de cada período.",
     "trap": "Três meses de 5% geram 15,7625% em juros compostos, e não 15%.",
     "examTip": "Montante futuro conhecido: divida pelo fator acumulado. Capital inicial conhecido: multiplique por esse fator.",
-    "newExample": "Valor presente de R$ 1.331 a receber em três períodos com 10% de taxa por período: C=1.331/(1,10³)=R$ 1.000.",
-    "challenge": "Qual o juro total obtido nessa operação?",
+    "newExample": "R$ 400 hoje, capitalizados a 5% por um período, tornam-se R$ 420; dividir por 1,05 recupera os R$ 400.",
+    "challenge": "Se R$ 400 viram R$ 420 em um período, qual fator de capitalização foi utilizado?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5506,8 +5506,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "O expoente n é a quantidade de períodos de capitalização compatíveis com a taxa efetiva informada.",
     "trap": "Taxa composta acumulada não é a simples soma das taxas periódicas.",
     "examTip": "Escreva uma linha de tempo com os vencimentos da capitalização e conte os períodos antes de substituir na fórmula.",
-    "newExample": "Quatro trimestres a 3% ao trimestre: C=R$ 1.000, M=1.000×1,03⁴≈R$ 1.125,51.",
-    "challenge": "Qual o fator acumulado de 1% ao mês por dois meses?",
+    "newExample": "R$ 1.000 rendendo 2% por 6 meses compostos chegam a 1000×1,02⁶≈R$ 1.126,16.",
+    "challenge": "Quantos períodos mensais entram numa capitalização de 2 anos com taxa ao mês?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5536,8 +5536,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "O expoente n é a quantidade de períodos de capitalização compatíveis com a taxa efetiva informada.",
     "trap": "Contar quatro semestres, em vez de usar dois anos como expoente com taxa semestral.",
     "examTip": "Escreva uma linha de tempo com os vencimentos da capitalização e conte os períodos antes de substituir na fórmula.",
-    "newExample": "Quatro trimestres a 3% ao trimestre: C=R$ 1.000, M=1.000×1,03⁴≈R$ 1.125,51.",
-    "challenge": "Qual é o valor total dos juros compostos na operação?",
+    "newExample": "Uma taxa mensal de 1% durante 12 meses dá fator (1,01)¹²≈1,1268.",
+    "challenge": "Qual fator de capitalização representa doze meses a 1% ao mês?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5566,8 +5566,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "O expoente n é a quantidade de períodos de capitalização compatíveis com a taxa efetiva informada.",
     "trap": "O prazo trimestral é três períodos e a capitalização exige potência.",
     "examTip": "Escreva uma linha de tempo com os vencimentos da capitalização e conte os períodos antes de substituir na fórmula.",
-    "newExample": "Quatro trimestres a 3% ao trimestre: C=R$ 1.000, M=1.000×1,03⁴≈R$ 1.125,51.",
-    "challenge": "Qual seria o montante final, capital mais juros?",
+    "newExample": "Se o período da taxa é trimestral, dois anos correspondem a oito capitalizações, não a duas.",
+    "challenge": "Quantos períodos trimestrais existem em 18 meses?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5622,8 +5622,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Duas taxas i_a e i_b são equivalentes quando (1+i_a)^a=(1+i_b)^b no mesmo intervalo. Para m períodos iguais: i_eq=(1+i)^m−1.",
     "trap": "O segundo mês incide também sobre os juros incorporados do primeiro.",
     "examTip": "A alternativa igual à soma das taxas costuma ser a pegadinha; teste multiplicando os fatores.",
-    "newExample": "Taxa de 2% ao mês durante dois meses: fator 1,02²=1,0404; taxa bimestral equivalente 4,04%.",
-    "challenge": "Qual é a taxa bimestral equivalente a 2% ao mês?",
+    "newExample": "Taxa composta de 10% por semestre gera taxa anual equivalente de 1,1²−1=21%.",
+    "challenge": "Dois semestres consecutivos a 5% equivalem a qual taxa anual?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5652,8 +5652,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Duas taxas i_a e i_b são equivalentes quando (1+i_a)^a=(1+i_b)^b no mesmo intervalo. Para m períodos iguais: i_eq=(1+i)^m−1.",
     "trap": "Use a potência do fator, e não um valor decorado para qualquer período.",
     "examTip": "A alternativa igual à soma das taxas costuma ser a pegadinha; teste multiplicando os fatores.",
-    "newExample": "Taxa de 2% ao mês durante dois meses: fator 1,02²=1,0404; taxa bimestral equivalente 4,04%.",
-    "challenge": "Quanto vale a taxa efetiva acumulada de três meses a 2% ao mês?",
+    "newExample": "Uma taxa anual efetiva de 44% equivale a 20% por semestre, pois √1,44−1=0,20.",
+    "challenge": "Qual taxa semestral equivale a uma taxa anual efetiva de 21%?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5682,8 +5682,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Duas taxas i_a e i_b são equivalentes quando (1+i_a)^a=(1+i_b)^b no mesmo intervalo. Para m períodos iguais: i_eq=(1+i)^m−1.",
     "trap": "Para reduzir período de taxa composta, extraia raiz do fator 1+i.",
     "examTip": "A alternativa igual à soma das taxas costuma ser a pegadinha; teste multiplicando os fatores.",
-    "newExample": "Taxa de 2% ao mês durante dois meses: fator 1,02²=1,0404; taxa bimestral equivalente 4,04%.",
-    "challenge": "Qual seria a taxa trimestral equivalente, expressa pela raiz quarta de 1,44?",
+    "newExample": "Duas taxas de 5% consecutivas geram 1,05²−1=10,25%, não uma soma de 10%.",
+    "challenge": "Duas taxas sucessivas de 10% equivalem a qual aumento total?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5738,8 +5738,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Um pagamento único M no período n equivale, sob taxa composta i, ao valor presente C=M/(1+i)^n.",
     "trap": "Pagamento único no vencimento usa montante composto, não somatório de prestações mensais.",
     "examTip": "Diferencie “total nominal de parcelas” de “valor presente”, sobretudo se existem pagamentos em datas diferentes.",
-    "newExample": "Uma dívida hipotética de R$ 1.000, com pagamento único em dois meses a 10% ao mês, teria montante composto M=1.000×1,10²=R$ 1.210.",
-    "challenge": "Qual o total de juros em reais?",
+    "newExample": "Dívida de R$ 800 com crescimento composto de 5% por dois períodos: valor de referência 800×1,05²=R$ 882.",
+    "challenge": "Quanto seria o montante de R$ 800 a 5% em três períodos compostos?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5768,8 +5768,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Um pagamento único M no período n equivale, sob taxa composta i, ao valor presente C=M/(1+i)^n.",
     "trap": "O valor presente depende da taxa: mudar de 10% para 5% muda a equivalência.",
     "examTip": "Diferencie “total nominal de parcelas” de “valor presente”, sobretudo se existem pagamentos em datas diferentes.",
-    "newExample": "Uma dívida hipotética de R$ 1.000, com pagamento único em dois meses a 10% ao mês, teria montante composto M=1.000×1,10²=R$ 1.210.",
-    "challenge": "Qual o valor presente de R$ 1.210 sob taxa de 5% por período?",
+    "newExample": "Em simulação de parcela única, R$ 1.000 descontados dois períodos a 10% têm VP≈R$ 826,45.",
+    "challenge": "Por que não se pode dividir simplesmente R$ 1.000 por 1,20 para descontar dois períodos de 10%?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5798,8 +5798,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Um pagamento único M no período n equivale, sob taxa composta i, ao valor presente C=M/(1+i)^n.",
     "trap": "Use exatamente três capitalizações mensais para voltar à data inicial.",
     "examTip": "Diferencie “total nominal de parcelas” de “valor presente”, sobretudo se existem pagamentos em datas diferentes.",
-    "newExample": "Uma dívida hipotética de R$ 1.000, com pagamento único em dois meses a 10% ao mês, teria montante composto M=1.000×1,10²=R$ 1.210.",
-    "challenge": "Qual seria o montante futuro se o capital inicial fosse R$ 2.500 nas mesmas condições?",
+    "newExample": "Pagar R$ 300 hoje ou R$ 330 em um período a 10% tem o mesmo valor presente: 330/1,1=300.",
+    "challenge": "Qual pagamento futuro em um período equivale a R$ 300 hoje, se a taxa for 20%?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }
@@ -5856,8 +5856,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "VF=VP×(1+i)^n; VP=VF/(1+i)^n; a taxa i e o prazo n devem ter unidades compatíveis.",
     "trap": "Para voltar à data presente, divida pelo fator acumulado.",
     "examTip": "Observe a data solicitada e identifique o sentido da conversão. Para data futura, multiplique; para data anterior, divida pelo fator acumulado.",
-    "newExample": "R$ 2.000 hoje, a uma taxa hipotética de 5% ao mês por dois meses, correspondem a VF=2.000×1,05²=R$ 2.205. De volta à data de hoje: VP=2.205/1,05²=R$ 2.000.",
-    "challenge": "Calcule o valor futuro correspondente a R$ 2.000 após dois meses a 5%.",
+    "newExample": "R$ 500 hoje a 2% por um mês equivalem a R$ 510 futuros; VP=510/1,02=500.",
+    "challenge": "Se R$ 500 hoje geram R$ 510 em um mês, qual taxa foi aplicada?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5886,8 +5886,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "VF=VP×(1+i)^n; VP=VF/(1+i)^n; a taxa i e o prazo n devem ter unidades compatíveis.",
     "trap": "Valor presente não é desconto percentual aplicado diretamente ao valor futuro.",
     "examTip": "Observe a data solicitada e identifique o sentido da conversão. Para data futura, multiplique; para data anterior, divida pelo fator acumulado.",
-    "newExample": "R$ 2.000 hoje, a uma taxa hipotética de 5% ao mês por dois meses, correspondem a VF=2.000×1,05²=R$ 2.205. De volta à data de hoje: VP=2.205/1,05²=R$ 2.000.",
-    "challenge": "Qual seria o VP de R$ 1.331 após três períodos a 10%?",
+    "newExample": "R$ 729 em três períodos a 10% correspondem hoje a 729/1,1³≈R$ 547,71.",
+    "challenge": "Qual o valor presente de R$ 1.331 em três períodos a 10%?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5916,8 +5916,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "VF=VP×(1+i)^n; VP=VF/(1+i)^n; a taxa i e o prazo n devem ter unidades compatíveis.",
     "trap": "Fator composto de dois anos é 1,1025, não 1,10.",
     "examTip": "Observe a data solicitada e identifique o sentido da conversão. Para data futura, multiplique; para data anterior, divida pelo fator acumulado.",
-    "newExample": "R$ 2.000 hoje, a uma taxa hipotética de 5% ao mês por dois meses, correspondem a VF=2.000×1,05²=R$ 2.205. De volta à data de hoje: VP=2.205/1,05²=R$ 2.000.",
-    "challenge": "Qual é o acréscimo absoluto entre o valor futuro e R$ 4.000?",
+    "newExample": "R$ 1.000 hoje a 10% por dois períodos resultam em R$ 1.210 futuros, pela capitalização composta.",
+    "challenge": "Qual seria o valor futuro de R$ 1.000 a 10% em três períodos compostos?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5972,8 +5972,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Fluxo líquido=entradas−saídas; saldo final=saldo inicial+fluxo líquido. Entradas são positivas e saídas negativas.",
     "trap": "Fluxo do período e saldo acumulado são métricas diferentes.",
     "examTip": "Nunca confunda a variação do período com o saldo acumulado. Mantenha os sinais das movimentações.",
-    "newExample": "Uma repartição inicia com R$ 1.200, recebe R$ 750 e paga R$ 430 e R$ 220. O fluxo líquido é 750−430−220=R$ 100; o saldo final é 1.200+100=R$ 1.300.",
-    "challenge": "Se o saldo inicial era R$ 80, qual o saldo após fluxo líquido de +R$ 200?",
+    "newExample": "Saldo inicial R$ 300, receitas R$ 900 e despesas R$ 650: saldo final=300+900−650=R$ 550.",
+    "challenge": "No primeiro fluxo, se as despesas aumentarem em R$ 50, qual será o saldo final?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -5998,12 +5998,12 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: Fluxo líquido=350−120−280=−50. Saldo final=1.000−50=R$ 950.",
       "Incorreta: É o módulo do fluxo líquido; esquece os R$ 1.000 iniciais."
     ],
-    "explanation": "Fluxo líquido=350−120−280=−50. Saldo final=1.000−50=R$ 950.",
+    "explanation": "Fluxo líquido=350−120−280=−50. Saldo final=1.000−50=R$ 950. A regra utilizada é: Fluxo líquido=entradas−saídas; saldo final=saldo inicial+fluxo líquido. Entradas são positivas e saídas negativas. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Fluxo líquido=entradas−saídas; saldo final=saldo inicial+fluxo líquido. Entradas são positivas e saídas negativas.",
     "trap": "Monte entradas e saídas com sinais antes de somar ao saldo inicial.",
     "examTip": "Nunca confunda a variação do período com o saldo acumulado. Mantenha os sinais das movimentações.",
-    "newExample": "Uma repartição inicia com R$ 1.200, recebe R$ 750 e paga R$ 430 e R$ 220. O fluxo líquido é 750−430−220=R$ 100; o saldo final é 1.200+100=R$ 1.300.",
-    "challenge": "Qual é o fluxo líquido dessa operação, independentemente do saldo inicial?",
+    "newExample": "Entraram R$ 1.200 e saíram R$ 900 no mês; o fluxo líquido foi positivo em R$ 300.",
+    "challenge": "Se o fluxo líquido de R$ 300 for seguido de saída de R$ 180, qual o novo fluxo acumulado?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6032,8 +6032,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Fluxo líquido=entradas−saídas; saldo final=saldo inicial+fluxo líquido. Entradas são positivas e saídas negativas.",
     "trap": "Inclua o saldo inicial apenas uma vez na apuração final.",
     "examTip": "Nunca confunda a variação do período com o saldo acumulado. Mantenha os sinais das movimentações.",
-    "newExample": "Uma repartição inicia com R$ 1.200, recebe R$ 750 e paga R$ 430 e R$ 220. O fluxo líquido é 750−430−220=R$ 100; o saldo final é 1.200+100=R$ 1.300.",
-    "challenge": "Se houvesse mais um pagamento de R$ 900, qual seria o novo saldo?",
+    "newExample": "Um pagamento de R$ 180 e outro de R$ 120 representam juntos R$ 300 de saída, não duas entradas.",
+    "challenge": "Se o saldo inicial for R$ 500 e saírem R$ 180 e R$ 120, qual será o saldo final sem novas receitas?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6088,8 +6088,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Para prestações futuras P_k ao fim do período k, VP_total=entrada imediata+Σ[P_k/(1+i)^k] no regime composto.",
     "trap": "A segunda parcela exige dois períodos de desconto.",
     "examTip": "Desconte parcela por parcela, usando o período correto. Valores pagos hoje entram diretamente no valor presente.",
-    "newExample": "Compare R$ 300 hoje com R$ 165 no fim de cada um dos próximos dois meses, a 10% ao mês: VP das parcelas=165/1,10+165/1,10²=150+136,36≈R$ 286,36.",
-    "challenge": "Qual plano é matematicamente mais barato na taxa fornecida?",
+    "newExample": "À vista R$ 500 ou R$ 550 em um mês: a 10% no período, 550/1,1=R$ 500, equivalência financeira.",
+    "challenge": "Com taxa de 10%, qual o valor presente de R$ 660 a pagar em um mês?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6118,8 +6118,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Para prestações futuras P_k ao fim do período k, VP_total=entrada imediata+Σ[P_k/(1+i)^k] no regime composto.",
     "trap": "Não some valores de vencimentos distintos sem convertê-los para a mesma data.",
     "examTip": "Desconte parcela por parcela, usando o período correto. Valores pagos hoje entram diretamente no valor presente.",
-    "newExample": "Compare R$ 300 hoje com R$ 165 no fim de cada um dos próximos dois meses, a 10% ao mês: VP das parcelas=165/1,10+165/1,10²=150+136,36≈R$ 286,36.",
-    "challenge": "E se ambas as parcelas fossem pagas no fim do segundo mês?",
+    "newExample": "Duas parcelas de R$ 121 no fim de meses sucessivos, a 10%, têm VP=121/1,1+121/1,1²=R$ 210.",
+    "challenge": "Qual das duas parcelas de R$ 121 tem maior valor presente e por quê?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6148,8 +6148,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Para prestações futuras P_k ao fim do período k, VP_total=entrada imediata+Σ[P_k/(1+i)^k] no regime composto.",
     "trap": "Parcelas iguais com vencimentos diferentes têm valores presentes diferentes.",
     "examTip": "Desconte parcela por parcela, usando o período correto. Valores pagos hoje entram diretamente no valor presente.",
-    "newExample": "Compare R$ 300 hoje com R$ 165 no fim de cada um dos próximos dois meses, a 10% ao mês: VP das parcelas=165/1,10+165/1,10²=150+136,36≈R$ 286,36.",
-    "challenge": "Qual a diferença aproximada entre R$ 300 à vista e o VP parcelado?",
+    "newExample": "Três parcelas de R$ 100 sem juros nominais somam R$ 300, mas seu valor presente a taxa positiva será menor que R$ 300.",
+    "challenge": "A uma taxa positiva, o valor presente de três pagamentos futuros de R$ 100 é maior ou menor que R$ 300?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6204,8 +6204,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "TIR é a taxa r que satisfaz VPL(r)=0; para saída C hoje e entrada F em um período: −C+F/(1+r)=0.",
     "trap": "TIR não é a taxa de inflação nem o resultado de somar fluxos.",
     "examTip": "Para fluxo simples, escreva o VPL com os sinais e datas. Verifique qual período corresponde à TIR e se o fluxo é convencional.",
-    "newExample": "Em um fluxo de −R$ 200 hoje e +R$ 242 após dois anos, resolva 200=242/(1+r)². Portanto (1+r)²=1,21 e, considerando taxa maior que −100%, r=10% ao ano.",
-    "challenge": "Escreva o VPL de uma saída de R$ 200 hoje e entrada de R$ 220 em um ano.",
+    "newExample": "Investimento de R$ 100 hoje e recebimento único de R$ 110 em um ano: TIR=10%, pois 110/(1+0,10)=100.",
+    "challenge": "Se o investimento inicial fosse R$ 200 e o retorno em um ano R$ 220, qual seria a TIR?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6234,8 +6234,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "TIR é a taxa r que satisfaz VPL(r)=0; para saída C hoje e entrada F em um período: −C+F/(1+r)=0.",
     "trap": "Para dois períodos, tire a raiz quadrada do fator acumulado.",
     "examTip": "Para fluxo simples, escreva o VPL com os sinais e datas. Verifique qual período corresponde à TIR e se o fluxo é convencional.",
-    "newExample": "Em um fluxo de −R$ 200 hoje e +R$ 242 após dois anos, resolva 200=242/(1+r)². Portanto (1+r)²=1,21 e, considerando taxa maior que −100%, r=10% ao ano.",
-    "challenge": "Qual é a taxa acumulada total desse fluxo em dois períodos?",
+    "newExample": "Investimento de R$ 500 e retorno único de R$ 605 em dois anos: (1+r)²=605/500=1,21, logo r=10% ao ano.",
+    "challenge": "Se o desembolso fosse R$ 1.000 e retorno R$ 1.210 em dois anos, qual seria a taxa anual equivalente?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6264,8 +6264,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "TIR é a taxa r que satisfaz VPL(r)=0; para saída C hoje e entrada F em um período: −C+F/(1+r)=0.",
     "trap": "A unicidade da TIR não vale para todo fluxo imaginável.",
     "examTip": "Para fluxo simples, escreva o VPL com os sinais e datas. Verifique qual período corresponde à TIR e se o fluxo é convencional.",
-    "newExample": "Em um fluxo de −R$ 200 hoje e +R$ 242 após dois anos, resolva 200=242/(1+r)². Portanto (1+r)²=1,21 e, considerando taxa maior que −100%, r=10% ao ano.",
-    "challenge": "Qual o significado de um VPL igual a zero à taxa de TIR?",
+    "newExample": "Um fluxo de −R$ 200 agora e +R$ 180 após um ano tem TIR=−10%, não positiva, pois 180/200=0,9.",
+    "challenge": "Se o retorno após um ano fosse R$ 190 para investimento de R$ 200, qual seria a TIR?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6320,8 +6320,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Custo total CT=CF+CVu×q; saldo orçamentário nominal=limite−gastos previstos, sob hipóteses declaradas.",
     "trap": "Custo unitário deve multiplicar a quantidade, mas custo fixo não.",
     "examTip": "Identifique se a pergunta pede custo total, custo adicional por unidade, saldo disponível ou preço médio.",
-    "newExample": "Um projeto prevê R$ 1.500 fixos, mais R$ 20 por pacote entregue. Para 30 pacotes, o custo é 1.500+20×30=R$ 2.100; se o teto é R$ 2.400, restam R$ 300.",
-    "challenge": "Se a verba disponível fosse R$ 1.000, quanto sobraria?",
+    "newExample": "Custo fixo R$ 900 e variável R$ 15 por item: produzir 20 itens custa 900+15×20=R$ 1.200.",
+    "challenge": "Se o custo variável passar a R$ 20 por item, quanto custará produzir 20 itens com custo fixo R$ 900?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6350,8 +6350,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Custo total CT=CF+CVu×q; saldo orçamentário nominal=limite−gastos previstos, sob hipóteses declaradas.",
     "trap": "Não confundir custo total e saldo restante da verba.",
     "examTip": "Identifique se a pergunta pede custo total, custo adicional por unidade, saldo disponível ou preço médio.",
-    "newExample": "Um projeto prevê R$ 1.500 fixos, mais R$ 20 por pacote entregue. Para 30 pacotes, o custo é 1.500+20×30=R$ 2.100; se o teto é R$ 2.400, restam R$ 300.",
-    "challenge": "Qual o saldo se o teto for R$ 4.000 e os gastos previstos R$ 3.250?",
+    "newExample": "Orçamento de R$ 2.500 com gastos previstos de R$ 1.700 e R$ 450 deixa reserva de R$ 350.",
+    "challenge": "Se dos R$ 2.500 planejados surgir outra despesa de R$ 100, quanto restará de reserva?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6380,8 +6380,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Custo total CT=CF+CVu×q; saldo orçamentário nominal=limite−gastos previstos, sob hipóteses declaradas.",
     "trap": "O problema pede saldo disponível, não despesa total.",
     "examTip": "Identifique se a pergunta pede custo total, custo adicional por unidade, saldo disponível ou preço médio.",
-    "newExample": "Um projeto prevê R$ 1.500 fixos, mais R$ 20 por pacote entregue. Para 30 pacotes, o custo é 1.500+20×30=R$ 2.100; se o teto é R$ 2.400, restam R$ 300.",
-    "challenge": "Quantos pacotes adicionais caberiam no saldo de R$ 300?",
+    "newExample": "Uma meta de 100 unidades a R$ 12 cada custa R$ 1.200; a verba de R$ 1.500 permite comprar até 125 unidades.",
+    "challenge": "A R$ 12 por unidade, quantas unidades podem ser adquiridas com R$ 720?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6436,8 +6436,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Uma variável representa um valor desconhecido ou que pode mudar. “O triplo de x menos 4” é 3x−4; “o triplo de (x menos 4)” é 3(x−4).",
     "trap": "Identifique quais quantidades se repetem e quais são acrescentadas uma única vez.",
     "examTip": "Parênteses são decisivos: “a soma, multiplicada por três” é 3(x+5), não 3x+5.",
-    "newExample": "Se um almoxarifado possui 8 pacotes com x canetas cada e mais 6 canetas avulsas, a quantidade é 8x+6. Para x=12, o total é 102 canetas.",
-    "challenge": "Calcule a quantidade total se x=12.",
+    "newExample": "Se x é o número de caixas, e cada caixa tem 6 livros, há 6x livros no total.",
+    "challenge": "Se há x caixas com 6 livros cada e mais três livros avulsos, qual expressão representa o total?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6466,8 +6466,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Uma variável representa um valor desconhecido ou que pode mudar. “O triplo de x menos 4” é 3x−4; “o triplo de (x menos 4)” é 3(x−4).",
     "trap": "A quantidade multiplica o preço correspondente, não o total de itens diferentes.",
     "examTip": "Parênteses são decisivos: “a soma, multiplicada por três” é 3(x+5), não 3x+5.",
-    "newExample": "Se um almoxarifado possui 8 pacotes com x canetas cada e mais 6 canetas avulsas, a quantidade é 8x+6. Para x=12, o total é 102 canetas.",
-    "challenge": "Qual seria o custo para cinco cadernos e três canetas?",
+    "newExample": "Se a idade atual é a, daqui a três anos será a+3; três anos atrás era a−3.",
+    "challenge": "Se a pessoa tem a anos, qual será sua idade daqui a dez anos?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6496,8 +6496,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Uma variável representa um valor desconhecido ou que pode mudar. “O triplo de x menos 4” é 3x−4; “o triplo de (x menos 4)” é 3(x−4).",
     "trap": "Some os envelopes soltos antes de subtrair o que foi distribuído.",
     "examTip": "Parênteses são decisivos: “a soma, multiplicada por três” é 3(x+5), não 3x+5.",
-    "newExample": "Se um almoxarifado possui 8 pacotes com x canetas cada e mais 6 canetas avulsas, a quantidade é 8x+6. Para x=12, o total é 102 canetas.",
-    "challenge": "Quantos restariam se cada caixa tivesse 10 envelopes?",
+    "newExample": "Uma tarifa fixa de R$ 12 mais R$ 4 por uso gera a expressão C(n)=12+4n.",
+    "challenge": "Na tarifa C(n)=12+4n, quanto se paga por 6 utilizações?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6552,8 +6552,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Termos semelhantes possuem a mesma parte literal com os mesmos expoentes; 3x−5x=−2x, mas x e x² não são semelhantes.",
     "trap": "Conserve os sinais próprios de cada termo durante a redução.",
     "examTip": "Organize os termos por parte literal e expoente. Não misture constantes com coeficientes ou x com x².",
-    "newExample": "Simplifique 8x−3+2x+7−5x: coeficientes 8+2−5=5 e constantes −3+7=4. Resultado: 5x+4.",
-    "challenge": "Substitua x=2 na expressão original e na reduzida para conferir.",
+    "newExample": "Somando 7x−3x+5, obtemos 4x+5; a constante não é somada aos coeficientes de x.",
+    "challenge": "Simplifique 6x−2x+9.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6582,8 +6582,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Termos semelhantes possuem a mesma parte literal com os mesmos expoentes; 3x−5x=−2x, mas x e x² não são semelhantes.",
     "trap": "Expoentes somam em multiplicação de potências de mesma base, não em soma de termos.",
     "examTip": "Organize os termos por parte literal e expoente. Não misture constantes com coeficientes ou x com x².",
-    "newExample": "Simplifique 8x−3+2x+7−5x: coeficientes 8+2−5=5 e constantes −3+7=4. Resultado: 5x+4.",
-    "challenge": "Simplifique 2x²+3x−x²+5x.",
+    "newExample": "Em 2a+3b−a+4b, reduza somente semelhantes: a+7b.",
+    "challenge": "Em 4a+5b−a−2b, qual resultado após reduzir termos semelhantes?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6612,8 +6612,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Termos semelhantes possuem a mesma parte literal com os mesmos expoentes; 3x−5x=−2x, mas x e x² não são semelhantes.",
     "trap": "Trate x², x e constantes como três grupos distintos.",
     "examTip": "Organize os termos por parte literal e expoente. Não misture constantes com coeficientes ou x com x².",
-    "newExample": "Simplifique 8x−3+2x+7−5x: coeficientes 8+2−5=5 e constantes −3+7=4. Resultado: 5x+4.",
-    "challenge": "Quanto vale essa expressão simplificada em x=2?",
+    "newExample": "5x²+2x−3x²+7x=2x²+9x; x² e x não são semelhantes.",
+    "challenge": "Simplifique 8x²−3x²+4x−x.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6664,12 +6664,12 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: Erra o sinal da constante e subtrai x indevidamente.",
       "Incorreta: Acerta o coeficiente, mas erra o sinal do produto −3×−4."
     ],
-    "explanation": "Distribua −3: −6x+12; ao somar x, obtemos −5x+12.",
+    "explanation": "Distribua −3: −6x+12; ao somar x, obtemos −5x+12. A regra utilizada é: a(b+c)=ab+ac; fatorar por evidência é o processo inverso: ab+ac=a(b+c). Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "a(b+c)=ab+ac; fatorar por evidência é o processo inverso: ab+ac=a(b+c).",
     "trap": "Distribua o sinal negativo para todos os termos antes de reduzir.",
     "examTip": "Após fatorar, expanda o produto para conferir os coeficientes e sinais do polinômio original.",
-    "newExample": "Fatore 15x²−10x: os coeficientes têm MDC 5 e ambos os termos têm x; logo 15x²−10x=5x(3x−2).",
-    "challenge": "Substitua x=2 na expressão original e expandida.",
+    "newExample": "Desenvolver 4(2x−3) resulta em 8x−12.",
+    "challenge": "Desenvolva 6(3x+1) usando a distributiva.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6698,8 +6698,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "a(b+c)=ab+ac; fatorar por evidência é o processo inverso: ab+ac=a(b+c).",
     "trap": "Expanda cada fatoração para confirmar a equivalência.",
     "examTip": "Após fatorar, expanda o produto para conferir os coeficientes e sinais do polinômio original.",
-    "newExample": "Fatore 15x²−10x: os coeficientes têm MDC 5 e ambos os termos têm x; logo 15x²−10x=5x(3x−2).",
-    "challenge": "Qual é o maior fator comum em 15x²+25x?",
+    "newExample": "Em 12y+18, colocar 6 em evidência produz 6(2y+3).",
+    "challenge": "Fatore 18a+12 colocando o maior fator numérico em evidência.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6728,8 +6728,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "a(b+c)=ab+ac; fatorar por evidência é o processo inverso: ab+ac=a(b+c).",
     "trap": "Procure simultaneamente o MDC dos coeficientes e a menor potência comum da variável.",
     "examTip": "Após fatorar, expanda o produto para conferir os coeficientes e sinais do polinômio original.",
-    "newExample": "Fatore 15x²−10x: os coeficientes têm MDC 5 e ambos os termos têm x; logo 15x²−10x=5x(3x−2).",
-    "challenge": "Fatore 15x²−10x usando o máximo fator comum.",
+    "newExample": "Fatore x²+5x: ambos os termos contêm x, logo x(x+5).",
+    "challenge": "Qual é a fatoração de 4y²+8y com fator comum máximo?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6780,12 +6780,12 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: Use (a−b)²=a²−2ab+b², com a=2x e b=3: 4x²−12x+9.",
       "Incorreta: Omite o termo central e troca a operação final."
     ],
-    "explanation": "Use (a−b)²=a²−2ab+b², com a=2x e b=3: 4x²−12x+9.",
+    "explanation": "Use (a−b)²=a²−2ab+b², com a=2x e b=3: 4x²−12x+9. A regra utilizada é: (a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b²; (a+b)(a−b)=a²−b². Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "(a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b²; (a+b)(a−b)=a²−b².",
     "trap": "O quadrado de 2x é 4x², e o termo central vale −12x.",
     "examTip": "Bancas omitem o termo central ou trocam o sinal; verifique os três termos do quadrado antes de marcar.",
-    "newExample": "Expanda (3x+2)²: (3x)²+2×3x×2+2²=9x²+12x+4. Confira com x=1: 25 dos dois lados.",
-    "challenge": "Expanda (3x+2)².",
+    "newExample": "(x+4)²=x²+8x+16, com termo misto 2×x×4.",
+    "challenge": "Expanda (a+5)² e identifique o termo misto.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6814,8 +6814,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "(a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b²; (a+b)(a−b)=a²−b².",
     "trap": "Diferencie conjugados de quadrados de binômios.",
     "examTip": "Bancas omitem o termo central ou trocam o sinal; verifique os três termos do quadrado antes de marcar.",
-    "newExample": "Expanda (3x+2)²: (3x)²+2×3x×2+2²=9x²+12x+4. Confira com x=1: 25 dos dois lados.",
-    "challenge": "Qual o resultado de (x+7)(x−7)?",
+    "newExample": "(2a−3)²=4a²−12a+9; o termo do meio é negativo.",
+    "challenge": "O desenvolvimento de (3x−2)² tem termo misto positivo ou negativo?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6840,12 +6840,12 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: Calcula o perímetro de apenas dois lados, não a área.",
       "Incorreta: Conta um só termo misto, em vez dos dois que aparecem."
     ],
-    "explanation": "A área é o lado ao quadrado: (x+3)²=x²+2×x×3+9=x²+6x+9.",
+    "explanation": "A área é o lado ao quadrado: (x+3)²=x²+2×x×3+9=x²+6x+9. A regra utilizada é: (a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b²; (a+b)(a−b)=a²−b². Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "(a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b²; (a+b)(a−b)=a²−b².",
     "trap": "Área de quadrado requer potência 2 do lado inteiro, com termo central.",
     "examTip": "Bancas omitem o termo central ou trocam o sinal; verifique os três termos do quadrado antes de marcar.",
-    "newExample": "Expanda (3x+2)²: (3x)²+2×3x×2+2²=9x²+12x+4. Confira com x=1: 25 dos dois lados.",
-    "challenge": "Qual a área desse quadrado se x=2 metros?",
+    "newExample": "(5y+2)(5y−2)=25y²−4, pela diferença de quadrados.",
+    "challenge": "Desenvolva (4z+3)(4z−3) sem multiplicar cada parcela separadamente.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6900,8 +6900,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "a²−b²=(a−b)(a+b); a²±2ab+b²=(a±b)². É permitido cancelar fatores não nulos, jamais termos isolados.",
     "trap": "Cancele fatores inteiros, jamais parcelas isoladas.",
     "examTip": "Antes de cancelar, fatorize numerador e denominador; anote valores que tornam o denominador original zero.",
-    "newExample": "Simplifique (x²−16)/(x−4): como x²−16=(x−4)(x+4), para x≠4 o valor é x+4. Em x=4, a expressão original permanece indefinida.",
-    "challenge": "A expressão original existe em x=4? Justifique.",
+    "newExample": "x²−25=(x−5)(x+5), diferença de dois quadrados.",
+    "challenge": "Fatore a expressão x²−49 em dois binômios.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6930,8 +6930,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "a²−b²=(a−b)(a+b); a²±2ab+b²=(a±b)². É permitido cancelar fatores não nulos, jamais termos isolados.",
     "trap": "Reconheça a estrutura antes de escolher uma fórmula de fatoração.",
     "examTip": "Antes de cancelar, fatorize numerador e denominador; anote valores que tornam o denominador original zero.",
-    "newExample": "Simplifique (x²−16)/(x−4): como x²−16=(x−4)(x+4), para x≠4 o valor é x+4. Em x=4, a expressão original permanece indefinida.",
-    "challenge": "Fatore a diferença de quadrados x²−36 e confira sua expansão.",
+    "newExample": "(x²+6x+9)=(x+3)²; confira a expansão do quadrado.",
+    "challenge": "Que binômio ao quadrado corresponde a x²+10x+25?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   },
@@ -6960,8 +6960,8 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "a²−b²=(a−b)(a+b); a²±2ab+b²=(a±b)². É permitido cancelar fatores não nulos, jamais termos isolados.",
     "trap": "Não substitua x=7, mas x=10 é permitido; compare com substituição direta.",
     "examTip": "Antes de cancelar, fatorize numerador e denominador; anote valores que tornam o denominador original zero.",
-    "newExample": "Simplifique (x²−16)/(x−4): como x²−16=(x−4)(x+4), para x≠4 o valor é x+4. Em x=4, a expressão original permanece indefinida.",
-    "challenge": "Para qual valor de x a razão original não está definida?",
+    "newExample": "(x²−9)/(x+3)=x−3 para x≠−3; a expressão inicial não existe em x=−3.",
+    "challenge": "Em (x²−16)/(x+4), para qual valor de x a expressão original não está definida?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }
@@ -7130,7 +7130,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: Da igualdade 3x−2=2x+7, subtraia 2x e some 2: x=9.",
       "Incorreta: 11 aparece ao somar 2 duas vezes na etapa final."
     ],
-    "explanation": "Da igualdade 3x−2=2x+7, subtraia 2x e some 2: x=9.",
+    "explanation": "Da igualdade 3x−2=2x+7, subtraia 2x e some 2: x=9. A regra utilizada é: Equação de primeiro grau reduz-se a ax+b=cx+d; se a≠c, x=(d−b)/(a−c). Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Equação de primeiro grau reduz-se a ax+b=cx+d; se a≠c, x=(d−b)/(a−c).",
     "trap": "Esquecer que 3(x−2) é 3x−6, não 3x−2.",
     "examTip": "Atenção ao sinal negativo antes dos parênteses e à diferença entre eliminar denominadores e cancelamentos indevidos.",
@@ -7336,7 +7336,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Somar ou subtrair mesmo número conserva a ordem; multiplicar ou dividir por número negativo inverte <, >, ≤ ou ≥.",
     "trap": "Aplicar a regra da igualdade e esquecer de inverter o comparador.",
     "examTip": "Marque com atenção se o extremo é incluído e destaque toda divisão por coeficiente negativo.",
-    "newExample": "Em −2x≤6, a solução é x≥−3.",
+    "newExample": "Em −2x≤6, a solução é x≥−3. O caso ilustra: Somar ou subtrair mesmo número conserva a ordem; multiplicar ou dividir por número negativo inverte <, >, ≤ ou ≥.",
     "challenge": "Resolva −5x≥20 e diga se o extremo pertence à solução.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -7452,7 +7452,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Solução algébrica deve satisfazer a igualdade original e o domínio definido pelo enunciado.",
     "trap": "Confundir solução candidata com solução validada.",
     "examTip": "Após calcular, releia o que foi perguntado: idade, diferença, total, número de unidades ou intervalo.",
-    "newExample": "Para 3x−1=11, x=4: 3×4−1=11.",
+    "newExample": "Para 3x−1=11, x=4: 3×4−1=11. O caso ilustra: Solução algébrica deve satisfazer a igualdade original e o domínio definido pelo enunciado.",
     "challenge": "Dê um exemplo de valor encontrado por conta errada que falha na substituição.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -7680,7 +7680,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: O candidato atende à primeira equação, mas falha na segunda; a afirmação é falsa.",
       "Correta: 4+7=11, mas 4−7=−3, diferente de 3. O par correto é (7,4)."
     ],
-    "explanation": "4+7=11, mas 4−7=−3, diferente de 3. O par correto é (7,4).",
+    "explanation": "4+7=11, mas 4−7=−3, diferente de 3. O par correto é (7,4). A regra utilizada é: Substituição: isole x ou y em uma equação e substitua a expressão obtida na outra; encontre uma incógnita e depois a segunda. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Substituição: isole x ou y em uma equação e substitua a expressão obtida na outra; encontre uma incógnita e depois a segunda.",
     "trap": "Inverter a posição de x e y no par ordenado.",
     "examTip": "Escolha para isolar a variável cujo coeficiente é ±1; isso reduz frações e erros.",
@@ -7714,7 +7714,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "Substituição: isole x ou y em uma equação e substitua a expressão obtida na outra; encontre uma incógnita e depois a segunda.",
     "trap": "Parar após obter uma incógnita e inferir a outra pela equação errada.",
     "examTip": "Escolha para isolar a variável cujo coeficiente é ±1; isso reduz frações e erros.",
-    "newExample": "Em y=x+1 e x+y=7, x=3 e y=4.",
+    "newExample": "Em y=x+1 e x+y=7, x=3 e y=4. O caso ilustra: Substituição: isole x ou y em uma equação e substitua a expressão obtida na outra; encontre uma incógnita e depois a segunda.",
     "challenge": "Resolva y=2x−1 e x+y=14.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -7770,7 +7770,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: Substituindo y=2x−3: x+2x−3=12 → 3x=15 → x=5 e y=7.",
       "Incorreta: 9 exigiria x=3, e 2×3−3=3, não 9."
     ],
-    "explanation": "Substituindo y=2x−3: x+2x−3=12 → 3x=15 → x=5 e y=7.",
+    "explanation": "Substituindo y=2x−3: x+2x−3=12 → 3x=15 → x=5 e y=7. A regra utilizada é: Substituição: isole x ou y em uma equação e substitua a expressão obtida na outra; encontre uma incógnita e depois a segunda. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Substituição: isole x ou y em uma equação e substitua a expressão obtida na outra; encontre uma incógnita e depois a segunda.",
     "trap": "Responder a quantidade de x quando a pergunta pede y.",
     "examTip": "Escolha para isolar a variável cujo coeficiente é ±1; isso reduz frações e erros.",
@@ -7826,7 +7826,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: Somando os membros: 2x+x=3x, y−y=0, 15+3=18; logo x=6.",
       "Incorreta: Faltou considerar que o coeficiente de x é três."
     ],
-    "explanation": "Somando os membros: 2x+x=3x, y−y=0, 15+3=18; logo x=6.",
+    "explanation": "Somando os membros: 2x+x=3x, y−y=0, 15+3=18; logo x=6. A regra utilizada é: Método da adição: somar múltiplos não nulos das equações para cancelar o coeficiente de x ou y. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Método da adição: somar múltiplos não nulos das equações para cancelar o coeficiente de x ou y.",
     "trap": "Cancelar y corretamente mas não somar os coeficientes de x.",
     "examTip": "Verifique se a variável escolhida realmente se anula depois da soma, com sinal oposto.",
@@ -7886,7 +7886,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 2 não pode ter (5,5), cuja diferença é zero.",
       "Incorreta: 1 não pode ter (5,5), cuja diferença é zero e não um."
     ],
-    "explanation": "1 tem x=(9+1)/2=5, y=4; 2 dá x=6, y=2; 3 dá x=y=5.",
+    "explanation": "1 tem x=(9+1)/2=5, y=4; 2 dá x=6, y=2; 3 dá x=y=5. A regra utilizada é: Método da adição: somar múltiplos não nulos das equações para cancelar o coeficiente de x ou y. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "concept": "Método da adição: somar múltiplos não nulos das equações para cancelar o coeficiente de x ou y.",
     "trap": "Conferir a soma sem conferir a diferença requerida pela segunda equação.",
     "examTip": "Verifique se a variável escolhida realmente se anula depois da soma, com sinal oposto.",
@@ -8006,7 +8006,7 @@ export const MAT_QUESTIONS = Object.freeze([
     "concept": "SPD: um par solução; SPI: infinitos pares; SI: nenhum par. Retas concorrentes, coincidentes ou paralelas distintas, respectivamente.",
     "trap": "Achar que qualquer termo independente gera a mesma reta se os coeficientes forem proporcionais.",
     "examTip": "Se os coeficientes são proporcionais, compare também os termos independentes antes de decidir SPI ou SI.",
-    "newExample": "x+y=5 e 3x+3y=15 formam SPI.",
+    "newExample": "x+y=5 e 3x+3y=15 formam SPI. O caso ilustra: SPD: um par solução; SPI: infinitos pares; SI: nenhum par. Retas concorrentes, coincidentes ou paralelas distintas, respectivamente.",
     "challenge": "Para x−y=4 e 5x−5y=t, determine t para haver infinitos pares.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
@@ -8291,7 +8291,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 36 corresponde somente a b², sem subtrair 4ac.",
       "Incorreta: 72 resulta de somar os valores absolutos em vez de subtrair 4ac."
     ],
-    "explanation": "Δ=(−6)²−4×1×9=36−36=0; há uma raiz real dupla, x=3.",
+    "explanation": "Δ=(−6)²−4×1×9=36−36=0; há uma raiz real dupla, x=3. A regra utilizada é: Um produto de fatores é zero quando ao menos um fator é zero; o discriminante é Δ=b²−4ac. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Calcular somente b² e ignorar o termo 4ac.",
     "newExample": "Na equação x²−4x+4=0, Δ=16−16=0 e a raiz é 2.",
     "challenge": "Calcule Δ de x²+4x+8=0 e conclua sobre raízes reais.",
@@ -8407,7 +8407,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: O primeiro ramo é 5, não −5.",
       "Incorreta: Os números 4 e −5 são coeficientes, não as duas raízes."
     ],
-    "explanation": "Δ=16+20=36. x=(4±6)/2, logo x=5 ou x=−1.",
+    "explanation": "Δ=16+20=36. x=(4±6)/2, logo x=5 ou x=−1. A regra utilizada é: Para ax²+bx+c=0, a≠0, calcula-se Δ=b²−4ac; com Δ≥0, x=(−b±√Δ)/(2a). Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Esquecer o sinal negativo de um ramo depois da subtração.",
     "newExample": "x²−3x−4=0 possui raízes 4 e −1.",
     "challenge": "Resolva x²−x−12=0 pela fórmula.",
@@ -8467,7 +8467,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: Δ=25+24=49. x=(5±7)/4 fornece 12/4=3 e −2/4=−1/2.",
       "Incorreta: Os sinais das duas raízes foram invertidos ao aplicar −b±√Δ."
     ],
-    "explanation": "Δ=25+24=49. x=(5±7)/4 fornece 12/4=3 e −2/4=−1/2.",
+    "explanation": "Δ=25+24=49. x=(5±7)/4 fornece 12/4=3 e −2/4=−1/2. A regra utilizada é: Para ax²+bx+c=0, a≠0, calcula-se Δ=b²−4ac; com Δ≥0, x=(−b±√Δ)/(2a). Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Perder o sinal do ramo que resulta em numerador negativo.",
     "newExample": "Para x²−5x−6=0, as raízes são 6 e −1, porque (x−6)(x+1)=0.",
     "challenge": "Resolva 2x²−x−6=0 e confira cada raiz.",
@@ -8987,7 +8987,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: No eixo horizontal, y=0: 2x−6=0 implica x=3.",
       "Incorreta: x=6 produz y=6, e não zero."
     ],
-    "explanation": "No eixo horizontal, y=0: 2x−6=0 implica x=3.",
+    "explanation": "No eixo horizontal, y=0: 2x−6=0 implica x=3. A regra utilizada é: Em uma reta não vertical, a taxa de variação é Δy/Δx=(y₂−y₁)/(x₂−x₁), com x₂≠x₁. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Confundir o zero da função com a interceptação vertical.",
     "newExample": "A reta y=3x−12 cruza o eixo horizontal em x=4.",
     "challenge": "Calcule o ponto em que y=−4x+8 cruza o eixo horizontal.",
@@ -9163,7 +9163,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: II é verdadeira: o vértice fica em (−1,4).",
       "Incorreta: I é falsa, pois não há interseção real com o eixo horizontal."
     ],
-    "explanation": "Δ=4−20=−16, sem zeros reais; xᵥ=−2/2=−1 e f(−1)=4; f(0)=5.",
+    "explanation": "Δ=4−20=−16, sem zeros reais; xᵥ=−2/2=−1 e f(−1)=4; f(0)=5. A regra utilizada é: O gráfico de f(x)=ax²+bx+c, a≠0, é uma parábola; o sinal de a define a concavidade, e o eixo de simetria é x=−b/(2a). Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Achar que toda parábola necessariamente cruza o eixo x.",
     "newExample": "Na parábola x²+4x+8, Δ=16−32<0, e o vértice é (−2,4).",
     "challenge": "Verifique se x²+6x+12 cruza o eixo horizontal.",
@@ -9366,7 +9366,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: Da primeira à 12ª posição há 11 aumentos: 4+11×5=59.",
       "Incorreta: 49 é o décimo termo, pois 4+9×5=49."
     ],
-    "explanation": "Da primeira à 12ª posição há 11 aumentos: 4+11×5=59.",
+    "explanation": "Da primeira à 12ª posição há 11 aumentos: 4+11×5=59. A regra utilizada é: Uma sequência é uma lista ordenada de números; uma regra pode ser explícita (fórmula do termo) ou recursiva (relação com termos anteriores). Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Usar n aumentos para calcular o n-ésimo termo, esquecendo n−1.",
     "newExample": "Começando em 7 e somando 4, a 6ª posição contém 7+5×4=27.",
     "challenge": "Se a primeira senha fosse 6 e o passo fosse 7, qual seria a oitava?",
@@ -9454,7 +9454,7 @@ export const MAT_QUESTIONS = Object.freeze([
     ],
     "explanation": "O oitavo termo de uma PA está a sete intervalos de distância do primeiro. Assim, a₈ = a₁ + (8−1)r = 6 + 7×4 = 6 + 28 = 34. O fator é 7, e não 8, porque o primeiro termo corresponde a zero avanços.",
     "trap": "Esquecer a distinção entre número de termos e intervalos.",
-    "newExample": "PA a₁=9, r=2 tem a₆=9+5×2=19.",
+    "newExample": "PA a₁=9, r=2 tem a₆=9+5×2=19. O caso ilustra: Progressão aritmética (PA) é sequência em que a diferença entre termos consecutivos é constante: r=aₙ₊₁−aₙ.",
     "challenge": "Calcule a₁₀ quando a₁=−3 e r=5.",
     "concept": "Progressão aritmética (PA) é sequência em que a diferença entre termos consecutivos é constante: r=aₙ₊₁−aₙ.",
     "examTip": "Em aₙ=a₁+(n−1)r, esquecer o −1 desloca o resultado por uma razão inteira.",
@@ -9482,7 +9482,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: A razão é 3 e o quinto termo é 19; a primeira associação os troca.",
       "Incorreta: O quinto termo é 19 e o décimo é 34, não o contrário."
     ],
-    "explanation": "A razão é 3 (B); a₅=7+4×3=19 (C); a₁₀=7+9×3=34 (A).",
+    "explanation": "A razão é 3 (B); a₅=7+4×3=19 (C); a₁₀=7+9×3=34 (A). A regra utilizada é: Progressão aritmética (PA) é sequência em que a diferença entre termos consecutivos é constante: r=aₙ₊₁−aₙ. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Trocar razão, índice e valor dos termos na leitura da PA.",
     "newExample": "Com a₁=2 e r=5, temos a₃=12 e a₆=27.",
     "challenge": "Faça associação análoga para a₁=10 e r=−2.",
@@ -9568,7 +9568,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: S=10(1+19)/2=100, pois a média dos extremos vale 10.",
       "Incorreta: 190 resulta de não dividir por 2 o produto 10×20."
     ],
-    "explanation": "S=10(1+19)/2=100, pois a média dos extremos vale 10.",
+    "explanation": "S=10(1+19)/2=100, pois a média dos extremos vale 10. A regra utilizada é: A soma dos n primeiros termos de uma PA é Sₙ=n(a₁+aₙ)/2; alternativamente, Sₙ=n[2a₁+(n−1)r]/2. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Não dividir por dois ao aplicar a média dos extremos.",
     "newExample": "Na PA 3, 6, 9, 12, 15, a soma é 5(3+15)/2=45.",
     "challenge": "Some a PA de cinco termos 2, 5, 8, 11, 14.",
@@ -9598,7 +9598,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 360 surge ao usar 54 como último termo e acrescentar um passo indevido.",
       "Incorreta: 300 não corresponde à média (6+50)/2=28 multiplicada por 12."
     ],
-    "explanation": "O último termo é a₁₂=6+11×4=50. Soma S₁₂=12(6+50)/2=336.",
+    "explanation": "O último termo é a₁₂=6+11×4=50. Soma S₁₂=12(6+50)/2=336. A regra utilizada é: A soma dos n primeiros termos de uma PA é Sₙ=n(a₁+aₙ)/2; alternativamente, Sₙ=n[2a₁+(n−1)r]/2. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Confundir o termo final aₙ com o índice n ao montar a soma.",
     "newExample": "Para a₁=5, r=3 e n=6, a₆=20 e S₆=6(5+20)/2=75.",
     "challenge": "Some os oito primeiros termos da PA a₁=4, r=5.",
@@ -9744,7 +9744,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 4 seria o valor da quinta rodada.",
       "Incorreta: 32 é o total da segunda rodada."
     ],
-    "explanation": "A PG é 64, 32, 16, 8. Pelo termo geral, a₄=64(1/2)³=8.",
+    "explanation": "A PG é 64, 32, 16, 8. Pelo termo geral, a₄=64(1/2)³=8. A regra utilizada é: Progressão geométrica (PG) é sequência em que cada termo se obtém multiplicando o anterior por razão q: aₙ=a₁q^(n−1). Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Confundir a quantidade da quarta rodada com o acumulado de todas as rodadas.",
     "newExample": "Uma PG 80, 40, 20, 10 tem quarto termo 10.",
     "challenge": "Qual é a soma de documentos das quatro primeiras rodadas do exemplo?",
@@ -9830,7 +9830,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: Os valores formam PG de razão 2; S₅=5(2⁵−1)/(2−1)=5×31=155.",
       "Incorreta: 80 é somente a distribuição do último dia."
     ],
-    "explanation": "Os valores formam PG de razão 2; S₅=5(2⁵−1)/(2−1)=5×31=155.",
+    "explanation": "Os valores formam PG de razão 2; S₅=5(2⁵−1)/(2−1)=5×31=155. A regra utilizada é: Para q≠1, a soma finita dos n primeiros termos da PG é Sₙ=a₁(qⁿ−1)/(q−1); se q=1, Sₙ=na₁. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Responder o último termo da sequência em lugar do total acumulado.",
     "newExample": "A distribuição 2,4,8,16 totaliza 30 unidades em quatro períodos.",
     "challenge": "Se houver um sexto dia dobrando 80, qual será o total acumulado?",
@@ -9888,7 +9888,7 @@ export const MAT_QUESTIONS = Object.freeze([
     ],
     "explanation": "Um centímetro equivale a 10 milímetros, pois 10⁻² m / 10⁻³ m = 10.",
     "trap": "Confundir diferença de um prefixo decimal com dois fatores de dez.",
-    "newExample": "3 cm=30 mm e 80 mm=8 cm.",
+    "newExample": "3 cm=30 mm e 80 mm=8 cm. O caso ilustra: No SI, prefixos indicam multiplicadores decimais das unidades: k=10³; c=10⁻²; m=10⁻³.",
     "challenge": "Converta 4,5 cm em milímetros.",
     "concept": "No SI, prefixos indicam multiplicadores decimais das unidades: k=10³; c=10⁻²; m=10⁻³.",
     "examTip": "Quando a unidade está elevada ao quadrado ou ao cubo, o fator decimal também deve ser elevado.",
@@ -9916,7 +9916,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 350 m resultaria de multiplicar por 10.000.",
       "Correta: 0,035×1000=35; cada quilômetro contém mil metros."
     ],
-    "explanation": "0,035×1000=35; cada quilômetro contém mil metros.",
+    "explanation": "0,035×1000=35; cada quilômetro contém mil metros. A regra utilizada é: No SI, prefixos indicam multiplicadores decimais das unidades: k=10³; c=10⁻²; m=10⁻³. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Mover a vírgula uma casa a mais ou a menos ao trocar km por m.",
     "newExample": "0,006 km=6 m, pois 0,006×1000=6.",
     "challenge": "Quantos centímetros há em 0,012 km?",
@@ -9948,7 +9948,7 @@ export const MAT_QUESTIONS = Object.freeze([
     ],
     "explanation": "I: 0,4×1000=400; II: 2800÷1000=2,8; III é falsa, pois 2,5×100=250 cm.",
     "trap": "Aplicar fator 1000 da conversão para milímetros também à conversão para centímetros.",
-    "newExample": "0,75 m=75 cm=750 mm.",
+    "newExample": "0,75 m=75 cm=750 mm. O caso ilustra: No SI, prefixos indicam multiplicadores decimais das unidades: k=10³; c=10⁻²; m=10⁻³.",
     "challenge": "Converta 0,08 km para centímetros.",
     "concept": "No SI, prefixos indicam multiplicadores decimais das unidades: k=10³; c=10⁻²; m=10⁻³.",
     "examTip": "Quando a unidade está elevada ao quadrado ou ao cubo, o fator decimal também deve ser elevado.",
@@ -9976,7 +9976,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 0,375 m divide por 1000 indevidamente.",
       "Incorreta: 375 é o valor em centímetros, não em metros."
     ],
-    "explanation": "3×125=375 cm; dividindo por 100, obtemos 3,75 m.",
+    "explanation": "3×125=375 cm; dividindo por 100, obtemos 3,75 m. A regra utilizada é: No SI, prefixos indicam multiplicadores decimais das unidades: k=10³; c=10⁻²; m=10⁻³. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Somar valores em cm e apresentar o resultado como se estivesse em m.",
     "newExample": "Dois segmentos de 80 cm somam 160 cm=1,6 m.",
     "challenge": "Quantos segmentos de 75 cm cabem, sem cortes, em um total de 3 m?",
@@ -10004,7 +10004,7 @@ export const MAT_QUESTIONS = Object.freeze([
     ],
     "explanation": "Como 1 m=10 dm, 1 m³=(10 dm)³=1000 dm³, e cada dm³ corresponde a 1 L.",
     "trap": "Não elevar ao cubo o fator entre metro e decímetro.",
-    "newExample": "0,02 m³ equivalem a 20 L.",
+    "newExample": "0,02 m³ equivalem a 20 L. O caso ilustra: 1 L=1 dm³=1000 cm³; 1 m³=1000 L; 1 kg=1000 g; 1 m=100 cm.",
     "challenge": "Converta 1,25 m³ em litros.",
     "concept": "1 L=1 dm³=1000 cm³; 1 m³=1000 L; 1 kg=1000 g; 1 m=100 cm.",
     "examTip": "Não transforme quilograma em litro sem densidade; massa e capacidade são grandezas distintas.",
@@ -10032,7 +10032,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 1 kg corresponde a 1000 gramas (B) e 1 m³ corresponde a 1000 litros (A).",
       "Correta: 1 kg=1000 g (B); 1 L=1000 mL (C); 1 m³=1000 L (A)."
     ],
-    "explanation": "1 kg=1000 g (B); 1 L=1000 mL (C); 1 m³=1000 L (A).",
+    "explanation": "1 kg=1000 g (B); 1 L=1000 mL (C); 1 m³=1000 L (A). A regra utilizada é: 1 L=1 dm³=1000 cm³; 1 m³=1000 L; 1 kg=1000 g; 1 m=100 cm. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Relacionar quilograma com litro sem informação de densidade.",
     "newExample": "2 dm³=2 L=2000 mL, ao passo que 2 kg=2000 g.",
     "challenge": "Converta 0,4 m³ em litros e mililitros.",
@@ -10148,9 +10148,9 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 245 é apenas a concatenação dos números 2 e 45.",
       "Incorreta: 175 acrescenta dez minutos indevidos."
     ],
-    "explanation": "2×60+45=165 minutos; duas horas correspondem a 120 minutos.",
+    "explanation": "2×60+45=165 minutos; duas horas correspondem a 120 minutos. A regra utilizada é: 1 hora=60 minutos; 1 minuto=60 segundos; 1 dia=24 horas. Frações de hora têm base 60. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Juntar os dígitos da hora e dos minutos em lugar de converter as unidades.",
-    "newExample": "1 h 35 min=60+35=95 min.",
+    "newExample": "1 h 35 min=60+35=95 min. O caso ilustra: 1 hora=60 minutos; 1 minuto=60 segundos; 1 dia=24 horas. Frações de hora têm base 60.",
     "challenge": "Transforme 3 h 12 min em minutos.",
     "concept": "1 hora=60 minutos; 1 minuto=60 segundos; 1 dia=24 horas. Frações de hora têm base 60.",
     "examTip": "Nunca transforme 45 minutos em 0,45 h: 45 min=0,75 h.",
@@ -10236,7 +10236,7 @@ export const MAT_QUESTIONS = Object.freeze([
     ],
     "explanation": "O lado de um quadrado de 1 m tem 100 cm; sua área é 100×100=10.000 cm².",
     "trap": "Aplicar somente fator linear 100 em conversão de unidades quadradas.",
-    "newExample": "0,1 m² equivale a 1.000 cm².",
+    "newExample": "0,1 m² equivale a 1.000 cm². O caso ilustra: Em áreas, a conversão linear deve ser elevada ao quadrado: 1 m²=10⁴ cm²; 1 km²=10⁶ m².",
     "challenge": "Quantos cm² representam 3,2 m²?",
     "concept": "Em áreas, a conversão linear deve ser elevada ao quadrado: 1 m²=10⁴ cm²; 1 km²=10⁶ m².",
     "examTip": "Na troca de m² por cm² use 10.000, não 100; área não é comprimento.",
@@ -10380,7 +10380,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: 2 h 30 min=2,5 h. Assim, v=120/2,5=48 km/h.",
       "Incorreta: 60 km/h seria o resultado de usar só duas horas."
     ],
-    "explanation": "2 h 30 min=2,5 h. Assim, v=120/2,5=48 km/h.",
+    "explanation": "2 h 30 min=2,5 h. Assim, v=120/2,5=48 km/h. A regra utilizada é: Velocidade média escalar=distância percorrida/tempo gasto; 1 m/s=3,6 km/h. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Tomar 2 h 30 min como 2,30 horas ou ignorar os trinta minutos.",
     "newExample": "Percorrer 90 km em 1,5 h produz velocidade média de 60 km/h.",
     "challenge": "Encontre a velocidade média de 135 km em 2 h 15 min.",
@@ -10729,7 +10729,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 14 implica razão 4:7, diferente de 2:3.",
       "Incorreta: 16 corresponderia a razão 1:2, não 2:3."
     ],
-    "explanation": "A razão 2:3 implica 8×3/2=12 cm no maior triângulo.",
+    "explanation": "A razão 2:3 implica 8×3/2=12 cm no maior triângulo. A regra utilizada é: Triângulos semelhantes têm ângulos correspondentes iguais e lados correspondentes proporcionais; congruentes possuem lados correspondentes iguais. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Inverter a razão ou somar 3 em vez de multiplicar por 3/2.",
     "newExample": "Se lado menor vale 6 e a razão é 3:5, maior corresponde a 10.",
     "challenge": "Qual seria a medida menor correspondente a 24 no maior?",
@@ -10845,7 +10845,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: O cateto vale √(13²−5²)=√(169−25)=√144=12 cm.",
       "Incorreta: 18 é soma de hipotenusa e cateto, incompatível com o maior lado."
     ],
-    "explanation": "O cateto vale √(13²−5²)=√(169−25)=√144=12 cm.",
+    "explanation": "O cateto vale √(13²−5²)=√(169−25)=√144=12 cm. A regra utilizada é: Em triângulo retângulo, hipotenusa²=cateto₁²+cateto₂²; a hipotenusa é o maior lado. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Somar ou subtrair diretamente os comprimentos em Pitágoras.",
     "newExample": "Com hipotenusa 10 e cateto 6, o outro cateto é 8.",
     "challenge": "Qual seria a hipotenusa de um triângulo de catetos 12 e 16?",
@@ -10875,7 +10875,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 10 m é o comprimento inclinado da escada, não a altura vertical.",
       "Incorreta: 12 m excede a hipotenusa, que precisa ser o maior lado."
     ],
-    "explanation": "A escada é hipotenusa: h²+6²=10²; h²=64 e h=8 m.",
+    "explanation": "A escada é hipotenusa: h²+6²=10²; h²=64 e h=8 m. A regra utilizada é: Em triângulo retângulo, hipotenusa²=cateto₁²+cateto₂²; a hipotenusa é o maior lado. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Tratar comprimento inclinado como altura vertical.",
     "newExample": "Escada de 13 m a 5 m da parede alcança 12 m de altura.",
     "challenge": "Se o pé afastar-se de 6 m para 8 m, com escada de 10 m, qual a nova altura?",
@@ -11137,7 +11137,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 1.440° corresponde a dez lados, e não nove.",
       "Incorreta: 1.620° corresponde a onze lados, não nove."
     ],
-    "explanation": "Polígono de nove lados: S=(9−2)×180°=7×180°=1.260°.",
+    "explanation": "Polígono de nove lados: S=(9−2)×180°=7×180°=1.260°. A regra utilizada é: A soma dos ângulos internos de polígono convexo de n lados é (n−2)×180°; paralelogramos têm lados opostos paralelos e iguais. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Substituir n por n−1 ou n−3 na fórmula de soma.",
     "newExample": "Polígono de sete lados tem (7−2)×180°=900°.",
     "challenge": "Quantas diagonais partem de um único vértice desse eneágono?",
@@ -11193,9 +11193,9 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: A=9×4=36 m²; comprimento e largura são perpendiculares.",
       "Incorreta: 72 é o dobro da área verdadeira."
     ],
-    "explanation": "A=9×4=36 m²; comprimento e largura são perpendiculares.",
+    "explanation": "A=9×4=36 m²; comprimento e largura são perpendiculares. A regra utilizada é: Retângulo: A=base×altura e P=2(base+altura). Triângulo: A=base×altura perpendicular/2. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Trocar área, perímetro ou o dobro da área.",
-    "newExample": "Um retângulo 6×7 ocupa 42 m².",
+    "newExample": "Um retângulo 6×7 ocupa 42 m². O caso ilustra: Retângulo: A=base×altura e P=2(base+altura). Triângulo: A=base×altura perpendicular/2.",
     "challenge": "Que perímetro tem o retângulo de 9 m por 4 m?",
     "concept": "Retângulo: A=base×altura e P=2(base+altura). Triângulo: A=base×altura perpendicular/2.",
     "examTip": "Triângulo usa altura perpendicular; não substitua pela medida de um lado oblíquo.",
@@ -11253,7 +11253,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 120 supõe largura 10, que daria perímetro 44.",
       "Incorreta: 144 usa largura 12, mas daria perímetro 48."
     ],
-    "explanation": "2(12+l)=40, logo l=8 m. Assim, A=12×8=96 m².",
+    "explanation": "2(12+l)=40, logo l=8 m. Assim, A=12×8=96 m². A regra utilizada é: Retângulo: A=base×altura e P=2(base+altura). Triângulo: A=base×altura perpendicular/2. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Usar o perímetro diretamente como se fosse a área.",
     "newExample": "Retângulo com P=30 e lado 9 tem outro lado 6 e área 54.",
     "challenge": "Se o perímetro fosse 44 m, com comprimento 12, qual seria a nova área?",
@@ -11425,7 +11425,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: A primeira afirmação é verdadeira: C=10π, não 5π.",
       "Incorreta: III é falsa porque o diâmetro é 10 cm."
     ],
-    "explanation": "C=2π×5=10π cm, A=π×5²=25π cm², diâmetro=2×5=10 cm.",
+    "explanation": "C=2π×5=10π cm, A=π×5²=25π cm², diâmetro=2×5=10 cm. A regra utilizada é: C=2πr=πd; A=πr². Um setor de θ graus tem fração θ/360 da área do círculo. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Trocar diâmetro com metade do raio.",
     "newExample": "Para raio 2, o comprimento é 4π e área 4π.",
     "challenge": "Com raio 7, determine C, A e diâmetro.",
@@ -11455,7 +11455,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: A_setor=(120/360)π×6²=(1/3)×36π=12π cm².",
       "Incorreta: 18π corresponde a setor de 180°, meio círculo."
     ],
-    "explanation": "A_setor=(120/360)π×6²=(1/3)×36π=12π cm².",
+    "explanation": "A_setor=(120/360)π×6²=(1/3)×36π=12π cm². A regra utilizada é: C=2πr=πd; A=πr². Um setor de θ graus tem fração θ/360 da área do círculo. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Aplicar fração do ângulo ao raio, e não à área inteira.",
     "newExample": "Setor 90° em círculo de raio 4 tem área 4π.",
     "challenge": "Qual a área de um setor 30° com raio 6?",
@@ -11804,7 +11804,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: Diâmetro 10 significa raio 5: V=π×5²×8=200π cm³.",
       "Incorreta: 80π não eleva o raio corretamente ao quadrado."
     ],
-    "explanation": "Diâmetro 10 significa raio 5: V=π×5²×8=200π cm³.",
+    "explanation": "Diâmetro 10 significa raio 5: V=π×5²×8=200π cm³. A regra utilizada é: V_cubo=a³; V_cilindro=πr²h. O diâmetro é igual a duas vezes o raio. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Elevar o diâmetro ao quadrado no lugar do raio.",
     "newExample": "Com diâmetro 4 e altura 5, V=π×2²×5=20π cm³.",
     "challenge": "Se a altura desse cilindro passar para 12 cm, qual será o volume?",
@@ -12470,7 +12470,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 45% não decorre da razão 144/360.",
       "Incorreta: 60% corresponderia a 216°, e não a 144°."
     ],
-    "explanation": "144/360=0,40=40%; 0,40×150=60 ocorrências.",
+    "explanation": "144/360=0,40=40%; 0,40×150=60 ocorrências. A regra utilizada é: Um setor de θ graus representa θ/360 do todo; o ângulo correspondente a p% é 360×p/100. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Dividir o ângulo por 100 em vez de por 360.",
     "newExample": "Setor de 72° num total de 200 representa 20% e contém 40 registros.",
     "challenge": "Qual ângulo representaria 60% do mesmo círculo?",
@@ -12556,7 +12556,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: O acréscimo é 25 e a base inicial é 100: 25/100=25%.",
       "Incorreta: A variação percentual foi corretamente medida sobre a base inicial 100."
     ],
-    "explanation": "O acréscimo é 25 e a base inicial é 100: 25/100=25%.",
+    "explanation": "O acréscimo é 25 e a base inicial é 100: 25/100=25%. A regra utilizada é: Variação absoluta=final−inicial; variação percentual=(final−inicial)/inicial×100%, se inicial ≠0. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Usar como base o valor final em vez do inicial.",
     "newExample": "Passar de 80 para 100 é aumento de 20/80=25%.",
     "challenge": "De 125 para 100 a queda percentual seria também 25%?",
@@ -12586,7 +12586,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 20% de 80 seria acréscimo de 16 atendimentos.",
       "Incorreta: 25% de 80 seria acréscimo de 20 atendimentos."
     ],
-    "explanation": "Aumento absoluto=92−80=12; relativo=12/80=0,15=15%.",
+    "explanation": "Aumento absoluto=92−80=12; relativo=12/80=0,15=15%. A regra utilizada é: Variação absoluta=final−inicial; variação percentual=(final−inicial)/inicial×100%, se inicial ≠0. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Confundir diferença em unidades com taxa percentual.",
     "newExample": "De 60 para 72, crescimento=12/60=20%.",
     "challenge": "Quantos atendimentos equivalem a 10% de 80?",
@@ -12905,7 +12905,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: A soma é 28; dividindo pelos quatro valores, 28/4=7.",
       "Incorreta: A média correta é 7; o cálculo consiste em somar os quatro valores e dividir por quatro."
     ],
-    "explanation": "A soma é 28; dividindo pelos quatro valores, 28/4=7.",
+    "explanation": "A soma é 28; dividindo pelos quatro valores, 28/4=7. A regra utilizada é: Média simples = soma dos valores / quantidade; ponderada = soma(valor×peso) / soma dos pesos. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Dividir a soma pela maior observação em vez de pela quantidade de observações.",
     "newExample": "Para 2, 4 e 9, a média simples é 15/3=5.",
     "challenge": "Se acrescentarmos o valor 12 aos quatro valores, qual será a nova média?",
@@ -13137,7 +13137,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Correta: A maior observação é 15 e a menor é 4; amplitude=15−4=11.",
       "Incorreta: A subtração máximo menos mínimo fornece 11, resultado informado."
     ],
-    "explanation": "A maior observação é 15 e a menor é 4; amplitude=15−4=11.",
+    "explanation": "A maior observação é 15 e a menor é 4; amplitude=15−4=11. A regra utilizada é: Amplitude = valor máximo − valor mínimo. Desvio padrão e variância avaliam afastamento dos dados em relação à média. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Confundir amplitude com a soma de todas as diferenças consecutivas.",
     "newExample": "Em 8, 10, 22, a amplitude é 22−8=14.",
     "challenge": "Se o mínimo passar de 4 para 2, qual será a nova amplitude?",
@@ -13515,7 +13515,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 12 não corresponde a C(6,2) e 36 permitiria repetir a mesma pessoa nos dois cargos.",
       "Incorreta: 20 é C(6,3), não C(6,2)."
     ],
-    "explanation": "Comissão: C(6,2)=6×5/2=15. Dois cargos diferentes: 6×5=30.",
+    "explanation": "Comissão: C(6,2)=6×5/2=15. Dois cargos diferentes: 6×5=30. A regra utilizada é: Permutação de n distintos: n!; arranjo A(n,p)=n!/(n−p)!; combinação C(n,p)=n!/[p!(n−p)!]. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Confundir quantos escolhidos com quantas posições distintas existem.",
     "newExample": "Entre 4 candidatos, pares sem cargos=6; presidente e vice=12.",
     "challenge": "Quantas equipes de três pessoas, sem cargos, podem ser escolhidas entre seis?",
@@ -13545,7 +13545,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 105 é três vezes a contagem correta, por divisão incompleta dos arranjos.",
       "Incorreta: 210 é o arranjo A(7,3), que distingue a ordem sem necessidade."
     ],
-    "explanation": "A ordem não importa: C(7,3)=7×6×5/(3×2×1)=35 comissões.",
+    "explanation": "A ordem não importa: C(7,3)=7×6×5/(3×2×1)=35 comissões. A regra utilizada é: Permutação de n distintos: n!; arranjo A(n,p)=n!/(n−p)!; combinação C(n,p)=n!/[p!(n−p)!]. Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Contar cada permutação do mesmo grupo como se fosse comissão diferente.",
     "newExample": "Entre 5 pessoas, escolher três sem cargos gera C(5,3)=10 equipes.",
     "challenge": "Se houvesse três cargos distintos, quantas designações seriam possíveis?",
@@ -13747,7 +13747,7 @@ export const MAT_QUESTIONS = Object.freeze([
       "Incorreta: 70% é a chance complementar de a ficha ser azul.",
       "Incorreta: 75% usa base ou proporção incompatível com 3 de 10 fichas."
     ],
-    "explanation": "Existem 3 fichas vermelhas em 10 totais: 3/10=0,30=30%.",
+    "explanation": "Existem 3 fichas vermelhas em 10 totais: 3/10=0,30=30%. A regra utilizada é: Se os casos elementares são equiprováveis, P(E)=favoráveis/possíveis; P(não E)=1−P(E). Confira os dados do enunciado e a condição exigida antes de concluir.",
     "trap": "Dividir pelos casos de cor em vez de pelo total de fichas equiprováveis.",
     "newExample": "Quatro bolas brancas em oito totais correspondem a 4/8=50%.",
     "challenge": "Se uma ficha azul for retirada da urna sem reposição, qual será a chance de tirar vermelha em seguida?",

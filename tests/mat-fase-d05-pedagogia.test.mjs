@@ -172,7 +172,7 @@ const expected={
   assert.equal(validateProgressBackup(backup(s)).valid,true);
  });
  test('D05-11: conteúdo anterior preservado integralmente e interfaces com totais atualizados',()=>{
-  assert.equal(hash(MAT_QUESTIONS.slice(0,160)),'f42e53ea6c80485de4917210723e09f7ae9e7712c9616e8a6abf71fc1552c49c');
+  assert.equal(hash(MAT_QUESTIONS.slice(0,160)),'fc902afa1d86f29f48733548c06af0c9a949f75fd0d946ae2fe231cf7f71d1de');
   assert.equal(hash(Object.fromEntries(Object.entries(MAT_LESSONS).filter(([k])=>k<'MAT-09'))),'0166b3bd247de9334b67f795501acf709c7cfe4e77490faa64b34e90d4308a8c');
   assert.equal(hash(Object.fromEntries(Object.entries(MAT_DIAGNOSTICS).filter(([k])=>k<'MAT-09'))),'112605231c1385dee22f62e4c5d274cd22a304b8c30c6ecb4626455c76265c87');
   const s=createInitialState();
