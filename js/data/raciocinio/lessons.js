@@ -1,4 +1,4 @@
-/** Fases D13–D16 — aulas RAC-01 a RAC-08 */
+/** Fases D13–D17 — aulas de RAC-01 a RAC-10 */
 export const RAC_LESSONS = Object.freeze({
   "RAC-01-001": {
     "objective": "Distinguir proposição, sentença aberta, comando, pergunta e expressão com referência indefinida.",
@@ -399,5 +399,105 @@ export const RAC_LESSONS = Object.freeze({
     "summary": "Padrão é uma hipótese que precisa sobreviver ao teste de todos os termos fornecidos.",
     "reviewQuestion": "Partindo de 3 e alternando +4 e ×2, quais são os próximos termos após 3,7,14,18,36?",
     "reviewAnswer": "O próximo termo é 40 (somar 4); o termo seguinte seria 80 (multiplicar por 2)."
+  },
+  "RAC-09-001": {
+    "objective": "Construir uma ordem linear a partir de relações de maior, menor, antes e depois, distinguindo informação suficiente de insuficiente.",
+    "concept": "Uma ordem linear coloca elementos em sequência e respeita todas as relações de precedência informadas.",
+    "explanation": "Questões de ordenação costumam apresentar frases como \"Ana chegou antes de Bia\" e \"Caio chegou depois de Ana\". Represente as relações por símbolos de precedência, por exemplo A<B para significar que A está antes de B, e mantenha uma convenção única. A transitividade permite concluir A<C quando A<B e B<C. Entretanto, de A<B e A<C não se pode decidir, sem outra pista, quem veio primeiro entre B e C. Ordenações totais exigem comparar todos os pares de modo consistente; ordens parciais podem admitir várias listas. Ao usar rankings, defina se o primeiro colocado tem a maior nota ou ocupa a posição de número 1. Evite confundir \"antes\" com \"imediatamente antes\": a primeira relação permite elementos intermediários, enquanto a segunda não permite. No final, confira cada uma das frases originais contra a lista obtida.",
+    "example": "Três participantes, Lia, Nilo e Rosa, tiveram notas distintas. Lia ficou à frente de Nilo, e Rosa ficou atrás de Nilo. Logo, a única classificação do primeiro ao último é Lia, Nilo, Rosa. Se a única pista fosse que Lia ficou à frente dos outros dois, haveria duas ordens possíveis para Nilo e Rosa.",
+    "examTip": "Desenhe uma seta de precedência e só fixe posições quando as pistas realmente as determinarem.",
+    "summary": "Transitividade ordena cadeias; ausência de comparação entre dois elementos mantém mais de uma possibilidade.",
+    "reviewQuestion": "Se A está antes de B e B está antes de C, é possível que C esteja antes de A?",
+    "reviewAnswer": "Não. A precede B, que precede C; a transitividade determina A antes de C."
+  },
+  "RAC-09-002": {
+    "objective": "Resolver questões de vizinhança e posição relativa em linhas com orientação explicitada.",
+    "concept": "Vizinhos ocupam posições consecutivas; a direção esquerda/direita deve ser definida pelo referencial.",
+    "explanation": "Numa fila de cinco pessoas orientada da esquerda para a direita, enumere as posições 1, 2, 3, 4 e 5. A expressão \"P está à esquerda de Q\" impõe posição(P)<posição(Q), mas permite pessoas intermediárias. Já \"P está imediatamente à esquerda de Q\" exige posição(Q)=posição(P)+1. A expressão \"entre P e R\" pode significar qualquer posição interna; \"exatamente entre\" e \"vizinho de ambos\" podem exigir três posições consecutivas. Em disposições em mesa ou com pessoas voltadas para direções diferentes, a noção pessoal de esquerda pode mudar: é indispensável saber se o enunciado usa a esquerda de quem observa ou a esquerda de quem está sentado. Para evitar erro, rotule o referencial, fixe vizinhanças como blocos e não inverta o bloco sem respaldo nas pistas. Verifique se há solução única ou se só uma relação parcial foi demonstrada.",
+    "example": "Cinco pessoas ocupam assentos numerados 1 a 5 da esquerda para a direita. B está em 3, A imediatamente à esquerda de B e C imediatamente à direita de B. Assim, A está em 2 e C em 4; a primeira e a quinta posições continuam livres para as outras duas pessoas.",
+    "examTip": "Transforme \"imediatamente\" em diferença de posição igual a um e fixe a orientação da fila.",
+    "summary": "Esquerda de = posição menor; imediatamente à esquerda = posição menor por exatamente uma unidade.",
+    "reviewQuestion": "Em uma fila numerada, B está na posição 4. Onde fica A se está imediatamente à esquerda de B?",
+    "reviewAnswer": "A ocupa a posição 3, pois a diferença entre os números dos dois lugares é exatamente uma unidade."
+  },
+  "RAC-09-003": {
+    "objective": "Interpretar direções cardeais, giros e deslocamentos em trajetos descritos verbalmente.",
+    "concept": "Norte, leste, sul e oeste formam um ciclo de quatro orientações; direita e esquerda dependem da direção atual.",
+    "explanation": "Problemas de orientação exigem distinguir para onde a pessoa está voltada do local em que ela se encontra. Em uma rosa dos ventos convencional, girar 90 graus à direita a partir do norte leva ao leste; mais um giro à direita leva ao sul. Se uma pessoa caminha três unidades para leste e duas para norte, sua posição final é (3,2), mesmo que termine voltada para oeste após outro giro. Registre movimentos num plano: leste aumenta x, oeste diminui x, norte aumenta y e sul diminui y. Para deslocamentos ortogonais, a distância direta pode exigir Pitágoras, mas a distância efetivamente percorrida é a soma dos comprimentos dos trechos. Uma descrição \"vira à esquerda\" é relativa à orientação naquele instante, não ao lado esquerdo fixo do papel. Leia a última ação antes de responder se a questão pede posição, distância ou orientação.",
+    "example": "Uma pessoa começa em (0,0) voltada para o norte. Anda 4 m, gira à direita, anda 3 m e gira à direita novamente, sem andar depois. Termina em (3,4), voltada para o sul; percorreu 7 m, embora esteja a 5 m do ponto inicial em linha reta.",
+    "examTip": "Faça uma tabela com orientação antes do giro, orientação depois do giro e coordenadas após cada movimento.",
+    "summary": "Giros alteram orientação; deslocamentos alteram posição. A distância percorrida não é sempre a distância em linha reta.",
+    "reviewQuestion": "Voltado ao oeste, alguém gira 90 graus à esquerda. Para que direção passa a olhar?",
+    "reviewAnswer": "Passa a olhar para o sul, pois o giro à esquerda a partir do oeste aponta para baixo no mapa convencional."
+  },
+  "RAC-09-004": {
+    "objective": "Resolver posições, rankings e contagem de participantes em filas com índices corretos.",
+    "concept": "Uma posição é inclusiva: quem ocupa a quinta posição tem quatro pessoas antes, não cinco.",
+    "explanation": "Se alguém é o 4º de uma fila de dez, há três pessoas à sua frente e seis atrás. Contando por trás, essa pessoa é a 7ª, pois 4+7=11=10+1. De modo geral, frente+trás=total+1. Quando se conhecem as duas posições, o total é frente+trás−1, porque a pessoa central foi contada duas vezes. Em rankings de maior pontuação, defina se a ordem é decrescente; a 1ª posição normalmente indica a maior nota, e a posição contada de baixo depende do número de competidores. \"Entre A e B\" exclui os dois extremos: se A ocupa 3 e B ocupa 8, então existem 8−3−1=4 pessoas entre eles. Em concursos, as confusões principais são esquecer o +1 ao mudar de extremidade ou contar a própria pessoa duas vezes. Sempre teste a fórmula com uma fila pequena.",
+    "example": "Maria está em 6º lugar a partir da frente e em 9º a partir de trás. A fila tem 6+9−1=14 pessoas. Existem cinco antes dela e oito depois; 5+1+8=14 confirma o cálculo.",
+    "examTip": "Escreva F+T=N+1 antes de substituir números; para posições entre pessoas, subtraia também os extremos.",
+    "summary": "Posições são contagens inclusivas: total=frente+trás−1 e pessoas entre índices i<j são j−i−1.",
+    "reviewQuestion": "Uma pessoa é 7ª da frente e 5ª de trás. Quantas pessoas há ao todo?",
+    "reviewAnswer": "Há 7+5−1=11 pessoas, pois a pessoa observada aparece nas duas contagens."
+  },
+  "RAC-09-005": {
+    "objective": "Resolver ordenações com múltiplas condições e reconhecer quando a solução é única.",
+    "concept": "Uma solução válida satisfaz simultaneamente todas as restrições, e unicidade requer excluir as demais disposições.",
+    "explanation": "Problemas de ordenação combinam pistas positivas, negativas e de vizinhança. Comece desenhando vagas numeradas; fixe extremos, centros e posições fornecidas. Em seguida, transforme pares consecutivos em blocos orientados, como A-B quando A deve ficar imediatamente à esquerda de B. Restrições negativas, como \"C não ocupa a ponta\", servem para eliminar possibilidades. Se duas pistas determinam que D esteja depois de B e antes de E, represente B<D<E. Para confirmar a resposta, verifique cada restrição original, não apenas uma delas. Quando a posição não puder ser determinada, liste duas configurações distintas que satisfaçam todas as pistas: isso prova que não existe unicidade. Não assuma que pessoas de mesma categoria permanecem juntas, a menos que isso seja exigido. Em testes difíceis, uma tabela com colunas para cada posição evita saltos lógicos e ajuda a justificar eliminacões.",
+    "example": "Quatro pessoas A, B, C e D ocupam quatro lugares. A fica na posição 1, B imediatamente à esquerda de C e D não pode ocupar a posição 4. As únicas vagas para o bloco B-C seriam 2-3 ou 3-4; a primeira deixaria D em 4, proibido. Logo B=3, C=4 e D=2. A ordem é A,D,B,C.",
+    "examTip": "Teste primeiro os blocos e as posições proibidas; uma única pista negativa pode eliminar uma alternativa inteira.",
+    "summary": "Restrições simultâneas são conjunções: cada pista deve ser verdadeira na disposição final.",
+    "reviewQuestion": "Em quatro lugares, A está na ponta esquerda, B à esquerda imediata de C e D não está na ponta direita. Qual é a ordem?",
+    "reviewAnswer": "A,D,B,C: o bloco B-C ocupa os lugares 3 e 4, porque 2 e 3 deixaria D na última posição."
+  },
+  "RAC-10-001": {
+    "objective": "Montar quadros de dupla entrada para associações um a um entre pessoas e atributos.",
+    "concept": "Em uma correspondência bijetiva, cada pessoa recebe um atributo único e cada atributo pertence a uma só pessoa.",
+    "explanation": "Questões de associação apresentam pessoas, cores, cargos ou dias. Antes de deduzir, identifique se a relação é um para um: três pessoas com três funções distintas permitem uma única função por pessoa e vice-versa. Desenhe pessoas nas linhas e funções nas colunas; marque X para combinação proibida e ✓ para associação confirmada. Ao marcar ✓, risque as outras opções na mesma linha e na mesma coluna. Uma pista do tipo \"Ana não é técnica\" elimina apenas uma célula; sozinha, não indica qual função Ana exerce. Combine pistas até restar uma única célula possível por linha e coluna. A tabela não cria informações novas, apenas registra consequências das condições fornecidas. Em problemas com repetição permitida, eliminação de colunas deixa de ser válida; por isso nunca pressuponha exclusividade sem ler o enunciado.",
+    "example": "Ana, Beto e Carla exercem, sem repetição, funções de caixa, arquivo e protocolo. Ana está no protocolo; Beto não está no arquivo. Sobram caixa e arquivo para Beto e Carla, respectivamente. Logo Beto é caixa e Carla está no arquivo.",
+    "examTip": "Procure \"sem repetição\" e risque linha e coluna somente após confirmar uma associação exclusiva.",
+    "summary": "Grade de associação é uma forma organizada de aplicar exclusões e de visualizar correspondências um a um.",
+    "reviewQuestion": "Se uma pessoa foi confirmada no protocolo, quais células da mesma coluna ficam disponíveis para outras pessoas?",
+    "reviewAnswer": "Nenhuma, quando o enunciado exige que cada função seja ocupada por uma pessoa diferente."
+  },
+  "RAC-10-002": {
+    "objective": "Construir e atualizar tabelas de possibilidades sem tratar hipótese como conclusão.",
+    "concept": "Uma possibilidade não contradita continua em aberto; só a exclusão de todas as outras fixa uma resposta.",
+    "explanation": "Uma tabela de possibilidades começa com todas as combinações autorizadas e retira aquelas negadas por pistas. Se três estudantes têm três horários diferentes, há seis permutações iniciais, antes de considerar restrições. Cada pista pode reduzir esse número; é útil conservar os cenários ainda possíveis até que reste um único. Um X significa impossibilidade lógica, não mera preferência. Quando uma pessoa tem uma única opção na linha, confirme-a e elimine a opção nas outras linhas se a correspondência for exclusiva. Quando uma coluna tem uma única pessoa possível, a mesma dedução vale de forma recíproca. Se sobram dois cenários compatíveis, o problema não permite concluir uma associação única, mesmo que uma das opções pareça mais provável. Para validar, enumere sistematicamente todas as permutações que satisfazem as pistas. Não acrescente restrições implícitas que não aparecem no texto.",
+    "example": "A, B e C apresentam trabalhos em turnos manhã, tarde e noite, sem repetição. A não é manhã nem noite, logo A=tarde. C não é manhã, e tarde já foi usada; logo C=noite. Portanto B=manhã. A tabela mostra somente uma possibilidade por pessoa ao final.",
+    "examTip": "Ao preencher a grade, separe os fatos confirmados (✓) dos cenários ainda possíveis (?).",
+    "summary": "Possibilidade ≠ certeza; só uma opção remanescente ou uma consequência demonstrada permite fixar a associação.",
+    "reviewQuestion": "Se para B restam as opções azul e verde, é correto afirmar que B certamente escolheu azul?",
+    "reviewAnswer": "Não. Sem pista adicional, azul e verde continuam possibilidades e nenhuma delas está demonstrada."
+  },
+  "RAC-10-003": {
+    "objective": "Resolver deduções por pistas negativas e comprovar quando as exclusões tornam a solução única.",
+    "concept": "Uma restrição negativa elimina combinações, mas não confirma automaticamente a alternativa restante se houver várias.",
+    "explanation": "O fato de Bruno não trabalhar na terça-feira não implica que ele trabalhe na quarta, caso segunda e quinta também estejam disponíveis. Para extrair uma conclusão, é preciso cruzar todas as restrições. Imagine três pessoas A, B e C associadas a três cores distintas. A não usa azul nem verde, logo A usa vermelho. Se B não usa azul, então B usa verde, porque vermelho já está ocupado; C recebe azul. Repare que cada conclusão depende do conjunto completo de hipóteses, não de uma negação isolada. Em tabelas, ao descobrir um ✓ em uma linha, propague X para as outras opções dessa linha e para as células da mesma coluna quando as categorias não se repetem. Em provas, uma alternativa incorreta comum é transformar \"não é X\" em \"é Y\" sem descartar Z. Outra armadilha é interpretar \"nem X nem Y\" como escolha entre os dois; a expressão descarta ambos.",
+    "example": "Três pessoas, Lia, Mauro e Nara, usam cartões vermelho, azul e verde, um de cada cor. Lia não tem azul nem verde, então é vermelho. Mauro não tem verde, então é azul (vermelho já ocupado). Nara tem verde. A solução é única, e todas as pistas são satisfeitas.",
+    "examTip": "Depois de negar uma opção, conte quantas continuam possíveis; só conclua quando sobrar uma.",
+    "summary": "Pistas negativas funcionam por eliminação progressiva; exclusão não significa confirmação automática.",
+    "reviewQuestion": "Se há três cores possíveis, vermelho, azul e verde, e sabemos apenas que X não usa azul, qual cor X usa?",
+    "reviewAnswer": "Não é possível decidir: vermelho e verde permanecem compatíveis com a única pista."
+  },
+  "RAC-10-004": {
+    "objective": "Empregar implicações encadeadas para deduzir fatos e excluir hipóteses em problemas de associação.",
+    "concept": "O silogismo hipotético estabelece (P→Q) e (Q→R) portanto P→R.",
+    "explanation": "Em quebra-cabeças lógicos, uma pista pode desencadear outras. Se A recebe a pasta azul, então B recebe a verde; se B recebe a verde, então C trabalha no turno da manhã. Confirmado A com a pasta azul, deduza B verde e depois C manhã. O raciocínio é uma cadeia de modus ponens. Também é possível retroceder por modus tollens: se P→Q e Q é falso, então P deve ser falso. Mas de Q verdadeiro não se conclui P verdadeiro, porque a condicional pode ser satisfeita por outras causas. Quando houver condições simultâneas, liste o que cada uma exige e atualize a grade. Em argumentos de prova, observe se as afirmações são condicionais (\"se\") ou bicondicionais (\"se e somente se\"); somente nesta última é lícito usar a implicação nos dois sentidos. Deduzir exige respeitar a direção dos vínculos e checar incompatibilidades.",
+    "example": "Considere P=\"Ana é responsável pelo arquivo\", Q=\"Beto atende o balcão\" e R=\"Carla trabalha à tarde\". Sabemos P→Q e Q→R. Se Ana é responsável pelo arquivo, então Q é verdadeiro e, em seguida, R também; Carla trabalha à tarde. Sem saber P, a verdade de R não provaria P.",
+    "examTip": "Anote P→Q→R; confirme o antecedente antes de usar modus ponens, ou negue o consequente para modus tollens.",
+    "summary": "A cadeia P→Q e Q→R autoriza P→R; não autoriza concluir P somente porque R é verdadeiro.",
+    "reviewQuestion": "Se P→Q e Q→R e R é falso, o que podemos deduzir sobre P?",
+    "reviewAnswer": "P é falso: de Q→R e ¬R, concluímos ¬Q; de P→Q e ¬Q, concluímos ¬P."
+  },
+  "RAC-10-005": {
+    "objective": "Cruzar múltiplas condições de pessoas, turnos, setores e ordem de atendimento sem supor fatos omitidos.",
+    "concept": "Um problema com várias categorias é uma satisfação de restrições: a solução deve atender a todas as regras.",
+    "explanation": "Quando um enunciado combina pessoas, dias, setores e posições, use grades separadas para cada par de categorias e mantenha coerência entre elas. Fixe primeiro fatos diretos, como \"Clara atende na terça\"; depois negativas, como \"quem atende no setor de arquivo não trabalha na segunda\"; e, por último, relações condicionais, como \"se Bruno atende de manhã, então seu setor é protocolo\". Cada descoberta pode eliminar hipóteses em outras tabelas. Se categorias são exclusivas, não repita o mesmo dia ou setor entre pessoas. Uma conclusão só é obrigatória quando todas as soluções admissíveis concordam com ela. Para questões difíceis, faça uma tabela de cenários e busque um contraexemplo para testar respostas categóricas. Se duas distribuições satisfazem todas as pistas, a questão deve reconhecer a indeterminação. Não troque uma pista \"antes de\" por \"imediatamente antes\", nem uma condição de exclusão por atribuição.",
+    "example": "Três pessoas A, B e C atendem, sem repetição, em segunda, terça e quarta. A atende na terça; B não atende na quarta; C não atende na segunda. Como terça já foi ocupada, B só pode atender na segunda; consequentemente C atende na quarta. As três condições foram usadas e a solução é única.",
+    "examTip": "Resolva primeiro as pistas diretas, depois faça eliminações na grade e confira todas as condições ao final.",
+    "summary": "Combinar condições requer consistência global; uma associação não pode contrariar nem uma pista.",
+    "reviewQuestion": "Se A trabalha na terça e B não trabalha na quarta, com dias distintos segunda, terça e quarta, que dia B ocupa?",
+    "reviewAnswer": "B ocupa segunda: terça é de A e quarta foi excluída para B; C fica na quarta."
   }
 });

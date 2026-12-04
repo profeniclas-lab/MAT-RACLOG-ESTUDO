@@ -1,4 +1,4 @@
-/** Fases D13–D16 — diagnóstico de um cartão por subtópico RAC */
+/** Fases D13–D17 — um cartão de diagnóstico por subtópico RAC */
 export const RAC_DIAGNOSTICS = Object.freeze({
   "RAC-01": [
     {
@@ -214,6 +214,60 @@ export const RAC_DIAGNOSTICS = Object.freeze({
       "subtopicId": "RAC-08-005",
       "front": "Como escolher a continuação mais consistente de uma sequência em concurso?",
       "back": "Prefira a regra simples que explica todos os termos, respeitando qualquer condição expressa no enunciado."
+    }
+  ],
+  "RAC-09": [
+    {
+      "subtopicId": "RAC-09-001",
+      "front": "Como organizar uma classificação de pessoas quando são dadas comparações duas a duas?",
+      "back": "Converta cada comparação em uma relação de precedência e reúna as restrições; não invente posições não determinadas."
+    },
+    {
+      "subtopicId": "RAC-09-002",
+      "front": "Qual a diferença entre estar à esquerda de alguém e estar imediatamente à esquerda?",
+      "back": "Estar à esquerda apenas indica uma ordem relativa; imediatamente à esquerda exige posições consecutivas."
+    },
+    {
+      "subtopicId": "RAC-09-003",
+      "front": "Como determinar o sentido final de alguém após vários giros de 90 graus?",
+      "back": "Acompanhe a orientação após cada giro e só então aplique os deslocamentos; sentido e posição são informações diferentes."
+    },
+    {
+      "subtopicId": "RAC-09-004",
+      "front": "Como converter a posição contada da frente para a posição contada de trás em uma fila?",
+      "back": "Em uma fila de n pessoas, posição da frente + posição de trás = n+1, contando a mesma pessoa das duas extremidades."
+    },
+    {
+      "subtopicId": "RAC-09-005",
+      "front": "Qual é o procedimento para combinar várias restrições de posição sem adivinhar?",
+      "back": "Enumere vagas, registre posições fixas, una vizinhos em blocos e descarte cada disposição que contrarie uma pista."
+    }
+  ],
+  "RAC-10": [
+    {
+      "subtopicId": "RAC-10-001",
+      "front": "Como usar uma grade para relacionar pessoas e atributos de forma exclusiva?",
+      "back": "Marque possíveis e impossíveis nas interseções e elimine os demais atributos quando confirmar uma correspondência exclusiva."
+    },
+    {
+      "subtopicId": "RAC-10-002",
+      "front": "O que significa uma tabela de possibilidades ainda ter duas opções para a mesma pessoa?",
+      "back": "Que a associação ainda não está determinada; é preciso combinar outras pistas ou testar casos compatíveis."
+    },
+    {
+      "subtopicId": "RAC-10-003",
+      "front": "Como uma pista negativa pode determinar um atributo por exclusão?",
+      "back": "Risque a combinação negada e combine a exclusão com as outras linhas e colunas até restar uma única opção."
+    },
+    {
+      "subtopicId": "RAC-10-004",
+      "front": "Como extrair uma conclusão quando várias implicações formam uma cadeia?",
+      "back": "Aplique transitividade: de P→Q e Q→R, deduza P→R; não inverta setas sem equivalência."
+    },
+    {
+      "subtopicId": "RAC-10-005",
+      "front": "Qual é a melhor forma de resolver associações com ordem, categorias e condições negativas juntas?",
+      "back": "Separe as dimensões em tabelas, registre cada pista sem perda de informação e valide a combinação final contra todas elas."
     }
   ]
 });

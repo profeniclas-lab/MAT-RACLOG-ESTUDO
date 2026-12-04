@@ -47,9 +47,9 @@ const answers={
 test('D07-01: planejamento íntegro e 24 módulos publicados, 14 pendentes',()=>{
  assert.deepEqual(validateCatalog(),[]);
  assert.equal(ALL_PLANNED_MODULES.length,38);
- assert.equal(MODULES.length,32);assert.equal(PENDING_MODULES.length,6);
- assert.deepEqual(MODULES.map(x=>x.id),[...Array.from({length:24},(_,i)=>`MAT-${String(i+1).padStart(2,'0')}`),'RAC-01','RAC-02','RAC-03','RAC-04','RAC-05','RAC-06','RAC-07','RAC-08']);
- assert.equal(PUBLISHED_MODULE_COUNT,32);assert.equal(CURRICULUM_READY,true);
+ assert.equal(MODULES.length,34);assert.equal(PENDING_MODULES.length,4);
+ assert.deepEqual(MODULES.map(x=>x.id),[...Array.from({length:24},(_,i)=>`MAT-${String(i+1).padStart(2,'0')}`),'RAC-01','RAC-02','RAC-03','RAC-04','RAC-05','RAC-06','RAC-07','RAC-08','RAC-09','RAC-10']);
+ assert.equal(PUBLISHED_MODULE_COUNT,34);assert.equal(CURRICULUM_READY,true);
  assert.ok(mods.every(isPublishedModuleReady));
 });
 test('D07-02: dez diagnósticos com enunciado e verso explicativo exclusivos',()=>{
@@ -67,7 +67,7 @@ test('D07-03: dez aulas extensas com campos contratuais e verificação ativa',(
  }
 });
 test('D07-04: cada subtópico possui 1 média CE, 1 média variada e 2 difíceis',()=>{
- assert.equal(QUESTIONS.length,640);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,640);
+ assert.equal(QUESTIONS.length,680);assert.equal(new Set(QUESTIONS.map(q=>q.id)).size,680);
  assert.equal(fresh.length,40);
  for(const m of mods){assert.equal(questionsForModule(m.id).length,20);
   for(const t of m.subtopics){const arr=questionsForModule(m.id).filter(q=>q.subtopicId===t.id);
@@ -179,7 +179,7 @@ test('D07-12: telas globais, identidade MAT/RAC e backups preservados',()=>{
  assert.equal(THEME_KEY,'matRaclogEstudo.ui.theme');assert.equal(BACKUP_FORMAT,'mat-raclog-estudo-progress-backup');
  assert.ok(QUESTIONS.every(q=>/^(MAT|RAC)-/.test(q.moduleId)));
  const s=createInitialState();assert.equal(inspectProgressIdentity(s).ok,true);
- for(const [fn,re] of [[renderQuestionBank,/640/],[renderFlashcards,/160/],[renderSimulados,/640/]]){
+ for(const [fn,re] of [[renderQuestionBank,/680/],[renderFlashcards,/170/],[renderSimulados,/680/]]){
   const r=root();fn(r,s);assert.match(r.innerHTML,re);
  }
  assert.equal(validateProgressBackup(backup(s)).valid,true);

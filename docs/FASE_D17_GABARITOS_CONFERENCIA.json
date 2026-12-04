@@ -1,0 +1,311 @@
+{
+  "fase": "D17",
+  "modulos": [
+    "RAC-09",
+    "RAC-10"
+  ],
+  "totalQuestoesNovas": 40,
+  "observacao": "answer é índice zero-based da opção correta. Certo/Errado usa ordem fixa.",
+  "porSubtopico": {
+    "RAC-09-001": [
+      {
+        "id": "Q-RAC-09-001-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Errado",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-09-001-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "A, B, D, C",
+        "indiceZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-09-001-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Somente I e II",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-09-001-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Paulo, Marta, Joana, Rita",
+        "indiceZeroBased": 3
+      }
+    ],
+    "RAC-09-002": [
+      {
+        "id": "Q-RAC-09-002-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Certo",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-09-002-02",
+        "formato": "lacunas",
+        "dificuldade": "media",
+        "respostaCorreta": "2 e 4",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-09-002-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "respostaCorreta": "V, F, V",
+        "indiceZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-09-002-04",
+        "formato": "associacao",
+        "dificuldade": "dificil",
+        "respostaCorreta": "1-Y, 2-Z, 3-X",
+        "indiceZeroBased": 2
+      }
+    ],
+    "RAC-09-003": [
+      {
+        "id": "Q-RAC-09-003-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Errado",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-09-003-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "(3,2)",
+        "indiceZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-09-003-03",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "(3,3), oeste",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-09-003-04",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Somente I e II",
+        "indiceZeroBased": 3
+      }
+    ],
+    "RAC-09-004": [
+      {
+        "id": "Q-RAC-09-004-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Certo",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-09-004-02",
+        "formato": "associacao",
+        "dificuldade": "media",
+        "respostaCorreta": "1-C, 2-B, 3-A",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-09-004-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "respostaCorreta": "V, V, F",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-09-004-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "6",
+        "indiceZeroBased": 2
+      }
+    ],
+    "RAC-09-005": [
+      {
+        "id": "Q-RAC-09-005-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Errado",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-09-005-02",
+        "formato": "lacunas",
+        "dificuldade": "media",
+        "respostaCorreta": "2 e 4",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-09-005-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Somente I e II",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-09-005-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "A, D, C, E, B",
+        "indiceZeroBased": 1
+      }
+    ],
+    "RAC-10-001": [
+      {
+        "id": "Q-RAC-10-001-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Certo",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-10-001-02",
+        "formato": "associacao",
+        "dificuldade": "media",
+        "respostaCorreta": "1-Y, 2-Z, 3-X",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-10-001-03",
+        "formato": "classica",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Arquivo",
+        "indiceZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-10-001-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "D",
+        "indiceZeroBased": 3
+      }
+    ],
+    "RAC-10-002": [
+      {
+        "id": "Q-RAC-10-002-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Errado",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-10-002-02",
+        "formato": "vfseq",
+        "dificuldade": "media",
+        "respostaCorreta": "V, V, F",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-10-002-03",
+        "formato": "classica",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Quarta",
+        "indiceZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-10-002-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "3",
+        "indiceZeroBased": 1
+      }
+    ],
+    "RAC-10-003": [
+      {
+        "id": "Q-RAC-10-003-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Certo",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-10-003-02",
+        "formato": "lacunas",
+        "dificuldade": "media",
+        "respostaCorreta": "azul; verde",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-10-003-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Somente I e III",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-10-003-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Quinta",
+        "indiceZeroBased": 3
+      }
+    ],
+    "RAC-10-004": [
+      {
+        "id": "Q-RAC-10-004-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Errado",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-10-004-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "R é verdadeira.",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-10-004-03",
+        "formato": "associacao",
+        "dificuldade": "dificil",
+        "respostaCorreta": "1-B, 2-C, 3-A",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-10-004-04",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "respostaCorreta": "V, V, F",
+        "indiceZeroBased": 3
+      }
+    ],
+    "RAC-10-005": [
+      {
+        "id": "Q-RAC-10-005-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "respostaCorreta": "Certo",
+        "indiceZeroBased": 0
+      },
+      {
+        "id": "Q-RAC-10-005-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "respostaCorreta": "Quarta",
+        "indiceZeroBased": 2
+      },
+      {
+        "id": "Q-RAC-10-005-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "respostaCorreta": "Somente I e III",
+        "indiceZeroBased": 1
+      },
+      {
+        "id": "Q-RAC-10-005-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "respostaCorreta": "A terça, B quarta, C segunda, D quinta",
+        "indiceZeroBased": 0
+      }
+    ]
+  }
+}

@@ -1,4 +1,4 @@
-/** Fases D13–D16 — 160 questões autorais de Raciocínio Lógico */
+/** Fases D13–D17 — 200 questões autorais de Raciocínio Lógico */
 export const RAC_QUESTIONS = Object.freeze([
   {
     "id": "Q-RAC-01-001-01",
@@ -4637,6 +4637,1166 @@ export const RAC_QUESTIONS = Object.freeze([
     "challenge": "Partindo de 3 e alternando +4 e ×2, quais são os próximos termos após 3,7,14,18,36?",
     "concept": "Uma hipótese de padrão precisa ser coerente com todos os dados, não apenas com o último par.",
     "examTip": "Identifique a regra, confira todos os passos e verifique se a alternativa mantém a mesma operação na posição correta.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-001-01",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-001",
+    "topic": "Ordenação linear e classificação",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em uma classificação com posições distintas, se Ana ficou antes de Beto e antes de Caio, necessariamente Beto ficou antes de Caio.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: As relações de Ana com Beto e Caio não definem a comparação entre estes dois participantes.",
+      "Correta: Das duas comparações só se sabe que Ana precede os outros; Beto e Caio podem aparecer em qualquer uma das duas ordens."
+    ],
+    "explanation": "Das duas comparações só se sabe que Ana precede os outros; Beto e Caio podem aparecer em qualquer uma das duas ordens.",
+    "trap": "Tratar uma ordem parcial como se fosse uma classificação inteiramente determinada.",
+    "newExample": "Três participantes, Lia, Nilo e Rosa, tiveram notas distintas. Lia ficou à frente de Nilo, e Rosa ficou atrás de Nilo. Logo, a única classificação do primeiro ao último é Lia, Nilo, Rosa. Se a única pista fosse que Lia ficou à frente dos outros dois, haveria duas ordens possíveis para Nilo e Rosa.",
+    "challenge": "Se A está antes de B e B está antes de C, é possível que C esteja antes de A?",
+    "concept": "Uma ordem linear coloca elementos em sequência e respeita todas as relações de precedência informadas.",
+    "examTip": "Desenhe uma seta de precedência e só fixe posições quando as pistas realmente as determinarem.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-001-02",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-001",
+    "topic": "Ordenação linear e classificação",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Em uma corrida com quatro participantes e posições distintas, A chegou antes de B, B antes de D e D antes de C. Qual foi a ordem do primeiro ao último?",
+    "options": [
+      "A, D, B, C",
+      "B, A, D, C",
+      "A, B, D, C",
+      "A, B, C, D"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Colocar D antes de B contraria a pista de que B chegou antes de D.",
+      "Incorreta: Colocar B antes de A contraria a primeira comparação informada.",
+      "Correta: A cadeia A antes de B, B antes de D e D antes de C determina, por transitividade, a classificação A-B-D-C.",
+      "Incorreta: Colocar C antes de D contraria a pista de que D chegou antes de C."
+    ],
+    "explanation": "A cadeia A antes de B, B antes de D e D antes de C determina, por transitividade, a classificação A-B-D-C.",
+    "trap": "Confundir a ordem em que as pistas aparecem com a ordem cronológica.",
+    "newExample": "Três participantes, Lia, Nilo e Rosa, tiveram notas distintas. Lia ficou à frente de Nilo, e Rosa ficou atrás de Nilo. Logo, a única classificação do primeiro ao último é Lia, Nilo, Rosa. Se a única pista fosse que Lia ficou à frente dos outros dois, haveria duas ordens possíveis para Nilo e Rosa.",
+    "challenge": "Se A está antes de B e B está antes de C, é possível que C esteja antes de A?",
+    "concept": "Uma ordem linear coloca elementos em sequência e respeita todas as relações de precedência informadas.",
+    "examTip": "Desenhe uma seta de precedência e só fixe posições quando as pistas realmente as determinarem.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-001-03",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-001",
+    "topic": "Ordenação linear e classificação",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Em uma ordem de quatro pessoas A, B, C e D, sabe-se que A precede B, B precede C e D está depois de B. Julgue: I. A precede C. II. D está depois de A. III. C precede D. Quais são necessariamente verdadeiras?",
+    "options": [
+      "Somente I",
+      "Somente I e II",
+      "Somente II e III",
+      "I, II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A segunda também decorre de A<B<D e deve ser incluída.",
+      "Correta: A<B<C e B<D implicam A<C e A<D; não há pista que compare C e D, logo a III não é necessária.",
+      "Incorreta: A III não é demonstrada; C e D podem trocar de ordem após B.",
+      "Incorreta: É possível D preceder C, de modo que a III não é consequência das pistas."
+    ],
+    "explanation": "A<B<C e B<D implicam A<C e A<D; não há pista que compare C e D, logo a III não é necessária.",
+    "trap": "Deduzir a posição de dois elementos que só possuem um antecessor comum.",
+    "newExample": "Três participantes, Lia, Nilo e Rosa, tiveram notas distintas. Lia ficou à frente de Nilo, e Rosa ficou atrás de Nilo. Logo, a única classificação do primeiro ao último é Lia, Nilo, Rosa. Se a única pista fosse que Lia ficou à frente dos outros dois, haveria duas ordens possíveis para Nilo e Rosa.",
+    "challenge": "Se A está antes de B e B está antes de C, é possível que C esteja antes de A?",
+    "concept": "Uma ordem linear coloca elementos em sequência e respeita todas as relações de precedência informadas.",
+    "examTip": "Desenhe uma seta de precedência e só fixe posições quando as pistas realmente as determinarem.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-001-04",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-001",
+    "topic": "Ordenação linear e classificação",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "No ranking de produtividade de quatro servidores, Paulo ficou à frente de Marta; Marta à frente de Joana; e Joana à frente de Rita. Qual lista respeita todas as pistas, do primeiro ao quarto?",
+    "options": [
+      "Marta, Paulo, Joana, Rita",
+      "Paulo, Joana, Marta, Rita",
+      "Rita, Joana, Marta, Paulo",
+      "Paulo, Marta, Joana, Rita"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: Paulo precisa ficar antes de Marta, não depois.",
+      "Incorreta: Marta precisa ficar à frente de Joana, não atrás.",
+      "Incorreta: A ordem apresentada inverte todas as relações de precedência informadas.",
+      "Correta: A sequência obrigatória pelas três comparações é Paulo>Marta>Joana>Rita, sem nenhum par livre para troca."
+    ],
+    "explanation": "A sequência obrigatória pelas três comparações é Paulo>Marta>Joana>Rita, sem nenhum par livre para troca.",
+    "trap": "Interpretar a classificação de produtividade como ordem crescente, sem observar à frente de.",
+    "newExample": "Três participantes, Lia, Nilo e Rosa, tiveram notas distintas. Lia ficou à frente de Nilo, e Rosa ficou atrás de Nilo. Logo, a única classificação do primeiro ao último é Lia, Nilo, Rosa. Se a única pista fosse que Lia ficou à frente dos outros dois, haveria duas ordens possíveis para Nilo e Rosa.",
+    "challenge": "Se A está antes de B e B está antes de C, é possível que C esteja antes de A?",
+    "concept": "Uma ordem linear coloca elementos em sequência e respeita todas as relações de precedência informadas.",
+    "examTip": "Desenhe uma seta de precedência e só fixe posições quando as pistas realmente as determinarem.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-002-01",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-002",
+    "topic": "Posições relativas e vizinhança",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em assentos numerados consecutivamente da esquerda para a direita, se B está imediatamente à direita de A, então posição(B)=posição(A)+1.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Imediatamente à direita significa ocupar o lugar seguinte, sem pessoa intermediária; a diferença dos índices é exatamente 1.",
+      "Incorreta: Uma diferença de um lugar traduz exatamente a adjacência exigida pela expressão imediatamente à direita."
+    ],
+    "explanation": "Imediatamente à direita significa ocupar o lugar seguinte, sem pessoa intermediária; a diferença dos índices é exatamente 1.",
+    "trap": "Confundir apenas à direita, que admite intervalos, com imediatamente à direita.",
+    "newExample": "Cinco pessoas ocupam assentos numerados 1 a 5 da esquerda para a direita. B está em 3, A imediatamente à esquerda de B e C imediatamente à direita de B. Assim, A está em 2 e C em 4; a primeira e a quinta posições continuam livres para as outras duas pessoas.",
+    "challenge": "Em uma fila numerada, B está na posição 4. Onde fica A se está imediatamente à esquerda de B?",
+    "concept": "Vizinhos ocupam posições consecutivas; a direção esquerda/direita deve ser definida pelo referencial.",
+    "examTip": "Transforme \"imediatamente\" em diferença de posição igual a um e fixe a orientação da fila.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-002-02",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-002",
+    "topic": "Posições relativas e vizinhança",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Cinco cadeiras estão numeradas 1 a 5 da esquerda para a direita. C senta na cadeira 3; B senta imediatamente à esquerda de C; D, imediatamente à direita de C. Complete: posição(B)=__ e posição(D)=__.",
+    "options": [
+      "1 e 5",
+      "2 e 4",
+      "4 e 2",
+      "2 e 5"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: As cadeiras 1 e 5 não são vizinhas imediatas da cadeira central 3.",
+      "Correta: Como C ocupa 3, o vizinho imediato à esquerda é 2 e o vizinho imediato à direita é 4.",
+      "Incorreta: As posições 4 e 2 trocam esquerda e direita.",
+      "Incorreta: A posição 5 fica a duas cadeiras de C e não é vizinha imediata."
+    ],
+    "explanation": "Como C ocupa 3, o vizinho imediato à esquerda é 2 e o vizinho imediato à direita é 4.",
+    "trap": "Trocar os referenciais de esquerda e direita.",
+    "newExample": "Cinco pessoas ocupam assentos numerados 1 a 5 da esquerda para a direita. B está em 3, A imediatamente à esquerda de B e C imediatamente à direita de B. Assim, A está em 2 e C em 4; a primeira e a quinta posições continuam livres para as outras duas pessoas.",
+    "challenge": "Em uma fila numerada, B está na posição 4. Onde fica A se está imediatamente à esquerda de B?",
+    "concept": "Vizinhos ocupam posições consecutivas; a direção esquerda/direita deve ser definida pelo referencial.",
+    "examTip": "Transforme \"imediatamente\" em diferença de posição igual a um e fixe a orientação da fila.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-002-03",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-002",
+    "topic": "Posições relativas e vizinhança",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Em uma fila da esquerda para a direita, A está na posição 2 e B na 4. Avalie: I. A está à esquerda de B. II. Existem duas pessoas entre A e B. III. A pessoa da posição 3 é vizinha de ambos. Assinale a sequência V/F.",
+    "options": [
+      "V, V, F",
+      "F, F, V",
+      "V, F, V",
+      "V, V, V"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Há apenas uma pessoa entre A e B; portanto a II é falsa.",
+      "Incorreta: A ocupa posição menor que B, tornando a I verdadeira.",
+      "Correta: A precede B; só a posição 3 está entre as posições 2 e 4, e seu ocupante é vizinho imediato dos dois.",
+      "Incorreta: A II é falsa porque a contagem entre índices exclui as posições extremas."
+    ],
+    "explanation": "A precede B; só a posição 3 está entre as posições 2 e 4, e seu ocupante é vizinho imediato dos dois.",
+    "trap": "Confundir a diferença 4−2=2 com o número de pessoas estritamente entre os extremos.",
+    "newExample": "Cinco pessoas ocupam assentos numerados 1 a 5 da esquerda para a direita. B está em 3, A imediatamente à esquerda de B e C imediatamente à direita de B. Assim, A está em 2 e C em 4; a primeira e a quinta posições continuam livres para as outras duas pessoas.",
+    "challenge": "Em uma fila numerada, B está na posição 4. Onde fica A se está imediatamente à esquerda de B?",
+    "concept": "Vizinhos ocupam posições consecutivas; a direção esquerda/direita deve ser definida pelo referencial.",
+    "examTip": "Transforme \"imediatamente\" em diferença de posição igual a um e fixe a orientação da fila.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-002-04",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-002",
+    "topic": "Posições relativas e vizinhança",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Quatro pessoas A, B, C e D ocupam cadeiras 1 a 4. D senta na 1, A imediatamente à direita de D, B imediatamente à direita de A, e C no lugar restante. Associe 1.A 2.B 3.C às posições X)4 Y)2 Z)3.",
+    "options": [
+      "1-X, 2-Y, 3-Z",
+      "1-Z, 2-Y, 3-X",
+      "1-Y, 2-Z, 3-X",
+      "1-Y, 2-X, 3-Z"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: A não pode ocupar 4 porque deve ficar imediatamente à direita de D em 1.",
+      "Incorreta: A fica em 2 e B fica em 3, e não o contrário.",
+      "Correta: D ocupa 1, A ocupa 2 (Y), B ocupa 3 (Z) e C ocupa 4 (X). A associação correta é 1-Y, 2-Z, 3-X.",
+      "Incorreta: B fica em 3, enquanto C fica na última posição 4."
+    ],
+    "explanation": "D ocupa 1, A ocupa 2 (Y), B ocupa 3 (Z) e C ocupa 4 (X). A associação correta é 1-Y, 2-Z, 3-X.",
+    "trap": "Perder a orientação dos lugares ao transformar as pistas em associação.",
+    "newExample": "Cinco pessoas ocupam assentos numerados 1 a 5 da esquerda para a direita. B está em 3, A imediatamente à esquerda de B e C imediatamente à direita de B. Assim, A está em 2 e C em 4; a primeira e a quinta posições continuam livres para as outras duas pessoas.",
+    "challenge": "Em uma fila numerada, B está na posição 4. Onde fica A se está imediatamente à esquerda de B?",
+    "concept": "Vizinhos ocupam posições consecutivas; a direção esquerda/direita deve ser definida pelo referencial.",
+    "examTip": "Transforme \"imediatamente\" em diferença de posição igual a um e fixe a orientação da fila.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-003-01",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-003",
+    "topic": "Direções e deslocamentos básicos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Uma pessoa voltada para o norte que gira 90° à direita passa a olhar para o oeste.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O oeste é atingido por um giro de 90° à esquerda a partir do norte; à direita chega-se ao leste.",
+      "Correta: Na rosa dos ventos convencional, o giro de 90° à direita do norte leva ao leste, e não ao oeste."
+    ],
+    "explanation": "Na rosa dos ventos convencional, o giro de 90° à direita do norte leva ao leste, e não ao oeste.",
+    "trap": "Inverter o sentido horário e anti-horário do giro.",
+    "newExample": "Uma pessoa começa em (0,0) voltada para o norte. Anda 4 m, gira à direita, anda 3 m e gira à direita novamente, sem andar depois. Termina em (3,4), voltada para o sul; percorreu 7 m, embora esteja a 5 m do ponto inicial em linha reta.",
+    "challenge": "Voltado ao oeste, alguém gira 90 graus à esquerda. Para que direção passa a olhar?",
+    "concept": "Norte, leste, sul e oeste formam um ciclo de quatro orientações; direita e esquerda dependem da direção atual.",
+    "examTip": "Faça uma tabela com orientação antes do giro, orientação depois do giro e coordenadas após cada movimento.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-003-02",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-003",
+    "topic": "Direções e deslocamentos básicos",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Partindo da origem (0,0), uma pessoa caminha 2 m para o norte e depois 3 m para o leste. Qual é sua posição final, usando x positivo para leste e y positivo para norte?",
+    "options": [
+      "(2,3)",
+      "(−3,2)",
+      "(3,2)",
+      "(3,−2)"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: A alternativa troca o eixo do deslocamento norte com o eixo leste.",
+      "Incorreta: O movimento para leste torna x positivo, não negativo.",
+      "Correta: O deslocamento de 3 m a leste soma 3 à coordenada x; o de 2 m ao norte soma 2 à coordenada y.",
+      "Incorreta: O movimento para norte torna y positivo, não negativo."
+    ],
+    "explanation": "O deslocamento de 3 m a leste soma 3 à coordenada x; o de 2 m ao norte soma 2 à coordenada y.",
+    "trap": "Trocar eixos x/y ou sinais ao montar coordenadas.",
+    "newExample": "Uma pessoa começa em (0,0) voltada para o norte. Anda 4 m, gira à direita, anda 3 m e gira à direita novamente, sem andar depois. Termina em (3,4), voltada para o sul; percorreu 7 m, embora esteja a 5 m do ponto inicial em linha reta.",
+    "challenge": "Voltado ao oeste, alguém gira 90 graus à esquerda. Para que direção passa a olhar?",
+    "concept": "Norte, leste, sul e oeste formam um ciclo de quatro orientações; direita e esquerda dependem da direção atual.",
+    "examTip": "Faça uma tabela com orientação antes do giro, orientação depois do giro e coordenadas após cada movimento.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-003-03",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-003",
+    "topic": "Direções e deslocamentos básicos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma servidora parte de (0,0) olhando para leste, caminha 4 m, gira 90° à esquerda e caminha 3 m; depois gira à esquerda e caminha 1 m. Qual a posição final e a direção em que está voltada?",
+    "options": [
+      "(3,3), oeste",
+      "(4,3), oeste",
+      "(3,3), norte",
+      "(5,3), leste"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Os movimentos são +4 em x, +3 em y e −1 em x, resultando (3,3); o segundo giro à esquerda, partindo do norte, aponta para oeste.",
+      "Incorreta: A posição x=4 ignora o último metro caminhado para oeste.",
+      "Incorreta: A pessoa estava voltada para norte antes do segundo giro, e termina olhando oeste.",
+      "Incorreta: O último trecho diminui x, não o aumenta; também não termina olhando leste."
+    ],
+    "explanation": "Os movimentos são +4 em x, +3 em y e −1 em x, resultando (3,3); o segundo giro à esquerda, partindo do norte, aponta para oeste.",
+    "trap": "Ignorar a caminhada posterior ao último giro e confundir orientação com posição.",
+    "newExample": "Uma pessoa começa em (0,0) voltada para o norte. Anda 4 m, gira à direita, anda 3 m e gira à direita novamente, sem andar depois. Termina em (3,4), voltada para o sul; percorreu 7 m, embora esteja a 5 m do ponto inicial em linha reta.",
+    "challenge": "Voltado ao oeste, alguém gira 90 graus à esquerda. Para que direção passa a olhar?",
+    "concept": "Norte, leste, sul e oeste formam um ciclo de quatro orientações; direita e esquerda dependem da direção atual.",
+    "examTip": "Faça uma tabela com orientação antes do giro, orientação depois do giro e coordenadas após cada movimento.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-003-04",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-003",
+    "topic": "Direções e deslocamentos básicos",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Uma pessoa começa em (0,0) olhando para sul, vira 90° à esquerda e anda 2 m; vira 90° à direita e anda 1 m. Avalie: I. Termina voltada para sul. II. Termina em (2,−1). III. Percorreu √5 metros. Quais são verdadeiras?",
+    "options": [
+      "Somente I",
+      "Somente II e III",
+      "I, II e III",
+      "Somente I e II"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: A posição final indicada na II também é verdadeira.",
+      "Incorreta: A III confunde distância direta de √5 m com os 3 m percorridos em dois trechos.",
+      "Incorreta: A III é falsa: o percurso vale 3 m, embora a distância retilínea seja √5 m.",
+      "Correta: Sul→esquerda aponta leste e sul é retomado após virar à direita. A posição é (2,−1), mas a caminhada percorreu 2+1=3 m, não √5 m."
+    ],
+    "explanation": "Sul→esquerda aponta leste e sul é retomado após virar à direita. A posição é (2,−1), mas a caminhada percorreu 2+1=3 m, não √5 m.",
+    "trap": "Confundir comprimento do caminho com a distância direta entre início e fim.",
+    "newExample": "Uma pessoa começa em (0,0) voltada para o norte. Anda 4 m, gira à direita, anda 3 m e gira à direita novamente, sem andar depois. Termina em (3,4), voltada para o sul; percorreu 7 m, embora esteja a 5 m do ponto inicial em linha reta.",
+    "challenge": "Voltado ao oeste, alguém gira 90 graus à esquerda. Para que direção passa a olhar?",
+    "concept": "Norte, leste, sul e oeste formam um ciclo de quatro orientações; direita e esquerda dependem da direção atual.",
+    "examTip": "Faça uma tabela com orientação antes do giro, orientação depois do giro e coordenadas após cada movimento.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-004-01",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-004",
+    "topic": "Problemas com filas, lugares e rankings",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em uma fila de N pessoas, se alguém é o 5º da frente e o 8º de trás, então N=12.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O total é 5+8−1=12, porque a mesma pessoa entra nas duas contagens das extremidades.",
+      "Incorreta: A contagem inclusiva permite somar 5 e 8, retirando uma ocorrência duplicada da própria pessoa."
+    ],
+    "explanation": "O total é 5+8−1=12, porque a mesma pessoa entra nas duas contagens das extremidades.",
+    "trap": "Somar as duas posições sem subtrair a pessoa contada nas duas direções.",
+    "newExample": "Maria está em 6º lugar a partir da frente e em 9º a partir de trás. A fila tem 6+9−1=14 pessoas. Existem cinco antes dela e oito depois; 5+1+8=14 confirma o cálculo.",
+    "challenge": "Uma pessoa é 7ª da frente e 5ª de trás. Quantas pessoas há ao todo?",
+    "concept": "Uma posição é inclusiva: quem ocupa a quinta posição tem quatro pessoas antes, não cinco.",
+    "examTip": "Escreva F+T=N+1 antes de substituir números; para posições entre pessoas, subtraia também os extremos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-004-02",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-004",
+    "topic": "Problemas com filas, lugares e rankings",
+    "type": "associacao",
+    "difficulty": "media",
+    "stem": "Uma fila tem 10 pessoas. Associe 1.3º da frente 2.7º da frente 3.10º da frente à posição contada de trás: A)1º B)4º C)8º.",
+    "options": [
+      "1-C, 2-B, 3-A",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-A, 3-B",
+      "1-A, 2-B, 3-C"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Em dez pessoas, posição de trás=11−posição da frente; assim 3→8 (C), 7→4 (B) e 10→1 (A).",
+      "Incorreta: A 3ª pessoa da frente é a 8ª de trás, não a 4ª.",
+      "Incorreta: A 7ª pessoa da frente é a 4ª de trás, não a 1ª.",
+      "Incorreta: A última da frente é a primeira de trás, não a oitava."
+    ],
+    "explanation": "Em dez pessoas, posição de trás=11−posição da frente; assim 3→8 (C), 7→4 (B) e 10→1 (A).",
+    "trap": "Esquecer que a soma das posições de frente e de trás deve ser N+1.",
+    "newExample": "Maria está em 6º lugar a partir da frente e em 9º a partir de trás. A fila tem 6+9−1=14 pessoas. Existem cinco antes dela e oito depois; 5+1+8=14 confirma o cálculo.",
+    "challenge": "Uma pessoa é 7ª da frente e 5ª de trás. Quantas pessoas há ao todo?",
+    "concept": "Uma posição é inclusiva: quem ocupa a quinta posição tem quatro pessoas antes, não cinco.",
+    "examTip": "Escreva F+T=N+1 antes de substituir números; para posições entre pessoas, subtraia também os extremos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-004-03",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-004",
+    "topic": "Problemas com filas, lugares e rankings",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Uma fila tem 18 pessoas e Joana é a 6ª da frente. Analise: I. Joana é 13ª de trás. II. Há 12 pessoas atrás dela. III. Há seis pessoas à sua frente. Qual sequência V/F é correta?",
+    "options": [
+      "V, F, V",
+      "V, V, F",
+      "F, V, F",
+      "V, V, V"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A segunda afirmação é verdadeira, porque são doze pessoas atrás da posição 6.",
+      "Correta: A posição de trás é 18−6+1=13; há 18−6=12 atrás e apenas 6−1=5 pessoas à frente.",
+      "Incorreta: A primeira é verdadeira: 13ª de trás representa a sexta posição de frente.",
+      "Incorreta: A terceira é falsa porque a própria Joana ocupa a sexta posição, restando cinco à frente."
+    ],
+    "explanation": "A posição de trás é 18−6+1=13; há 18−6=12 atrás e apenas 6−1=5 pessoas à frente.",
+    "trap": "Tratar o número da posição como a quantidade de pessoas anteriores.",
+    "newExample": "Maria está em 6º lugar a partir da frente e em 9º a partir de trás. A fila tem 6+9−1=14 pessoas. Existem cinco antes dela e oito depois; 5+1+8=14 confirma o cálculo.",
+    "challenge": "Uma pessoa é 7ª da frente e 5ª de trás. Quantas pessoas há ao todo?",
+    "concept": "Uma posição é inclusiva: quem ocupa a quinta posição tem quatro pessoas antes, não cinco.",
+    "examTip": "Escreva F+T=N+1 antes de substituir números; para posições entre pessoas, subtraia também os extremos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-004-04",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-004",
+    "topic": "Problemas com filas, lugares e rankings",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Em um ranking sem empates, Pedro ocupa o 4º lugar e Regina o 11º, contando a partir do primeiro. Quantos participantes estão estritamente entre Pedro e Regina?",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "8"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Cinco participantes não incluem todas as posições entre o quarto e o décimo primeiro.",
+      "Incorreta: Sete é a diferença dos índices, que inclui um dos extremos na contagem.",
+      "Correta: As posições internas são 5,6,7,8,9 e 10; portanto são 11−4−1=6 pessoas entre os dois.",
+      "Incorreta: Oito contaria indevidamente os próprios extremos ou extrapolaria o intervalo."
+    ],
+    "explanation": "As posições internas são 5,6,7,8,9 e 10; portanto são 11−4−1=6 pessoas entre os dois.",
+    "trap": "Não subtrair uma unidade ao contar quantos elementos ficam entre duas posições.",
+    "newExample": "Maria está em 6º lugar a partir da frente e em 9º a partir de trás. A fila tem 6+9−1=14 pessoas. Existem cinco antes dela e oito depois; 5+1+8=14 confirma o cálculo.",
+    "challenge": "Uma pessoa é 7ª da frente e 5ª de trás. Quantas pessoas há ao todo?",
+    "concept": "Uma posição é inclusiva: quem ocupa a quinta posição tem quatro pessoas antes, não cinco.",
+    "examTip": "Escreva F+T=N+1 antes de substituir números; para posições entre pessoas, subtraia também os extremos.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-005-01",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-005",
+    "topic": "Restrições simultâneas de posição",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Se A ocupa a primeira posição e B está antes de C, então B deve estar imediatamente antes de C.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A relação de precedência não obriga posições consecutivas, salvo se o enunciado disser imediatamente.",
+      "Correta: A pista B antes de C permite pessoas entre eles; a adjacência não foi exigida pela informação fornecida."
+    ],
+    "explanation": "A pista B antes de C permite pessoas entre eles; a adjacência não foi exigida pela informação fornecida.",
+    "trap": "Acrescentar uma restrição de vizinhança que não está entre as pistas.",
+    "newExample": "Quatro pessoas A, B, C e D ocupam quatro lugares. A fica na posição 1, B imediatamente à esquerda de C e D não pode ocupar a posição 4. As únicas vagas para o bloco B-C seriam 2-3 ou 3-4; a primeira deixaria D em 4, proibido. Logo B=3, C=4 e D=2. A ordem é A,D,B,C.",
+    "challenge": "Em quatro lugares, A está na ponta esquerda, B à esquerda imediata de C e D não está na ponta direita. Qual é a ordem?",
+    "concept": "Uma solução válida satisfaz simultaneamente todas as restrições, e unicidade requer excluir as demais disposições.",
+    "examTip": "Teste primeiro os blocos e as posições proibidas; uma única pista negativa pode eliminar uma alternativa inteira.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-005-02",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-005",
+    "topic": "Restrições simultâneas de posição",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Cinco pessoas A,B,C,D,E ocupam lugares 1 a 5. A está no 1, E no 5, B imediatamente à esquerda de C e D não ocupa a posição 2. Complete: posição(B)=__ e posição(D)=__.",
+    "options": [
+      "3 e 2",
+      "2 e 4",
+      "3 e 4",
+      "2 e 3"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Caso B fique em 3, D seria obrigado a ocupar 2, contrariando o enunciado.",
+      "Correta: B-C deve ocupar 2-3 ou 3-4; a segunda opção colocaria D no lugar 2, proibido. Logo B=2, C=3, D=4.",
+      "Incorreta: O bloco 3-4 também colocaria D na posição 2, e não na 4.",
+      "Incorreta: D não ocupa 3, pois 3 deve ser de C quando B ocupa 2."
+    ],
+    "explanation": "B-C deve ocupar 2-3 ou 3-4; a segunda opção colocaria D no lugar 2, proibido. Logo B=2, C=3, D=4.",
+    "trap": "Ignorar uma condição negativa depois de posicionar o bloco consecutivo.",
+    "newExample": "Quatro pessoas A, B, C e D ocupam quatro lugares. A fica na posição 1, B imediatamente à esquerda de C e D não pode ocupar a posição 4. As únicas vagas para o bloco B-C seriam 2-3 ou 3-4; a primeira deixaria D em 4, proibido. Logo B=3, C=4 e D=2. A ordem é A,D,B,C.",
+    "challenge": "Em quatro lugares, A está na ponta esquerda, B à esquerda imediata de C e D não está na ponta direita. Qual é a ordem?",
+    "concept": "Uma solução válida satisfaz simultaneamente todas as restrições, e unicidade requer excluir as demais disposições.",
+    "examTip": "Teste primeiro os blocos e as posições proibidas; uma única pista negativa pode eliminar uma alternativa inteira.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-005-03",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-005",
+    "topic": "Restrições simultâneas de posição",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Cinco pessoas A,B,C,D,E ocupam lugares consecutivos. A é a primeira, E a última, B imediatamente antes de C e D não está na segunda posição. Julgue: I. D é o quarto. II. C é o terceiro. III. B é o terceiro. Quais são necessárias?",
+    "options": [
+      "Somente I",
+      "Somente I e II",
+      "Somente II e III",
+      "I, II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A segunda afirmação também é consequência da disposição única.",
+      "Correta: A disposição única é A-B-C-D-E. Portanto D está em 4, C em 3 e B em 2; I e II são verdadeiras.",
+      "Incorreta: A terceira é falsa, pois B ocupa a segunda posição, não a terceira.",
+      "Incorreta: A terceira é falsa: o terceiro lugar pertence a C, não a B."
+    ],
+    "explanation": "A disposição única é A-B-C-D-E. Portanto D está em 4, C em 3 e B em 2; I e II são verdadeiras.",
+    "trap": "Verificar apenas uma pista e esquecer o bloqueio do segundo lugar para D.",
+    "newExample": "Quatro pessoas A, B, C e D ocupam quatro lugares. A fica na posição 1, B imediatamente à esquerda de C e D não pode ocupar a posição 4. As únicas vagas para o bloco B-C seriam 2-3 ou 3-4; a primeira deixaria D em 4, proibido. Logo B=3, C=4 e D=2. A ordem é A,D,B,C.",
+    "challenge": "Em quatro lugares, A está na ponta esquerda, B à esquerda imediata de C e D não está na ponta direita. Qual é a ordem?",
+    "concept": "Uma solução válida satisfaz simultaneamente todas as restrições, e unicidade requer excluir as demais disposições.",
+    "examTip": "Teste primeiro os blocos e as posições proibidas; uma única pista negativa pode eliminar uma alternativa inteira.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-09-005-04",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-005",
+    "topic": "Restrições simultâneas de posição",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Em uma apresentação, A fica na primeira posição e B na quinta. C fala imediatamente depois de D, e E não fala na segunda posição. Cada uma das cinco pessoas fala uma vez. Qual é a ordem única?",
+    "options": [
+      "A, E, D, C, B",
+      "A, D, C, E, B",
+      "A, D, E, C, B",
+      "A, C, D, E, B"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: O bloco D-C até poderia aparecer em 3-4, mas E ficaria em 2, o que é proibido.",
+      "Correta: O bloco D-C ocupa 2-3 ou 3-4; se ocupasse 3-4, E sobraria para 2, proibido. Assim D=2, C=3 e E=4.",
+      "Incorreta: C precisa vir imediatamente após D, o que não acontece com E entre eles.",
+      "Incorreta: C não pode aparecer antes de D, pois a pista fixa D imediatamente antes de C."
+    ],
+    "explanation": "O bloco D-C ocupa 2-3 ou 3-4; se ocupasse 3-4, E sobraria para 2, proibido. Assim D=2, C=3 e E=4.",
+    "trap": "Esquecer que a pista de posição proibida elimina uma das duas posições possíveis do bloco.",
+    "newExample": "Quatro pessoas A, B, C e D ocupam quatro lugares. A fica na posição 1, B imediatamente à esquerda de C e D não pode ocupar a posição 4. As únicas vagas para o bloco B-C seriam 2-3 ou 3-4; a primeira deixaria D em 4, proibido. Logo B=3, C=4 e D=2. A ordem é A,D,B,C.",
+    "challenge": "Em quatro lugares, A está na ponta esquerda, B à esquerda imediata de C e D não está na ponta direita. Qual é a ordem?",
+    "concept": "Uma solução válida satisfaz simultaneamente todas as restrições, e unicidade requer excluir as demais disposições.",
+    "examTip": "Teste primeiro os blocos e as posições proibidas; uma única pista negativa pode eliminar uma alternativa inteira.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-001-01",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-001",
+    "topic": "Quadros de associação entre pessoas e atributos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em uma tabela de associação um a um entre três pessoas e três tarefas distintas, confirmar que Ana realiza a tarefa X elimina X das possibilidades das outras pessoas.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Como a tarefa X só pode pertencer a uma pessoa, sua confirmação para Ana proíbe a associação X com as demais.",
+      "Incorreta: A exclusividade explicitada no enunciado permite riscar a coluna X para todas as outras pessoas."
+    ],
+    "explanation": "Como a tarefa X só pode pertencer a uma pessoa, sua confirmação para Ana proíbe a associação X com as demais.",
+    "trap": "Aplicar essa exclusão sem verificar se o enunciado exige tarefas distintas.",
+    "newExample": "Ana, Beto e Carla exercem, sem repetição, funções de caixa, arquivo e protocolo. Ana está no protocolo; Beto não está no arquivo. Sobram caixa e arquivo para Beto e Carla, respectivamente. Logo Beto é caixa e Carla está no arquivo.",
+    "challenge": "Se uma pessoa foi confirmada no protocolo, quais células da mesma coluna ficam disponíveis para outras pessoas?",
+    "concept": "Em uma correspondência bijetiva, cada pessoa recebe um atributo único e cada atributo pertence a uma só pessoa.",
+    "examTip": "Procure \"sem repetição\" e risque linha e coluna somente após confirmar uma associação exclusiva.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-001-02",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-001",
+    "topic": "Quadros de associação entre pessoas e atributos",
+    "type": "associacao",
+    "difficulty": "media",
+    "stem": "Ana, Beto e Carla recebem cartões vermelho, verde e azul, sem repetição. Ana recebeu vermelho e Beto não recebeu azul. Associe 1.Ana 2.Beto 3.Carla às cores X)azul Y)vermelho Z)verde.",
+    "options": [
+      "1-Y, 2-Z, 3-X",
+      "1-Y, 2-X, 3-Z",
+      "1-X, 2-Z, 3-Y",
+      "1-Z, 2-Y, 3-X"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Ana=vermelho (Y); Beto não pode azul nem vermelho, logo verde (Z); Carla recebe azul (X).",
+      "Incorreta: Beto não recebeu azul, portanto não pode ser associado à coluna X.",
+      "Incorreta: Ana recebeu vermelho, e não azul, contrariando a terceira associação.",
+      "Incorreta: Ana não recebeu verde e Beto não recebeu vermelho, ao contrário do que afirma a opção."
+    ],
+    "explanation": "Ana=vermelho (Y); Beto não pode azul nem vermelho, logo verde (Z); Carla recebe azul (X).",
+    "trap": "Ignorar a exclusividade da categoria depois de preencher uma correspondência.",
+    "newExample": "Ana, Beto e Carla exercem, sem repetição, funções de caixa, arquivo e protocolo. Ana está no protocolo; Beto não está no arquivo. Sobram caixa e arquivo para Beto e Carla, respectivamente. Logo Beto é caixa e Carla está no arquivo.",
+    "challenge": "Se uma pessoa foi confirmada no protocolo, quais células da mesma coluna ficam disponíveis para outras pessoas?",
+    "concept": "Em uma correspondência bijetiva, cada pessoa recebe um atributo único e cada atributo pertence a uma só pessoa.",
+    "examTip": "Procure \"sem repetição\" e risque linha e coluna somente após confirmar uma associação exclusiva.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-001-03",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-001",
+    "topic": "Quadros de associação entre pessoas e atributos",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Lia, Nilo e Rosa ocupam, sem repetição, os setores caixa, arquivo e protocolo. Lia não está no arquivo nem no protocolo; Nilo não está no arquivo. Em que setor trabalha Rosa?",
+    "options": [
+      "Caixa",
+      "Protocolo",
+      "Arquivo",
+      "Não é possível determinar"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Caixa já foi atribuído a Lia e não pode ser repetido.",
+      "Incorreta: Protocolo é o único setor viável para Nilo após atribuir caixa a Lia.",
+      "Correta: Lia ocupa caixa por exclusão; restam arquivo e protocolo. Nilo não pode arquivo, logo ocupa protocolo, sobrando arquivo para Rosa.",
+      "Incorreta: As pistas produzem exatamente uma distribuição, não uma indeterminação."
+    ],
+    "explanation": "Lia ocupa caixa por exclusão; restam arquivo e protocolo. Nilo não pode arquivo, logo ocupa protocolo, sobrando arquivo para Rosa.",
+    "trap": "Ignorar a propagação de exclusões para outras linhas da tabela.",
+    "newExample": "Ana, Beto e Carla exercem, sem repetição, funções de caixa, arquivo e protocolo. Ana está no protocolo; Beto não está no arquivo. Sobram caixa e arquivo para Beto e Carla, respectivamente. Logo Beto é caixa e Carla está no arquivo.",
+    "challenge": "Se uma pessoa foi confirmada no protocolo, quais células da mesma coluna ficam disponíveis para outras pessoas?",
+    "concept": "Em uma correspondência bijetiva, cada pessoa recebe um atributo único e cada atributo pertence a uma só pessoa.",
+    "examTip": "Procure \"sem repetição\" e risque linha e coluna somente após confirmar uma associação exclusiva.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-001-04",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-001",
+    "topic": "Quadros de associação entre pessoas e atributos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Quatro servidores A,B,C,D recebem uma tarefa distinta entre protocolo, arquivo, triagem e financeiro. A fica com protocolo; C, com arquivo; B não recebe financeiro; D não recebe triagem. Quem recebe financeiro?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: A já recebeu protocolo e nenhuma tarefa pode ser repetida.",
+      "Incorreta: B não recebe financeiro por uma pista explícita e, portanto, assume triagem.",
+      "Incorreta: C já recebeu arquivo, de modo que não pode assumir outra tarefa distinta.",
+      "Correta: Depois de fixar A=protocolo e C=arquivo, restam triagem e financeiro para B e D. B não pode financeiro, então B=triagem e D=financeiro."
+    ],
+    "explanation": "Depois de fixar A=protocolo e C=arquivo, restam triagem e financeiro para B e D. B não pode financeiro, então B=triagem e D=financeiro.",
+    "trap": "Desconsiderar as tarefas já ocupadas por outras pessoas no quadro de associação.",
+    "newExample": "Ana, Beto e Carla exercem, sem repetição, funções de caixa, arquivo e protocolo. Ana está no protocolo; Beto não está no arquivo. Sobram caixa e arquivo para Beto e Carla, respectivamente. Logo Beto é caixa e Carla está no arquivo.",
+    "challenge": "Se uma pessoa foi confirmada no protocolo, quais células da mesma coluna ficam disponíveis para outras pessoas?",
+    "concept": "Em uma correspondência bijetiva, cada pessoa recebe um atributo único e cada atributo pertence a uma só pessoa.",
+    "examTip": "Procure \"sem repetição\" e risque linha e coluna somente após confirmar uma associação exclusiva.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-002-01",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-002",
+    "topic": "Construção de tabelas de possibilidades",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em uma correspondência de pessoas com cores, se sobraram azul e verde como opções para B, é correto concluir que B necessariamente recebeu azul.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A presença de azul como possibilidade não exclui verde, por isso não existe atribuição única.",
+      "Correta: Ter duas possibilidades distintas para B significa que nenhuma delas é obrigatória sem pista complementar."
+    ],
+    "explanation": "Ter duas possibilidades distintas para B significa que nenhuma delas é obrigatória sem pista complementar.",
+    "trap": "Confundir uma alternativa possível com uma conclusão necessária.",
+    "newExample": "A, B e C apresentam trabalhos em turnos manhã, tarde e noite, sem repetição. A não é manhã nem noite, logo A=tarde. C não é manhã, e tarde já foi usada; logo C=noite. Portanto B=manhã. A tabela mostra somente uma possibilidade por pessoa ao final.",
+    "challenge": "Se para B restam as opções azul e verde, é correto afirmar que B certamente escolheu azul?",
+    "concept": "Uma possibilidade não contradita continua em aberto; só a exclusão de todas as outras fixa uma resposta.",
+    "examTip": "Ao preencher a grade, separe os fatos confirmados (✓) dos cenários ainda possíveis (?).",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-002-02",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-002",
+    "topic": "Construção de tabelas de possibilidades",
+    "type": "vfseq",
+    "difficulty": "media",
+    "stem": "A,B,C apresentarão trabalhos em segunda, terça e quarta, sem repetição. A apresenta na terça; B não apresenta na segunda. Julgue I. B apresenta na quarta. II. C apresenta na segunda. III. A apresenta na quarta. Qual é a sequência V/F?",
+    "options": [
+      "V, V, F",
+      "V, F, V",
+      "F, V, V",
+      "V, V, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A ocupa terça, B não pode segunda nem terça e assume quarta; C ocupa segunda. As duas primeiras são verdadeiras e a última é falsa.",
+      "Incorreta: A segunda também é verdadeira porque C fica com segunda após atribuir terça e quarta.",
+      "Incorreta: A primeira é verdadeira e a terceira falsa, porque terça é o dia de A.",
+      "Incorreta: A terceira afirmação é falsa: A já foi designada para terça-feira."
+    ],
+    "explanation": "A ocupa terça, B não pode segunda nem terça e assume quarta; C ocupa segunda. As duas primeiras são verdadeiras e a última é falsa.",
+    "trap": "Esquecer que os dias são exclusivos quando se elimina opções na tabela.",
+    "newExample": "A, B e C apresentam trabalhos em turnos manhã, tarde e noite, sem repetição. A não é manhã nem noite, logo A=tarde. C não é manhã, e tarde já foi usada; logo C=noite. Portanto B=manhã. A tabela mostra somente uma possibilidade por pessoa ao final.",
+    "challenge": "Se para B restam as opções azul e verde, é correto afirmar que B certamente escolheu azul?",
+    "concept": "Uma possibilidade não contradita continua em aberto; só a exclusão de todas as outras fixa uma resposta.",
+    "examTip": "Ao preencher a grade, separe os fatos confirmados (✓) dos cenários ainda possíveis (?).",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-002-03",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-002",
+    "topic": "Construção de tabelas de possibilidades",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Mara, Nina e Olga farão avaliações, uma por dia, em terça, quarta e sexta. Mara fará na terça; Nina não fará na quarta; Olga não fará na sexta. Em que dia Olga fará a avaliação?",
+    "options": [
+      "Terça",
+      "Sexta",
+      "Quarta",
+      "Não pode ser determinado"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Terça já pertence a Mara, e os dias não podem ser repetidos.",
+      "Incorreta: Sexta será de Nina, já que Nina não pode quarta nem terça.",
+      "Correta: Com terça ocupada por Mara, Nina só pode sexta, porque não faz quarta. Sobra quarta para Olga, coerentemente com a pista de que não faz sexta.",
+      "Incorreta: A exclusividade e as restrições indicam uma única distribuição dos dias."
+    ],
+    "explanation": "Com terça ocupada por Mara, Nina só pode sexta, porque não faz quarta. Sobra quarta para Olga, coerentemente com a pista de que não faz sexta.",
+    "trap": "Ignorar a eliminação conjunta de dias já atribuídos e dias proibidos.",
+    "newExample": "A, B e C apresentam trabalhos em turnos manhã, tarde e noite, sem repetição. A não é manhã nem noite, logo A=tarde. C não é manhã, e tarde já foi usada; logo C=noite. Portanto B=manhã. A tabela mostra somente uma possibilidade por pessoa ao final.",
+    "challenge": "Se para B restam as opções azul e verde, é correto afirmar que B certamente escolheu azul?",
+    "concept": "Uma possibilidade não contradita continua em aberto; só a exclusão de todas as outras fixa uma resposta.",
+    "examTip": "Ao preencher a grade, separe os fatos confirmados (✓) dos cenários ainda possíveis (?).",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-002-04",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-002",
+    "topic": "Construção de tabelas de possibilidades",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Ana, Beto e Caio usam, sem repetição, as cores vermelho, verde e azul. Sabe-se apenas que Ana não usa vermelho e Beto não usa verde. Quantas distribuições distintas satisfazem simultaneamente as duas pistas?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Faltaria contar a opção Ana verde, Beto azul, Caio vermelho.",
+      "Correta: Há três permutações válidas: (Ana verde, Beto vermelho, Caio azul); (Ana verde, Beto azul, Caio vermelho); (Ana azul, Beto vermelho, Caio verde).",
+      "Incorreta: Quatro inclui pelo menos uma distribuição proibida pela pista de Ana ou Beto.",
+      "Incorreta: Há mais de um arranjo compatível; as pistas não identificam uma distribuição única."
+    ],
+    "explanation": "Há três permutações válidas: (Ana verde, Beto vermelho, Caio azul); (Ana verde, Beto azul, Caio vermelho); (Ana azul, Beto vermelho, Caio verde).",
+    "trap": "Assumir uma atribuição única quando o quadro ainda admite vários casos.",
+    "newExample": "A, B e C apresentam trabalhos em turnos manhã, tarde e noite, sem repetição. A não é manhã nem noite, logo A=tarde. C não é manhã, e tarde já foi usada; logo C=noite. Portanto B=manhã. A tabela mostra somente uma possibilidade por pessoa ao final.",
+    "challenge": "Se para B restam as opções azul e verde, é correto afirmar que B certamente escolheu azul?",
+    "concept": "Uma possibilidade não contradita continua em aberto; só a exclusão de todas as outras fixa uma resposta.",
+    "examTip": "Ao preencher a grade, separe os fatos confirmados (✓) dos cenários ainda possíveis (?).",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-003-01",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-003",
+    "topic": "Pistas negativas e exclusões",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Se três cores distintas são vermelho, azul e verde, e uma pessoa não recebe azul nem verde, ela necessariamente recebe vermelho.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Azul e verde foram descartados e a lista contém somente essas três possibilidades; resta vermelho.",
+      "Incorreta: A exclusão das outras duas cores deixa vermelho como a única categoria possível."
+    ],
+    "explanation": "Azul e verde foram descartados e a lista contém somente essas três possibilidades; resta vermelho.",
+    "trap": "Concluir por exclusão quando existem outras cores não mencionadas, condição que aqui não ocorre.",
+    "newExample": "Três pessoas, Lia, Mauro e Nara, usam cartões vermelho, azul e verde, um de cada cor. Lia não tem azul nem verde, então é vermelho. Mauro não tem verde, então é azul (vermelho já ocupado). Nara tem verde. A solução é única, e todas as pistas são satisfeitas.",
+    "challenge": "Se há três cores possíveis, vermelho, azul e verde, e sabemos apenas que X não usa azul, qual cor X usa?",
+    "concept": "Uma restrição negativa elimina combinações, mas não confirma automaticamente a alternativa restante se houver várias.",
+    "examTip": "Depois de negar uma opção, conte quantas continuam possíveis; só conclua quando sobrar uma.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-003-02",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-003",
+    "topic": "Pistas negativas e exclusões",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "A, B e C usam cartões azul, verde e vermelho, sem repetição. A não usa vermelho nem verde; B não usa vermelho. Complete: A=__ e B=__.",
+    "options": [
+      "verde; azul",
+      "azul; verde",
+      "azul; vermelho",
+      "vermelho; verde"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A não pode verde, que foi expressamente excluído para essa pessoa.",
+      "Correta: A não pode vermelho nem verde e fica com azul. B não pode vermelho e azul já foi ocupado, de modo que B fica com verde.",
+      "Incorreta: B foi informado como não usuário do vermelho, de modo que a segunda lacuna é inválida.",
+      "Incorreta: A foi explicitamente excluído da cor vermelha e por isso não pode recebê-la."
+    ],
+    "explanation": "A não pode vermelho nem verde e fica com azul. B não pode vermelho e azul já foi ocupado, de modo que B fica com verde.",
+    "trap": "Atribuir a alguém uma cor que já foi eliminada por pista negativa.",
+    "newExample": "Três pessoas, Lia, Mauro e Nara, usam cartões vermelho, azul e verde, um de cada cor. Lia não tem azul nem verde, então é vermelho. Mauro não tem verde, então é azul (vermelho já ocupado). Nara tem verde. A solução é única, e todas as pistas são satisfeitas.",
+    "challenge": "Se há três cores possíveis, vermelho, azul e verde, e sabemos apenas que X não usa azul, qual cor X usa?",
+    "concept": "Uma restrição negativa elimina combinações, mas não confirma automaticamente a alternativa restante se houver várias.",
+    "examTip": "Depois de negar uma opção, conte quantas continuam possíveis; só conclua quando sobrar uma.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-003-03",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-003",
+    "topic": "Pistas negativas e exclusões",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "A, B e C recebem cores distintas dentre vermelho, azul e verde. A não usa vermelho nem verde, e B não usa vermelho. Julgue: I. A usa azul. II. B usa vermelho. III. C usa vermelho. Quais são verdadeiras?",
+    "options": [
+      "Somente I",
+      "Somente I e III",
+      "Somente II e III",
+      "I, II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A terceira também é verdadeira porque vermelho sobra para C.",
+      "Correta: A só pode azul. B não pode vermelho e azul está ocupado, ficando verde. C recebe vermelho. Portanto I e III são verdadeiras.",
+      "Incorreta: A segunda é falsa, já que B foi explicitamente excluído de vermelho.",
+      "Incorreta: A segunda é falsa: a distribuição correta é A azul, B verde, C vermelho."
+    ],
+    "explanation": "A só pode azul. B não pode vermelho e azul está ocupado, ficando verde. C recebe vermelho. Portanto I e III são verdadeiras.",
+    "trap": "Transformar uma negação explícita em associação positiva.",
+    "newExample": "Três pessoas, Lia, Mauro e Nara, usam cartões vermelho, azul e verde, um de cada cor. Lia não tem azul nem verde, então é vermelho. Mauro não tem verde, então é azul (vermelho já ocupado). Nara tem verde. A solução é única, e todas as pistas são satisfeitas.",
+    "challenge": "Se há três cores possíveis, vermelho, azul e verde, e sabemos apenas que X não usa azul, qual cor X usa?",
+    "concept": "Uma restrição negativa elimina combinações, mas não confirma automaticamente a alternativa restante se houver várias.",
+    "examTip": "Depois de negar uma opção, conte quantas continuam possíveis; só conclua quando sobrar uma.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-003-04",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-003",
+    "topic": "Pistas negativas e exclusões",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Ana, Beto, Carla e Davi trabalham, cada um em um dia distinto: segunda, terça, quarta e quinta. Ana trabalha na segunda; Beto não trabalha na terça nem na quinta; Carla não trabalha na quarta; Davi não trabalha na quinta. Em que dia trabalha Carla?",
+    "options": [
+      "Terça",
+      "Quarta",
+      "Segunda",
+      "Quinta"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: Terça é ocupada por Davi, pois segunda e quarta já foram atribuídas e ele não pode quinta.",
+      "Incorreta: Beto ocupa quarta pela exclusão de terça e quinta após segunda ser atribuída a Ana.",
+      "Incorreta: Segunda já pertence a Ana e os dias foram declarados distintos.",
+      "Correta: Ana=segunda; Beto não pode terça ou quinta e fica com quarta. Davi não pode quinta e ocupa terça; Carla recebe quinta."
+    ],
+    "explanation": "Ana=segunda; Beto não pode terça ou quinta e fica com quarta. Davi não pode quinta e ocupa terça; Carla recebe quinta.",
+    "trap": "Esquecer que depois de determinar Beto na quarta, uma pista negativa de Davi determina terça.",
+    "newExample": "Três pessoas, Lia, Mauro e Nara, usam cartões vermelho, azul e verde, um de cada cor. Lia não tem azul nem verde, então é vermelho. Mauro não tem verde, então é azul (vermelho já ocupado). Nara tem verde. A solução é única, e todas as pistas são satisfeitas.",
+    "challenge": "Se há três cores possíveis, vermelho, azul e verde, e sabemos apenas que X não usa azul, qual cor X usa?",
+    "concept": "Uma restrição negativa elimina combinações, mas não confirma automaticamente a alternativa restante se houver várias.",
+    "examTip": "Depois de negar uma opção, conte quantas continuam possíveis; só conclua quando sobrar uma.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-004-01",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-004",
+    "topic": "Dedução por implicações encadeadas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Das premissas P→Q e Q verdadeira, pode-se concluir necessariamente P verdadeira.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A implicação não funciona como equivalência; Q verdadeiro não obriga P verdadeiro.",
+      "Correta: A afirmação do consequente é falaciosa: Q pode ser verdadeira mesmo quando P é falsa, sem violar a condicional."
+    ],
+    "explanation": "A afirmação do consequente é falaciosa: Q pode ser verdadeira mesmo quando P é falsa, sem violar a condicional.",
+    "trap": "Inverter uma condicional como se fosse um bicondicional.",
+    "newExample": "Considere P=\"Ana é responsável pelo arquivo\", Q=\"Beto atende o balcão\" e R=\"Carla trabalha à tarde\". Sabemos P→Q e Q→R. Se Ana é responsável pelo arquivo, então Q é verdadeiro e, em seguida, R também; Carla trabalha à tarde. Sem saber P, a verdade de R não provaria P.",
+    "challenge": "Se P→Q e Q→R e R é falso, o que podemos deduzir sobre P?",
+    "concept": "O silogismo hipotético estabelece (P→Q) e (Q→R) portanto P→R.",
+    "examTip": "Anote P→Q→R; confirme o antecedente antes de usar modus ponens, ou negue o consequente para modus tollens.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-004-02",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-004",
+    "topic": "Dedução por implicações encadeadas",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "São dadas as premissas P→Q e Q→R, além do fato de P ser verdadeira. Qual consequência é logicamente obrigatória?",
+    "options": [
+      "R é verdadeira.",
+      "P é falsa.",
+      "R é falsa.",
+      "Não se pode concluir nada sobre Q."
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: P verdadeira e P→Q obrigam Q verdadeira; Q verdadeira e Q→R obrigam R verdadeira pela cadeia de modus ponens.",
+      "Incorreta: P é um dado verdadeiro do enunciado e não pode ser negado na conclusão.",
+      "Incorreta: R falsa violaria a implicação Q→R com Q verdadeira.",
+      "Incorreta: É possível concluir Q verdadeira diretamente da primeira condicional e de P verdadeira."
+    ],
+    "explanation": "P verdadeira e P→Q obrigam Q verdadeira; Q verdadeira e Q→R obrigam R verdadeira pela cadeia de modus ponens.",
+    "trap": "Ignorar a propagação da verdade pelos antecedentes confirmados.",
+    "newExample": "Considere P=\"Ana é responsável pelo arquivo\", Q=\"Beto atende o balcão\" e R=\"Carla trabalha à tarde\". Sabemos P→Q e Q→R. Se Ana é responsável pelo arquivo, então Q é verdadeiro e, em seguida, R também; Carla trabalha à tarde. Sem saber P, a verdade de R não provaria P.",
+    "challenge": "Se P→Q e Q→R e R é falso, o que podemos deduzir sobre P?",
+    "concept": "O silogismo hipotético estabelece (P→Q) e (Q→R) portanto P→R.",
+    "examTip": "Anote P→Q→R; confirme o antecedente antes de usar modus ponens, ou negue o consequente para modus tollens.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-004-03",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-004",
+    "topic": "Dedução por implicações encadeadas",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe 1. Modus ponens: P→Q e P. 2. Modus tollens: P→Q e ¬Q. 3. Afirmação do consequente: P→Q e Q. Às conclusões A)Inferir P é inválido B)Inferir Q é válido C)Inferir ¬P é válido.",
+    "options": [
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-A, 3-C",
+      "1-A, 2-C, 3-B"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Modus ponens conclui Q (B); modus tollens conclui ¬P (C); afirmar Q e concluir P é falácia (A).",
+      "Incorreta: Modus ponens infere Q, não ¬P; e modus tollens infere ¬P, não Q.",
+      "Incorreta: A afirmação do consequente é o argumento inválido, não a aplicação de modus tollens.",
+      "Incorreta: Modus ponens é válido e não pertence à classe de afirmação inválida do consequente."
+    ],
+    "explanation": "Modus ponens conclui Q (B); modus tollens conclui ¬P (C); afirmar Q e concluir P é falácia (A).",
+    "trap": "Trocar a direção das inferências válidas de cada regra lógica.",
+    "newExample": "Considere P=\"Ana é responsável pelo arquivo\", Q=\"Beto atende o balcão\" e R=\"Carla trabalha à tarde\". Sabemos P→Q e Q→R. Se Ana é responsável pelo arquivo, então Q é verdadeiro e, em seguida, R também; Carla trabalha à tarde. Sem saber P, a verdade de R não provaria P.",
+    "challenge": "Se P→Q e Q→R e R é falso, o que podemos deduzir sobre P?",
+    "concept": "O silogismo hipotético estabelece (P→Q) e (Q→R) portanto P→R.",
+    "examTip": "Anote P→Q→R; confirme o antecedente antes de usar modus ponens, ou negue o consequente para modus tollens.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-004-04",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-004",
+    "topic": "Dedução por implicações encadeadas",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "São dadas P→Q, Q→R e ¬R. Julgue: I. ¬Q é dedutível. II. ¬P é dedutível. III. P é dedutível. Qual a sequência V/F correta?",
+    "options": [
+      "V, F, F",
+      "F, V, F",
+      "V, V, V",
+      "V, V, F"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: A segunda é verdadeira porque ¬Q permite inferir ¬P pela primeira condicional.",
+      "Incorreta: A primeira também é deduzida: R falso força Q falso pela segunda condicional.",
+      "Incorreta: A terceira é falsa porque a cadeia obriga ¬P, não P.",
+      "Correta: De Q→R e ¬R vem ¬Q; de P→Q e ¬Q vem ¬P, por duas aplicações de modus tollens. Logo III é falsa."
+    ],
+    "explanation": "De Q→R e ¬R vem ¬Q; de P→Q e ¬Q vem ¬P, por duas aplicações de modus tollens. Logo III é falsa.",
+    "trap": "Concluir o antecedente P apesar da negação do consequente ao fim da cadeia.",
+    "newExample": "Considere P=\"Ana é responsável pelo arquivo\", Q=\"Beto atende o balcão\" e R=\"Carla trabalha à tarde\". Sabemos P→Q e Q→R. Se Ana é responsável pelo arquivo, então Q é verdadeiro e, em seguida, R também; Carla trabalha à tarde. Sem saber P, a verdade de R não provaria P.",
+    "challenge": "Se P→Q e Q→R e R é falso, o que podemos deduzir sobre P?",
+    "concept": "O silogismo hipotético estabelece (P→Q) e (Q→R) portanto P→R.",
+    "examTip": "Anote P→Q→R; confirme o antecedente antes de usar modus ponens, ou negue o consequente para modus tollens.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-005-01",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-005",
+    "topic": "Problemas com múltiplas condições",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Quando o enunciado exige uma associação única entre pessoas e atributos, uma solução deve satisfazer todas as pistas simultaneamente, não apenas a maioria.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Cada pista funciona como restrição obrigatória; contrariar uma delas invalida a associação, ainda que outras sejam atendidas.",
+      "Incorreta: Uma condição não satisfeita já basta para descartar o cenário proposto como solução."
+    ],
+    "explanation": "Cada pista funciona como restrição obrigatória; contrariar uma delas invalida a associação, ainda que outras sejam atendidas.",
+    "trap": "Aceitar arranjo apenas parcialmente compatível com o conjunto de restrições.",
+    "newExample": "Três pessoas A, B e C atendem, sem repetição, em segunda, terça e quarta. A atende na terça; B não atende na quarta; C não atende na segunda. Como terça já foi ocupada, B só pode atender na segunda; consequentemente C atende na quarta. As três condições foram usadas e a solução é única.",
+    "challenge": "Se A trabalha na terça e B não trabalha na quarta, com dias distintos segunda, terça e quarta, que dia B ocupa?",
+    "concept": "Um problema com várias categorias é uma satisfação de restrições: a solução deve atender a todas as regras.",
+    "examTip": "Resolva primeiro as pistas diretas, depois faça eliminações na grade e confira todas as condições ao final.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-005-02",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-005",
+    "topic": "Problemas com múltiplas condições",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Ana, Beto e Caio trabalham, sem repetição, na segunda, terça e quarta. Ana trabalha na terça; Beto não trabalha na quarta. Qual é o dia de Caio?",
+    "options": [
+      "Segunda",
+      "Terça",
+      "Quarta",
+      "Não é possível determinar"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Segunda já está ocupada por Beto após excluir terça e quarta para ele.",
+      "Incorreta: Terça já foi atribuída a Ana, e os dias são distintos.",
+      "Correta: Terça pertence a Ana. Beto não pode quarta e não pode terça já ocupada, ficando na segunda; Caio fica na quarta.",
+      "Incorreta: As pistas e a exclusividade determinam uma distribuição única."
+    ],
+    "explanation": "Terça pertence a Ana. Beto não pode quarta e não pode terça já ocupada, ficando na segunda; Caio fica na quarta.",
+    "trap": "Não propagar a pista negativa de Beto junto com o dia já ocupado por Ana.",
+    "newExample": "Três pessoas A, B e C atendem, sem repetição, em segunda, terça e quarta. A atende na terça; B não atende na quarta; C não atende na segunda. Como terça já foi ocupada, B só pode atender na segunda; consequentemente C atende na quarta. As três condições foram usadas e a solução é única.",
+    "challenge": "Se A trabalha na terça e B não trabalha na quarta, com dias distintos segunda, terça e quarta, que dia B ocupa?",
+    "concept": "Um problema com várias categorias é uma satisfação de restrições: a solução deve atender a todas as regras.",
+    "examTip": "Resolva primeiro as pistas diretas, depois faça eliminações na grade e confira todas as condições ao final.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-005-03",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-005",
+    "topic": "Problemas com múltiplas condições",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Ana, Beto e Caio usam, sem repetição, cartões vermelho, azul e verde. Ana tem vermelho; Beto não tem verde. Julgue: I. Ana tem vermelho. II. Beto tem verde. III. Caio tem verde. Quais afirmações são verdadeiras?",
+    "options": [
+      "Somente I",
+      "Somente I e III",
+      "Somente II e III",
+      "I, II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A terceira também é verdadeira: Caio fica com a cor verde restante.",
+      "Correta: Ana=vermelho, Beto não pode verde nem vermelho já usado, então é azul; Caio fica com verde. I e III são verdadeiras.",
+      "Incorreta: A segunda é falsa, porque Beto não possui verde, conforme a pista.",
+      "Incorreta: A segunda contraria diretamente a pista de que Beto não recebeu verde."
+    ],
+    "explanation": "Ana=vermelho, Beto não pode verde nem vermelho já usado, então é azul; Caio fica com verde. I e III são verdadeiras.",
+    "trap": "Negligenciar uma pista negativa ao preencher a última linha da tabela.",
+    "newExample": "Três pessoas A, B e C atendem, sem repetição, em segunda, terça e quarta. A atende na terça; B não atende na quarta; C não atende na segunda. Como terça já foi ocupada, B só pode atender na segunda; consequentemente C atende na quarta. As três condições foram usadas e a solução é única.",
+    "challenge": "Se A trabalha na terça e B não trabalha na quarta, com dias distintos segunda, terça e quarta, que dia B ocupa?",
+    "concept": "Um problema com várias categorias é uma satisfação de restrições: a solução deve atender a todas as regras.",
+    "examTip": "Resolva primeiro as pistas diretas, depois faça eliminações na grade e confira todas as condições ao final.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-RAC-10-005-04",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-005",
+    "topic": "Problemas com múltiplas condições",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Quatro funcionários A,B,C,D trabalham, um por dia, de segunda a quinta. A atende na terça; B não atende na segunda nem na quinta; C não atende na quarta; D não atende na segunda. Qual é a distribuição?",
+    "options": [
+      "A terça, B quarta, C segunda, D quinta",
+      "A terça, B quarta, C quinta, D segunda",
+      "A terça, B segunda, C quinta, D quarta",
+      "A quarta, B terça, C segunda, D quinta"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A=terça. B não pode segunda ou quinta e fica quarta. D não pode segunda e, com terça e quarta ocupadas, fica quinta; C recebe segunda.",
+      "Incorreta: D foi explicitamente excluído da segunda-feira, portanto a distribuição viola uma pista.",
+      "Incorreta: B foi explicitamente excluído da segunda-feira; não pode recebê-la.",
+      "Incorreta: A foi fixado na terça-feira; a alternativa coloca A na quarta-feira."
+    ],
+    "explanation": "A=terça. B não pode segunda ou quinta e fica quarta. D não pode segunda e, com terça e quarta ocupadas, fica quinta; C recebe segunda.",
+    "trap": "Escolher uma permutação que atende algumas restrições, mas contradiz ao menos uma pista.",
+    "newExample": "Três pessoas A, B e C atendem, sem repetição, em segunda, terça e quarta. A atende na terça; B não atende na quarta; C não atende na segunda. Como terça já foi ocupada, B só pode atender na segunda; consequentemente C atende na quarta. As três condições foram usadas e a solução é única.",
+    "challenge": "Se A trabalha na terça e B não trabalha na quarta, com dias distintos segunda, terça e quarta, que dia B ocupa?",
+    "concept": "Um problema com várias categorias é uma satisfação de restrições: a solução deve atender a todas as regras.",
+    "examTip": "Resolva primeiro as pistas diretas, depois faça eliminações na grade e confira todas as condições ao final.",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }
