@@ -1,0 +1,311 @@
+{
+  "fase": "D09",
+  "modulos": [
+    "MAT-17",
+    "MAT-18"
+  ],
+  "questoesNovas": 40,
+  "observacao": "Índice de alternativa baseado em zero, antes do embaralhamento no aplicativo.",
+  "subtopicos": {
+    "MAT-17-001": [
+      {
+        "id": "Q-MAT-17-001-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Certo",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-17-001-02",
+        "formato": "vfseq",
+        "dificuldade": "media",
+        "alternativaCorreta": "V, V, V",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-17-001-03",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "59",
+        "indiceGabaritoZeroBased": 2
+      },
+      {
+        "id": "Q-MAT-17-001-04",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "I e II, somente",
+        "indiceGabaritoZeroBased": 3
+      }
+    ],
+    "MAT-17-002": [
+      {
+        "id": "Q-MAT-17-002-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Errado",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-17-002-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "alternativaCorreta": "34",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-17-002-03",
+        "formato": "associacao",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "1-B, 2-C, 3-A",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-17-002-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "57",
+        "indiceGabaritoZeroBased": 1
+      }
+    ],
+    "MAT-17-003": [
+      {
+        "id": "Q-MAT-17-003-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Certo",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-17-003-02",
+        "formato": "lacunas",
+        "dificuldade": "media",
+        "alternativaCorreta": "100",
+        "indiceGabaritoZeroBased": 2
+      },
+      {
+        "id": "Q-MAT-17-003-03",
+        "formato": "classica",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "336",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-17-003-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "204",
+        "indiceGabaritoZeroBased": 2
+      }
+    ],
+    "MAT-17-004": [
+      {
+        "id": "Q-MAT-17-004-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Errado",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-17-004-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "alternativaCorreta": "162",
+        "indiceGabaritoZeroBased": 2
+      },
+      {
+        "id": "Q-MAT-17-004-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "V, F, V",
+        "indiceGabaritoZeroBased": 2
+      },
+      {
+        "id": "Q-MAT-17-004-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "8",
+        "indiceGabaritoZeroBased": 1
+      }
+    ],
+    "MAT-17-005": [
+      {
+        "id": "Q-MAT-17-005-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Certo",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-17-005-02",
+        "formato": "lacunas",
+        "dificuldade": "media",
+        "alternativaCorreta": "2; 45",
+        "indiceGabaritoZeroBased": 2
+      },
+      {
+        "id": "Q-MAT-17-005-03",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "155",
+        "indiceGabaritoZeroBased": 2
+      },
+      {
+        "id": "Q-MAT-17-005-04",
+        "formato": "associacao",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "1-B, 2-C, 3-A",
+        "indiceGabaritoZeroBased": 1
+      }
+    ],
+    "MAT-18-001": [
+      {
+        "id": "Q-MAT-18-001-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Errado",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-18-001-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "alternativaCorreta": "35 m",
+        "indiceGabaritoZeroBased": 3
+      },
+      {
+        "id": "Q-MAT-18-001-03",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "V, V, F",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-18-001-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "3,75 m",
+        "indiceGabaritoZeroBased": 1
+      }
+    ],
+    "MAT-18-002": [
+      {
+        "id": "Q-MAT-18-002-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Certo",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-18-002-02",
+        "formato": "associacao",
+        "dificuldade": "media",
+        "alternativaCorreta": "1-B, 2-C, 3-A",
+        "indiceGabaritoZeroBased": 3
+      },
+      {
+        "id": "Q-MAT-18-002-03",
+        "formato": "classica",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "120 L",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-18-002-04",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "I e II, somente",
+        "indiceGabaritoZeroBased": 2
+      }
+    ],
+    "MAT-18-003": [
+      {
+        "id": "Q-MAT-18-003-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Errado",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-18-003-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "alternativaCorreta": "165 min",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-18-003-03",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "105 min",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-18-003-04",
+        "formato": "vfseq",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "V, V, F",
+        "indiceGabaritoZeroBased": 1
+      }
+    ],
+    "MAT-18-004": [
+      {
+        "id": "Q-MAT-18-004-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Certo",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-18-004-02",
+        "formato": "lacunas",
+        "dificuldade": "media",
+        "alternativaCorreta": "5.000; 20.000",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-18-004-03",
+        "formato": "classica",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "7,5 m²",
+        "indiceGabaritoZeroBased": 0
+      },
+      {
+        "id": "Q-MAT-18-004-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "5 caixas",
+        "indiceGabaritoZeroBased": 2
+      }
+    ],
+    "MAT-18-005": [
+      {
+        "id": "Q-MAT-18-005-01",
+        "formato": "ce",
+        "dificuldade": "media",
+        "alternativaCorreta": "Errado",
+        "indiceGabaritoZeroBased": 1
+      },
+      {
+        "id": "Q-MAT-18-005-02",
+        "formato": "classica",
+        "dificuldade": "media",
+        "alternativaCorreta": "48 km/h",
+        "indiceGabaritoZeroBased": 2
+      },
+      {
+        "id": "Q-MAT-18-005-03",
+        "formato": "afirmacoes",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "Apenas I e II",
+        "indiceGabaritoZeroBased": 3
+      },
+      {
+        "id": "Q-MAT-18-005-04",
+        "formato": "caso",
+        "dificuldade": "dificil",
+        "alternativaCorreta": "40 km/h",
+        "indiceGabaritoZeroBased": 1
+      }
+    ]
+  }
+}

@@ -9288,4 +9288,1165 @@ export const MAT_QUESTIONS = Object.freeze([
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
   }
+,
+  {
+    "id": "Q-MAT-17-001-01",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-001",
+    "topic": "Padrões de sequências numéricas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Na sequência 4, 7, 10, 13, ..., se a regra for acrescentar três unidades, o sexto termo será 19.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O quinto termo é 16 e o sexto é 19, pois cada passagem acrescenta 3.",
+      "Incorreta: A diferença constante de 3 leva a 16 e 19, portanto a afirmação é verdadeira."
+    ],
+    "explanation": "O quinto termo é 16 e o sexto é 19, pois cada passagem acrescenta 3.",
+    "trap": "Confundir a posição 6 com a realização de seis aumentos desde o primeiro termo.",
+    "newExample": "Na sequência 2, 5, 8, 11, sob diferença fixa de 3, o quinto termo é 14.",
+    "challenge": "Calcule o oitavo termo de 1, 4, 7, ... mantendo a regularidade.",
+    "concept": "Uma sequência é uma lista ordenada de números; uma regra pode ser explícita (fórmula do termo) ou recursiva (relação com termos anteriores).",
+    "examTip": "Teste diferenças, razões e alternâncias; não confunda o número da posição com o valor do termo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-001-02",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-001",
+    "topic": "Padrões de sequências numéricas",
+    "type": "vfseq",
+    "difficulty": "media",
+    "stem": "Considere as regras propostas: I. Em 5, 9, 13, 17 a diferença é sempre 4. II. Em 2, 6, 18, 54 a razão multiplicativa é 3. III. Em 1, 4, 2, 5, 3, 6 aparecem duas subsequências intercaladas crescentes. Qual sequência V/F?",
+    "options": [
+      "V, F, V",
+      "V, V, V",
+      "F, V, V",
+      "V, V, F"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A segunda afirmação é verdadeira porque 6/2=18/6=54/18=3.",
+      "Correta: I é verdadeira por diferenças 4; II, por quocientes 3; III, por subsequências 1,2,3 e 4,5,6.",
+      "Incorreta: A primeira afirmação é verdadeira, pois 9−5=13−9=17−13=4.",
+      "Incorreta: A terceira é verdadeira: os termos em posições ímpares e pares crescem de um em um."
+    ],
+    "explanation": "I é verdadeira por diferenças 4; II, por quocientes 3; III, por subsequências 1,2,3 e 4,5,6.",
+    "trap": "Buscar uma única diferença entre todos os termos e ignorar possíveis alternâncias.",
+    "newExample": "A sequência 2, 7, 3, 8, 4, 9 intercala 2,3,4 e 7,8,9.",
+    "challenge": "Explique duas regularidades observáveis em 3, 9, 4, 10, 5, 11.",
+    "concept": "Uma sequência é uma lista ordenada de números; uma regra pode ser explícita (fórmula do termo) ou recursiva (relação com termos anteriores).",
+    "examTip": "Teste diferenças, razões e alternâncias; não confunda o número da posição com o valor do termo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-001-03",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-001",
+    "topic": "Padrões de sequências numéricas",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um sistema distribui senhas segundo a regra 4, 9, 14, ...: cada senha aumenta cinco unidades. Qual será a 12ª senha?",
+    "options": [
+      "54",
+      "64",
+      "59",
+      "49"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 54 corresponde à 11ª posição, pois 4+10×5=54.",
+      "Incorreta: 64 aplica doze aumentos em vez de onze.",
+      "Correta: Da primeira à 12ª posição há 11 aumentos: 4+11×5=59.",
+      "Incorreta: 49 é o décimo termo, pois 4+9×5=49."
+    ],
+    "explanation": "Da primeira à 12ª posição há 11 aumentos: 4+11×5=59.",
+    "trap": "Usar n aumentos para calcular o n-ésimo termo, esquecendo n−1.",
+    "newExample": "Começando em 7 e somando 4, a 6ª posição contém 7+5×4=27.",
+    "challenge": "Se a primeira senha fosse 6 e o passo fosse 7, qual seria a oitava?",
+    "concept": "Uma sequência é uma lista ordenada de números; uma regra pode ser explícita (fórmula do termo) ou recursiva (relação com termos anteriores).",
+    "examTip": "Teste diferenças, razões e alternâncias; não confunda o número da posição com o valor do termo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-001-04",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-001",
+    "topic": "Padrões de sequências numéricas",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Para os quatro termos 2, 5, 10, 17, considere a hipótese aₙ=n²+1. I. Essa fórmula reproduz os quatro valores. II. As diferenças observadas são 3, 5 e 7. III. Os quatro termos formam uma PA. Quais estão corretas?",
+    "options": [
+      "I e III, somente",
+      "II e III, somente",
+      "I, II e III",
+      "I e II, somente"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: III é falsa, pois uma PA exige diferenças constantes.",
+      "Incorreta: I é verdadeira: 1²+1=2, 2²+1=5, 3²+1=10, 4²+1=17.",
+      "Incorreta: III é falsa, mesmo que uma lei explícita descreva todos os termos.",
+      "Correta: Substituir n=1,2,3,4 produz 2,5,10,17; as diferenças 3,5,7 não são constantes, logo não é PA."
+    ],
+    "explanation": "Substituir n=1,2,3,4 produz 2,5,10,17; as diferenças 3,5,7 não são constantes, logo não é PA.",
+    "trap": "Tomar toda sequência com fórmula conhecida como progressão aritmética.",
+    "newExample": "A fórmula bₙ=n² gera 1, 4, 9, 16, cujas diferenças 3, 5, 7 também não são constantes.",
+    "challenge": "Encontre, pela hipótese n²+1, o quinto termo e confirme a diferença para o quarto.",
+    "concept": "Uma sequência é uma lista ordenada de números; uma regra pode ser explícita (fórmula do termo) ou recursiva (relação com termos anteriores).",
+    "examTip": "Teste diferenças, razões e alternâncias; não confunda o número da posição com o valor do termo.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-002-01",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-002",
+    "topic": "Progressão aritmética e termo geral",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Numa PA cujo primeiro termo é 12 e a razão é −3, o quinto termo é −3.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: −3 seria o sexto termo, pois 12+5(−3)=−3.",
+      "Correta: a₅=12+(5−1)(−3)=12−12=0, e não −3."
+    ],
+    "explanation": "a₅=12+(5−1)(−3)=12−12=0, e não −3.",
+    "trap": "Contar cinco passos entre a primeira e a quinta posições.",
+    "newExample": "Uma PA com a₁=15 e razão −2 tem a₄=15−6=9.",
+    "challenge": "Encontre o sétimo termo da PA 10, 8, 6, ... .",
+    "concept": "Progressão aritmética (PA) é sequência em que a diferença entre termos consecutivos é constante: r=aₙ₊₁−aₙ.",
+    "examTip": "Em aₙ=a₁+(n−1)r, esquecer o −1 desloca o resultado por uma razão inteira.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-002-02",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-002",
+    "topic": "Progressão aritmética e termo geral",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Qual é o oitavo termo da PA com primeiro termo 6 e razão 4?",
+    "options": [
+      "34",
+      "38",
+      "30",
+      "26"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: a₈=6+(8−1)×4=6+28=34.",
+      "Incorreta: 38 usa oito passos de razão quatro, mas há apenas sete.",
+      "Incorreta: 30 corresponde ao sétimo termo: 6+6×4.",
+      "Incorreta: 26 corresponde ao sexto termo, não ao oitavo."
+    ],
+    "explanation": "a₈=6+(8−1)×4=6+28=34.",
+    "trap": "Esquecer a distinção entre número de termos e intervalos.",
+    "newExample": "PA a₁=9, r=2 tem a₆=9+5×2=19.",
+    "challenge": "Calcule a₁₀ quando a₁=−3 e r=5.",
+    "concept": "Progressão aritmética (PA) é sequência em que a diferença entre termos consecutivos é constante: r=aₙ₊₁−aₙ.",
+    "examTip": "Em aₙ=a₁+(n−1)r, esquecer o −1 desloca o resultado por uma razão inteira.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-002-03",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-002",
+    "topic": "Progressão aritmética e termo geral",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Numa PA com a₁=7 e razão 3, associe: 1. Razão; 2. Quinto termo; 3. Décimo termo. A) 34; B) 3; C) 19. Qual a associação correta?",
+    "options": [
+      "1-A, 2-C, 3-B",
+      "1-B, 2-C, 3-A",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-A, 3-C"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A razão não é 34, valor do décimo termo.",
+      "Correta: A razão é 3 (B); a₅=7+4×3=19 (C); a₁₀=7+9×3=34 (A).",
+      "Incorreta: A razão é 3 e o quinto termo é 19; a primeira associação os troca.",
+      "Incorreta: O quinto termo é 19 e o décimo é 34, não o contrário."
+    ],
+    "explanation": "A razão é 3 (B); a₅=7+4×3=19 (C); a₁₀=7+9×3=34 (A).",
+    "trap": "Trocar razão, índice e valor dos termos na leitura da PA.",
+    "newExample": "Com a₁=2 e r=5, temos a₃=12 e a₆=27.",
+    "challenge": "Faça associação análoga para a₁=10 e r=−2.",
+    "concept": "Progressão aritmética (PA) é sequência em que a diferença entre termos consecutivos é constante: r=aₙ₊₁−aₙ.",
+    "examTip": "Em aₙ=a₁+(n−1)r, esquecer o −1 desloca o resultado por uma razão inteira.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-002-04",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-002",
+    "topic": "Progressão aritmética e termo geral",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Numa PA, a quarta parcela vale 17 e a nona vale 42. Mantida a razão, qual é o valor da 12ª parcela?",
+    "options": [
+      "52",
+      "57",
+      "62",
+      "47"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 52 corresponde ao 11º termo, usando dois aumentos desde o nono.",
+      "Correta: Entre o quarto e o nono termos há 5 intervalos, então r=(42−17)/5=5. Assim, a₁₂=42+3×5=57.",
+      "Incorreta: 62 usa quatro passos depois da nona posição, chegando à 13ª.",
+      "Incorreta: 47 usa apenas um passo, chegando à décima posição."
+    ],
+    "explanation": "Entre o quarto e o nono termos há 5 intervalos, então r=(42−17)/5=5. Assim, a₁₂=42+3×5=57.",
+    "trap": "Esquecer que diferença de posições, e não de valores, determina o número de passos.",
+    "newExample": "Se a₂=11 e a₆=27, r=4 e a₈=35.",
+    "challenge": "Encontre a₁ quando a₄=17 e r=5.",
+    "concept": "Progressão aritmética (PA) é sequência em que a diferença entre termos consecutivos é constante: r=aₙ₊₁−aₙ.",
+    "examTip": "Em aₙ=a₁+(n−1)r, esquecer o −1 desloca o resultado por uma razão inteira.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-003-01",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-003",
+    "topic": "Soma de termos de uma PA",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A soma dos n primeiros termos de uma PA pode ser calculada por Sₙ=n(a₁+aₙ)/2.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A média dos termos de uma PA é (a₁+aₙ)/2; a soma é n vezes essa média.",
+      "Incorreta: A fórmula é válida para qualquer PA finita, inclusive com razão negativa."
+    ],
+    "explanation": "A média dos termos de uma PA é (a₁+aₙ)/2; a soma é n vezes essa média.",
+    "trap": "Somar apenas primeiro e último sem multiplicar pelo número de termos.",
+    "newExample": "A PA 4, 7, 10, 13 soma 4(4+13)/2=34.",
+    "challenge": "Aplique a fórmula à PA 10, 8, 6, 4, 2.",
+    "concept": "A soma dos n primeiros termos de uma PA é Sₙ=n(a₁+aₙ)/2; alternativamente, Sₙ=n[2a₁+(n−1)r]/2.",
+    "examTip": "Nunca use n sem contar quantas parcelas existem; aₙ e Sₙ representam coisas diferentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-003-02",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-003",
+    "topic": "Soma de termos de uma PA",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Uma PA tem 10 termos, primeiro termo 1 e último termo 19. A soma de todos os termos é ____.",
+    "options": [
+      "90",
+      "95",
+      "100",
+      "190"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 90 resulta de somar nove vezes a média, mas existem dez termos.",
+      "Incorreta: 95 não corresponde ao produto 10×10.",
+      "Correta: S=10(1+19)/2=100, pois a média dos extremos vale 10.",
+      "Incorreta: 190 resulta de não dividir por 2 o produto 10×20."
+    ],
+    "explanation": "S=10(1+19)/2=100, pois a média dos extremos vale 10.",
+    "trap": "Não dividir por dois ao aplicar a média dos extremos.",
+    "newExample": "Na PA 3, 6, 9, 12, 15, a soma é 5(3+15)/2=45.",
+    "challenge": "Some a PA de cinco termos 2, 5, 8, 11, 14.",
+    "concept": "A soma dos n primeiros termos de uma PA é Sₙ=n(a₁+aₙ)/2; alternativamente, Sₙ=n[2a₁+(n−1)r]/2.",
+    "examTip": "Nunca use n sem contar quantas parcelas existem; aₙ e Sₙ representam coisas diferentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-003-03",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-003",
+    "topic": "Soma de termos de uma PA",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Uma PA inicia em 6, cresce de quatro em quatro e contém 12 termos. Quanto vale a soma desses 12 termos?",
+    "options": [
+      "312",
+      "336",
+      "360",
+      "300"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 312 corresponderia a último termo 46, isto é, à posição anterior.",
+      "Correta: O último termo é a₁₂=6+11×4=50. Soma S₁₂=12(6+50)/2=336.",
+      "Incorreta: 360 surge ao usar 54 como último termo e acrescentar um passo indevido.",
+      "Incorreta: 300 não corresponde à média (6+50)/2=28 multiplicada por 12."
+    ],
+    "explanation": "O último termo é a₁₂=6+11×4=50. Soma S₁₂=12(6+50)/2=336.",
+    "trap": "Confundir o termo final aₙ com o índice n ao montar a soma.",
+    "newExample": "Para a₁=5, r=3 e n=6, a₆=20 e S₆=6(5+20)/2=75.",
+    "challenge": "Some os oito primeiros termos da PA a₁=4, r=5.",
+    "concept": "A soma dos n primeiros termos de uma PA é Sₙ=n(a₁+aₙ)/2; alternativamente, Sₙ=n[2a₁+(n−1)r]/2.",
+    "examTip": "Nunca use n sem contar quantas parcelas existem; aₙ e Sₙ representam coisas diferentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-003-04",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-003",
+    "topic": "Soma de termos de uma PA",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um auditório tem oito filas. A primeira possui 15 assentos e cada fila seguinte possui três assentos a mais. Quantos assentos existem no total?",
+    "options": [
+      "180",
+      "192",
+      "204",
+      "216"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 180 resulta de trabalhar com média ou número de filas incorreto.",
+      "Incorreta: 192 é inferior ao total de 8×25,5=204, calculado pela média correta.",
+      "Correta: As filas formam PA: a₈=15+7×3=36 e S₈=8(15+36)/2=204 assentos.",
+      "Incorreta: 216 resulta de atribuir média 27, maior do que a média dos extremos 25,5."
+    ],
+    "explanation": "As filas formam PA: a₈=15+7×3=36 e S₈=8(15+36)/2=204 assentos.",
+    "trap": "Responder a quantidade da última fila em vez do total do auditório.",
+    "newExample": "Se há 5 filas com 10, 12, 14, 16 e 18 cadeiras, o total é 70.",
+    "challenge": "Se forem acrescentadas duas filas com o mesmo padrão, qual o novo total?",
+    "concept": "A soma dos n primeiros termos de uma PA é Sₙ=n(a₁+aₙ)/2; alternativamente, Sₙ=n[2a₁+(n−1)r]/2.",
+    "examTip": "Nunca use n sem contar quantas parcelas existem; aₙ e Sₙ representam coisas diferentes.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-004-01",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-004",
+    "topic": "Progressão geométrica e termo geral",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Na PG 3, 6, 12, 24, ..., cujo quociente entre termos é 2, o quinto termo vale 36.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 36 seria obtido adicionando 12, mas PG aplica multiplicação por 2.",
+      "Correta: Cada termo é o dobro do anterior; depois de 24 vem 48, não 36."
+    ],
+    "explanation": "Cada termo é o dobro do anterior; depois de 24 vem 48, não 36.",
+    "trap": "Confundir aumento por diferença com multiplicação por razão.",
+    "newExample": "Na PG 4, 12, 36, ... o quarto termo é 108.",
+    "challenge": "Calcule o sexto termo da PG 1, 3, 9, ... .",
+    "concept": "Progressão geométrica (PG) é sequência em que cada termo se obtém multiplicando o anterior por razão q: aₙ=a₁q^(n−1).",
+    "examTip": "A razão de PG multiplica; não confunda a potência q^(n−1) com o produto (n−1)q.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-004-02",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-004",
+    "topic": "Progressão geométrica e termo geral",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Numa PG com primeiro termo 2 e razão 3, qual é o quinto termo?",
+    "options": [
+      "54",
+      "81",
+      "162",
+      "486"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 54 é o quarto termo, pois 2×3³=54.",
+      "Incorreta: 81 ignora o primeiro termo 2 e conserva só 3⁴.",
+      "Correta: a₅=2×3^(5−1)=2×81=162.",
+      "Incorreta: 486 aplica potência 3⁵, um passo a mais que o necessário."
+    ],
+    "explanation": "a₅=2×3^(5−1)=2×81=162.",
+    "trap": "Elevar a razão a n em vez de n−1.",
+    "newExample": "Se a₁=5 e q=2, o quinto termo é 5×16=80.",
+    "challenge": "Calcule o quarto termo da PG com a₁=−3 e q=2.",
+    "concept": "Progressão geométrica (PG) é sequência em que cada termo se obtém multiplicando o anterior por razão q: aₙ=a₁q^(n−1).",
+    "examTip": "A razão de PG multiplica; não confunda a potência q^(n−1) com o produto (n−1)q.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-004-03",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-004",
+    "topic": "Progressão geométrica e termo geral",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Para a PG de primeiro termo −2 e razão −3, julgue: I. O segundo termo é 6. II. O terceiro termo é 18. III. O quarto termo é 54. Qual sequência V/F?",
+    "options": [
+      "F, V, V",
+      "V, V, F",
+      "V, F, V",
+      "F, F, V"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: I é verdadeira, pois (−2)×(−3)=6.",
+      "Incorreta: II é falsa porque 6×(−3)=−18.",
+      "Correta: Os termos são −2, 6, −18, 54: I e III são verdadeiras e II é falsa por erro de sinal.",
+      "Incorreta: I é verdadeira, já que o primeiro produto de dois negativos é positivo."
+    ],
+    "explanation": "Os termos são −2, 6, −18, 54: I e III são verdadeiras e II é falsa por erro de sinal.",
+    "trap": "Ao elevar razão negativa, o sinal depende da paridade do expoente.",
+    "newExample": "PG com a₁=3 e q=−2: 3, −6, 12, −24.",
+    "challenge": "Encontre o quinto termo para a₁=−1 e q=−2.",
+    "concept": "Progressão geométrica (PG) é sequência em que cada termo se obtém multiplicando o anterior por razão q: aₙ=a₁q^(n−1).",
+    "examTip": "A razão de PG multiplica; não confunda a potência q^(n−1) com o produto (n−1)q.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-004-04",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-004",
+    "topic": "Progressão geométrica e termo geral",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma equipe arquiva 64 documentos na primeira rodada, e em cada rodada seguinte arquiva metade da anterior. Quantos documentos arquivará na quarta rodada?",
+    "options": [
+      "16",
+      "8",
+      "4",
+      "32"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 16 é a terceira rodada, não a quarta.",
+      "Correta: A PG é 64, 32, 16, 8. Pelo termo geral, a₄=64(1/2)³=8.",
+      "Incorreta: 4 seria o valor da quinta rodada.",
+      "Incorreta: 32 é o total da segunda rodada."
+    ],
+    "explanation": "A PG é 64, 32, 16, 8. Pelo termo geral, a₄=64(1/2)³=8.",
+    "trap": "Confundir a quantidade da quarta rodada com o acumulado de todas as rodadas.",
+    "newExample": "Uma PG 80, 40, 20, 10 tem quarto termo 10.",
+    "challenge": "Qual é a soma de documentos das quatro primeiras rodadas do exemplo?",
+    "concept": "Progressão geométrica (PG) é sequência em que cada termo se obtém multiplicando o anterior por razão q: aₙ=a₁q^(n−1).",
+    "examTip": "A razão de PG multiplica; não confunda a potência q^(n−1) com o produto (n−1)q.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-005-01",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-005",
+    "topic": "Somas e problemas contextualizados de progressões",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Se uma PG possui razão q=1 e primeiro termo a₁, a soma dos n primeiros termos é n×a₁.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Com q=1, todos os termos são iguais a a₁; adicionar n parcelas produz n×a₁.",
+      "Incorreta: Não se usa denominador q−1=0; nesse caso a soma é simplesmente n vezes o termo."
+    ],
+    "explanation": "Com q=1, todos os termos são iguais a a₁; adicionar n parcelas produz n×a₁.",
+    "trap": "Aplicar fórmula de quociente com denominador zero quando q=1.",
+    "newExample": "PG 7, 7, 7, 7 tem razão 1 e soma 28.",
+    "challenge": "Calcule a soma dos primeiros oito termos de uma PG com a₁=5 e q=1.",
+    "concept": "Para q≠1, a soma finita dos n primeiros termos da PG é Sₙ=a₁(qⁿ−1)/(q−1); se q=1, Sₙ=na₁.",
+    "examTip": "Distinguir o valor do último período do valor acumulado e conferir a condição q≠1.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-005-02",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-005",
+    "topic": "Somas e problemas contextualizados de progressões",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Na PG 3, 6, 12, 24, a razão q e a soma dos quatro termos são, respectivamente, ____ e ____.",
+    "options": [
+      "3; 45",
+      "2; 48",
+      "2; 45",
+      "3; 48"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: A razão é 2, pois 6/3=2, e não 3.",
+      "Incorreta: 48 corresponde ao dobro do último termo, não à soma.",
+      "Correta: Cada termo é o dobro do anterior, q=2; a soma é 3+6+12+24=45.",
+      "Incorreta: A razão não é 3 e a soma não é 48."
+    ],
+    "explanation": "Cada termo é o dobro do anterior, q=2; a soma é 3+6+12+24=45.",
+    "trap": "Trocar razão multiplicativa com o primeiro termo ou a última parcela.",
+    "newExample": "A PG 2,4,8,16 tem q=2 e soma 30.",
+    "challenge": "Encontre q e S₄ para 5, 15, 45, 135.",
+    "concept": "Para q≠1, a soma finita dos n primeiros termos da PG é Sₙ=a₁(qⁿ−1)/(q−1); se q=1, Sₙ=na₁.",
+    "examTip": "Distinguir o valor do último período do valor acumulado e conferir a condição q≠1.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-005-03",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-005",
+    "topic": "Somas e problemas contextualizados de progressões",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma campanha distribui, ao longo de cinco dias, 5, 10, 20, 40 e 80 materiais por dia. Quantos materiais foram distribuídos no total?",
+    "options": [
+      "150",
+      "160",
+      "155",
+      "80"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 150 omite parte do primeiro dia ou soma incorretamente a sequência.",
+      "Incorreta: 160 é o dobro do último valor, não a soma dos cinco dias.",
+      "Correta: Os valores formam PG de razão 2; S₅=5(2⁵−1)/(2−1)=5×31=155.",
+      "Incorreta: 80 é somente a distribuição do último dia."
+    ],
+    "explanation": "Os valores formam PG de razão 2; S₅=5(2⁵−1)/(2−1)=5×31=155.",
+    "trap": "Responder o último termo da sequência em lugar do total acumulado.",
+    "newExample": "A distribuição 2,4,8,16 totaliza 30 unidades em quatro períodos.",
+    "challenge": "Se houver um sexto dia dobrando 80, qual será o total acumulado?",
+    "concept": "Para q≠1, a soma finita dos n primeiros termos da PG é Sₙ=a₁(qⁿ−1)/(q−1); se q=1, Sₙ=na₁.",
+    "examTip": "Distinguir o valor do último período do valor acumulado e conferir a condição q≠1.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-17-005-04",
+    "moduleId": "MAT-17",
+    "subtopicId": "MAT-17-005",
+    "topic": "Somas e problemas contextualizados de progressões",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe: 1. Soma de 3, 6, 9, 12 (PA); 2. Soma de 3, 6, 12, 24 (PG); 3. Quarto termo da PG 3, 6, 12, 24. A) 24; B) 30; C) 45. Qual associação correta?",
+    "options": [
+      "1-C, 2-B, 3-A",
+      "1-B, 2-C, 3-A",
+      "1-A, 2-C, 3-B",
+      "1-B, 2-A, 3-C"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: A soma da PA é 30 e da PG é 45, não o inverso.",
+      "Correta: Na PA, S₄=3+6+9+12=30 (B). Na PG, S₄=45 (C). O quarto termo da PG é 24 (A).",
+      "Incorreta: 24 é o quarto termo da PG, não a soma da PA.",
+      "Incorreta: 24 é a parcela final da PG, enquanto a soma de suas parcelas é 45."
+    ],
+    "explanation": "Na PA, S₄=3+6+9+12=30 (B). Na PG, S₄=45 (C). O quarto termo da PG é 24 (A).",
+    "trap": "Confundir soma da sequência com um de seus termos.",
+    "newExample": "Para PA 2,4,6 e PG 2,4,8, as somas são 12 e 14, respectivamente.",
+    "challenge": "Compare as somas dos cinco primeiros termos de PA e PG iniciadas em 1 com razão 2.",
+    "concept": "Para q≠1, a soma finita dos n primeiros termos da PG é Sₙ=a₁(qⁿ−1)/(q−1); se q=1, Sₙ=na₁.",
+    "examTip": "Distinguir o valor do último período do valor acumulado e conferir a condição q≠1.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-001-01",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-001",
+    "topic": "Sistema internacional e prefixos métricos",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Uma unidade de comprimento equivalente a 1 centímetro corresponde exatamente a 100 milímetros.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 100 milímetros correspondem a 10 centímetros, e não a 1 centímetro.",
+      "Correta: Um centímetro equivale a 10 milímetros, pois 10⁻² m / 10⁻³ m = 10."
+    ],
+    "explanation": "Um centímetro equivale a 10 milímetros, pois 10⁻² m / 10⁻³ m = 10.",
+    "trap": "Confundir diferença de um prefixo decimal com dois fatores de dez.",
+    "newExample": "3 cm=30 mm e 80 mm=8 cm.",
+    "challenge": "Converta 4,5 cm em milímetros.",
+    "concept": "No SI, prefixos indicam multiplicadores decimais das unidades: k=10³; c=10⁻²; m=10⁻³.",
+    "examTip": "Quando a unidade está elevada ao quadrado ou ao cubo, o fator decimal também deve ser elevado.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-001-02",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-001",
+    "topic": "Sistema internacional e prefixos métricos",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Quantos metros correspondem a 0,035 quilômetro?",
+    "options": [
+      "0,35 m",
+      "3,5 m",
+      "350 m",
+      "35 m"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: 0,35 m seria mil vezes menor do que o valor real.",
+      "Incorreta: 3,5 m usa fator 100, insuficiente para quilômetros.",
+      "Incorreta: 350 m resultaria de multiplicar por 10.000.",
+      "Correta: 0,035×1000=35; cada quilômetro contém mil metros."
+    ],
+    "explanation": "0,035×1000=35; cada quilômetro contém mil metros.",
+    "trap": "Mover a vírgula uma casa a mais ou a menos ao trocar km por m.",
+    "newExample": "0,006 km=6 m, pois 0,006×1000=6.",
+    "challenge": "Quantos centímetros há em 0,012 km?",
+    "concept": "No SI, prefixos indicam multiplicadores decimais das unidades: k=10³; c=10⁻²; m=10⁻³.",
+    "examTip": "Quando a unidade está elevada ao quadrado ou ao cubo, o fator decimal também deve ser elevado.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-001-03",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-001",
+    "topic": "Sistema internacional e prefixos métricos",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue: I. 0,4 km equivale a 400 m. II. 2.800 mm equivalem a 2,8 m. III. 2,5 m equivalem a 2.500 cm. Qual sequência V/F?",
+    "options": [
+      "V, V, F",
+      "V, F, V",
+      "F, V, F",
+      "V, V, V"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: I: 0,4×1000=400; II: 2800÷1000=2,8; III é falsa, pois 2,5×100=250 cm.",
+      "Incorreta: II é verdadeira porque 1 m=1000 mm; III é falsa.",
+      "Incorreta: I é verdadeira, porque 0,4 km=400 m.",
+      "Incorreta: III é falsa: 2.500 cm seriam 25 metros."
+    ],
+    "explanation": "I: 0,4×1000=400; II: 2800÷1000=2,8; III é falsa, pois 2,5×100=250 cm.",
+    "trap": "Aplicar fator 1000 da conversão para milímetros também à conversão para centímetros.",
+    "newExample": "0,75 m=75 cm=750 mm.",
+    "challenge": "Converta 0,08 km para centímetros.",
+    "concept": "No SI, prefixos indicam multiplicadores decimais das unidades: k=10³; c=10⁻²; m=10⁻³.",
+    "examTip": "Quando a unidade está elevada ao quadrado ou ao cubo, o fator decimal também deve ser elevado.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-001-04",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-001",
+    "topic": "Sistema internacional e prefixos métricos",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Três perfis metálicos medem 125 cm cada e serão alinhados sem sobreposição. Qual o comprimento total, em metros?",
+    "options": [
+      "37,5 m",
+      "3,75 m",
+      "0,375 m",
+      "375 m"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 37,5 m surge ao dividir por apenas 10, como se 1 m=10 cm.",
+      "Correta: 3×125=375 cm; dividindo por 100, obtemos 3,75 m.",
+      "Incorreta: 0,375 m divide por 1000 indevidamente.",
+      "Incorreta: 375 é o valor em centímetros, não em metros."
+    ],
+    "explanation": "3×125=375 cm; dividindo por 100, obtemos 3,75 m.",
+    "trap": "Somar valores em cm e apresentar o resultado como se estivesse em m.",
+    "newExample": "Dois segmentos de 80 cm somam 160 cm=1,6 m.",
+    "challenge": "Quantos segmentos de 75 cm cabem, sem cortes, em um total de 3 m?",
+    "concept": "No SI, prefixos indicam multiplicadores decimais das unidades: k=10³; c=10⁻²; m=10⁻³.",
+    "examTip": "Quando a unidade está elevada ao quadrado ou ao cubo, o fator decimal também deve ser elevado.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-002-01",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-002",
+    "topic": "Comprimento, massa, capacidade e volume",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Um metro cúbico de capacidade corresponde a 1.000 litros, pois 1 m³ equivale a 1.000 dm³.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Como 1 m=10 dm, 1 m³=(10 dm)³=1000 dm³, e cada dm³ corresponde a 1 L.",
+      "Incorreta: O fator cúbico 10³ produz 1000, portanto a conversão em litros está correta."
+    ],
+    "explanation": "Como 1 m=10 dm, 1 m³=(10 dm)³=1000 dm³, e cada dm³ corresponde a 1 L.",
+    "trap": "Não elevar ao cubo o fator entre metro e decímetro.",
+    "newExample": "0,02 m³ equivalem a 20 L.",
+    "challenge": "Converta 1,25 m³ em litros.",
+    "concept": "1 L=1 dm³=1000 cm³; 1 m³=1000 L; 1 kg=1000 g; 1 m=100 cm.",
+    "examTip": "Não transforme quilograma em litro sem densidade; massa e capacidade são grandezas distintas.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-002-02",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-002",
+    "topic": "Comprimento, massa, capacidade e volume",
+    "type": "associacao",
+    "difficulty": "media",
+    "stem": "Associe: 1. 1 kg; 2. 1 L; 3. 1 m³. A) 1000 litros; B) 1000 gramas; C) 1000 mililitros. Qual associação correta?",
+    "options": [
+      "1-A, 2-C, 3-B",
+      "1-B, 2-A, 3-C",
+      "1-C, 2-B, 3-A",
+      "1-B, 2-C, 3-A"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: Quilograma é unidade de massa e equivale a 1000 gramas, não a 1000 litros.",
+      "Incorreta: 1 L equivale a 1000 mL (C), enquanto 1 m³ equivale a 1000 litros (A).",
+      "Incorreta: 1 kg corresponde a 1000 gramas (B) e 1 m³ corresponde a 1000 litros (A).",
+      "Correta: 1 kg=1000 g (B); 1 L=1000 mL (C); 1 m³=1000 L (A)."
+    ],
+    "explanation": "1 kg=1000 g (B); 1 L=1000 mL (C); 1 m³=1000 L (A).",
+    "trap": "Relacionar quilograma com litro sem informação de densidade.",
+    "newExample": "2 dm³=2 L=2000 mL, ao passo que 2 kg=2000 g.",
+    "challenge": "Converta 0,4 m³ em litros e mililitros.",
+    "concept": "1 L=1 dm³=1000 cm³; 1 m³=1000 L; 1 kg=1000 g; 1 m=100 cm.",
+    "examTip": "Não transforme quilograma em litro sem densidade; massa e capacidade são grandezas distintas.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-002-03",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-002",
+    "topic": "Comprimento, massa, capacidade e volume",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Um tanque retangular mede 0,5 m de comprimento, 0,6 m de largura e 0,4 m de altura. Qual é seu volume, em litros?",
+    "options": [
+      "12 L",
+      "120 L",
+      "1.200 L",
+      "0,12 L"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 12 L usa fator de conversão 100 em vez de 1000.",
+      "Correta: V=0,5×0,6×0,4=0,12 m³. Como 1 m³=1000 L, o tanque comporta 120 L.",
+      "Incorreta: 1.200 L aplica um zero excedente à conversão do volume.",
+      "Incorreta: 0,12 é o valor em m³, não em litros."
+    ],
+    "explanation": "V=0,5×0,6×0,4=0,12 m³. Como 1 m³=1000 L, o tanque comporta 120 L.",
+    "trap": "Deixar o produto de três dimensões em m³ sem convertê-lo a L.",
+    "newExample": "Caixa de 1 m×0,2 m×0,3 m possui 0,06 m³, ou 60 L.",
+    "challenge": "Calcule os litros em uma caixa 0,4 m×0,5 m×0,5 m.",
+    "concept": "1 L=1 dm³=1000 cm³; 1 m³=1000 L; 1 kg=1000 g; 1 m=100 cm.",
+    "examTip": "Não transforme quilograma em litro sem densidade; massa e capacidade são grandezas distintas.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-002-04",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-002",
+    "topic": "Comprimento, massa, capacidade e volume",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Analise: I. 2,5 L são 2.500 mL. II. 3.500 cm³ são 3,5 L. III. Qualquer substância de 1 kg ocupa exatamente 1 L, independentemente de sua densidade. Quais são corretas?",
+    "options": [
+      "I e III, somente",
+      "II e III, somente",
+      "I e II, somente",
+      "I, II e III"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: III é falsa, pois materiais diferentes têm densidades distintas.",
+      "Incorreta: I é verdadeira: 2,5×1000=2500 mL.",
+      "Correta: I: multiplicar por 1000. II: 1000 cm³=1 L, logo 3500 cm³=3,5 L. III é falsa, pois a relação entre massa e volume depende da densidade.",
+      "Incorreta: III é falsa, de modo que não se podem aceitar as três."
+    ],
+    "explanation": "I: multiplicar por 1000. II: 1000 cm³=1 L, logo 3500 cm³=3,5 L. III é falsa, pois a relação entre massa e volume depende da densidade.",
+    "trap": "Confundir unidades de massa com capacidade e supor densidade universal.",
+    "newExample": "A relação V=m/ρ permite calcular volume se massa e densidade forem conhecidas.",
+    "challenge": "Converta 0,08 m³ em cm³ e em litros.",
+    "concept": "1 L=1 dm³=1000 cm³; 1 m³=1000 L; 1 kg=1000 g; 1 m=100 cm.",
+    "examTip": "Não transforme quilograma em litro sem densidade; massa e capacidade são grandezas distintas.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-003-01",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-003",
+    "topic": "Tempo e conversões de unidades",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Uma duração de 1 hora e 20 minutos pode ser representada exatamente por 1,20 hora decimal.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 1,20 h representa 1 h e 0,20×60=12 minutos.",
+      "Correta: 20 minutos equivalem a 20/60=1/3 h; a duração é 1⅓ h≈1,333 h, não 1,20 h."
+    ],
+    "explanation": "20 minutos equivalem a 20/60=1/3 h; a duração é 1⅓ h≈1,333 h, não 1,20 h.",
+    "trap": "Tratar minutos como centésimos de hora em vez de sexagésimos.",
+    "newExample": "1 h 15 min=1,25 h porque 15/60=0,25.",
+    "challenge": "Quanto é 2 h 40 min em horas decimais?",
+    "concept": "1 hora=60 minutos; 1 minuto=60 segundos; 1 dia=24 horas. Frações de hora têm base 60.",
+    "examTip": "Nunca transforme 45 minutos em 0,45 h: 45 min=0,75 h.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-003-02",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-003",
+    "topic": "Tempo e conversões de unidades",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Uma reunião dura 2 h 45 min. Qual é a duração em minutos?",
+    "options": [
+      "145 min",
+      "165 min",
+      "245 min",
+      "175 min"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 145 usa 50 minutos por hora, e não 60.",
+      "Correta: 2×60+45=165 minutos; duas horas correspondem a 120 minutos.",
+      "Incorreta: 245 é apenas a concatenação dos números 2 e 45.",
+      "Incorreta: 175 acrescenta dez minutos indevidos."
+    ],
+    "explanation": "2×60+45=165 minutos; duas horas correspondem a 120 minutos.",
+    "trap": "Juntar os dígitos da hora e dos minutos em lugar de converter as unidades.",
+    "newExample": "1 h 35 min=60+35=95 min.",
+    "challenge": "Transforme 3 h 12 min em minutos.",
+    "concept": "1 hora=60 minutos; 1 minuto=60 segundos; 1 dia=24 horas. Frações de hora têm base 60.",
+    "examTip": "Nunca transforme 45 minutos em 0,45 h: 45 min=0,75 h.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-003-03",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-003",
+    "topic": "Tempo e conversões de unidades",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um plantão começa às 23h20 e termina à 1h05 do dia seguinte, sem pausas. Qual é a duração?",
+    "options": [
+      "85 min",
+      "105 min",
+      "125 min",
+      "145 min"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 85 min omite vinte minutos da duração atravessando a meia-noite.",
+      "Correta: De 23h20 até 00h00 decorrem 40 minutos; depois mais 65 minutos até 1h05. Total 105 min = 1h45.",
+      "Incorreta: 125 min excede em vinte minutos a duração correta.",
+      "Incorreta: 145 min considera uma diferença de horas maior que a real."
+    ],
+    "explanation": "De 23h20 até 00h00 decorrem 40 minutos; depois mais 65 minutos até 1h05. Total 105 min = 1h45.",
+    "trap": "Esquecer que o horário final pertence ao dia seguinte.",
+    "newExample": "De 22h50 às 00h20 do dia seguinte decorrem 90 minutos.",
+    "challenge": "Um evento começa às 21h35 e termina às 00h10; calcule sua duração.",
+    "concept": "1 hora=60 minutos; 1 minuto=60 segundos; 1 dia=24 horas. Frações de hora têm base 60.",
+    "examTip": "Nunca transforme 45 minutos em 0,45 h: 45 min=0,75 h.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-003-04",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-003",
+    "topic": "Tempo e conversões de unidades",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue: I. 1,5 h equivale a 90 min. II. 75 min equivale a 1,25 h. III. 2 h 30 min equivale a 2,30 h na notação decimal. Qual sequência V/F?",
+    "options": [
+      "F, V, F",
+      "V, V, F",
+      "V, F, V",
+      "V, V, V"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: I é verdadeira porque uma hora e meia são 90 minutos.",
+      "Correta: I: 1,5×60=90. II: 75/60=1,25. III é falsa: meia hora vale 0,5 h, logo 2h30=2,5 h.",
+      "Incorreta: II é verdadeira porque 0,25×60=15 min.",
+      "Incorreta: III é falsa: 30 minutos não são 0,30 hora decimal."
+    ],
+    "explanation": "I: 1,5×60=90. II: 75/60=1,25. III é falsa: meia hora vale 0,5 h, logo 2h30=2,5 h.",
+    "trap": "Confundir separador decimal com o separador entre horas e minutos.",
+    "newExample": "0,75 h=45 min; 1,75 h=1 h 45 min.",
+    "challenge": "Converta 2 h 18 min para horas decimais.",
+    "concept": "1 hora=60 minutos; 1 minuto=60 segundos; 1 dia=24 horas. Frações de hora têm base 60.",
+    "examTip": "Nunca transforme 45 minutos em 0,45 h: 45 min=0,75 h.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-004-01",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-004",
+    "topic": "Área e unidades quadradas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Uma superfície de 1 m² corresponde exatamente a uma superfície de 10.000 cm².",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O lado de um quadrado de 1 m tem 100 cm; sua área é 100×100=10.000 cm².",
+      "Incorreta: O fator linear 100 deve ser elevado ao quadrado, por isso o valor está correto."
+    ],
+    "explanation": "O lado de um quadrado de 1 m tem 100 cm; sua área é 100×100=10.000 cm².",
+    "trap": "Aplicar somente fator linear 100 em conversão de unidades quadradas.",
+    "newExample": "0,1 m² equivale a 1.000 cm².",
+    "challenge": "Quantos cm² representam 3,2 m²?",
+    "concept": "Em áreas, a conversão linear deve ser elevada ao quadrado: 1 m²=10⁴ cm²; 1 km²=10⁶ m².",
+    "examTip": "Na troca de m² por cm² use 10.000, não 100; área não é comprimento.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-004-02",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-004",
+    "topic": "Área e unidades quadradas",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Complete: 0,5 m² equivale a ____ cm²; 2 hectares equivalem a ____ m².",
+    "options": [
+      "500; 2.000",
+      "5.000; 20.000",
+      "50.000; 2.000",
+      "5.000; 2.000"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Ambos os fatores estão reduzidos em dez vezes.",
+      "Correta: 0,5×10.000=5.000 cm². Como 1 ha=10.000 m², dois hectares são 20.000 m².",
+      "Incorreta: 0,5 m² não equivale a 50.000 cm², e 2 ha não são 2.000 m².",
+      "Incorreta: Um hectare equivale a 10.000 m², e não a 1.000 m²."
+    ],
+    "explanation": "0,5×10.000=5.000 cm². Como 1 ha=10.000 m², dois hectares são 20.000 m².",
+    "trap": "Confundir fatores de área com fatores de comprimento.",
+    "newExample": "0,25 m²=2.500 cm²; 3 ha=30.000 m².",
+    "challenge": "Converta 7.500 cm² em m².",
+    "concept": "Em áreas, a conversão linear deve ser elevada ao quadrado: 1 m²=10⁴ cm²; 1 km²=10⁶ m².",
+    "examTip": "Na troca de m² por cm² use 10.000, não 100; área não é comprimento.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-004-03",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-004",
+    "topic": "Área e unidades quadradas",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Uma sala retangular tem 3 m de largura e 250 cm de comprimento. Qual é a área, em m²?",
+    "options": [
+      "7,5 m²",
+      "750 m²",
+      "75 m²",
+      "5,5 m²"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: 250 cm=2,5 m. A área é 3×2,5=7,5 m².",
+      "Incorreta: 750 é o produto 3×250 sem converter cm em m.",
+      "Incorreta: 75 resulta de converter 250 cm em 25 m, e não 2,5 m.",
+      "Incorreta: 5,5 é a soma dos lados em metros, não o produto para obter área."
+    ],
+    "explanation": "250 cm=2,5 m. A área é 3×2,5=7,5 m².",
+    "trap": "Multiplicar comprimentos em unidades incompatíveis e apresentar m².",
+    "newExample": "Uma sala 4 m×150 cm tem área 4×1,5=6 m².",
+    "challenge": "Calcule área de um piso 2,4 m por 180 cm.",
+    "concept": "Em áreas, a conversão linear deve ser elevada ao quadrado: 1 m²=10⁴ cm²; 1 km²=10⁶ m².",
+    "examTip": "Na troca de m² por cm² use 10.000, não 100; área não é comprimento.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-004-04",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-004",
+    "topic": "Área e unidades quadradas",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Duas áreas retangulares sem sobreposição medem 4 m×3 m e 2 m×1,5 m. Cada caixa de revestimento cobre exatamente 3 m², sem perdas. Quantas caixas são necessárias?",
+    "options": [
+      "4 caixas",
+      "6 caixas",
+      "5 caixas",
+      "7 caixas"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Quatro caixas cobrem apenas 12 m², insuficientes para as duas áreas.",
+      "Incorreta: Seis caixas cobririam 18 m², mais do que necessário sem perdas.",
+      "Correta: As áreas são 12 m² e 3 m². Total=15 m²; cada caixa cobre 3 m², logo 15/3=5 caixas.",
+      "Incorreta: Sete caixas cobririam 21 m², excedendo o total sem justificativa."
+    ],
+    "explanation": "As áreas são 12 m² e 3 m². Total=15 m²; cada caixa cobre 3 m², logo 15/3=5 caixas.",
+    "trap": "Confundir perímetro com área e desconsiderar uma das superfícies.",
+    "newExample": "Áreas 6 m² e 8 m² somam 14 m²; com caixas de 2 m² são necessárias 7 caixas.",
+    "challenge": "Se uma das áreas aumentar para 4 m×4 m, quantas caixas de 3 m² serão necessárias ao todo?",
+    "concept": "Em áreas, a conversão linear deve ser elevada ao quadrado: 1 m²=10⁴ cm²; 1 km²=10⁶ m².",
+    "examTip": "Na troca de m² por cm² use 10.000, não 100; área não é comprimento.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-005-01",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-005",
+    "topic": "Velocidade e grandezas compostas",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A velocidade escalar de 72 km/h equivale a 72 m/s, pois as duas unidades medem velocidade.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Unidades diferentes medem a mesma grandeza, mas a conversão não preserva o valor numérico.",
+      "Correta: Para converter km/h em m/s divide-se por 3,6: 72/3,6=20 m/s."
+    ],
+    "explanation": "Para converter km/h em m/s divide-se por 3,6: 72/3,6=20 m/s.",
+    "trap": "Esquecer o fator 3,6 entre km/h e m/s.",
+    "newExample": "36 km/h=10 m/s; 18 km/h=5 m/s.",
+    "challenge": "Converta 90 km/h para m/s.",
+    "concept": "Velocidade média escalar=distância percorrida/tempo gasto; 1 m/s=3,6 km/h.",
+    "examTip": "Velocidade média usa distância e tempo totais; tempos de trechos precisam ser somados.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-005-02",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-005",
+    "topic": "Velocidade e grandezas compostas",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Um ônibus percorre 120 km em 2 h 30 min. Qual é sua velocidade média escalar, em km/h?",
+    "options": [
+      "40 km/h",
+      "50 km/h",
+      "48 km/h",
+      "60 km/h"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: 40 km/h seria o resultado de dividir a distância por 3 horas.",
+      "Incorreta: 50 km/h não resulta do tempo total 2,5 h.",
+      "Correta: 2 h 30 min=2,5 h. Assim, v=120/2,5=48 km/h.",
+      "Incorreta: 60 km/h seria o resultado de usar só duas horas."
+    ],
+    "explanation": "2 h 30 min=2,5 h. Assim, v=120/2,5=48 km/h.",
+    "trap": "Tomar 2 h 30 min como 2,30 horas ou ignorar os trinta minutos.",
+    "newExample": "Percorrer 90 km em 1,5 h produz velocidade média de 60 km/h.",
+    "challenge": "Encontre a velocidade média de 135 km em 2 h 15 min.",
+    "concept": "Velocidade média escalar=distância percorrida/tempo gasto; 1 m/s=3,6 km/h.",
+    "examTip": "Velocidade média usa distância e tempo totais; tempos de trechos precisam ser somados.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-005-03",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-005",
+    "topic": "Velocidade e grandezas compostas",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Considere I. 15 m/s correspondem a 54 km/h. II. 36 km/h equivalem a 10 m/s. III. Em dois trechos de mesma distância, um a 60 km/h e outro a 30 km/h, a velocidade média do percurso é 45 km/h. Quais estão corretas?",
+    "options": [
+      "Apenas II e III",
+      "I, II e III",
+      "Apenas I e III",
+      "Apenas I e II"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: III é falsa: média das velocidades não substitui distância total/tempo total.",
+      "Incorreta: III é falsa: os tempos dos trechos são diferentes.",
+      "Incorreta: II é verdadeira, pois 36/3,6=10, enquanto III é falsa.",
+      "Correta: I: 15×3,6=54. II: 36/3,6=10. III é falsa: para 60 km em cada trecho, o tempo é 1 h+2 h, e a média é 120/3=40 km/h."
+    ],
+    "explanation": "I: 15×3,6=54. II: 36/3,6=10. III é falsa: para 60 km em cada trecho, o tempo é 1 h+2 h, e a média é 120/3=40 km/h.",
+    "trap": "Usar média aritmética de velocidades em trechos de distâncias iguais e tempos diferentes.",
+    "newExample": "Em trechos iguais de 40 km a 40 e 20 km/h, os tempos são 1 h e 2 h, média 80/3 km/h.",
+    "challenge": "Calcule a média de dois trechos de 90 km, feitos a 90 e 45 km/h.",
+    "concept": "Velocidade média escalar=distância percorrida/tempo gasto; 1 m/s=3,6 km/h.",
+    "examTip": "Velocidade média usa distância e tempo totais; tempos de trechos precisam ser somados.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-18-005-04",
+    "moduleId": "MAT-18",
+    "subtopicId": "MAT-18-005",
+    "topic": "Velocidade e grandezas compostas",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma equipe percorre 60 km a 60 km/h e retorna pelos mesmos 60 km a 30 km/h. Qual é a velocidade média escalar de toda a viagem?",
+    "options": [
+      "45 km/h",
+      "40 km/h",
+      "50 km/h",
+      "30 km/h"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: 45 km/h é a média aritmética entre 60 e 30, inadequada porque os tempos diferem.",
+      "Correta: Ida: 60/60=1 h. Volta: 60/30=2 h. Percurso total=120 km em 3 h, logo v=40 km/h.",
+      "Incorreta: 50 km/h não decorre do total 120 km/3 h.",
+      "Incorreta: 30 km/h é apenas a velocidade do retorno, não do percurso total."
+    ],
+    "explanation": "Ida: 60/60=1 h. Volta: 60/30=2 h. Percurso total=120 km em 3 h, logo v=40 km/h.",
+    "trap": "Tirar a média simples de velocidades sem ponderar os tempos dos trechos.",
+    "newExample": "Para 30 km a 30 km/h e mais 30 km a 60 km/h, a média é 60/(1+0,5)=40 km/h.",
+    "challenge": "Se cada trecho medir 90 km, com as mesmas velocidades, qual será a média total?",
+    "concept": "Velocidade média escalar=distância percorrida/tempo gasto; 1 m/s=3,6 km/h.",
+    "examTip": "Velocidade média usa distância e tempo totais; tempos de trechos precisam ser somados.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  }
 ]);

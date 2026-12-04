@@ -802,4 +802,105 @@ export const MAT_LESSONS = Object.freeze({
     "reviewQuestion": "Uma tabela apresenta (x,y)=(1,8),(3,14),(5,20). Encontre a regra afim.",
     "reviewAnswer": "A taxa é (14−8)/(3−1)=3. Como 8=3×1+b, b=5; logo f(x)=3x+5."
   }
+,
+  "MAT-17-001": {
+    "objective": "Identificar padrões em sequências, separar hipótese de regra demonstrada e calcular termos posteriores.",
+    "concept": "Uma sequência é uma lista ordenada de números; uma regra pode ser explícita (fórmula do termo) ou recursiva (relação com termos anteriores).",
+    "explanation": "Para reconhecer uma sequência, compare as diferenças entre termos vizinhos, as razões quando não há zeros, a alternância de sinais e possíveis ciclos. Em 4, 7, 10, 13, as diferenças são 3, sugerindo progressão aritmética. Já em 2, 4, 8, 16, as razões são 2, sugerindo progressão geométrica. Também existem sequências alternadas, como 1, 4, 2, 5, 3, 6, nas quais se observam duas subsequências intercaladas. Antes de extrapolar, procure instruções que garantam o padrão: quatro termos isolados admitem inúmeras fórmulas distintas com as mesmas observações iniciais. A posição é relevante: a₁ indica primeiro termo, a₀ somente quando o índice inicial for definido. Problemas de concurso costumam exigir identificar o tipo de regularidade e calcular uma posição, não apenas descobrir o próximo número.",
+    "example": "No padrão de números ímpares 1, 3, 5, 7, ..., o termo na posição n é aₙ=2n−1. Assim, a₆=11. Em 5, 10, 20, 40, o próximo termo é 80, sob a regra de multiplicar por 2.",
+    "examTip": "Teste diferenças, razões e alternâncias; não confunda o número da posição com o valor do termo.",
+    "summary": "Busque a regularidade, identifique a posição inicial e enuncie a hipótese utilizada.",
+    "reviewQuestion": "Supondo o padrão de somar 4 em 3, 7, 11, 15, ..., qual é o oitavo termo?",
+    "reviewAnswer": "a₈=3+7×4=31: entre o primeiro e o oitavo há sete aumentos."
+  },
+  "MAT-17-002": {
+    "objective": "Aplicar a razão e o termo geral de PA para calcular termos e recuperar dados ausentes.",
+    "concept": "Progressão aritmética (PA) é sequência em que a diferença entre termos consecutivos é constante: r=aₙ₊₁−aₙ.",
+    "explanation": "Em uma PA, cada passo acrescenta a mesma razão r. Para encontrar um termo sem listar todos, use aₙ=a₁+(n−1)r. O fator n−1 conta os saltos entre a posição 1 e a posição n. Razão positiva indica crescimento, negativa indica decréscimo e nula indica termos constantes. Se dois termos forem conhecidos, calcule r=(a_q−a_p)/(q−p), com q≠p. A fórmula também permite descobrir o índice de um termo, mas nesse caso verifique se n resulta em inteiro positivo. Por exemplo, numa PA de primeiro termo 5 e razão 3, o termo 32 aparece na posição 10, pois 5+(n−1)3=32 implica n=10. Distinga a diferença entre valores consecutivos da razão entre eles: esta segunda caracteriza PG, não PA.",
+    "example": "Uma PA tem a₁=20 e r=−2. Seu sexto termo é a₆=20+5(−2)=10; a progressão é decrescente: 20,18,16,14,12,10.",
+    "examTip": "Em aₙ=a₁+(n−1)r, esquecer o −1 desloca o resultado por uma razão inteira.",
+    "summary": "PA possui diferenças constantes; termo geral: primeiro termo mais (n−1) vezes a razão.",
+    "reviewQuestion": "Se a₄=14 e a₉=34 numa PA, qual é a razão?",
+    "reviewAnswer": "Há cinco intervalos entre as posições 4 e 9; r=(34−14)/(9−4)=20/5=4."
+  },
+  "MAT-17-003": {
+    "objective": "Calcular somas finitas de PA por pareamento e aplicar a fórmula em problemas.",
+    "concept": "A soma dos n primeiros termos de uma PA é Sₙ=n(a₁+aₙ)/2; alternativamente, Sₙ=n[2a₁+(n−1)r]/2.",
+    "explanation": "A fórmula da soma de uma PA decorre do pareamento: o primeiro e o último somam a₁+aₙ; o segundo e o penúltimo somam o mesmo valor. A média dos termos é (a₁+aₙ)/2, multiplicada pelo número n de termos. Antes de somar, descubra quantos termos entram no intervalo. Exemplo: na lista 5, 8, 11, ..., 32, a diferença é 3. Resolvendo 32=5+(n−1)3, obtemos n=10; portanto S=10(5+32)/2=185. A fórmula vale também para razões negativas e zero. Em problemas de assentos por fila, economia semanal ou tarefas acumuladas, identifique corretamente se a pergunta pede a quantidade na última etapa (aₙ) ou o total de todas as etapas (Sₙ). Quando o enunciado partir de a₀, reindexe a sequência antes de aplicar a fórmula tradicional.",
+    "example": "Somar 3+6+9+12+15: a₁=3, a₅=15 e n=5; S₅=5(3+15)/2=45. Conferência direta: 3+6+9+12+15=45.",
+    "examTip": "Nunca use n sem contar quantas parcelas existem; aₙ e Sₙ representam coisas diferentes.",
+    "summary": "Para uma PA, some primeiro e último termo, multiplique pelo número de termos e divida por dois.",
+    "reviewQuestion": "Calcule a soma dos 12 primeiros múltiplos positivos de 4.",
+    "reviewAnswer": "PA: a₁=4, a₁₂=48. Soma=12(4+48)/2=312."
+  },
+  "MAT-17-004": {
+    "objective": "Identificar progressões geométricas, calcular termos por potências e analisar sinais de razões.",
+    "concept": "Progressão geométrica (PG) é sequência em que cada termo se obtém multiplicando o anterior por razão q: aₙ=a₁q^(n−1).",
+    "explanation": "Em uma PG de razão q, o fator multiplicativo é constante: 2, 6, 18, 54, ... tem q=3 e fórmula aₙ=2×3^(n−1). A razão pode ser fracionária, como 1/2 em 80, 40, 20, 10, ou negativa, como −2 em 3, −6, 12, −24. Com q<0, os sinais alternam quando o primeiro termo não é zero. Para achar q, divida um termo não nulo pelo anterior; para achar aₙ, eleve q à potência n−1 antes de multiplicar pelo primeiro termo. O índice inicial importa: do primeiro até o quinto termo há quatro multiplicações. Em problemas de crescimento percentual periódico, a razão multiplicativa é 1+i para aumento de taxa i por período, ou 1−d para desconto d por período; isso diferencia crescimento composto de acréscimos fixos. Não aplique fórmula de soma quando a pergunta pedir apenas um termo.",
+    "example": "PG com a₁=64 e q=1/2: a₄=64(1/2)³=8; os termos são 64, 32, 16, 8.",
+    "examTip": "A razão de PG multiplica; não confunda a potência q^(n−1) com o produto (n−1)q.",
+    "summary": "PG: aₙ=a₁×q^(n−1), respeitando sinais, parênteses e a posição do termo.",
+    "reviewQuestion": "Numa PG de primeiro termo 5 e razão −2, determine o quarto termo.",
+    "reviewAnswer": "O expoente é três: a₄=5×(−2)³=5×(−8)=−40."
+  },
+  "MAT-17-005": {
+    "objective": "Resolver somas finitas de PG e escolher adequadamente entre modelo aritmético e geométrico.",
+    "concept": "Para q≠1, a soma finita dos n primeiros termos da PG é Sₙ=a₁(qⁿ−1)/(q−1); se q=1, Sₙ=na₁.",
+    "explanation": "A soma de PG aparece quando uma quantidade é multiplicada sucessivamente por fator constante. Para somar 2+6+18+54, note a₁=2, q=3 e n=4: S₄=2(3⁴−1)/(3−1)=2(81−1)/2=80. Uma forma equivalente é a₁(1−qⁿ)/(1−q), desde que q≠1. Quando q=1, todos os termos são iguais, logo a soma é n vezes o primeiro termo. Se 0<q<1, as parcelas diminuem e a soma finita permanece calculável pela mesma fórmula. Em situações financeiras, ciclos de reprodução ou tarefas repetidas, confira se o valor muda por diferença fixa (PA) ou por fator multiplicativo (PG). Para uma PA que inicia em 10 e cresce 4 por semana, os valores são 10, 14, 18; para uma PG que duplica, 10, 20, 40. Evite usar soma infinita sem indicação explícita; o conteúdo do módulo é soma finita aplicada.",
+    "example": "Uma PG 5, 10, 20, 40, 80 soma S₅=5(2⁵−1)/(2−1)=5×31=155. Por soma direta: 5+10+20+40+80=155.",
+    "examTip": "Distinguir o valor do último período do valor acumulado e conferir a condição q≠1.",
+    "summary": "Determine primeiro a razão e a quantidade de termos; aplique a soma adequada à PA ou à PG.",
+    "reviewQuestion": "Em uma PG de primeiro termo 3, razão 2 e cinco termos, qual é a soma?",
+    "reviewAnswer": "São cinco parcelas; S₅=3(2⁵−1)/(2−1)=3×31=93."
+  },
+  "MAT-18-001": {
+    "objective": "Interpretar prefixos do SI e converter medidas métricas sem confundir fatores de escala.",
+    "concept": "No SI, prefixos indicam multiplicadores decimais das unidades: k=10³; c=10⁻²; m=10⁻³.",
+    "explanation": "Uma conversão deve preservar a grandeza física: 1 km corresponde a 1000 m, 1 cm a 0,01 m e 1 mm a 0,001 m. Para converter de unidade maior para menor, multiplique pela potência de dez apropriada; no sentido inverso, divida. Assim, 0,75 km=750 m e 3.400 mm=3,4 m. Prefixos também aparecem em gramas e litros, mas as unidades de base do SI são próprias de cada dimensão: por exemplo, quilograma é a unidade básica de massa do SI, enquanto grama é unidade derivada decimal. Em exercícios, leia cuidadosamente a unidade de chegada e a posição da vírgula. Um quilômetro não equivale a cem metros, e um centímetro equivale a dez milímetros, não a cem. Um prefixo sozinho não diz se a medida é de área ou de volume; nessas grandezas, o fator precisa ser elevado ao quadrado ou ao cubo.",
+    "example": "0,042 km=42 m, pois 0,042×1000=42. E 680 cm=6,8 m, pois 680÷100=6,8.",
+    "examTip": "Quando a unidade está elevada ao quadrado ou ao cubo, o fator decimal também deve ser elevado.",
+    "summary": "Converta pelo fator de potência de dez e confira se o resultado cresce ao usar unidade menor.",
+    "reviewQuestion": "Converta 3.600 milímetros para metros e centímetros.",
+    "reviewAnswer": "Como 1 m=1000 mm, 3.600 mm=3,6 m; isso também representa 360 cm."
+  },
+  "MAT-18-002": {
+    "objective": "Converter comprimento, massa, capacidade e volume observando o fator associado a cada grandeza.",
+    "concept": "1 L=1 dm³=1000 cm³; 1 m³=1000 L; 1 kg=1000 g; 1 m=100 cm.",
+    "explanation": "As conversões entre comprimento, massa, capacidade e volume usam fatores diferentes. Para comprimento, 1 m=100 cm e 1 km=1000 m. Para massa, 1 kg=1000 g e 1 tonelada métrica=1000 kg. Para capacidade, 1 L=1000 mL. O litro é medida de capacidade, relacionada diretamente ao volume: 1 L=1 dm³=1000 cm³ e 1 m³=1000 L. Assim, um recipiente de 2.500 cm³ comporta 2,5 L. Se o volume de um bloco retangular tiver dimensões em metros, calcule produto comprimento×largura×altura para obter m³, e só então converta para litros, se solicitado. Não multiplique por mil duas vezes. Também não se convertem diretamente unidades de massa em litros sem informação adicional sobre densidade: 1 kg é massa, 1 L é capacidade.",
+    "example": "Uma caixa de 0,5 m×0,4 m×0,3 m tem volume 0,06 m³. Em litros, 0,06×1000=60 L.",
+    "examTip": "Não transforme quilograma em litro sem densidade; massa e capacidade são grandezas distintas.",
+    "summary": "Identifique a dimensão, calcule quando necessário e só depois converta para a unidade pedida.",
+    "reviewQuestion": "Quantos mililitros cabem em um recipiente de 3,2 L?",
+    "reviewAnswer": "Como 1 litro contém 1.000 mililitros, 3,2×1000=3200 mL."
+  },
+  "MAT-18-003": {
+    "objective": "Converter unidades de tempo e calcular durações com horários e intervalos.",
+    "concept": "1 hora=60 minutos; 1 minuto=60 segundos; 1 dia=24 horas. Frações de hora têm base 60.",
+    "explanation": "Unidades de tempo diferem das conversões métricas decimais: uma hora possui 60 minutos, não 100. Para converter 1 h 45 min em minutos, faça 60+45=105; em horas decimais, 105/60=1,75 h. Para converter 2,5 h em horas e minutos, a parte decimal 0,5 h corresponde a 30 min, não 50 min. Em questões com horário de início e término, considere passagem de hora e, se necessário, da meia-noite. Por exemplo, de 22h40 até 00h15 do dia seguinte decorrem 1 h 35 min, ou 95 minutos. Para somar durações, transforme todas as parcelas em minutos e retorne à notação solicitada. Se houver pausas, diferencie o tempo decorrido total do tempo de atividade efetiva. A notação 2:30 (horas:minutos) não significa 2,30 horas decimais.",
+    "example": "3 h 12 min são 3×60+12=192 min. Como horas decimais, são 192/60=3,2 h.",
+    "examTip": "Nunca transforme 45 minutos em 0,45 h: 45 min=0,75 h.",
+    "summary": "Converta horas em minutos por ×60, minutos em horas por ÷60, e observe mudanças de dia.",
+    "reviewQuestion": "Um atendimento começa às 14h25 e termina às 16h10. Qual é a duração?",
+    "reviewAnswer": "Das 14h25 às 15h25 decorre 1 hora; até 16h10 mais 45 min. Total: 1 h 45 min."
+  },
+  "MAT-18-004": {
+    "objective": "Converter unidades de área e aplicar a conversão ao cálculo de superfícies.",
+    "concept": "Em áreas, a conversão linear deve ser elevada ao quadrado: 1 m²=10⁴ cm²; 1 km²=10⁶ m².",
+    "explanation": "Área mede superfície e envolve duas dimensões. Quando uma unidade linear muda por um fator 100, a unidade de área muda por 100²=10.000. Portanto 3 m² equivalem a 30.000 cm²; para voltar a metros quadrados, divida por 10.000. Também 1 ha corresponde a 10.000 m², útil para terrenos e mapas. Calcule perímetro em unidades lineares e área em unidades quadradas: um retângulo de 4 m por 3 m tem perímetro 14 m e área 12 m², grandezas que não se confundem. Se os lados estiverem em unidades diferentes, converta-os para a mesma unidade antes de multiplicar. Em escalas de planta, dobrar a dimensão linear quadruplica a área, não a duplica. Unidades de volume exigem ainda outro fator, cúbico, que não deve ser aplicado a áreas.",
+    "example": "Uma sala de 2,5 m por 4 m possui 10 m², equivalentes a 100.000 cm². Em sentido inverso, 50.000 cm²=5 m².",
+    "examTip": "Na troca de m² por cm² use 10.000, não 100; área não é comprimento.",
+    "summary": "Converta comprimentos à mesma unidade, calcule a área e use fatores elevados ao quadrado.",
+    "reviewQuestion": "Converta 2,4 m² em centímetros quadrados.",
+    "reviewAnswer": "O fator de área é 10.000; portanto 2,4×10.000=24.000 cm²."
+  },
+  "MAT-18-005": {
+    "objective": "Calcular e converter velocidades médias e interpretar unidades compostas em situações cotidianas.",
+    "concept": "Velocidade média escalar=distância percorrida/tempo gasto; 1 m/s=3,6 km/h.",
+    "explanation": "Grandezas compostas combinam unidades, como km/h, m/s ou R$/kg. Para velocidade média, divida a distância total percorrida pelo tempo total, sem calcular a média aritmética simples de velocidades em trechos de durações diferentes. Por exemplo, 60 km percorridos em 1 hora, seguidos de 30 km em meia hora, totalizam 90 km em 1,5 h e resultam em 60 km/h. Ao converter km/h para m/s, multiplique por 1000/3600, isto é, divida por 3,6; no sentido inverso, multiplique por 3,6. Se a questão informa intervalos em minutos, transforme-os em horas antes de obter km/h. Em problemas de produtividade, o raciocínio de grandeza composta é análogo: 120 unidades em 4 h significam taxa média de 30 unidades/h. Não confunda velocidade média escalar com média das velocidades máximas e mínimas registradas no trajeto.",
+    "example": "Um ciclista percorre 18 km em 45 min: 45 min=0,75 h, v=18/0,75=24 km/h, ou 24÷3,6≈6,67 m/s.",
+    "examTip": "Velocidade média usa distância e tempo totais; tempos de trechos precisam ser somados.",
+    "summary": "Converta distância e tempo antes de dividir; km/h ÷3,6 vira m/s.",
+    "reviewQuestion": "Um ônibus percorre 150 km em 2 h 30 min. Qual a velocidade média?",
+    "reviewAnswer": "2 h 30 min=2,5 h; v=150/2,5=60 km/h."
+  }
 });

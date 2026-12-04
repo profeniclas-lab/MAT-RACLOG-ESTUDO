@@ -434,4 +434,59 @@ export const MAT_DIAGNOSTICS = Object.freeze({
       "back": "O custo cresce R$ 10 quando a quantidade cresce duas unidades, taxa de R$ 5 por item. Há R$ 20 de custo fixo. Assim, C(x)=20+5x, para valores de x admitidos pelo contexto."
     }
   ]
+,
+  "MAT-17": [
+    {
+      "subtopicId": "MAT-17-001",
+      "front": "Ao observar 4, 7, 10, 13, ..., como reconhecer a regularidade e encontrar o sexto termo? Todo padrão de quatro termos determina uma única continuação?",
+      "back": "A diferença entre termos consecutivos é 3; supondo essa regra, a sequência segue 16, 19, e o sexto termo é 19. Poucos termos não determinam uma continuação única: é preciso que o enunciado especifique ou sugira a regra."
+    },
+    {
+      "subtopicId": "MAT-17-002",
+      "front": "Uma PA começa em 5 e tem razão 3. Qual é seu décimo termo e por que a fórmula usa n−1?",
+      "back": "aₙ=a₁+(n−1)r. Assim, a₁₀=5+9×3=32. Do primeiro ao décimo termo ocorrem nove intervalos, não dez."
+    },
+    {
+      "subtopicId": "MAT-17-003",
+      "front": "Por que a soma dos dez primeiros termos 2, 4, 6, ... é 110 e não 100?",
+      "back": "O décimo termo é 2+9×2=20. S₁₀=(a₁+a₁₀)×10/2=(2+20)×5=110. É preciso usar o último termo correto, não simplesmente 10×10."
+    },
+    {
+      "subtopicId": "MAT-17-004",
+      "front": "Uma PG começa em 3 e tem razão 2. Qual é o quinto termo e qual é a diferença entre razão da PG e razão da PA?",
+      "back": "a₅=3×2⁴=48. Na PG a razão é o quociente aₙ₊₁/aₙ (se aₙ≠0); na PA é a diferença aₙ₊₁−aₙ."
+    },
+    {
+      "subtopicId": "MAT-17-005",
+      "front": "Uma PG tem 2, 6, 18, 54. Quanto somam os quatro primeiros termos e qual fórmula permite somar os n primeiros?",
+      "back": "A soma é 2+6+18+54=80. Para q≠1, Sₙ=a₁(qⁿ−1)/(q−1); para q=1, Sₙ=n×a₁. O índice n indica quantas parcelas estão sendo somadas."
+    }
+  ],
+  "MAT-18": [
+    {
+      "subtopicId": "MAT-18-001",
+      "front": "Quantos metros há em 2,5 km? Qual a relação entre os prefixos quilo, centi e mili?",
+      "back": "2,5 km=2.500 m. Quilo representa 10³ unidades, centi representa 10⁻² e mili representa 10⁻³ da unidade de referência."
+    },
+    {
+      "subtopicId": "MAT-18-002",
+      "front": "Um reservatório contém 0,75 m³ de água. Quantos litros há nele e por que 1 m³ não equivale a 1 litro?",
+      "back": "Como 1 m³=1000 L, 0,75 m³=750 L. O litro é equivalente a um decímetro cúbico: 1 L=1 dm³."
+    },
+    {
+      "subtopicId": "MAT-18-003",
+      "front": "Uma atividade durou 2 h 35 min. Quantos minutos são e qual seu tempo em horas decimais?",
+      "back": "2×60+35=155 minutos; 155/60=31/12 h, aproximadamente 2,5833 horas. 2 h 35 min não é 2,35 horas."
+    },
+    {
+      "subtopicId": "MAT-18-004",
+      "front": "Por que 1 m² corresponde a 10.000 cm², e não a 100 cm²?",
+      "back": "Como 1 m=100 cm, a área de um quadrado de lado 1 m é 100 cm×100 cm=10.000 cm². O fator linear é elevado ao quadrado."
+    },
+    {
+      "subtopicId": "MAT-18-005",
+      "front": "Uma viagem percorre 90 km em 1h30. Qual é a velocidade média em km/h e em m/s?",
+      "back": "1h30=1,5 h. A velocidade média escalar é 90/1,5=60 km/h. Convertendo, 60÷3,6≈16,67 m/s."
+    }
+  ]
 });
