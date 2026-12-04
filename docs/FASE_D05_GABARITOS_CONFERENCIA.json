@@ -1,0 +1,202 @@
+{
+  "Q-MAT-09-001-01": {
+    "type": "ce",
+    "gabarito": "Certo",
+    "dificuldade": "media"
+  },
+  "Q-MAT-09-001-02": {
+    "type": "classica",
+    "gabarito": "R$ 2.120,00",
+    "dificuldade": "media"
+  },
+  "Q-MAT-09-001-03": {
+    "type": "afirmacoes",
+    "gabarito": "Somente I e II",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-09-001-04": {
+    "type": "caso",
+    "gabarito": "R$ 160,00",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-09-002-01": {
+    "type": "ce",
+    "gabarito": "Errado",
+    "dificuldade": "media"
+  },
+  "Q-MAT-09-002-02": {
+    "type": "vfseq",
+    "gabarito": "V, F, V",
+    "dificuldade": "media"
+  },
+  "Q-MAT-09-002-03": {
+    "type": "classica",
+    "gabarito": "6 meses",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-09-002-04": {
+    "type": "caso",
+    "gabarito": "R$ 4.000,00",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-09-003-01": {
+    "type": "ce",
+    "gabarito": "Certo",
+    "dificuldade": "media"
+  },
+  "Q-MAT-09-003-02": {
+    "type": "lacunas",
+    "gabarito": "12% e R$ 240",
+    "dificuldade": "media"
+  },
+  "Q-MAT-09-003-03": {
+    "type": "caso",
+    "gabarito": "R$ 900,00",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-09-003-04": {
+    "type": "afirmacoes",
+    "gabarito": "Somente I e III",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-09-004-01": {
+    "type": "ce",
+    "gabarito": "Errado",
+    "dificuldade": "media"
+  },
+  "Q-MAT-09-004-02": {
+    "type": "classica",
+    "gabarito": "R$ 1.880,00",
+    "dificuldade": "media"
+  },
+  "Q-MAT-09-004-03": {
+    "type": "caso",
+    "gabarito": "R$ 4.660,00",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-09-004-04": {
+    "type": "associacao",
+    "gabarito": "1-b, 2-c, 3-a",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-09-005-01": {
+    "type": "ce",
+    "gabarito": "Certo",
+    "dificuldade": "media"
+  },
+  "Q-MAT-09-005-02": {
+    "type": "caso",
+    "gabarito": "R$ 100,00",
+    "dificuldade": "media"
+  },
+  "Q-MAT-09-005-03": {
+    "type": "classica",
+    "gabarito": "R$ 2.016,00",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-09-005-04": {
+    "type": "vfseq",
+    "gabarito": "V, V, F",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-10-001-01": {
+    "type": "ce",
+    "gabarito": "Certo",
+    "dificuldade": "media"
+  },
+  "Q-MAT-10-001-02": {
+    "type": "classica",
+    "gabarito": "R$ 10,00",
+    "dificuldade": "media"
+  },
+  "Q-MAT-10-001-03": {
+    "type": "afirmacoes",
+    "gabarito": "Somente I e II",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-10-001-04": {
+    "type": "caso",
+    "gabarito": "R$ 15,25",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-10-002-01": {
+    "type": "ce",
+    "gabarito": "Errado",
+    "dificuldade": "media"
+  },
+  "Q-MAT-10-002-02": {
+    "type": "lacunas",
+    "gabarito": "R$ 1.815 e 1,21",
+    "dificuldade": "media"
+  },
+  "Q-MAT-10-002-03": {
+    "type": "classica",
+    "gabarito": "R$ 2.000,00",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-10-002-04": {
+    "type": "caso",
+    "gabarito": "R$ 1.389,15",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-10-003-01": {
+    "type": "ce",
+    "gabarito": "Errado",
+    "dificuldade": "media"
+  },
+  "Q-MAT-10-003-02": {
+    "type": "vfseq",
+    "gabarito": "V, F, V",
+    "dificuldade": "media"
+  },
+  "Q-MAT-10-003-03": {
+    "type": "classica",
+    "gabarito": "R$ 1.944,81",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-10-003-04": {
+    "type": "caso",
+    "gabarito": "R$ 306,04",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-10-004-01": {
+    "type": "ce",
+    "gabarito": "Certo",
+    "dificuldade": "media"
+  },
+  "Q-MAT-10-004-02": {
+    "type": "classica",
+    "gabarito": "10,25%",
+    "dificuldade": "media"
+  },
+  "Q-MAT-10-004-03": {
+    "type": "associacao",
+    "gabarito": "1-c, 2-a, 3-b",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-10-004-04": {
+    "type": "caso",
+    "gabarito": "20%",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-10-005-01": {
+    "type": "ce",
+    "gabarito": "Errado",
+    "dificuldade": "media"
+  },
+  "Q-MAT-10-005-02": {
+    "type": "caso",
+    "gabarito": "R$ 2.205,00",
+    "dificuldade": "media"
+  },
+  "Q-MAT-10-005-03": {
+    "type": "afirmacoes",
+    "gabarito": "Somente I e II",
+    "dificuldade": "dificil"
+  },
+  "Q-MAT-10-005-04": {
+    "type": "classica",
+    "gabarito": "R$ 2.000,00",
+    "dificuldade": "dificil"
+  }
+}

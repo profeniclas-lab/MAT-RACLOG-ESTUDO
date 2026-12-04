@@ -215,5 +215,59 @@ export const MAT_DIAGNOSTICS = Object.freeze({
       "front": "Qual a diferença entre margem de lucro e acréscimo sobre o custo? Se o custo é R$ 80 e a venda R$ 100, quais são as duas taxas?",
       "back": "Lucro: 100−80=R$ 20. Acréscimo sobre custo: 20/80=25%; margem sobre receita: 20/100=20%. As taxas diferem porque os denominadores, custo e receita, não são iguais."
     }
+  ],
+  "MAT-09": [
+    {
+      "subtopicId": "MAT-09-001",
+      "front": "Em uma operação a juros simples, o que representam capital, taxa, prazo, juros e montante? Se R$ 2.000 rendem 1,5% ao mês durante quatro meses, quanto são juros e montante?",
+      "back": "O capital inicial é R$ 2.000, a taxa é 1,5% ao mês e o prazo é 4 meses. Juros simples: J=C×i×n=2.000×0,015×4=R$ 120. O montante é M=C+J=R$ 2.120. Taxa e prazo precisam usar a mesma unidade."
+    },
+    {
+      "subtopicId": "MAT-09-002",
+      "front": "Por que os juros simples são chamados de lineares? Compare o rendimento mensal de R$ 1.000 aplicados a 2% ao mês durante três meses.",
+      "back": "Juros simples sempre incidem sobre o capital inicial, não sobre juros anteriores. Cada mês gera R$ 20, totalizando R$ 60 em três meses. O montante é R$ 1.060. O crescimento do montante é linear em relação ao tempo."
+    },
+    {
+      "subtopicId": "MAT-09-003",
+      "front": "Como calcular juros simples quando a taxa é anual e o prazo é mensal? Qual o juro de R$ 3.000 a 12% ao ano durante seis meses, adotando conversão proporcional?",
+      "back": "Alinhe as unidades: 12% ao ano equivale a 1% ao mês no regime simples; em seis meses a taxa acumulada é 6%. Então J=3.000×0,01×6=R$ 180. Também é possível usar 12% ao ano por 0,5 ano."
+    },
+    {
+      "subtopicId": "MAT-09-004",
+      "front": "O que é desconto comercial simples? Um título nominal de R$ 2.000 vence em dois meses; com desconto comercial simples de 3% ao mês, qual o valor recebido sem tarifas?",
+      "back": "No desconto comercial simples a taxa incide sobre o valor nominal N, o montante do título no vencimento. D=N×i×n=2.000×0,03×2=R$ 120. O valor atual comercial é A=N−D=R$ 1.880. Desconto racional simples usa fórmula diferente."
+    },
+    {
+      "subtopicId": "MAT-09-005",
+      "front": "Como comparar o total de uma compra à vista com o parcelamento, sem confundir acréscimo nominal e taxa de juros? Uma compra custa R$ 1.200 à vista ou entrada de R$ 300 mais 4 parcelas de R$ 250.",
+      "back": "O total parcelado é 300+4×250=R$ 1.300: acréscimo nominal de R$ 100, equivalente a 100/1.200≈8,33% do preço à vista. Isso não é, por si só, a taxa mensal de juros do financiamento: parcelas e datas de pagamento precisam ser consideradas."
+    }
+  ],
+  "MAT-10": [
+    {
+      "subtopicId": "MAT-10-001",
+      "front": "Qual a diferença entre juros simples e compostos? Calcule o montante de R$ 1.000 por dois períodos a 10% por período em cada regime.",
+      "back": "Em juros simples a base é sempre o capital: M=1.000×(1+0,10×2)=R$ 1.200. Em juros compostos, os juros são incorporados à base: M=1.000×1,10²=R$ 1.210. A diferença de R$ 10 aparece por causa da capitalização."
+    },
+    {
+      "subtopicId": "MAT-10-002",
+      "front": "Como calcular o montante e o valor presente em juros compostos? Que capital deve crescer a 10% por período, durante dois períodos, para atingir R$ 2.420?",
+      "back": "Montante: M=C×(1+i)^n. Para encontrar o capital inicial, isole C=M/(1+i)^n. Assim, C=2.420/(1,10²)=2.420/1,21=R$ 2.000. Não subtraia apenas 20% do montante, pois a relação é multiplicativa."
+    },
+    {
+      "subtopicId": "MAT-10-003",
+      "front": "Em capitalização composta, o que fazer quando a taxa é trimestral e o prazo está em meses? Calcule o montante de R$ 2.000 a 5% ao trimestre durante um ano.",
+      "back": "Um ano tem quatro trimestres. Use i=0,05 e n=4 na mesma unidade: M=2.000×1,05⁴=R$ 2.431,0125, ou R$ 2.431,01 ao arredondar para centavos. Não use 12 como número de períodos junto a uma taxa trimestral."
+    },
+    {
+      "subtopicId": "MAT-10-004",
+      "front": "Por que duas taxas são equivalentes no regime composto quando produzem o mesmo fator acumulado? Qual a taxa equivalente a dois meses de 5% ao mês?",
+      "back": "O fator de dois meses é 1,05×1,05=1,1025. A taxa bimestral equivalente é 1,1025−1=0,1025=10,25%. Não basta somar 5%+5%=10%, porque o segundo período capitaliza também os juros do primeiro."
+    },
+    {
+      "subtopicId": "MAT-10-005",
+      "front": "O que é valor presente de um pagamento futuro hipotético? Se R$ 2.662 vencem em três meses e a taxa é 10% ao mês em regime composto, quanto representa hoje?",
+      "back": "Valor presente é o capital equivalente na data inicial sob taxa e regime determinados. C=M/(1+i)^n=2.662/1,10³=2.662/1,331=R$ 2.000. Esse cálculo isolado não inclui impostos, tarifas ou risco; não é recomendação de investimento."
+    }
   ]
 });

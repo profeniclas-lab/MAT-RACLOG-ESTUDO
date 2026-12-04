@@ -399,5 +399,105 @@ export const MAT_LESSONS = Object.freeze({
     "summary": "Lucro=receita−custo; margem divide pela venda; markup divide pelo custo. Compare bens por mesma quantidade.",
     "reviewQuestion": "Um item custa R$ 90 e é vendido por R$ 120. Qual o markup e qual a margem?",
     "reviewAnswer": "Lucro=R$ 30. Markup=30/90=33 1/3%; margem=30/120=25%."
+  },
+  "MAT-09-001": {
+    "objective": "Identificar cada variável de uma operação de juros simples e calcular juros e montante em prazos compatíveis.",
+    "concept": "Capital C é o principal inicial; taxa i é o percentual por período; n é o número de períodos; juros simples J=C×i×n; montante M=C+J.",
+    "explanation": "Leia o enunciado procurando primeiro a base do cálculo: capital ou principal inicial. A taxa é sempre acompanhada de unidade de tempo, como 2% ao mês, que se converte para 0,02 por mês. O número de períodos n deve ser expresso nessa mesma unidade. Em juros simples, o valor de cada parcela de juros é constante porque incide sempre sobre o capital inicial. Assim, para C=R$ 3.000, i=2% ao mês e n=5 meses, os juros totais são 3.000×0,02×5=R$ 300 e o montante é R$ 3.300. A taxa não é somada diretamente ao capital como se fosse um valor em reais. Identifique se o enunciado pede juros (apenas acréscimo) ou montante (capital acrescido de juros).",
+    "example": "Um capital de R$ 2.400 rende 1,5% ao mês por 6 meses: i=0,015, J=2.400×0,015×6=R$ 216 e M=2.400+216=R$ 2.616.",
+    "examTip": "Antes da conta, escreva C, i e n com as respectivas unidades; marque se a pergunta pede J ou M.",
+    "summary": "J=C×i×n e M=C+J. Taxa percentual vira decimal; prazo e taxa usam o mesmo período.",
+    "reviewQuestion": "Qual o montante de R$ 1.500 a juros simples de 2% ao mês durante quatro meses?",
+    "reviewAnswer": "J=1.500×0,02×4=R$ 120; M=1.500+120=R$ 1.620."
+  },
+  "MAT-09-002": {
+    "objective": "Aplicar o crescimento linear de juros simples e recuperar prazo, taxa ou capital de uma equação.",
+    "concept": "No regime simples, J(n)=C×i×n é linear em n: cada período rende exatamente C×i, sem juros sobre juros.",
+    "explanation": "Juros simples não capitalizam juros já acumulados. Se R$ 2.000 são remunerados a 3% ao mês, o primeiro mês produz R$ 60, o segundo produz mais R$ 60 e assim sucessivamente. Em quatro meses, J=R$ 240; a sequência de montantes é 2.060, 2.120, 2.180, 2.240. Isso permite resolver incógnitas: para encontrar o prazo, n=J/(C×i); para encontrar a taxa, i=J/(C×n); e para o capital, C=J/(i×n). Todas as fórmulas pressupõem capital inicial fixo, ausência de amortizações no intervalo e taxas constantes. Cuidado: juros simples de 2% por dez meses totalizam 20% sobre o capital, e não um montante calculado por 1,02 elevado à décima potência.",
+    "example": "Uma operação de C=R$ 4.000 gerou J=R$ 480 a 2% ao mês. O prazo é n=480/(4.000×0,02)=6 meses.",
+    "examTip": "Em problemas inversos, isole a incógnita na equação antes de inserir os números.",
+    "summary": "Juros por período são constantes e iguais a C×i. Fórmulas inversas usam a mesma equação J=Cin.",
+    "reviewQuestion": "R$ 2.500 geraram R$ 300 de juros simples em quatro meses. Qual foi a taxa mensal?",
+    "reviewAnswer": "i=300/(2.500×4)=0,03, ou 3% ao mês."
+  },
+  "MAT-09-003": {
+    "objective": "Compatibilizar taxas e prazos no regime simples sem misturar anos, meses e bimestres.",
+    "concept": "Em juros simples, taxas proporcionais para períodos de mesma convenção: 24% ao ano = 2% ao mês (12 meses/ano); n sempre na unidade de i.",
+    "explanation": "O fator i×n precisa ser adimensional. Se a taxa é de 18% ao ano e o prazo é quatro meses, é incorreto calcular 18%×4, porque mistura anos e meses. Converta o prazo para 4/12 de ano ou converta a taxa para 18%/12=1,5% ao mês; os dois caminhos geram 6% do capital. No regime simples, as taxas proporcionais são linearmente equivalentes sob a mesma convenção de contagem. Para bimestres, um ano tem seis bimestres. Questões podem distinguir ano comercial de 360 dias e ano civil de 365 dias; não adote uma dessas convenções se o enunciado não der condições para decidir. Taxas proporcionais do regime simples não são as mesmas taxas efetivas equivalentes de juros compostos.",
+    "example": "R$ 6.000 a 24% ao ano por 3 meses: i_mensal=24%/12=2%; J=6.000×0,02×3=R$ 360.",
+    "examTip": "Cheque se o período da taxa coincide com o período n; documente convenções de dias quando houver.",
+    "summary": "Juros simples: taxas proporcionais. Um ano=12 meses=6 bimestres=4 trimestres, salvo convenção diferente.",
+    "reviewQuestion": "Qual o juro de R$ 5.000 a 3% ao bimestre durante um ano?",
+    "reviewAnswer": "Em um ano há seis bimestres: J=5.000×0,03×6=R$ 900."
+  },
+  "MAT-09-004": {
+    "objective": "Distinguir valor nominal, desconto comercial simples e desconto racional simples.",
+    "concept": "Desconto comercial simples: D_c=N×i×n; valor atual A_c=N−D_c. Desconto racional simples: A_r=N/(1+i×n); D_r=N−A_r.",
+    "explanation": "Um título pode prometer um valor no vencimento (valor nominal N), mas ser recebido antes mediante desconto. No desconto comercial simples, também chamado de desconto por fora, a taxa incide sobre o nominal: N=R$ 1.000, i=2% ao mês, n=3 meses produzem D_c=R$ 60 e A_c=R$ 940. No desconto racional simples, chamado por dentro, o valor atual é o capital que, a juros simples, chegaria ao nominal: A_r=1.000/(1+0,02×3)=1.000/1,06≈R$ 943,40. O desconto racional correspondente é ≈R$ 56,60. São modelos distintos; não misture suas fórmulas. A operação também pode incluir tarifas explícitas, que precisam ser subtraídas separadamente. Para o desconto comercial, verifique que 1−i×n não se torna negativo em uma aplicação financeira usual.",
+    "example": "Um título de R$ 2.500 antecipado dois meses a 4% ao mês (comercial simples): D_c=2.500×0,04×2=R$ 200; recebido A_c=R$ 2.300.",
+    "examTip": "Procure a expressão “por fora/comercial” ou “por dentro/racional” e identifique se a taxa incide em N ou A.",
+    "summary": "Comercial: D=Nin; A=N−D. Racional: A=N/(1+in); D=N−A. Valores não são intercambiáveis.",
+    "reviewQuestion": "Um título de R$ 1.100 tem desconto racional simples a 10% por um período. Qual seu valor atual?",
+    "reviewAnswer": "A_r=1.100/1,10=R$ 1.000; desconto racional R$ 100."
+  },
+  "MAT-09-005": {
+    "objective": "Comparar valores nominais de compras e pagamentos e reconhecer limites de taxas calculadas apenas pelo total.",
+    "concept": "Preço parcelado nominal = entrada + soma das parcelas. Acréscimo nominal = total parcelado − preço à vista.",
+    "explanation": "Comece somando todos os desembolsos no cenário de parcelamento, inclusive a entrada: uma compra de R$ 1.500 à vista ou R$ 300 de entrada mais seis parcelas de R$ 220 custa nominalmente R$ 1.620 a prazo. O acréscimo é R$ 120, ou 120/1.500=8% do preço à vista. Esse percentual não é automaticamente a taxa mensal do parcelamento. Para obter uma taxa de financiamento, é necessário conhecer as datas de vencimento, o valor financiado e o regime adotado, e talvez resolver uma equação de valor presente. Se o problema pede apenas “diferença nominal”, a soma basta. Outra armadilha comum é calcular um desconto sobre uma base diferente da indicada no enunciado. Nas comparações para concursos, separe primeiro desconto percentual, acréscimo nominal e juros de uma operação explicitamente definida.",
+    "example": "Preço à vista de R$ 900; a prazo: entrada de R$ 150 mais três parcelas de R$ 280. Total=150+840=R$ 990; diferença nominal=R$ 90=10% do preço à vista.",
+    "examTip": "Não chame automaticamente a diferença dividida pelo preço de taxa de juros mensal; datas de parcelas importam.",
+    "summary": "Some entrada e parcelas; compare com o preço à vista, indicando claramente a base percentual e suas limitações.",
+    "reviewQuestion": "Um produto custa R$ 1.200 à vista ou R$ 200 mais cinco parcelas de R$ 220. Qual o acréscimo nominal?",
+    "reviewAnswer": "Total a prazo=200+5×220=R$ 1.300; acréscimo=R$ 100, aproximadamente 8,33% do valor à vista."
+  },
+  "MAT-10-001": {
+    "objective": "Comparar crescimento linear e composto com mesma taxa e prazo e quantificar a diferença entre montantes.",
+    "concept": "Simples: M_s=C(1+i×n). Compostos: M_c=C(1+i)^n. No composto cada período remunera também juros anteriores.",
+    "explanation": "Em juros simples, a base é sempre o capital inicial; em juros compostos, a base se atualiza ao fim de cada período. Tome R$ 1.000 a 10% por período durante três períodos: simples gera R$ 100 em cada período e M_s=R$ 1.300; compostos geram R$ 100, depois R$ 110, depois R$ 121, chegando a M_c=R$ 1.331. A diferença R$ 31 resulta da capitalização dos juros. No primeiro período, os montantes coincidem se capital, taxa e convenções coincidirem. Para taxas positivas e mais de um período inteiro, o montante composto supera o simples sob essas hipóteses; para outros prazos ou taxas, a comparação requer cuidado. Em questões, não confunda a soma das taxas com o produto de fatores.",
+    "example": "Com R$ 2.000 a 5% ao ano por três anos: simples M=2.000×1,15=R$ 2.300; composto M=2.000×1,05³=R$ 2.315,25.",
+    "examTip": "Monte a tabela de evolução de um ou dois períodos; o crescimento do juro no composto aparece imediatamente.",
+    "summary": "Simples cresce linearmente; composto multiplica o capital por (1+i)^n.",
+    "reviewQuestion": "No regime composto, quanto vale R$ 1.000 após dois períodos de 20% cada?",
+    "reviewAnswer": "M=1.000×1,2²=R$ 1.440, enquanto juros simples renderiam R$ 1.400."
+  },
+  "MAT-10-002": {
+    "objective": "Calcular montante composto e isolar valor presente com arredondamentos monetários adequados.",
+    "concept": "Montante M=C×(1+i)^n; valor presente C=M/(1+i)^n, assumindo taxa i por período e capitalização ao fim de cada período.",
+    "explanation": "O montante composto é o produto do capital inicial pelos fatores de crescimento de cada período. Para R$ 1.500 a 10% por período durante dois períodos, M=1.500×1,10²=R$ 1.815. Para encontrar o valor presente de um pagamento futuro, faça a operação inversa: se M=R$ 2.420, i=10% e n=2, C=2.420/1,21=R$ 2.000. Subtrair 20% do montante não inverte corretamente uma capitalização composta de dois períodos. Use parênteses ao elevar o fator, converta 10% em 0,10 e mantenha o número de períodos coerente com a taxa. Arredonde para centavos apenas ao final, salvo instrução explícita do problema. Esse cálculo descreve equivalência matemática sob taxa hipotética, não prevê resultados futuros.",
+    "example": "Valor presente de R$ 1.331 a receber em três períodos com 10% de taxa por período: C=1.331/(1,10³)=R$ 1.000.",
+    "examTip": "Montante futuro conhecido: divida pelo fator acumulado. Capital inicial conhecido: multiplique por esse fator.",
+    "summary": "M=C(1+i)^n e C=M/(1+i)^n. O fator acumulado é potência, não soma simples.",
+    "reviewQuestion": "Que capital a 5% ao período por dois períodos resulta em R$ 2.205?",
+    "reviewAnswer": "C=2.205/1,05²=2.205/1,1025=R$ 2.000."
+  },
+  "MAT-10-003": {
+    "objective": "Unificar taxa e prazo para capitalização composta e calcular montantes em períodos regulares.",
+    "concept": "O expoente n é a quantidade de períodos de capitalização compatíveis com a taxa efetiva informada.",
+    "explanation": "Não se pode usar taxa ao trimestre e número de meses diretamente na expressão C(1+i)^n. Se o enunciado informa 5% ao trimestre durante um ano, existem quatro períodos trimestrais. Um capital de R$ 2.000 chega a 2.000×1,05⁴=R$ 2.431,0125, arredondando para R$ 2.431,01. Se o prazo for nove meses, são três trimestres; a 2% ao trimestre, R$ 5.000 acumulam juros de 5.000×(1,02³−1)=R$ 306,04. O mesmo problema poderia apresentar taxas mensais equivalentes, mas isso exigiria calcular fatores equivalentes, não dividir sempre a taxa trimestral por três. Em parcelas de período, as convenções de capitalização devem ser explicitadas; não suponha capitalização fracionária sem orientação.",
+    "example": "Quatro trimestres a 3% ao trimestre: C=R$ 1.000, M=1.000×1,03⁴≈R$ 1.125,51.",
+    "examTip": "Escreva uma linha de tempo com os vencimentos da capitalização e conte os períodos antes de substituir na fórmula.",
+    "summary": "Use i trimestral com n em trimestres, i mensal com n em meses, e assim por diante.",
+    "reviewQuestion": "Qual o montante de R$ 1.000 em três meses a 10% ao mês no regime composto?",
+    "reviewAnswer": "M=1.000×1,10³=R$ 1.331 após os três períodos completos."
+  },
+  "MAT-10-004": {
+    "objective": "Determinar taxas efetivas equivalentes por meio dos fatores compostos, evitando a soma de percentuais.",
+    "concept": "Duas taxas i_a e i_b são equivalentes quando (1+i_a)^a=(1+i_b)^b no mesmo intervalo. Para m períodos iguais: i_eq=(1+i)^m−1.",
+    "explanation": "Taxas compostas equivalentes devem levar ao mesmo montante no mesmo intervalo. Se a taxa é 5% ao mês, dois meses geram fator 1,05²=1,1025, logo a taxa bimestral efetiva equivalente é 10,25%, e não 10%. De forma inversa, uma taxa anual efetiva de 44% corresponde a uma taxa semestral efetiva de 20%, porque (1,20)²=1,44. Ao passar de um período maior para um menor, extraia a raiz do fator e subtraia um; ao passar de menor para maior, eleve o fator à quantidade de períodos. O expoente depende de quantos períodos menores cabem no intervalo, não da quantidade de algarismos da taxa. Não aplique essa regra de capitalização às taxas proporcionais do regime simples sem justificar a mudança de regime.",
+    "example": "Taxa de 2% ao mês durante dois meses: fator 1,02²=1,0404; taxa bimestral equivalente 4,04%.",
+    "examTip": "A alternativa igual à soma das taxas costuma ser a pegadinha; teste multiplicando os fatores.",
+    "summary": "Taxas compostas equivalentes têm mesmo fator acumulado: (1+i)^n.",
+    "reviewQuestion": "Qual a taxa anual equivalente a 10% por semestre, com dois semestres no ano?",
+    "reviewAnswer": "(1,10)²−1=0,21, ou 21% efetivos ao ano."
+  },
+  "MAT-10-005": {
+    "objective": "Aplicar valor presente e futuro a pagamentos hipotéticos, distinguindo fluxos de caixa e taxa contratual.",
+    "concept": "Um pagamento único M no período n equivale, sob taxa composta i, ao valor presente C=M/(1+i)^n.",
+    "explanation": "Para comparar pagamentos em datas diferentes, determine uma data de referência e leve os valores a ela com a taxa fornecida. Um pagamento único de R$ 2.662 após três meses, avaliado a 10% ao mês em regime composto, tem valor presente de 2.662/1,10³=R$ 2.000. Inversamente, R$ 2.000 hoje equivaleriam a R$ 2.205 em dois meses sob 5% ao mês. Para uma compra com várias parcelas, cada parcela tem sua própria data e, portanto, deve ser descontada separadamente; somar valores nominais pode responder a uma pergunta sobre desembolso total, mas não é equivalente a somar valores presentes. Impostos, tarifas, inflação e risco não são capturados automaticamente pela fórmula. Os exemplos são exercícios matemáticos e não recomendações sobre crédito ou investimentos.",
+    "example": "Uma dívida hipotética de R$ 1.000, com pagamento único em dois meses a 10% ao mês, teria montante composto M=1.000×1,10²=R$ 1.210.",
+    "examTip": "Diferencie “total nominal de parcelas” de “valor presente”, sobretudo se existem pagamentos em datas diferentes.",
+    "summary": "Valor futuro multiplica por (1+i)^n; valor presente divide. Fluxos em datas distintas devem ser tratados separadamente.",
+    "reviewQuestion": "Qual é o valor presente de um pagamento único de R$ 2.205 em dois períodos, a 5% por período?",
+    "reviewAnswer": "C=2.205/(1,05²)=2.205/1,1025=R$ 2.000."
   }
 });
