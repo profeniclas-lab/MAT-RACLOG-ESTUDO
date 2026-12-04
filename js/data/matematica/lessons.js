@@ -299,5 +299,105 @@ export const MAT_LESSONS = Object.freeze({
     "summary": "Direta usa os pesos dados; inversa usa recíprocos; confira que as partes somam exatamente o total.",
     "reviewQuestion": "Qual é a divisão de 900 diretamente proporcional a 1, 2 e 3?",
     "reviewAnswer": "A soma dos pesos é 6; cada unidade vale 150; as partes são 150, 300 e 450."
+  },
+  "MAT-07-001": {
+    "objective": "Resolver regra de três simples direta a partir de grandezas com razão constante.",
+    "concept": "Direta: y=kx, com k constante; portanto y1/x1=y2/x2 quando x1 e x2 são diferentes de zero.",
+    "explanation": "Duas grandezas são diretamente proporcionais quando multiplicar uma por um fator positivo multiplica a outra pelo mesmo fator, mantidas as condições do problema. Identifique a correspondência entre quantidades e valores: se 4 pastas custam R$ 30, o preço por pasta é 30/4=7,50 reais. Para 9 pastas, o preço será 9×7,50=R$ 67,50. Alternativamente, escreva 4/9=30/x, de onde 4x=270 e x=67,50. Antes de montar a proporção, confirme que o preço unitário é fixo, que não há desconto por volume e que as unidades de cada grandeza são comparáveis. A simples presença de duas grandezas crescentes não prova proporcionalidade: em uma tarifa com taxa fixa, o valor total pode crescer sem ser diretamente proporcional à quantidade.",
+    "example": "Uma copiadora cobra R$ 18 por 60 impressões, sem taxa fixa. Para 150 impressões: x/18=150/60=2,5; x=R$ 45. Confira: 18/60=0,30 real por impressão e 150×0,30=45.",
+    "examTip": "Use a taxa unitária como conferência; em regra direta, dobrar uma grandeza dobra a outra.",
+    "summary": "Relação direta: quociente constante. Teste hipótese de taxa fixa e de unidades compatíveis.",
+    "reviewQuestion": "Sete caixas de mesmo preço custam R$ 98. Quanto custam onze caixas?",
+    "reviewAnswer": "Cada caixa custa 98÷7=R$ 14; onze custam 11×14=R$ 154."
+  },
+  "MAT-07-002": {
+    "objective": "Reconhecer grandezas inversas e resolver situações de prazo e rendimento fixo.",
+    "concept": "Inversa: x×y=k (produto constante), mantido o trabalho ou a distância e a produtividade.",
+    "explanation": "Em uma tarefa de volume fixo, o tempo necessário diminui quando aumenta o número de trabalhadores de produtividade igual. Por exemplo, 6 trabalhadores levam 15 dias; com 10 trabalhadores, a produção total equivale a 6×15=90 trabalhador-dias, então o prazo será 90/10=9 dias. Aqui não se deve conservar a razão 6/10=15/t, porque a relação é inversa; o produto dos termos correspondentes é o mesmo. Também ocorre inversão entre velocidade média constante e tempo para uma distância fixa: dobrar a velocidade reduz o tempo à metade. O modelo pressupõe ausência de interferência entre trabalhadores, tarefas divisíveis, jornadas iguais e o mesmo trabalho total. Em concursos, as condições costumam estar implícitas em expressões como “mesma produtividade”.",
+    "example": "Quatro máquinas idênticas completam um lote em 18 horas. Seis máquinas iguais completam o mesmo lote em t horas: 4×18=6t, portanto t=12 horas.",
+    "examTip": "Antes de calcular, preveja o sentido do resultado: mais trabalhadores para a mesma tarefa devem significar menos tempo.",
+    "summary": "Na inversa, produto constante; trabalhadores×tempo ou velocidade×tempo com serviço ou distância fixos.",
+    "reviewQuestion": "Oito pessoas terminam um serviço em 15 dias. Quantos dias seriam necessários com 12 pessoas iguais?",
+    "reviewAnswer": "O serviço corresponde a 8×15=120 pessoa-dias; 120/12=10 dias."
+  },
+  "MAT-07-003": {
+    "objective": "Resolver regra de três composta, identificando o sentido de três ou mais grandezas.",
+    "concept": "Isole a incógnita e ajuste por fatores diretos ou inversos, mantendo constantes as demais condições.",
+    "explanation": "Na regra de três composta, uma quantidade depende simultaneamente de outras. Se 5 máquinas fabricam 300 peças em 4 horas, 8 máquinas em 6 horas fabricam 300×(8/5)×(6/4)=720 peças, assumindo produtividade constante por máquina e por hora. Para calcular tempo, as relações se invertem: tempo é diretamente proporcional à quantidade produzida e inversamente proporcional ao número de máquinas. Construa uma tabela com as grandezas, fixe a grandeza incógnita e pergunte: se apenas esta coluna aumentasse, a incógnita aumentaria ou diminuiria? Evite multiplicar razões mecanicamente. Mantenha unidades padronizadas e nunca aplique uma proporcionalidade sem a hipótese de constância do rendimento.",
+    "example": "Se 6 trabalhadores preparam 240 kits em 5 horas, quanto tempo 8 trabalhadores precisam para 384 kits? t=5×(384/240)×(6/8)=6 horas.",
+    "examTip": "Classifique cada coluna comparando-a à incógnita: direta mantém a razão; inversa inverte-a.",
+    "summary": "Composta: multiplique fatores pertinentes, invertendo os fatores das grandezas inversamente relacionadas.",
+    "reviewQuestion": "Três impressoras fazem 450 páginas em 5 min. Quanto produzem 5 impressoras em 8 min?",
+    "reviewAnswer": "450×(5/3)×(8/5)=1.200 páginas."
+  },
+  "MAT-07-004": {
+    "objective": "Interpretar escalas cartográficas e de plantas e converter medidas corretamente.",
+    "concept": "Escala numérica 1:n = medida no desenho/medida real, expressas na mesma unidade.",
+    "explanation": "Uma escala de 1:20.000 informa que cada 1 cm no mapa representa 20.000 cm no terreno, equivalentes a 200 m. Assim, 3,5 cm correspondem a 70.000 cm=700 m. Em plantas de prédios, a escala pode ser 1:50 ou 1:100; atenção para não confundir centímetros com metros. Para encontrar a medida no desenho, divida a medida real pelo denominador da escala, após igualar unidades. A escala indica a relação entre comprimentos; para áreas, o fator de ampliação seria o quadrado da razão linear. Em mapas, o percurso real depende do traçado medido; distância em linha reta não equivale necessariamente ao caminho percorrido.",
+    "example": "Em uma planta 1:125, uma sala mede 6,4 cm de comprimento: 6,4×125=800 cm=8 m reais. Se a medida real é 5 m, no papel são 500÷125=4 cm.",
+    "examTip": "Escreva primeiro “1 cm representa n cm”, converta as unidades e só depois calcule.",
+    "summary": "Escala é razão entre comprimentos na mesma unidade. Multiplique para achar o real e divida para achar o desenho.",
+    "reviewQuestion": "Uma estrada aparece com 4,5 cm em escala 1:100.000. Qual a distância representada?",
+    "reviewAnswer": "4,5×100.000=450.000 cm=4.500 m=4,5 km."
+  },
+  "MAT-07-005": {
+    "objective": "Aplicar razões a consumo, produção e velocidade média em situações de concursos.",
+    "concept": "Velocidade média = distância total/tempo total; produtividade = unidades produzidas/tempo; consumo = quantidade consumida/distância, conforme a unidade.",
+    "explanation": "Problemas administrativos frequentemente apresentam taxas como páginas por minuto, litros por quilômetro ou quilômetros por hora. A interpretação da unidade define o cálculo: uma máquina produz 420 etiquetas em 7 horas, logo sua produtividade média é 60 etiquetas/hora. Para produzir 600 etiquetas com o mesmo ritmo, precisará de 600/60=10 horas. Um veículo percorre 150 km em 2h30: 2h30=2,5 horas e v=150/2,5=60 km/h. No consumo, não confunda km/L com L/100 km: um carro que percorre 300 km com 25 L faz 12 km/L, mas consome aproximadamente 8,33 L a cada 100 km. Para encontrar médias em etapas distintas, use sempre totais, não a média aritmética simples das taxas, salvo quando os intervalos relevantes forem equivalentes.",
+    "example": "Um ônibus percorre 80 km em 1 hora e mais 120 km em 2 horas. Distância total 200 km, tempo total 3 horas: velocidade média=200/3≈66,67 km/h, não 70 km/h por média simples das velocidades.",
+    "examTip": "Converter minutos em fração de hora é essencial; velocidade média pondera tempo, não trechos automaticamente.",
+    "summary": "Taxa = quantidade/tempo ou distância/tempo. Some totais antes de calcular a média global.",
+    "reviewQuestion": "Uma equipe processou 540 solicitações em 9 horas. Mantido o ritmo, quantas em 11 horas?",
+    "reviewAnswer": "540/9=60 por hora; 11×60=660 solicitações."
+  },
+  "MAT-08-001": {
+    "objective": "Converter porcentagens em frações e decimais e calcular percentuais com clareza.",
+    "concept": "p% = p/100; parte percentual = taxa decimal × base.",
+    "explanation": "Porcentagem é uma razão expressa sobre cem. Por exemplo, 7,5%=7,5/100=0,075, que equivale a 3/40; 7,5% de 800 é 0,075×800=60. Para percentuais acima de 100%, o resultado pode superar o valor de referência: 125% de 80=100. A expressão “aumento de 15%” não significa que o novo valor seja 15% do antigo; significa que será 115% do original. É importante separar percentual de pontos percentuais: uma taxa que passa de 20% para 25% cresce cinco pontos percentuais, mas cresce 25% em termos relativos, pois 5/20=25%. O número usado como base precisa aparecer explicitamente na interpretação.",
+    "example": "Se 18% dos 250 formulários precisam de conferência, 0,18×250=45 formulários. O restante é 82% de 250=205.",
+    "examTip": "Em porcentagens, escreva sempre a base: “12% de quê?”.",
+    "summary": "Divida a taxa por 100; calcule parte = taxa×base. Ponto percentual não é variação relativa.",
+    "reviewQuestion": "Quanto corresponde 2,5% de R$ 1.200?",
+    "reviewAnswer": "2,5/100×1.200=0,025×1.200=R$ 30."
+  },
+  "MAT-08-002": {
+    "objective": "Encontrar partes, taxas e totais a partir de informações percentuais.",
+    "concept": "Se P = r×T, então T=P/r e r=P/T, desde que os denominadores sejam não nulos.",
+    "explanation": "Há três incógnitas usuais: parte (P), total (T) e taxa (r). Se 24 servidores correspondem a 15% da equipe, o total é T=24/0,15=160 servidores. Se 45 de 180 protocolos estão atrasados, a taxa é 45/180=0,25=25%. Se um total de 360 registros contém 12,5% com inconsistências, a parte é 0,125×360=45. A etapa decisiva é identificar qual grandeza representa 100%. Nas perguntas sobre “percentual de um grupo”, a base é o grupo mencionado, não necessariamente o conjunto maior. Ao recuperar um total por divisão, verifique substituindo o resultado: 15% de 160=24.",
+    "example": "Depois de um desconto de 25%, um item custa R$ 90. O preço final corresponde a 75% do original; T=90/0,75=R$ 120.",
+    "examTip": "Para descobrir o preço original, divida pelo fator remanescente, não acrescente ao preço final a mesma porcentagem.",
+    "summary": "Parte = taxa×total; total = parte/taxa; taxa = parte/total. Defina antes a base de 100%.",
+    "reviewQuestion": "Uma turma tem 18 participantes que representam 30% de todos os inscritos. Quantos inscritos há?",
+    "reviewAnswer": "Divida a parte pela taxa decimal: T=18/0,30=60 inscritos."
+  },
+  "MAT-08-003": {
+    "objective": "Calcular acréscimos e descontos percentuais por fatores multiplicativos.",
+    "concept": "Aumento de p%: multiplique por (1+p/100); desconto de p%: por (1−p/100).",
+    "explanation": "Para reajustar preços, transforme a porcentagem em fator. Um serviço de R$ 250 com aumento de 12% passa a custar 250×1,12=R$ 280; com desconto de 12% passa a 250×0,88=R$ 220. Se o enunciado informa o preço final e a taxa, o valor inicial resulta de divisão pelo fator. Atenção: um aumento de 25% exige desconto de 20% para retornar ao valor inicial, porque 1,25×0,80=1. Um desconto de 25% exige aumento de 33 1/3% sobre o preço reduzido para retornar ao original. Não some nem subtraia percentuais de bases diferentes sem reconstruir a base da operação.",
+    "example": "Uma compra de R$ 480 recebe abatimento de 15%. Valor do abatimento=480×0,15=R$ 72; a pagar=480−72=R$ 408 (fator 0,85).",
+    "examTip": "Confira o sentido: preço descontado deve ficar menor que o original e preço reajustado deve ficar maior.",
+    "summary": "Use fatores 1+p/100 e 1−p/100. Para desfazer a alteração, divida pelo fator aplicado.",
+    "reviewQuestion": "Um preço de R$ 180 sofre aumento de 10%. Qual o novo valor?",
+    "reviewAnswer": "Aumento de 10% de R$ 180 equivale a R$ 18; preço final R$ 198."
+  },
+  "MAT-08-004": {
+    "objective": "Combinar corretamente aumentos e descontos sucessivos, calculando a taxa acumulada.",
+    "concept": "Variações sucessivas se compõem por produto de fatores, não por soma simples de taxas.",
+    "explanation": "Se um preço de R$ 400 sobe 20% e depois cai 10%, calcule os fatores em ordem: 400×1,20×0,90=R$ 432. A variação líquida é (432/400−1)×100%=8% de aumento, não 10%. A ordem das multiplicações não altera o produto quando são taxas percentuais sobre o valor vigente, mas o valor absoluto de cada alteração depende da base daquela etapa. Dois descontos consecutivos de 10% equivalem a fator 0,9²=0,81, ou desconto total de 19%. Dois aumentos sucessivos de 10% geram fator 1,1²=1,21, ou acréscimo total de 21%. Para comparar propostas, use sempre o fator acumulado e a base inicial.",
+    "example": "Uma mensalidade de R$ 1.000 aumenta 5% e depois 8%: 1.000×1,05×1,08=R$ 1.134. A variação total é 13,4%.",
+    "examTip": "Monte uma linha de fatores e só depois multiplique; a soma das porcentagens é pegadinha frequente.",
+    "summary": "Fator acumulado=produto dos fatores; variação percentual=(fator−1)×100%.",
+    "reviewQuestion": "Dois descontos de 20% equivalem a qual desconto único?",
+    "reviewAnswer": "0,8×0,8=0,64 do valor inicial; desconto total de 36%."
+  },
+  "MAT-08-005": {
+    "objective": "Diferenciar lucro, prejuízo, margem sobre venda e acréscimo sobre custo em comparações comerciais.",
+    "concept": "Lucro=preço de venda−custo; markup=lucro/custo; margem=lucro/preço de venda.",
+    "explanation": "Se um material custa R$ 120 e é vendido por R$ 150, o lucro é R$ 30. O acréscimo sobre custo (markup) é 30/120=25%, mas a margem sobre a receita de venda é 30/150=20%. Trocar os denominadores produz respostas diferentes. Em caso de prejuízo, o preço de venda é menor que o custo: custou R$ 200 e foi vendido por R$ 170, prejuízo de R$ 30, ou 15% do custo. Promoções também exigem comparar a mesma unidade: uma embalagem de 750 g por R$ 15 custa R$ 20/kg, e outra de 1 kg por R$ 19 é mais barata por quilo. Em questões de concurso, verifique se “margem” é explicitamente definida sobre a venda e se não há despesas adicionais relevantes no custo.",
+    "example": "Um produto vendido por R$ 240 com margem de lucro de 25% sobre a venda tem lucro de 0,25×240=R$ 60 e custo de R$ 180; o markup sobre o custo é 60/180=33 1/3%.",
+    "examTip": "Sublinhe a base: margem sobre a venda; acréscimo ou markup sobre o custo. Compare preços por unidade.",
+    "summary": "Lucro=receita−custo; margem divide pela venda; markup divide pelo custo. Compare bens por mesma quantidade.",
+    "reviewQuestion": "Um item custa R$ 90 e é vendido por R$ 120. Qual o markup e qual a margem?",
+    "reviewAnswer": "Lucro=R$ 30. Markup=30/90=33 1/3%; margem=30/120=25%."
   }
 });

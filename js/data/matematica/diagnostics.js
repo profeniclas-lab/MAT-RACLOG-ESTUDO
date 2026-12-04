@@ -161,5 +161,59 @@ export const MAT_DIAGNOSTICS = Object.freeze({
       "front": "Como dividir R$ 1.200 em partes diretamente proporcionais a 2, 3 e 5? E como seria a divisão inversamente proporcional a 2 e 4?",
       "back": "Na divisão direta, soma dos pesos 2+3+5=10: cada unidade pesa R$ 120; partes de R$ 240, R$ 360 e R$ 600. Na inversa a 2 e 4, pesos são 1/2 e 1/4, equivalentes a 2 e 1: partes R$ 800 e R$ 400."
     }
+  ],
+  "MAT-07": [
+    {
+      "subtopicId": "MAT-07-001",
+      "front": "Quando uma regra de três é direta? Se 6 unidades iguais custam R$ 45, qual o custo de 10 unidades?",
+      "back": "Na proporcionalidade direta, o quociente custo/quantidade permanece constante: 45÷6=7,50 reais por unidade. Para 10 unidades, 10×7,50=R$ 75. As duas quantidades crescem na mesma razão, supondo preço unitário constante."
+    },
+    {
+      "subtopicId": "MAT-07-002",
+      "front": "Como reconhecer a regra de três inversa? Cinco pessoas realizam um serviço fixo em 12 dias. Quanto levam 8 pessoas com igual produtividade?",
+      "back": "Numa relação inversa, o produto trabalhadores×tempo se conserva: 5×12=8×t; t=60/8=7,5 dias. Mais trabalhadores reduzem o prazo, mantidas quantidade de serviço e produtividade individual."
+    },
+    {
+      "subtopicId": "MAT-07-003",
+      "front": "Como resolver uma regra de três composta? Se 4 máquinas fazem 240 peças em 6 horas, quantas farão 6 máquinas em 8 horas, com igual produtividade?",
+      "back": "A produção é diretamente proporcional ao número de máquinas e ao tempo: 240×(6/4)×(8/6)=480 peças. Antes de multiplicar, defina quais grandezas agem diretamente e quais inversamente."
+    },
+    {
+      "subtopicId": "MAT-07-004",
+      "front": "Uma planta usa escala 1:250. Que distância real representa um segmento de 8 cm, e por que as unidades devem ser conferidas?",
+      "back": "A escala 1:250 significa 1 cm no desenho para 250 cm reais. Assim, 8×250=2.000 cm=20 m. É necessário trabalhar inicialmente com as mesmas unidades e converter ao final."
+    },
+    {
+      "subtopicId": "MAT-07-005",
+      "front": "Como calcular velocidade e produtividade médias? Se um veículo percorre 180 km em 3 horas, qual é a velocidade média?",
+      "back": "Velocidade média é distância total dividida pelo tempo total: 180÷3=60 km/h. Analogamente, produtividade média é produção total dividida pelo tempo total. Uma média não afirma que a taxa foi constante em cada instante."
+    }
+  ],
+  "MAT-08": [
+    {
+      "subtopicId": "MAT-08-001",
+      "front": "O que representam 15% e 0,15? Como calcular 15% de 240?",
+      "back": "Porcentagem é razão por cem: 15%=15/100=0,15. Então 15% de 240 é 0,15×240=36. Não confunda porcentagem com pontos percentuais."
+    },
+    {
+      "subtopicId": "MAT-08-002",
+      "front": "Se 36 representa 12% de um total, como descobrir esse total?",
+      "back": "Escreva 0,12×T=36. Logo T=36÷0,12=300. Para recuperar o todo a partir da parte, divida a parte pela taxa decimal, em vez de multiplicar."
+    },
+    {
+      "subtopicId": "MAT-08-003",
+      "front": "Qual fator multiplicativo usar para um aumento de 20% e um desconto de 20%? Um produto de R$ 150 sofre desconto de 20%: qual o preço?",
+      "back": "O fator de aumento é 1,20; o de desconto é 0,80. Preço final: 150×0,80=R$ 120. Um aumento de 20% e um desconto de 20% não se anulam, pois incidem sobre bases distintas."
+    },
+    {
+      "subtopicId": "MAT-08-004",
+      "front": "Um preço aumenta 10% e depois diminui 10%. Ele retorna ao inicial?",
+      "back": "Não. Os fatores se multiplicam: 1,10×0,90=0,99. O preço final corresponde a 99% do inicial, isto é, 1% de redução. Somar algebricamente taxas sucessivas não é válido em geral."
+    },
+    {
+      "subtopicId": "MAT-08-005",
+      "front": "Qual a diferença entre margem de lucro e acréscimo sobre o custo? Se o custo é R$ 80 e a venda R$ 100, quais são as duas taxas?",
+      "back": "Lucro: 100−80=R$ 20. Acréscimo sobre custo: 20/80=25%; margem sobre receita: 20/100=20%. As taxas diferem porque os denominadores, custo e receita, não são iguais."
+    }
   ]
 });

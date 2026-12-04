@@ -3479,5 +3479,1167 @@ export const MAT_QUESTIONS = Object.freeze([
     "challenge": "Quanto recebe a equipe intermediária e qual é a soma das três parcelas?",
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
+  },
+
+  {
+    "id": "Q-MAT-07-001-01",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-001",
+    "topic": "MAT-07-001 — Quando uma regra de três é direta? Se 6 unidades iguais custam R$ 45, qual o custo de 10 unidades?",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Mantido o mesmo preço unitário, se cinco cadernos custam R$ 40, oito cadernos custam R$ 64.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correto. Cada caderno custa 40÷5=R$ 8; oito custam 8×8=R$ 64. O valor cresce na mesma razão da quantidade.",
+      "Incorreto. Cada caderno custa 40÷5=R$ 8; oito custam 8×8=R$ 64. O valor cresce na mesma razão da quantidade."
+    ],
+    "explanation": "Cada caderno custa 40÷5=R$ 8; oito custam 8×8=R$ 64. O valor cresce na mesma razão da quantidade.",
+    "concept": "Direta: y=kx, com k constante; portanto y1/x1=y2/x2 quando x1 e x2 são diferentes de zero.",
+    "trap": "Confundir preço total com preço unitário.",
+    "examTip": "Use a taxa unitária como conferência; em regra direta, dobrar uma grandeza dobra a outra.",
+    "newExample": "Uma copiadora cobra R$ 18 por 60 impressões, sem taxa fixa. Para 150 impressões: x/18=150/60=2,5; x=R$ 45. Confira: 18/60=0,30 real por impressão e 150×0,30=45.",
+    "challenge": "Quanto custariam treze cadernos na mesma condição?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-001-02",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-001",
+    "topic": "MAT-07-001 — Quando uma regra de três é direta? Se 6 unidades iguais custam R$ 45, qual o custo de 10 unidades?",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Sete canetas idênticas custam R$ 31,50. Quanto custam doze canetas, sem desconto por quantidade?",
+    "options": [
+      "R$ 54,00",
+      "R$ 49,00",
+      "R$ 58,50",
+      "R$ 37,80"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Uma caneta custa 31,50÷7=R$ 4,50; doze custam 12×4,50=R$ 54,00.",
+      "Incorreta: Calcula quantidade por valor unitário incorreto.",
+      "Incorreta: Acrescenta o preço de seis canetas ao valor inicial, em vez de cinco.",
+      "Incorreta: Aplica um fator de 1,2, embora a razão de quantidades seja 12/7."
+    ],
+    "explanation": "Uma caneta custa 31,50÷7=R$ 4,50; doze custam 12×4,50=R$ 54,00.",
+    "concept": "Direta: y=kx, com k constante; portanto y1/x1=y2/x2 quando x1 e x2 são diferentes de zero.",
+    "trap": "Confundir variação absoluta de cinco unidades com variação percentual.",
+    "examTip": "Use a taxa unitária como conferência; em regra direta, dobrar uma grandeza dobra a outra.",
+    "newExample": "Uma copiadora cobra R$ 18 por 60 impressões, sem taxa fixa. Para 150 impressões: x/18=150/60=2,5; x=R$ 45. Confira: 18/60=0,30 real por impressão e 150×0,30=45.",
+    "challenge": "Qual seria o custo de quinze canetas?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-001-03",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-001",
+    "topic": "MAT-07-001 — Quando uma regra de três é direta? Se 6 unidades iguais custam R$ 45, qual o custo de 10 unidades?",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma papelaria vende papel especial por massa, com preço fixo por quilograma. Se 3,5 kg custam R$ 43,75, qual o custo de 5,2 kg do mesmo papel?",
+    "options": [
+      "R$ 70,00",
+      "R$ 60,00",
+      "R$ 65,00",
+      "R$ 62,50"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Superestima o preço por quilograma.",
+      "Incorreta: Subestima o preço por quilograma e a quantidade.",
+      "Correta: O preço unitário é 43,75÷3,5=R$ 12,50/kg. Multiplique por 5,2: R$ 65,00.",
+      "Incorreta: Equivale ao custo de 5 kg, não 5,2 kg."
+    ],
+    "explanation": "O preço unitário é 43,75÷3,5=R$ 12,50/kg. Multiplique por 5,2: R$ 65,00.",
+    "concept": "Direta: y=kx, com k constante; portanto y1/x1=y2/x2 quando x1 e x2 são diferentes de zero.",
+    "trap": "O decimal 5,2 representa 5,2 kg, não 5 kg e 20 g.",
+    "examTip": "Use a taxa unitária como conferência; em regra direta, dobrar uma grandeza dobra a outra.",
+    "newExample": "Uma copiadora cobra R$ 18 por 60 impressões, sem taxa fixa. Para 150 impressões: x/18=150/60=2,5; x=R$ 45. Confira: 18/60=0,30 real por impressão e 150×0,30=45.",
+    "challenge": "Quanto custariam 0,8 kg com o mesmo preço unitário?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-001-04",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-001",
+    "topic": "MAT-07-001 — Quando uma regra de três é direta? Se 6 unidades iguais custam R$ 45, qual o custo de 10 unidades?",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue as afirmações: I. Se 4 pastas custam R$ 28, então 6 pastas custam R$ 42 ao mesmo preço unitário. II. A tarifa T(n)=10+2n é diretamente proporcional ao número n de cópias. III. Se 5 kg custam R$ 15, então 8 kg custam R$ 24 ao mesmo preço/kg. Qual é a sequência V/F?",
+    "options": [
+      "V, F, V",
+      "V, V, F",
+      "F, V, V",
+      "V, F, F"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: I é verdadeira (R$ 7 por pasta); II é falsa porque a taxa fixa 10 impede a razão T(n)/n constante; III é verdadeira (R$ 3/kg).",
+      "Incorreta: II é falsa e III é verdadeira.",
+      "Incorreta: I é verdadeira e II é falsa.",
+      "Incorreta: III é verdadeira, pois 8×3=24."
+    ],
+    "explanation": "I é verdadeira (R$ 7 por pasta); II é falsa porque a taxa fixa 10 impede a razão T(n)/n constante; III é verdadeira (R$ 3/kg).",
+    "concept": "Direta: y=kx, com k constante; portanto y1/x1=y2/x2 quando x1 e x2 são diferentes de zero.",
+    "trap": "Toda função crescente não é necessariamente proporcional: taxa fixa muda a razão.",
+    "examTip": "Use a taxa unitária como conferência; em regra direta, dobrar uma grandeza dobra a outra.",
+    "newExample": "Uma copiadora cobra R$ 18 por 60 impressões, sem taxa fixa. Para 150 impressões: x/18=150/60=2,5; x=R$ 45. Confira: 18/60=0,30 real por impressão e 150×0,30=45.",
+    "challenge": "Qual seria T(10) e T(20)? Por que seus valores não estão na razão 1:2?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-002-01",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-002",
+    "topic": "MAT-07-002 — Como reconhecer a regra de três inversa? Cinco pessoas realizam um serviço fixo em 12 dias. Quanto levam 8 pessoas com igual produtividade?",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Para executar o mesmo trabalho, doze servidores com igual produtividade levam o dobro do prazo de seis servidores.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreto. O produto servidores×tempo é constante: 6t=12(t/2). A afirmação pressupõe jornada e produtividade individual iguais.",
+      "Correto. O produto servidores×tempo é constante: 6t=12(t/2). A afirmação pressupõe jornada e produtividade individual iguais."
+    ],
+    "explanation": "O produto servidores×tempo é constante: 6t=12(t/2). A afirmação pressupõe jornada e produtividade individual iguais.",
+    "concept": "Inversa: x×y=k (produto constante), mantido o trabalho ou a distância e a produtividade.",
+    "trap": "Usar proporção direta para número de servidores e prazo.",
+    "examTip": "Antes de calcular, preveja o sentido do resultado: mais trabalhadores para a mesma tarefa devem significar menos tempo.",
+    "newExample": "Quatro máquinas idênticas completam um lote em 18 horas. Seis máquinas iguais completam o mesmo lote em t horas: 4×18=6t, portanto t=12 horas.",
+    "challenge": "Se seis servidores levam 14 dias, quantos dias levam doze servidores?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-002-02",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-002",
+    "topic": "MAT-07-002 — Como reconhecer a regra de três inversa? Cinco pessoas realizam um serviço fixo em 12 dias. Quanto levam 8 pessoas com igual produtividade?",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Oito torneiras de mesma vazão enchem um reservatório em 6 horas. Quanto tempo levam doze torneiras iguais, simultaneamente?",
+    "options": [
+      "3 horas",
+      "4 horas",
+      "9 horas",
+      "6 horas"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Reduz o tempo mais do que a proporção efetiva.",
+      "Correta: O trabalho total equivale a 8×6=48 torneira-horas. Com 12 torneiras, t=48/12=4 horas.",
+      "Incorreta: É o resultado indevido da proporção direta.",
+      "Incorreta: Desconsidera o aumento do número de torneiras."
+    ],
+    "explanation": "O trabalho total equivale a 8×6=48 torneira-horas. Com 12 torneiras, t=48/12=4 horas.",
+    "concept": "Inversa: x×y=k (produto constante), mantido o trabalho ou a distância e a produtividade.",
+    "trap": "Mais vazão total implica menos tempo, não mais.",
+    "examTip": "Antes de calcular, preveja o sentido do resultado: mais trabalhadores para a mesma tarefa devem significar menos tempo.",
+    "newExample": "Quatro máquinas idênticas completam um lote em 18 horas. Seis máquinas iguais completam o mesmo lote em t horas: 4×18=6t, portanto t=12 horas.",
+    "challenge": "Quanto tempo levariam seis torneiras iguais?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-002-03",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-002",
+    "topic": "MAT-07-002 — Como reconhecer a regra de três inversa? Cinco pessoas realizam um serviço fixo em 12 dias. Quanto levam 8 pessoas com igual produtividade?",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Doze servidores, trabalhando 6 horas diárias, concluem um lote em 15 dias. Dez servidores de mesma produtividade passarão a trabalhar 9 horas diárias. Em quantos dias terminarão o mesmo lote?",
+    "options": [
+      "18 dias",
+      "10 dias",
+      "15 dias",
+      "12 dias"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: Ignora parte do aumento da jornada e aplica relação direta indevida.",
+      "Incorreta: Exagera a redução do tempo.",
+      "Incorreta: Mantém o prazo sem levar em conta pessoas e jornada.",
+      "Correta: O esforço total é 12×6×15=1.080 servidor-horas. Com 10 servidores durante 9 horas por dia: 1.080/(10×9)=12 dias."
+    ],
+    "explanation": "O esforço total é 12×6×15=1.080 servidor-horas. Com 10 servidores durante 9 horas por dia: 1.080/(10×9)=12 dias.",
+    "concept": "Inversa: x×y=k (produto constante), mantido o trabalho ou a distância e a produtividade.",
+    "trap": "Número de servidores e horas por dia afetam conjuntamente o prazo.",
+    "examTip": "Antes de calcular, preveja o sentido do resultado: mais trabalhadores para a mesma tarefa devem significar menos tempo.",
+    "newExample": "Quatro máquinas idênticas completam um lote em 18 horas. Seis máquinas iguais completam o mesmo lote em t horas: 4×18=6t, portanto t=12 horas.",
+    "challenge": "Como muda o prazo se a jornada da nova equipe for 6 horas?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-002-04",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-002",
+    "topic": "MAT-07-002 — Como reconhecer a regra de três inversa? Cinco pessoas realizam um serviço fixo em 12 dias. Quanto levam 8 pessoas com igual produtividade?",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Analise: I. Dobrando máquinas idênticas, o tempo de um mesmo lote cai à metade. II. Dobrando a quantidade do lote e mantendo máquinas, o tempo cai à metade. III. Se a produtividade das máquinas for diferente, não se pode aplicar a proporcionalidade inversa sem ajuste. Assinale a alternativa correta.",
+    "options": [
+      "I, II e III",
+      "Somente I e III",
+      "Somente I e II",
+      "Somente II e III"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Inclui II, que é falsa.",
+      "Correta: I é verdadeira sob rendimento constante; II é falsa, pois trabalho dobrado exige tempo dobrado; III é verdadeira porque o modelo requer rendimentos iguais.",
+      "Incorreta: Inclui II, que inverte incorretamente trabalho e prazo.",
+      "Incorreta: Exclui I, verdadeira, e mantém II, falsa."
+    ],
+    "explanation": "I é verdadeira sob rendimento constante; II é falsa, pois trabalho dobrado exige tempo dobrado; III é verdadeira porque o modelo requer rendimentos iguais.",
+    "concept": "Inversa: x×y=k (produto constante), mantido o trabalho ou a distância e a produtividade.",
+    "trap": "Fixar claramente qual grandeza — trabalho, pessoas, máquinas ou tempo — se mantém constante.",
+    "examTip": "Antes de calcular, preveja o sentido do resultado: mais trabalhadores para a mesma tarefa devem significar menos tempo.",
+    "newExample": "Quatro máquinas idênticas completam um lote em 18 horas. Seis máquinas iguais completam o mesmo lote em t horas: 4×18=6t, portanto t=12 horas.",
+    "challenge": "Quatro máquinas levam 18h. Quanto levam oito máquinas para produzir o dobro de peças?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-003-01",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-003",
+    "topic": "MAT-07-003 — Como resolver uma regra de três composta? Se 4 máquinas fazem 240 peças em 6 horas, quantas farão 6 máquinas em 8 horas, com igual produtividade?",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Quatro máquinas idênticas fabricam 200 peças em 5 horas. Nas mesmas condições, oito máquinas fabricarão 400 peças no mesmo prazo.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correto. A produção é diretamente proporcional ao número de máquinas e ao tempo. Dobrar máquinas mantendo 5 horas dobra as 200 peças para 400.",
+      "Incorreto. A produção é diretamente proporcional ao número de máquinas e ao tempo. Dobrar máquinas mantendo 5 horas dobra as 200 peças para 400."
+    ],
+    "explanation": "A produção é diretamente proporcional ao número de máquinas e ao tempo. Dobrar máquinas mantendo 5 horas dobra as 200 peças para 400.",
+    "concept": "Isole a incógnita e ajuste por fatores diretos ou inversos, mantendo constantes as demais condições.",
+    "trap": "Confundir o efeito de dobrar máquinas com o de dobrar tempo.",
+    "examTip": "Classifique cada coluna comparando-a à incógnita: direta mantém a razão; inversa inverte-a.",
+    "newExample": "Se 6 trabalhadores preparam 240 kits em 5 horas, quanto tempo 8 trabalhadores precisam para 384 kits? t=5×(384/240)×(6/8)=6 horas.",
+    "challenge": "Quantas peças farão oito máquinas em 10 horas?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-003-02",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-003",
+    "topic": "MAT-07-003 — Como resolver uma regra de três composta? Se 4 máquinas fazem 240 peças em 6 horas, quantas farão 6 máquinas em 8 horas, com igual produtividade?",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Três equipes idênticas processam 120 documentos em 4 horas. Quantos documentos serão processados por cinco equipes, em 6 horas, com igual rendimento?",
+    "options": [
+      "200 documentos",
+      "360 documentos",
+      "300 documentos",
+      "240 documentos"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Considera só o aumento do número de equipes.",
+      "Incorreta: Exagera um dos fatores de escala.",
+      "Correta: Multiplique a produção pelos fatores relativos: 120×(5/3)×(6/4)=300 documentos.",
+      "Incorreta: Considera só o aumento de horas e ignora parte da equipe."
+    ],
+    "explanation": "Multiplique a produção pelos fatores relativos: 120×(5/3)×(6/4)=300 documentos.",
+    "concept": "Isole a incógnita e ajuste por fatores diretos ou inversos, mantendo constantes as demais condições.",
+    "trap": "Na regra composta, todas as variáveis pertinentes devem entrar na equação.",
+    "examTip": "Classifique cada coluna comparando-a à incógnita: direta mantém a razão; inversa inverte-a.",
+    "newExample": "Se 6 trabalhadores preparam 240 kits em 5 horas, quanto tempo 8 trabalhadores precisam para 384 kits? t=5×(384/240)×(6/8)=6 horas.",
+    "challenge": "Quantos documentos produziriam as cinco equipes em 8 horas?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-003-03",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-003",
+    "topic": "MAT-07-003 — Como resolver uma regra de três composta? Se 4 máquinas fazem 240 peças em 6 horas, quantas farão 6 máquinas em 8 horas, com igual produtividade?",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Seis impressoras iguais imprimem 720 páginas em 3 horas. Quantas horas quatro dessas impressoras precisam para imprimir 960 páginas?",
+    "options": [
+      "6 horas",
+      "4 horas",
+      "8 horas",
+      "9 horas"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Para mais páginas, o prazo cresce na razão 960/720=4/3. Para menos impressoras, cresce por 6/4=3/2: t=3×(4/3)×(3/2)=6 horas.",
+      "Incorreta: Desconsidera a redução da quantidade de impressoras.",
+      "Incorreta: Superestima o efeito da redução de impressoras.",
+      "Incorreta: Aplica relações diretas em todas as colunas."
+    ],
+    "explanation": "Para mais páginas, o prazo cresce na razão 960/720=4/3. Para menos impressoras, cresce por 6/4=3/2: t=3×(4/3)×(3/2)=6 horas.",
+    "concept": "Isole a incógnita e ajuste por fatores diretos ou inversos, mantendo constantes as demais condições.",
+    "trap": "Para a incógnita tempo, quantidade de páginas é direta; número de impressoras é inversa.",
+    "examTip": "Classifique cada coluna comparando-a à incógnita: direta mantém a razão; inversa inverte-a.",
+    "newExample": "Se 6 trabalhadores preparam 240 kits em 5 horas, quanto tempo 8 trabalhadores precisam para 384 kits? t=5×(384/240)×(6/8)=6 horas.",
+    "challenge": "Quanto tempo para 480 páginas com as mesmas quatro impressoras?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-003-04",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-003",
+    "topic": "MAT-07-003 — Como resolver uma regra de três composta? Se 4 máquinas fazem 240 peças em 6 horas, quantas farão 6 máquinas em 8 horas, com igual produtividade?",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Considere rendimento constante. I. Dobrar trabalhadores dobra a produção no mesmo tempo. II. Dobrar o serviço e os trabalhadores simultaneamente mantém o prazo. III. Dobrar o tempo com a mesma equipe mantém a quantidade produzida. Indique a sequência V/F.",
+    "options": [
+      "F, V, F",
+      "V, V, V",
+      "V, V, F",
+      "V, F, V"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: I é verdadeira: dobrar trabalhadores dobra produção.",
+      "Incorreta: III é falsa: tempo e produção são diretamente proporcionais.",
+      "Correta: I e II são verdadeiras, pois produção = taxa×trabalhadores×tempo; III é falsa: com trabalho contínuo e taxa constante, dobrar o tempo dobra a produção.",
+      "Incorreta: II é verdadeira e III é falsa."
+    ],
+    "explanation": "I e II são verdadeiras, pois produção = taxa×trabalhadores×tempo; III é falsa: com trabalho contínuo e taxa constante, dobrar o tempo dobra a produção.",
+    "concept": "Isole a incógnita e ajuste por fatores diretos ou inversos, mantendo constantes as demais condições.",
+    "trap": "Identificar se a produção é a incógnita ou se o serviço fixo é a condição.",
+    "examTip": "Classifique cada coluna comparando-a à incógnita: direta mantém a razão; inversa inverte-a.",
+    "newExample": "Se 6 trabalhadores preparam 240 kits em 5 horas, quanto tempo 8 trabalhadores precisam para 384 kits? t=5×(384/240)×(6/8)=6 horas.",
+    "challenge": "Três equipes produzem 180 peças em 5 h; seis equipes em 10 h produzem quantas?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-004-01",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-004",
+    "topic": "MAT-07-004 — Uma planta usa escala 1:250. Que distância real representa um segmento de 8 cm, e por que as unidades devem ser conferidas?",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Em mapa de escala 1:100.000, um segmento de 2 cm representa 200 km na realidade.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreto. 2 cm×100.000=200.000 cm; como 100.000 cm=1 km, a distância real é 2 km.",
+      "Correto. 2 cm×100.000=200.000 cm; como 100.000 cm=1 km, a distância real é 2 km."
+    ],
+    "explanation": "2 cm×100.000=200.000 cm; como 100.000 cm=1 km, a distância real é 2 km.",
+    "concept": "Escala numérica 1:n = medida no desenho/medida real, expressas na mesma unidade.",
+    "trap": "Esquecer que o denominador da escala representa a mesma unidade do desenho.",
+    "examTip": "Escreva primeiro “1 cm representa n cm”, converta as unidades e só depois calcule.",
+    "newExample": "Em uma planta 1:125, uma sala mede 6,4 cm de comprimento: 6,4×125=800 cm=8 m reais. Se a medida real é 5 m, no papel são 500÷125=4 cm.",
+    "challenge": "Qual a distância real de 3,5 cm nessa escala?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-004-02",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-004",
+    "topic": "MAT-07-004 — Uma planta usa escala 1:250. Que distância real representa um segmento de 8 cm, e por que as unidades devem ser conferidas?",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Uma planta está na escala 1:75. Quanto representa, na realidade, um segmento de 12 cm?",
+    "options": [
+      "0,9 metro",
+      "90 metros",
+      "16 metros",
+      "9 metros"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: Divide por 1.000 em vez de 100 na conversão.",
+      "Incorreta: Converte centímetros para metros com fator incorreto.",
+      "Incorreta: Aplica a razão 12/75 em vez de multiplicar.",
+      "Correta: 12×75=900 cm=9 m. É necessário converter centímetros para metros dividindo por 100."
+    ],
+    "explanation": "12×75=900 cm=9 m. É necessário converter centímetros para metros dividindo por 100.",
+    "concept": "Escala numérica 1:n = medida no desenho/medida real, expressas na mesma unidade.",
+    "trap": "Escala é relação entre comprimentos na mesma unidade.",
+    "examTip": "Escreva primeiro “1 cm representa n cm”, converta as unidades e só depois calcule.",
+    "newExample": "Em uma planta 1:125, uma sala mede 6,4 cm de comprimento: 6,4×125=800 cm=8 m reais. Se a medida real é 5 m, no papel são 500÷125=4 cm.",
+    "challenge": "Qual comprimento no desenho corresponde a 3 metros reais nessa escala?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-004-03",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-004",
+    "topic": "MAT-07-004 — Uma planta usa escala 1:250. Que distância real representa um segmento de 8 cm, e por que as unidades devem ser conferidas?",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma sala retangular aparece em planta de escala 1:250 como um retângulo de 4 cm por 6 cm. Qual é a área real da sala, em metros quadrados?",
+    "options": [
+      "24 m²",
+      "150 m²",
+      "60 m²",
+      "1.500 m²"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Usa diretamente a área 4×6 do desenho, ignorando a escala.",
+      "Correta: Cada centímetro representa 2,5 metros. As medidas reais são 10 m e 15 m, portanto área=10×15=150 m².",
+      "Incorreta: Aplica incorretamente a escala apenas a um dos lados.",
+      "Incorreta: Introduz fator de dez indevido na área."
+    ],
+    "explanation": "Cada centímetro representa 2,5 metros. As medidas reais são 10 m e 15 m, portanto área=10×15=150 m².",
+    "concept": "Escala numérica 1:n = medida no desenho/medida real, expressas na mesma unidade.",
+    "trap": "A escala é linear; áreas exigem converter ambas as dimensões.",
+    "examTip": "Escreva primeiro “1 cm representa n cm”, converta as unidades e só depois calcule.",
+    "newExample": "Em uma planta 1:125, uma sala mede 6,4 cm de comprimento: 6,4×125=800 cm=8 m reais. Se a medida real é 5 m, no papel são 500÷125=4 cm.",
+    "challenge": "Qual o perímetro real dessa sala?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-004-04",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-004",
+    "topic": "MAT-07-004 — Uma planta usa escala 1:250. Que distância real representa um segmento de 8 cm, e por que as unidades devem ser conferidas?",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe as situações a seus comprimentos reais: 1. 2 cm em 1:50; 2. 3 cm em 1:200; 3. 5 cm em 1:10.000. Coluna de resultados: (a) 500 m; (b) 1 m; (c) 6 m. Qual associação é correta?",
+    "options": [
+      "1-a, 2-b, 3-c",
+      "1-c, 2-a, 3-b",
+      "1-b, 2-a, 3-c",
+      "1-b, 2-c, 3-a"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: Confunde grandezas de escalas muito diferentes.",
+      "Incorreta: Atribui 6 m ao primeiro mapa, embora 2×50=100 cm.",
+      "Incorreta: Inverte as correspondências 2 e 3.",
+      "Correta: 1: 2×50=100 cm=1m (b). 2: 3×200=600 cm=6m (c). 3: 5×10.000=50.000 cm=500m (a)."
+    ],
+    "explanation": "1: 2×50=100 cm=1m (b). 2: 3×200=600 cm=6m (c). 3: 5×10.000=50.000 cm=500m (a).",
+    "concept": "Escala numérica 1:n = medida no desenho/medida real, expressas na mesma unidade.",
+    "trap": "Sempre converter para centímetros antes de associar.",
+    "examTip": "Escreva primeiro “1 cm representa n cm”, converta as unidades e só depois calcule.",
+    "newExample": "Em uma planta 1:125, uma sala mede 6,4 cm de comprimento: 6,4×125=800 cm=8 m reais. Se a medida real é 5 m, no papel são 500÷125=4 cm.",
+    "challenge": "No terceiro mapa, quantos centímetros representam 1 km?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-005-01",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-005",
+    "topic": "MAT-07-005 — Como calcular velocidade e produtividade médias? Se um veículo percorre 180 km em 3 horas, qual é a velocidade média?",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Um veículo percorre 150 km em 2 horas e 30 minutos. Sua velocidade média é 60 km/h.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correto. Duas horas e meia são 2,5 h. Portanto 150÷2,5=60 km/h, usando distância total e tempo total.",
+      "Incorreto. Duas horas e meia são 2,5 h. Portanto 150÷2,5=60 km/h, usando distância total e tempo total."
+    ],
+    "explanation": "Duas horas e meia são 2,5 h. Portanto 150÷2,5=60 km/h, usando distância total e tempo total.",
+    "concept": "Velocidade média = distância total/tempo total; produtividade = unidades produzidas/tempo; consumo = quantidade consumida/distância, conforme a unidade.",
+    "trap": "Interpretar 2h30 como 2,30 horas.",
+    "examTip": "Converter minutos em fração de hora é essencial; velocidade média pondera tempo, não trechos automaticamente.",
+    "newExample": "Um ônibus percorre 80 km em 1 hora e mais 120 km em 2 horas. Distância total 200 km, tempo total 3 horas: velocidade média=200/3≈66,67 km/h, não 70 km/h por média simples das velocidades.",
+    "challenge": "Qual distância seria percorrida em 45 minutos a 60 km/h?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-005-02",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-005",
+    "topic": "MAT-07-005 — Como calcular velocidade e produtividade médias? Se um veículo percorre 180 km em 3 horas, qual é a velocidade média?",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Uma equipe registra 900 protocolos em 6 horas, com ritmo médio constante. Sua produtividade é de ____ protocolos por hora; em 2 horas registrará ____.",
+    "options": [
+      "150 e 300",
+      "180 e 360",
+      "150 e 450",
+      "135 e 270"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: A taxa é 900/6=150 protocolos/hora; em duas horas, 150×2=300 protocolos.",
+      "Incorreta: Divide por 5 horas, embora o enunciado informe 6.",
+      "Incorreta: Mantém a taxa correta, mas multiplica por 3 horas.",
+      "Incorreta: Subestima a produção/hora ao dividir inadequadamente."
+    ],
+    "explanation": "A taxa é 900/6=150 protocolos/hora; em duas horas, 150×2=300 protocolos.",
+    "concept": "Velocidade média = distância total/tempo total; produtividade = unidades produzidas/tempo; consumo = quantidade consumida/distância, conforme a unidade.",
+    "trap": "Uma taxa por hora deve ser multiplicada pelo número correto de horas.",
+    "examTip": "Converter minutos em fração de hora é essencial; velocidade média pondera tempo, não trechos automaticamente.",
+    "newExample": "Um ônibus percorre 80 km em 1 hora e mais 120 km em 2 horas. Distância total 200 km, tempo total 3 horas: velocidade média=200/3≈66,67 km/h, não 70 km/h por média simples das velocidades.",
+    "challenge": "Quanto tempo seriam necessárias para 1.200 protocolos?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-005-03",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-005",
+    "topic": "MAT-07-005 — Como calcular velocidade e produtividade médias? Se um veículo percorre 180 km em 3 horas, qual é a velocidade média?",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Um motorista faz a ida de 120 km a 60 km/h e retorna pelo mesmo trajeto de 120 km a 40 km/h. Qual é a velocidade média do percurso completo, sem paradas?",
+    "options": [
+      "52 km/h",
+      "60 km/h",
+      "48 km/h",
+      "50 km/h"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Utiliza ponderação incorreta dos tempos.",
+      "Incorreta: Considera apenas a velocidade de ida.",
+      "Correta: Ida: 120/60=2 h. Volta: 120/40=3 h. Total: 240 km/5 h=48 km/h.",
+      "Incorreta: Calcula média simples das velocidades 60 e 40, inválida para tempos distintos."
+    ],
+    "explanation": "Ida: 120/60=2 h. Volta: 120/40=3 h. Total: 240 km/5 h=48 km/h.",
+    "concept": "Velocidade média = distância total/tempo total; produtividade = unidades produzidas/tempo; consumo = quantidade consumida/distância, conforme a unidade.",
+    "trap": "Velocidade média é distância total dividida por tempo total.",
+    "examTip": "Converter minutos em fração de hora é essencial; velocidade média pondera tempo, não trechos automaticamente.",
+    "newExample": "Um ônibus percorre 80 km em 1 hora e mais 120 km em 2 horas. Distância total 200 km, tempo total 3 horas: velocidade média=200/3≈66,67 km/h, não 70 km/h por média simples das velocidades.",
+    "challenge": "Qual seria a velocidade média se os 120 km de volta fossem percorridos a 80 km/h?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-07-005-04",
+    "moduleId": "MAT-07",
+    "subtopicId": "MAT-07-005",
+    "topic": "MAT-07-005 — Como calcular velocidade e produtividade médias? Se um veículo percorre 180 km em 3 horas, qual é a velocidade média?",
+    "type": "classica",
+    "difficulty": "dificil",
+    "stem": "Um automóvel consome 8 litros de combustível a cada 100 km. Partindo com 35 litros no tanque, quanto restará após percorrer 375 km com o mesmo consumo médio?",
+    "options": [
+      "5 litros",
+      "3 litros",
+      "8 litros",
+      "10 litros"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O consumo total é 8×(375/100)=30 L. Restam 35−30=5 L.",
+      "Incorreta: Superestima o consumo total em 2 L.",
+      "Incorreta: Subestima a distância percorrida na conversão por 100 km.",
+      "Incorreta: Calcula o gasto de 25 L, quando o correto é 30 L."
+    ],
+    "explanation": "O consumo total é 8×(375/100)=30 L. Restam 35−30=5 L.",
+    "concept": "Velocidade média = distância total/tempo total; produtividade = unidades produzidas/tempo; consumo = quantidade consumida/distância, conforme a unidade.",
+    "trap": "Consumo L/100 km é distinto de autonomia em km/L.",
+    "examTip": "Converter minutos em fração de hora é essencial; velocidade média pondera tempo, não trechos automaticamente.",
+    "newExample": "Um ônibus percorre 80 km em 1 hora e mais 120 km em 2 horas. Distância total 200 km, tempo total 3 horas: velocidade média=200/3≈66,67 km/h, não 70 km/h por média simples das velocidades.",
+    "challenge": "Quantos quilômetros o veículo pode percorrer com os 5 litros restantes?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-001-01",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-001",
+    "topic": "MAT-08-001 — O que representam 15% e 0,15? Como calcular 15% de 240?",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "A porcentagem 12,5% é equivalente à fração 1/8.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correto. 12,5%=12,5/100=0,125; por outro lado 1/8=0,125. Portanto são equivalentes.",
+      "Incorreto. 12,5%=12,5/100=0,125; por outro lado 1/8=0,125. Portanto são equivalentes."
+    ],
+    "explanation": "12,5%=12,5/100=0,125; por outro lado 1/8=0,125. Portanto são equivalentes.",
+    "concept": "p% = p/100; parte percentual = taxa decimal × base.",
+    "trap": "Ler 12,5% como 12,5 unidades em vez de 12,5 centésimos.",
+    "examTip": "Em porcentagens, escreva sempre a base: “12% de quê?”.",
+    "newExample": "Se 18% dos 250 formulários precisam de conferência, 0,18×250=45 formulários. O restante é 82% de 250=205.",
+    "challenge": "Qual fração irredutível corresponde a 37,5%?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-001-02",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-001",
+    "topic": "MAT-08-001 — O que representam 15% e 0,15? Como calcular 15% de 240?",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Qual é o valor de 7,5% de 320?",
+    "options": [
+      "240",
+      "24",
+      "32",
+      "2,4"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Toma 75% de 320 em vez de 7,5%.",
+      "Correta: 7,5/100=0,075. Multiplique 320×0,075=24.",
+      "Incorreta: Calcula 10%, e não 7,5%.",
+      "Incorreta: Erra uma casa decimal ao converter o percentual."
+    ],
+    "explanation": "7,5/100=0,075. Multiplique 320×0,075=24.",
+    "concept": "p% = p/100; parte percentual = taxa decimal × base.",
+    "trap": "Converter 7,5% corretamente: 0,075, e não 0,75.",
+    "examTip": "Em porcentagens, escreva sempre a base: “12% de quê?”.",
+    "newExample": "Se 18% dos 250 formulários precisam de conferência, 0,18×250=45 formulários. O restante é 82% de 250=205.",
+    "challenge": "Quantos correspondem a 2,5% de 320?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-001-03",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-001",
+    "topic": "MAT-08-001 — O que representam 15% e 0,15? Como calcular 15% de 240?",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue: I. 0,4 equivale a 40%. II. 120% de 50 é igual a 60. III. 30% de 80 é igual a 30. Qual a sequência V/F?",
+    "options": [
+      "V, F, V",
+      "F, V, V",
+      "V, V, V",
+      "V, V, F"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: II é verdadeira e III é falsa.",
+      "Incorreta: I é verdadeira, portanto não começa por F.",
+      "Incorreta: III é falsa: 30% de 80 são 24.",
+      "Correta: I: 0,4×100=40%; II: 1,2×50=60; III: 0,3×80=24, e não 30."
+    ],
+    "explanation": "I: 0,4×100=40%; II: 1,2×50=60; III: 0,3×80=24, e não 30.",
+    "concept": "p% = p/100; parte percentual = taxa decimal × base.",
+    "trap": "Usar 30 como resultado porque a taxa é 30%.",
+    "examTip": "Em porcentagens, escreva sempre a base: “12% de quê?”.",
+    "newExample": "Se 18% dos 250 formulários precisam de conferência, 0,18×250=45 formulários. O restante é 82% de 250=205.",
+    "challenge": "Quanto é 130% de 80?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-001-04",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-001",
+    "topic": "MAT-08-001 — O que representam 15% e 0,15? Como calcular 15% de 240?",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "A taxa de aprovação de um setor passou de 40% para 50%. Qual foi o crescimento RELATIVO da taxa, tomando como base o percentual inicial?",
+    "options": [
+      "50%",
+      "25%",
+      "10%",
+      "20%"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Toma o percentual final como aumento.",
+      "Correta: A variação em pontos percentuais é 50−40=10 p.p. O crescimento relativo é 10/40=0,25=25%.",
+      "Incorreta: Corresponde aos pontos percentuais, não à variação relativa.",
+      "Incorreta: Divide a diferença por 50, base final indevida."
+    ],
+    "explanation": "A variação em pontos percentuais é 50−40=10 p.p. O crescimento relativo é 10/40=0,25=25%.",
+    "concept": "p% = p/100; parte percentual = taxa decimal × base.",
+    "trap": "Distinguir aumento de pontos percentuais de crescimento percentual da taxa inicial.",
+    "examTip": "Em porcentagens, escreva sempre a base: “12% de quê?”.",
+    "newExample": "Se 18% dos 250 formulários precisam de conferência, 0,18×250=45 formulários. O restante é 82% de 250=205.",
+    "challenge": "Se a taxa depois caiu de 50% para 45%, qual foi a queda relativa nessa etapa?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-002-01",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-002",
+    "topic": "MAT-08-002 — Se 36 representa 12% de um total, como descobrir esse total?",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Se 45 documentos correspondem a 15% do total, então existem apenas 150 documentos.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreto. 15% de 300 é 0,15×300=45. De forma inversa, 45/0,15=300.",
+      "Correto. 15% de 300 é 0,15×300=45. De forma inversa, 45/0,15=300."
+    ],
+    "explanation": "15% de 300 é 0,15×300=45. De forma inversa, 45/0,15=300.",
+    "concept": "Se P = r×T, então T=P/r e r=P/T, desde que os denominadores sejam não nulos.",
+    "trap": "Ao encontrar o todo, dividir pela taxa e não multiplicar novamente por ela.",
+    "examTip": "Para descobrir o preço original, divida pelo fator remanescente, não acrescente ao preço final a mesma porcentagem.",
+    "newExample": "Depois de um desconto de 25%, um item custa R$ 90. O preço final corresponde a 75% do original; T=90/0,75=R$ 120.",
+    "challenge": "Quantos documentos seriam 60% desse total?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-002-02",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-002",
+    "topic": "MAT-08-002 — Se 36 representa 12% de um total, como descobrir esse total?",
+    "type": "lacunas",
+    "difficulty": "media",
+    "stem": "Em um órgão, 24 pessoas representam 8% do quadro. O quadro total é de ____ pessoas, e 30% desse quadro corresponde a ____ pessoas.",
+    "options": [
+      "300 e 30",
+      "320 e 96",
+      "300 e 90",
+      "192 e 58"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: Recupera o total, mas confunde 30% com 30 pessoas.",
+      "Incorreta: Atribui erroneamente a 24 uma porcentagem de 7,5%.",
+      "Correta: Quadro total: 24/0,08=300. Trinta por cento: 0,30×300=90.",
+      "Incorreta: Multiplica 24 por 8, em vez de dividir pela taxa decimal."
+    ],
+    "explanation": "Quadro total: 24/0,08=300. Trinta por cento: 0,30×300=90.",
+    "concept": "Se P = r×T, então T=P/r e r=P/T, desde que os denominadores sejam não nulos.",
+    "trap": "O total é a base de 100% e não o grupo de 24 pessoas.",
+    "examTip": "Para descobrir o preço original, divida pelo fator remanescente, não acrescente ao preço final a mesma porcentagem.",
+    "newExample": "Depois de um desconto de 25%, um item custa R$ 90. O preço final corresponde a 75% do original; T=90/0,75=R$ 120.",
+    "challenge": "Se 45 pessoas ingressarem, qual percentual do novo quadro representam os 24 iniciais?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-002-03",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-002",
+    "topic": "MAT-08-002 — Se 36 representa 12% de um total, como descobrir esse total?",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Em um arquivo, 72 formulários com erros correspondem a 18% do total. Dos formulários sem erro, 25% serão conferidos novamente. Quantos formulários SEM ERRO passarão por essa segunda conferência?",
+    "options": [
+      "82 formulários",
+      "100 formulários",
+      "18 formulários",
+      "72 formulários"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: O total é 72/0,18=400. Sem erro há 400−72=328. Vinte e cinco por cento de 328 é 82.",
+      "Incorreta: Calcula 25% de todos os 400, ignorando a base restrita aos sem erro.",
+      "Incorreta: Confunde os 18% do total com número de formulários.",
+      "Incorreta: Repete a quantidade com erros sem calcular a segunda conferência."
+    ],
+    "explanation": "O total é 72/0,18=400. Sem erro há 400−72=328. Vinte e cinco por cento de 328 é 82.",
+    "concept": "Se P = r×T, então T=P/r e r=P/T, desde que os denominadores sejam não nulos.",
+    "trap": "O segundo percentual incide sobre o subconjunto sem erro, não sobre o total.",
+    "examTip": "Para descobrir o preço original, divida pelo fator remanescente, não acrescente ao preço final a mesma porcentagem.",
+    "newExample": "Depois de um desconto de 25%, um item custa R$ 90. O preço final corresponde a 75% do original; T=90/0,75=R$ 120.",
+    "challenge": "Quantos formulários sem erro não serão conferidos novamente?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-002-04",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-002",
+    "topic": "MAT-08-002 — Se 36 representa 12% de um total, como descobrir esse total?",
+    "type": "afirmacoes",
+    "difficulty": "dificil",
+    "stem": "Analise: I. 60 corresponde a 25% de 240. II. 75 corresponde a 30% de 250. III. Se 90 é 45% de um total, o total é 150. Assinale a alternativa correta.",
+    "options": [
+      "Somente II e III",
+      "I, II e III",
+      "Somente I e II",
+      "Somente I e III"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: III é falsa e I é verdadeira.",
+      "Incorreta: Inclui III, que é falsa.",
+      "Correta: I: 60/240=25%, verdadeira; II: 75/250=30%, verdadeira; III: 90/0,45=200, não 150.",
+      "Incorreta: III é falsa e II é verdadeira."
+    ],
+    "explanation": "I: 60/240=25%, verdadeira; II: 75/250=30%, verdadeira; III: 90/0,45=200, não 150.",
+    "concept": "Se P = r×T, então T=P/r e r=P/T, desde que os denominadores sejam não nulos.",
+    "trap": "Para encontrar o total, divida a parte pela porcentagem decimal.",
+    "examTip": "Para descobrir o preço original, divida pelo fator remanescente, não acrescente ao preço final a mesma porcentagem.",
+    "newExample": "Depois de um desconto de 25%, um item custa R$ 90. O preço final corresponde a 75% do original; T=90/0,75=R$ 120.",
+    "challenge": "Quanto é 45% de 150?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-003-01",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-003",
+    "topic": "MAT-08-003 — Qual fator multiplicativo usar para um aumento de 20% e um desconto de 20%? Um produto de R$ 150 sofre desconto de 20%: qual o preço?",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Após um desconto de 20% sobre R$ 150, o preço será de R$ 120.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correto. O desconto vale 0,20×150=R$ 30; o preço final é 150−30=R$ 120, ou 150×0,80.",
+      "Incorreto. O desconto vale 0,20×150=R$ 30; o preço final é 150−30=R$ 120, ou 150×0,80."
+    ],
+    "explanation": "O desconto vale 0,20×150=R$ 30; o preço final é 150−30=R$ 120, ou 150×0,80.",
+    "concept": "Aumento de p%: multiplique por (1+p/100); desconto de p%: por (1−p/100).",
+    "trap": "Confundir o valor do desconto com o preço final.",
+    "examTip": "Confira o sentido: preço descontado deve ficar menor que o original e preço reajustado deve ficar maior.",
+    "newExample": "Uma compra de R$ 480 recebe abatimento de 15%. Valor do abatimento=480×0,15=R$ 72; a pagar=480−72=R$ 408 (fator 0,85).",
+    "challenge": "Quanto seria o preço após desconto de 15% sobre R$ 150?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-003-02",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-003",
+    "topic": "MAT-08-003 — Qual fator multiplicativo usar para um aumento de 20% e um desconto de 20%? Um produto de R$ 150 sofre desconto de 20%: qual o preço?",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Um serviço de R$ 280 sofre reajuste único de 15% para cima. Qual é o novo preço?",
+    "options": [
+      "R$ 295,00",
+      "R$ 238,00",
+      "R$ 325,00",
+      "R$ 322,00"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: Soma 15 reais em lugar de 15% do valor.",
+      "Incorreta: Aplica desconto de 15% em lugar de aumento.",
+      "Incorreta: Arredonda o acréscimo erroneamente.",
+      "Correta: O acréscimo é 280×0,15=R$ 42. Valor final=280+42=R$ 322."
+    ],
+    "explanation": "O acréscimo é 280×0,15=R$ 42. Valor final=280+42=R$ 322.",
+    "concept": "Aumento de p%: multiplique por (1+p/100); desconto de p%: por (1−p/100).",
+    "trap": "15% de R$ 280 é R$ 42, não R$ 15.",
+    "examTip": "Confira o sentido: preço descontado deve ficar menor que o original e preço reajustado deve ficar maior.",
+    "newExample": "Uma compra de R$ 480 recebe abatimento de 15%. Valor do abatimento=480×0,15=R$ 72; a pagar=480−72=R$ 408 (fator 0,85).",
+    "challenge": "Qual o novo preço se o aumento fosse de 12,5%?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-003-03",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-003",
+    "topic": "MAT-08-003 — Qual fator multiplicativo usar para um aumento de 20% e um desconto de 20%? Um produto de R$ 150 sofre desconto de 20%: qual o preço?",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma cadeira de escritório é vendida por R$ 360 APÓS desconto único de 20% sobre seu preço original. Qual era o preço antes do desconto?",
+    "options": [
+      "R$ 288,00",
+      "R$ 450,00",
+      "R$ 432,00",
+      "R$ 400,00"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Aplica novo desconto de 20% sobre o preço já descontado.",
+      "Correta: O valor final representa 80% do original: 0,80×P=360, logo P=360/0,80=R$ 450.",
+      "Incorreta: Aumenta o preço final em 20%, mas usa base errada.",
+      "Incorreta: Acrescenta uma quantia insuficiente, sem dividir pelo fator."
+    ],
+    "explanation": "O valor final representa 80% do original: 0,80×P=360, logo P=360/0,80=R$ 450.",
+    "concept": "Aumento de p%: multiplique por (1+p/100); desconto de p%: por (1−p/100).",
+    "trap": "Para reverter desconto, divida pelo fator 0,80, não aumente 20% o valor final.",
+    "examTip": "Confira o sentido: preço descontado deve ficar menor que o original e preço reajustado deve ficar maior.",
+    "newExample": "Uma compra de R$ 480 recebe abatimento de 15%. Valor do abatimento=480×0,15=R$ 72; a pagar=480−72=R$ 408 (fator 0,85).",
+    "challenge": "Qual o valor absoluto do desconto concedido?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-003-04",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-003",
+    "topic": "MAT-08-003 — Qual fator multiplicativo usar para um aumento de 20% e um desconto de 20%? Um produto de R$ 150 sofre desconto de 20%: qual o preço?",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Associe o reajuste ao fator multiplicativo: 1. Aumento de 25%; 2. Desconto de 15%; 3. Aumento de 40%. Fatores: (a) 1,40; (b) 0,85; (c) 1,25. Qual associação é correta?",
+    "options": [
+      "1-a, 2-c, 3-b",
+      "1-b, 2-a, 3-c",
+      "1-c, 2-a, 3-b",
+      "1-c, 2-b, 3-a"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: Inverte fatores de aumento e desconto.",
+      "Incorreta: Associa um desconto a um fator maior que 1.",
+      "Incorreta: Troca o desconto de 15% com o aumento de 40%.",
+      "Correta: Aumento soma à unidade: 25%→1,25 e 40%→1,40; desconto subtrai: 15%→0,85."
+    ],
+    "explanation": "Aumento soma à unidade: 25%→1,25 e 40%→1,40; desconto subtrai: 15%→0,85.",
+    "concept": "Aumento de p%: multiplique por (1+p/100); desconto de p%: por (1−p/100).",
+    "trap": "Desconto gera fator menor que 1; aumento gera fator maior que 1.",
+    "examTip": "Confira o sentido: preço descontado deve ficar menor que o original e preço reajustado deve ficar maior.",
+    "newExample": "Uma compra de R$ 480 recebe abatimento de 15%. Valor do abatimento=480×0,15=R$ 72; a pagar=480−72=R$ 408 (fator 0,85).",
+    "challenge": "Qual fator corresponde a desconto de 35%?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-004-01",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-004",
+    "topic": "MAT-08-004 — Um preço aumenta 10% e depois diminui 10%. Ele retorna ao inicial?",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Um preço que aumenta 10% e, depois, diminui 10% retorna exatamente ao valor original.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreto. Os fatores sucessivos são 1,10 e 0,90. O produto é 0,99, ou seja, 99% da base inicial, 1% abaixo dela.",
+      "Correto. Os fatores sucessivos são 1,10 e 0,90. O produto é 0,99, ou seja, 99% da base inicial, 1% abaixo dela."
+    ],
+    "explanation": "Os fatores sucessivos são 1,10 e 0,90. O produto é 0,99, ou seja, 99% da base inicial, 1% abaixo dela.",
+    "concept": "Variações sucessivas se compõem por produto de fatores, não por soma simples de taxas.",
+    "trap": "Somar 10% e −10% como se tivessem a mesma base.",
+    "examTip": "Monte uma linha de fatores e só depois multiplique; a soma das porcentagens é pegadinha frequente.",
+    "newExample": "Uma mensalidade de R$ 1.000 aumenta 5% e depois 8%: 1.000×1,05×1,08=R$ 1.134. A variação total é 13,4%.",
+    "challenge": "Calcule o resultado partindo de R$ 500.",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-004-02",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-004",
+    "topic": "MAT-08-004 — Um preço aumenta 10% e depois diminui 10%. Ele retorna ao inicial?",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Uma compra de R$ 200 sofre aumento de 20% seguido de desconto de 10% sobre o preço reajustado. Qual o valor final?",
+    "options": [
+      "R$ 216,00",
+      "R$ 220,00",
+      "R$ 200,00",
+      "R$ 180,00"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Multiplique os fatores: 200×1,20×0,90=R$ 216,00.",
+      "Incorreta: Soma as taxas de forma indevida (aumento líquido de 10%).",
+      "Incorreta: Presume que as taxas se anulam.",
+      "Incorreta: Aplica desconto líquido de 10% à base original."
+    ],
+    "explanation": "Multiplique os fatores: 200×1,20×0,90=R$ 216,00.",
+    "concept": "Variações sucessivas se compõem por produto de fatores, não por soma simples de taxas.",
+    "trap": "O desconto incide sobre R$ 240, não sobre R$ 200.",
+    "examTip": "Monte uma linha de fatores e só depois multiplique; a soma das porcentagens é pegadinha frequente.",
+    "newExample": "Uma mensalidade de R$ 1.000 aumenta 5% e depois 8%: 1.000×1,05×1,08=R$ 1.134. A variação total é 13,4%.",
+    "challenge": "Qual a variação percentual líquida dessa operação?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-004-03",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-004",
+    "topic": "MAT-08-004 — Um preço aumenta 10% e depois diminui 10%. Ele retorna ao inicial?",
+    "type": "vfseq",
+    "difficulty": "dificil",
+    "stem": "Julgue: I. Dois descontos sucessivos de 20% equivalem a desconto único de 36%. II. Aumento de 15% e desconto de 15% cancelam-se exatamente. III. Aumentos sucessivos de 20% e 10% equivalem a aumento de 32%. Indique a sequência.",
+    "options": [
+      "F, F, V",
+      "V, F, F",
+      "V, F, V",
+      "V, V, F"
+    ],
+    "answer": 2,
+    "optionComments": [
+      "Incorreta: I é verdadeira: 0,8²=0,64.",
+      "Incorreta: III é verdadeira: 1,20×1,10=1,32.",
+      "Correta: I: 0,8²=0,64, logo 36% de desconto. II: 1,15×0,85=0,9775, queda de 2,25%. III: 1,2×1,1=1,32, aumento de 32%.",
+      "Incorreta: II é falsa e III verdadeira."
+    ],
+    "explanation": "I: 0,8²=0,64, logo 36% de desconto. II: 1,15×0,85=0,9775, queda de 2,25%. III: 1,2×1,1=1,32, aumento de 32%.",
+    "concept": "Variações sucessivas se compõem por produto de fatores, não por soma simples de taxas.",
+    "trap": "Taxas sucessivas são compostas, não simplesmente somadas.",
+    "examTip": "Monte uma linha de fatores e só depois multiplique; a soma das porcentagens é pegadinha frequente.",
+    "newExample": "Uma mensalidade de R$ 1.000 aumenta 5% e depois 8%: 1.000×1,05×1,08=R$ 1.134. A variação total é 13,4%.",
+    "challenge": "Qual a variação acumulada de dois aumentos sucessivos de 5%?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-004-04",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-004",
+    "topic": "MAT-08-004 — Um preço aumenta 10% e depois diminui 10%. Ele retorna ao inicial?",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "O preço de um item era R$ 500. Sofreu dois aumentos sucessivos de 10% e depois desconto de 20% sobre o preço obtido. Qual é o preço final?",
+    "options": [
+      "R$ 484,00",
+      "R$ 480,00",
+      "R$ 500,00",
+      "R$ 520,00"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correta: Preço final=500×1,10×1,10×0,80=R$ 484. A variação acumulada é −3,2%.",
+      "Incorreta: Soma os aumentos para obter R$ 600, depois desconta 20% desse valor (R$ 480), ignorando a composição correta.",
+      "Incorreta: Supõe que os percentuais se cancelam.",
+      "Incorreta: Considera aumento líquido, embora o fator acumulado seja 0,968."
+    ],
+    "explanation": "Preço final=500×1,10×1,10×0,80=R$ 484. A variação acumulada é −3,2%.",
+    "concept": "Variações sucessivas se compõem por produto de fatores, não por soma simples de taxas.",
+    "trap": "Dois aumentos de 10% geram 21% e não 20% de aumento total.",
+    "examTip": "Monte uma linha de fatores e só depois multiplique; a soma das porcentagens é pegadinha frequente.",
+    "newExample": "Uma mensalidade de R$ 1.000 aumenta 5% e depois 8%: 1.000×1,05×1,08=R$ 1.134. A variação total é 13,4%.",
+    "challenge": "Qual é o fator multiplicativo acumulado?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-005-01",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-005",
+    "topic": "MAT-08-005 — Qual a diferença entre margem de lucro e acréscimo sobre o custo? Se o custo é R$ 80 e a venda R$ 100, quais são as duas taxas?",
+    "type": "ce",
+    "difficulty": "media",
+    "stem": "Um produto comprado por R$ 80 e vendido por R$ 100 tem margem de lucro de 20% sobre a venda.",
+    "options": [
+      "Certo",
+      "Errado"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "Correto. Lucro=100−80=R$ 20; margem sobre a venda=20/100=20%. Já o acréscimo sobre o custo é 20/80=25%.",
+      "Incorreto. Lucro=100−80=R$ 20; margem sobre a venda=20/100=20%. Já o acréscimo sobre o custo é 20/80=25%."
+    ],
+    "explanation": "Lucro=100−80=R$ 20; margem sobre a venda=20/100=20%. Já o acréscimo sobre o custo é 20/80=25%.",
+    "concept": "Lucro=preço de venda−custo; markup=lucro/custo; margem=lucro/preço de venda.",
+    "trap": "Trocar a base da margem (venda) pela base do markup (custo).",
+    "examTip": "Sublinhe a base: margem sobre a venda; acréscimo ou markup sobre o custo. Compare preços por unidade.",
+    "newExample": "Um produto vendido por R$ 240 com margem de lucro de 25% sobre a venda tem lucro de 0,25×240=R$ 60 e custo de R$ 180; o markup sobre o custo é 60/180=33 1/3%.",
+    "challenge": "Qual o percentual de acréscimo sobre custo nesse exemplo?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-005-02",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-005",
+    "topic": "MAT-08-005 — Qual a diferença entre margem de lucro e acréscimo sobre o custo? Se o custo é R$ 80 e a venda R$ 100, quais são as duas taxas?",
+    "type": "classica",
+    "difficulty": "media",
+    "stem": "Um item custa R$ 150 para a empresa e é vendido por R$ 180, sem outras despesas. Qual o percentual de acréscimo sobre o custo?",
+    "options": [
+      "25%",
+      "20%",
+      "16,67%",
+      "30%"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Usa uma base inadequada para o markup.",
+      "Correta: Lucro=180−150=R$ 30. Acréscimo sobre custo=30/150=0,20=20%.",
+      "Incorreta: É a margem sobre preço de venda, calculada com denominador 180.",
+      "Incorreta: Confunde R$ 30 de lucro com 30%."
+    ],
+    "explanation": "Lucro=180−150=R$ 30. Acréscimo sobre custo=30/150=0,20=20%.",
+    "concept": "Lucro=preço de venda−custo; markup=lucro/custo; margem=lucro/preço de venda.",
+    "trap": "Acréscimo sobre custo e margem sobre venda usam denominadores diferentes.",
+    "examTip": "Sublinhe a base: margem sobre a venda; acréscimo ou markup sobre o custo. Compare preços por unidade.",
+    "newExample": "Um produto vendido por R$ 240 com margem de lucro de 25% sobre a venda tem lucro de 0,25×240=R$ 60 e custo de R$ 180; o markup sobre o custo é 60/180=33 1/3%.",
+    "challenge": "Qual é a margem sobre o preço de venda nesse caso?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-005-03",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-005",
+    "topic": "MAT-08-005 — Qual a diferença entre margem de lucro e acréscimo sobre o custo? Se o custo é R$ 80 e a venda R$ 100, quais são as duas taxas?",
+    "type": "caso",
+    "difficulty": "dificil",
+    "stem": "Uma loja vende um produto por R$ 240 e declara margem de lucro de 25% calculada SOBRE O PREÇO DE VENDA. Sem outros custos, qual foi o custo da mercadoria?",
+    "options": [
+      "R$ 192,00",
+      "R$ 200,00",
+      "R$ 160,00",
+      "R$ 180,00"
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Incorreta: Divide pela taxa incorreta como se 25% fosse markup sobre custo.",
+      "Incorreta: Subestima o lucro ao tratar 25% como valor absoluto baixo.",
+      "Incorreta: Superestima o lucro e reduz o custo em excesso.",
+      "Correta: A margem corresponde a 25% de 240=R$ 60 de lucro. Assim, custo=240−60=R$ 180."
+    ],
+    "explanation": "A margem corresponde a 25% de 240=R$ 60 de lucro. Assim, custo=240−60=R$ 180.",
+    "concept": "Lucro=preço de venda−custo; markup=lucro/custo; margem=lucro/preço de venda.",
+    "trap": "A margem é sobre R$ 240 de venda, não sobre o custo procurado.",
+    "examTip": "Sublinhe a base: margem sobre a venda; acréscimo ou markup sobre o custo. Compare preços por unidade.",
+    "newExample": "Um produto vendido por R$ 240 com margem de lucro de 25% sobre a venda tem lucro de 0,25×240=R$ 60 e custo de R$ 180; o markup sobre o custo é 60/180=33 1/3%.",
+    "challenge": "Qual o percentual de markup sobre custo nessa venda?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
+  },
+  {
+    "id": "Q-MAT-08-005-04",
+    "moduleId": "MAT-08",
+    "subtopicId": "MAT-08-005",
+    "topic": "MAT-08-005 — Qual a diferença entre margem de lucro e acréscimo sobre o custo? Se o custo é R$ 80 e a venda R$ 100, quais são as duas taxas?",
+    "type": "associacao",
+    "difficulty": "dificil",
+    "stem": "Considere três situações: 1. Custo R$ 120 e venda R$ 150: acréscimo sobre o custo. 2. Mesmos valores: margem sobre a venda. 3. Custo R$ 200 e venda R$ 170: prejuízo percentual sobre custo. Resultados: (a) 20%; (b) 15%; (c) 25%. Assinale a associação correta.",
+    "options": [
+      "1-b, 2-a, 3-c",
+      "1-c, 2-a, 3-b",
+      "1-a, 2-b, 3-c",
+      "1-c, 2-b, 3-a"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Incorreta: Inverte markup e perda relativa ao custo.",
+      "Correta: 1: lucro 30/120=25% (c); 2: lucro 30/150=20% (a); 3: prejuízo 30/200=15% (b).",
+      "Incorreta: Confunde as bases e classifica prejuízo como 25%.",
+      "Incorreta: Inverte margem e prejuízo."
+    ],
+    "explanation": "1: lucro 30/120=25% (c); 2: lucro 30/150=20% (a); 3: prejuízo 30/200=15% (b).",
+    "concept": "Lucro=preço de venda−custo; markup=lucro/custo; margem=lucro/preço de venda.",
+    "trap": "Cada taxa tem um denominador de referência; identifique-o antes de associar.",
+    "examTip": "Sublinhe a base: margem sobre a venda; acréscimo ou markup sobre o custo. Compare preços por unidade.",
+    "newExample": "Um produto vendido por R$ 240 com margem de lucro de 25% sobre a venda tem lucro de 0,25×240=R$ 60 e custo de R$ 180; o markup sobre o custo é 60/180=33 1/3%.",
+    "challenge": "Se a venda no terceiro caso fosse R$ 230, qual seria o lucro percentual sobre custo?",
+    "tipo": "AUTORAL",
+    "origem": "AUTORAL_INEDITA"
   }
+
 ]);

@@ -35,13 +35,13 @@ test('C01: catálogo contém 24 módulos MAT e 14 RAC, com 190 subtópicos',()=>
   assert.equal(ALL_PLANNED_MODULES.reduce((n,m)=>n+m.subtopics.length,0),190);
 });
 
-test('C02: MAT-01 a MAT-06 publicados com conteúdo, demais em preparação; nunca material PT',()=>{
-  assert.deepEqual(MODULES.map(m=>m.id),['MAT-01','MAT-02','MAT-03','MAT-04','MAT-05','MAT-06']);
-  assert.equal(PENDING_MODULES.length,32);
+test('C02: MAT-01 a MAT-08 publicados com conteúdo, demais em preparação; nunca material PT',()=>{
+  assert.deepEqual(MODULES.map(m=>m.id),['MAT-01','MAT-02','MAT-03','MAT-04','MAT-05','MAT-06','MAT-07','MAT-08']);
+  assert.equal(PENDING_MODULES.length,30);
   assert.ok(PENDING_MODULES.every(m=>m.status==='em_preparacao'));
-  assert.equal(QUESTIONS.length,120);
-  assert.equal(Object.keys(LESSONS).length,30);
-  assert.equal(Object.keys(DIAGNOSTICS).length,6);
+  assert.equal(QUESTIONS.length,160);
+  assert.equal(Object.keys(LESSONS).length,40);
+  assert.equal(Object.keys(DIAGNOSTICS).length,8);
   assert.equal(Object.keys(TEXTOS_BASE).length,0);
   assert.deepEqual(questionsForModule('POR-01'),[]);
   assert.equal(getLesson('POR-01-001'),null);
@@ -71,7 +71,9 @@ test('C04: somente módulos publicados podem iniciar atividades',()=>{
   assert.equal(getSubtopicById('MAT-03-001')?.module?.id,'MAT-03');
   assert.equal(getSubtopicById('MAT-05-001')?.module?.id,'MAT-05');
   assert.equal(getSubtopicById('MAT-06-001')?.module?.id,'MAT-06');
-  assert.equal(getSubtopicById('MAT-07-001'),null);
+  assert.equal(getSubtopicById('MAT-07-001')?.module?.id,'MAT-07');
+  assert.equal(getSubtopicById('MAT-08-001')?.module?.id,'MAT-08');
+  assert.equal(getSubtopicById('MAT-09-001'),null);
   assert.equal(getPlannedModuleById('MAT-01')?.area,'MAT');
   assert.equal(getPlannedModuleById('RAC-14')?.area,'RAC');
   assert.equal(getPlannedModuleById('POR-01'),null);
@@ -80,11 +82,11 @@ test('C04: somente módulos publicados podem iniciar atividades',()=>{
 test('C05: material publicado validado; módulo futuro sem conteúdo continua bloqueado',()=>{
   assert.equal(CATALOG_READY,true);
   assert.equal(CURRICULUM_READY,true);
-  assert.equal(PUBLISHED_MODULE_COUNT,6);
+  assert.equal(PUBLISHED_MODULE_COUNT,8);
   const current=clone(getPlannedModuleById('MAT-01'));
   assert.equal(isPublishedModuleReady(current),true);
   assert.equal(getDiagnosticCards(current).length,5);
-  const candidate=clone(getPlannedModuleById('MAT-07'));
+  const candidate=clone(getPlannedModuleById('MAT-09'));
   candidate.status='disponivel';
   assert.equal(isPublishedModuleReady(candidate),false);
   assert.equal(getDiagnosticCards(candidate),null);
@@ -106,14 +108,16 @@ test('C06: tela Módulos lista toda a matriz e não inicia módulos pendentes',(
   assert.match(root.innerHTML,/data-module-id="MAT-04"/);
   assert.match(root.innerHTML,/data-module-id="MAT-05"/);
   assert.match(root.innerHTML,/data-module-id="MAT-06"/);
-  assert.doesNotMatch(root.innerHTML,/data-module-id="MAT-07"/);
+  assert.match(root.innerHTML,/data-module-id="MAT-07"/);
+  assert.match(root.innerHTML,/data-module-id="MAT-08"/);
+  assert.doesNotMatch(root.innerHTML,/data-module-id="MAT-09"/);
   assert.doesNotMatch(root.innerHTML,/Português|Redação Oficial/);
 });
 
-test('C07: dashboard inicia com seis módulos sem inventar progresso',()=>{
+test('C07: dashboard inicia com oito módulos sem inventar progresso',()=>{
   const state=createInitialState(),root={innerHTML:'',querySelector(){return null;}};
   const summary=dashboardSummary(state);
-  assert.equal(summary.modules.length,6);
+  assert.equal(summary.modules.length,8);
   renderDashboard(root,state);
   assert.match(root.innerHTML,/Nenhum módulo iniciado/);
   assert.match(root.innerHTML,/Ver todos os módulos/);
