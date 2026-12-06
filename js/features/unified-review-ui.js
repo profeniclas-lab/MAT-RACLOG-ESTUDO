@@ -3,14 +3,14 @@ import { buildUnifiedReviewQueue } from '../core/spaced-review.js';
 import { renderReviewConsistency } from '../core/review-consistency.js';
 import { prioritizeDueReviews, reviewPrioritySummary } from '../core/review-priorities.js';
 import { MODULES } from '../data/modules.js';
-import { questionsForModule } from '../data/questions.js';
+import { allQuestionVersionsForModule } from '../data/questions.js';
 import { getDiagnosticCards } from '../data/diagnostics.js';
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const date = value => new Date(value).toLocaleDateString('pt-BR');
 function catalog() {
  const questions = new Map(), cards = new Map();
  for (const m of MODULES) {
-  for (const q of questionsForModule(m.id) || []) if (!questions.has(q.id)) questions.set(q.id,q);
+  for (const q of allQuestionVersionsForModule(m.id) || []) if (!questions.has(q.id)) questions.set(q.id,q);
   for (const c of getDiagnosticCards(m) || []) if (!cards.has(c.subtopicId)) cards.set(c.subtopicId,{...c,moduleId:m.id});
  }
  return {questions,cards};

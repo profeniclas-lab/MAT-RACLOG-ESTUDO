@@ -4,7 +4,7 @@
  */
 import { MODULES, AREAS } from '../data/modules.js';
 import { recordBankReview, assessBankReview } from '../core/review-events.js';
-import { questionsForModule } from '../data/questions.js';
+import { questionsForModule, allQuestionVersionsForModule } from '../data/questions.js';
 import { matchesQuestionStatus, countQuestionStatuses, QUESTION_STATUS_OPTIONS } from '../core/question-status.js';
 
 import { renderQuestionMedia, renderTechnicalNote } from '../core/question-media.js';
@@ -51,10 +51,10 @@ const selfAssessOptions = correct => correct
   ? ['seguro', 'duvida', 'chute']
   : ['desconhecimento', 'pegadinha', 'interpretacao', 'desatencao'];
 
-function bank() {
+function bank(includeHistory=false) {
   const seen = new Set(), out = [];
   for (const module of MODULES) {
-    for (const q of questionsForModule(module.id) || []) {
+    for (const q of (includeHistory?allQuestionVersionsForModule(module.id):questionsForModule(module.id)) || []) {
       if (!valid(q) || seen.has(q.id)) continue;
       seen.add(q.id);
       out.push({...q, moduleId: module.id, area: module.area});
@@ -62,7 +62,7 @@ function bank() {
   }
   return out;
 }
-const get = id => bank().find(q => q.id === id);
+const get = id => bank(true).find(q => q.id === id);
 
 function store(state) {
   state.progress ??= {};

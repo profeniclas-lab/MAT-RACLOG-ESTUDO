@@ -5,7 +5,7 @@
  * para o progresso do novo aplicativo.
  */
 import { MODULES } from '../data/modules.js';
-import { questionsForModule } from '../data/questions.js';
+import { allQuestionVersionsForModule } from '../data/questions.js';
 import { APP_ID } from './app-identity.js';
 
 const MAX_NODES = 250000;
@@ -27,7 +27,7 @@ const validArea = a => ['MAT', 'RAC', 'todos', 'todas', 'all'].includes(a) ||
 const knownQuestionIds = new Set();
 for (const module of MODULES) {
   if (!MODULE_ID.test(module.id) || !['MAT', 'RAC'].includes(module.area)) continue;
-  for (const q of questionsForModule(module.id)) if (typeof q?.id === 'string') knownQuestionIds.add(q.id);
+  for (const q of allQuestionVersionsForModule(module.id)) if (typeof q?.id === 'string') knownQuestionIds.add(q.id);
 }
 
 const progressMapRules = Object.freeze({

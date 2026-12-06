@@ -1,7 +1,7 @@
 /** Fase 20 — Lote 4. Ensaios reais das funções pedagógicas, somente em estado isolado. */
 import { createInitialState } from './state.js';
 import { MODULES } from '../data/modules.js';
-import { questionsForModule } from '../data/questions.js';
+import { questionsForModule, allQuestionVersionsForModule } from '../data/questions.js';
 import { getDiagnosticSummary, saveDiagnosticAnswer } from '../features/diagnostic.js';
 import { saveLessonProgress } from '../features/lessons.js';
 import { getLesson } from '../data/lessons.js';
@@ -71,7 +71,7 @@ export function runPedagogicalFlowTests() {
     const started = startSimulado(state, 'todas', 5);
     if (!started.ok) return null;
     const active = state.progress.simulados.active;
-    const lookup = new Map(MODULES.flatMap(m => questionsForModule(m.id)).map(q => [q.id, q]));
+    const lookup = new Map(MODULES.flatMap(m => allQuestionVersionsForModule(m.id)).map(q => [q.id, q]));
     for (const id of active.ids) {
       const q = lookup.get(id);
       if (!q || !answerSimulado(state, id, q.answer)) return false;

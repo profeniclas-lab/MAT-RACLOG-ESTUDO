@@ -1,12 +1,12 @@
 /** Fase 15 — Lote 3. Recomendações de reforço, somente leitura. */
 import { MODULES } from '../data/modules.js';
-import { questionsForModule } from '../data/questions.js';
+import { questionsForModule, allQuestionVersionsForModule } from '../data/questions.js';
 const safe=x=>x&&typeof x==='object'&&!Array.isArray(x)?x:{};
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function recommendErrorReinforcement(state,limit=8){
  const p=safe(state?.progress),errors=Array.isArray(p.errors)?p.errors:[];
  const catalog=new Map();
- for(const module of MODULES)for(const q of questionsForModule(module.id)||[])if(q?.id&&!catalog.has(q.id))catalog.set(q.id,q);
+ for(const module of MODULES)for(const q of allQuestionVersionsForModule(module.id)||[])if(q?.id&&!catalog.has(q.id))catalog.set(q.id,q);
  const grouped=new Map();
  for(const e of errors){
   if(!e?.questionId)continue;
@@ -27,7 +27,7 @@ export function recommendErrorReinforcement(state,limit=8){
  }
  const wrongIds=new Set(errors.map(x=>x?.questionId));
  return [...grouped.values()].sort((a,b)=>b.score-a.score||String(a.subtopicId).localeCompare(String(b.subtopicId))).slice(0,Math.max(0,limit)).map(g=>{
-  const alternatives=[...catalog.values()].filter(q=>q.moduleId===g.moduleId&&q.subtopicId===g.subtopicId&&!wrongIds.has(q.id));
+  const alternatives=questionsForModule(g.moduleId).filter(q=>q.moduleId===g.moduleId&&q.subtopicId===g.subtopicId&&!wrongIds.has(q.id));
   return {moduleId:g.moduleId,subtopicId:g.subtopicId,score:g.score,errors:g.questionIds.size,
    examples:g.examples.slice(0,2),suggestedQuestions:alternatives.slice(0,3).map(q=>({id:q.id,stem:q.stem||'Questão de reforço'}))};
  });

@@ -4,14 +4,14 @@
  * Tentativas antigas não são reconstruídas ou inventadas.
  */
 import { MODULES } from '../data/modules.js';
-import { questionsForModule } from '../data/questions.js';
+import { allQuestionVersionsForModule } from '../data/questions.js';
 const SOURCE = new Set(['banco','exercicios','revisao','simulado']);
 const obj = x => x && typeof x==='object' && !Array.isArray(x) ? x : {};
 export function recordQuestionAttempt(state, id, answer, source, detail={}) {
   if (!state?.progress || typeof id!=='string' || !SOURCE.has(source) || !Number.isInteger(answer)) return false;
   let question=null;
   for (const module of MODULES) {
-    question=(questionsForModule(module.id)||[]).find(q=>q.id===id);
+    question=(allQuestionVersionsForModule(module.id)||[]).find(q=>q.id===id);
     if (question) break;
   }
   if (!question || !Array.isArray(question.options) || answer<0 || answer>=question.options.length ||

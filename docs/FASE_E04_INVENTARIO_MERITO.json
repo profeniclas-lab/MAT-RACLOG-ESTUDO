@@ -1,0 +1,7276 @@
+{
+  "resumo": {
+    "fase": "E04",
+    "base_commit": "066a42dd08e4837d8fd57f3861be55e687063966",
+    "originais": 760,
+    "ativos": 760,
+    "arquivados": 44,
+    "revisados_e04": 250,
+    "ce_revisados": 190,
+    "outros_revisados": 60,
+    "repetidos_e03": 8,
+    "novos_e04": 242,
+    "conferidos_cumulativos": 318,
+    "pendentes": 442,
+    "divergencias": 0,
+    "homologacao_integral": false
+  },
+  "itens": [
+    {
+      "id_original": "Q-MAT-01-001-01",
+      "id_ativo": "Q-MAT-01-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "Verificação direta: n=n/1."
+      },
+      "versao_e04": {
+        "id": "Q-MAT-01-001-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "1/2 é racional, mas não pertence aos inteiros."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-001-02",
+      "id_ativo": "Q-MAT-01-001-02",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-001-02",
+        "resposta_independente": "Somente I e II.",
+        "fundamento": "√25=5; 0,4=2/5; √3 irracional"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-001-03",
+      "id_ativo": "Q-MAT-01-001-03",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-001-03",
+        "resposta_independente": "3",
+        "fundamento": "−2,1/8,7 racionais; √7 irracional"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-001-04",
+      "id_ativo": "Q-MAT-01-001-04",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-001-04",
+        "resposta_independente": "V, F, V",
+        "fundamento": "irracionais reais, 1/2 não natural, dízima racional"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-002-01",
+      "id_ativo": "Q-MAT-01-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-002-01",
+        "resposta_independente": "Certo",
+        "fundamento": "Verificação direta: −2>−5."
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-002-02",
+      "id_ativo": "Q-MAT-01-002-02",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-002-02",
+        "resposta_independente": "> e >",
+        "fundamento": "−0,7>−0,75; 0,333...>0,30"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-002-03",
+      "id_ativo": "Q-MAT-01-002-03",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-002-03",
+        "resposta_independente": "Maior: −6/5; menor: −1,3.",
+        "fundamento": "−6/5=−1,2; −1,3<−1,25<−1,2"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-002-04",
+      "id_ativo": "Q-MAT-01-002-04",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-002-04",
+        "resposta_independente": "V, F, V",
+        "fundamento": "−0,6<−0,55; 7>4; −1/2 entre −1 e 0"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-003-01",
+      "id_ativo": "Q-MAT-01-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "−9+4=−5"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-003-02",
+      "id_ativo": "Q-MAT-01-003-02",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-003-02",
+        "resposta_independente": "−3",
+        "fundamento": "12−18+3=−3"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-003-03",
+      "id_ativo": "Q-MAT-01-003-03",
+      "e03": true,
+      "e04": {
+        "id": "Q-MAT-01-003-03",
+        "resposta_independente": "R$ 5",
+        "fundamento": "−35+48−27+19=5"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-003-04",
+      "id_ativo": "Q-MAT-01-003-04",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-003-04",
+        "resposta_independente": "I e II apenas.",
+        "fundamento": "−20,−4,20"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-004-01",
+      "id_ativo": "Q-MAT-01-004-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "(−a)(−b)=ab>0"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-01-004-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "A divisão de dois números negativos é positiva, por exemplo (−12)/(−3)=4."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-004-02",
+      "id_ativo": "Q-MAT-01-004-02",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-004-02",
+        "resposta_independente": "−6, 6, −12",
+        "fundamento": "−6,6,−12"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-004-03",
+      "id_ativo": "Q-MAT-01-004-03",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-004-03",
+        "resposta_independente": "V, V, F",
+        "fundamento": "−24<0; 5; 0/−7=0"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-004-04",
+      "id_ativo": "Q-MAT-01-004-04",
+      "e03": true,
+      "e04": {
+        "id": "Q-MAT-01-004-04",
+        "resposta_independente": "−30",
+        "fundamento": "5×(−2)×(−3)×(−1)=−30"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-005-01",
+      "id_ativo": "Q-MAT-01-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "parênteses antes do produto"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-005-02",
+      "id_ativo": "Q-MAT-01-005-02",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-005-02",
+        "resposta_independente": "18",
+        "fundamento": "30−6×2=18"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-005-03",
+      "id_ativo": "Q-MAT-01-005-03",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-005-03",
+        "resposta_independente": "R$ 40",
+        "fundamento": "100−4(6+9)=40"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-01-005-04",
+      "id_ativo": "Q-MAT-01-005-04",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-01-005-04",
+        "resposta_independente": "Somente I e II.",
+        "fundamento": "18;2;14≠30"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-001-01",
+      "id_ativo": "Q-MAT-02-001-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "12/18=2/3"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-001-02",
+      "id_ativo": "Q-MAT-02-001-02-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-001-02",
+        "resposta_independente": "2/3",
+        "fundamento": "MDC=12; 2/3 única opção irredutível equivalente"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-02-001-02-V2",
+        "resposta_independente": "2/3",
+        "fundamento": "MDC=12; 2/3 única opção irredutível equivalente"
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-001-03",
+      "id_ativo": "Q-MAT-02-001-03",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-001-03",
+        "resposta_independente": "1-b, 2-c, 3-a",
+        "fundamento": "14/21=2/3;27/45=3/5;16/40=2/5"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-001-04",
+      "id_ativo": "Q-MAT-02-001-04",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-001-04",
+        "resposta_independente": "As taxas são iguais e equivalem a 3/5.",
+        "fundamento": "18/30=42/70=3/5"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-002-01",
+      "id_ativo": "Q-MAT-02-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "1/2+1/3=5/6"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-002-02",
+      "id_ativo": "Q-MAT-02-002-02",
+      "e03": true,
+      "e04": {
+        "id": "Q-MAT-02-002-02",
+        "resposta_independente": "2/3",
+        "fundamento": "30/45=2/3"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-002-03",
+      "id_ativo": "Q-MAT-02-002-03",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-002-03",
+        "resposta_independente": "7; 3",
+        "fundamento": "2+1/3=7/3; 7/3×9/7=3"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-002-04",
+      "id_ativo": "Q-MAT-02-002-04",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-002-04",
+        "resposta_independente": "6",
+        "fundamento": "4,5/(3/4)=6"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-003-01",
+      "id_ativo": "Q-MAT-02-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "zero final não altera o valor"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-003-02",
+      "id_ativo": "Q-MAT-02-003-02",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-003-02",
+        "resposta_independente": "0,07 e 0,004",
+        "fundamento": "7 centésimos e 4 milésimos"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-003-03",
+      "id_ativo": "Q-MAT-02-003-03",
+      "e03": true,
+      "e04": {
+        "id": "Q-MAT-02-003-03",
+        "resposta_independente": "24,735",
+        "fundamento": "12,75+8,90+3,085=24,735"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-003-04",
+      "id_ativo": "Q-MAT-02-003-04",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-003-04",
+        "resposta_independente": "V, F, V",
+        "fundamento": "0,09<0,10;2,04≠2,40;3125/1000=3,125"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-004-01",
+      "id_ativo": "Q-MAT-02-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "0,777...=7/9"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-004-02",
+      "id_ativo": "Q-MAT-02-004-02",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-004-02",
+        "resposta_independente": "1/8",
+        "fundamento": "125/1000=1/8"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-004-03",
+      "id_ativo": "Q-MAT-02-004-03",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-004-03",
+        "resposta_independente": "Apenas I e II.",
+        "fundamento": "12/99=4/33;45/1000=9/200;1/6 é dízima"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-004-04",
+      "id_ativo": "Q-MAT-02-004-04-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-004-04",
+        "resposta_independente": "5/11",
+        "fundamento": "100x−x=45; x=5/11"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-02-004-04-V2",
+        "resposta_independente": "5/11",
+        "fundamento": "100x−x=45; x=5/11"
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-005-01",
+      "id_ativo": "Q-MAT-02-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "100−60=40"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-005-02",
+      "id_ativo": "Q-MAT-02-005-02",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-005-02",
+        "resposta_independente": "30",
+        "fundamento": "90−60=30"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-005-03",
+      "id_ativo": "Q-MAT-02-005-03",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-005-03",
+        "resposta_independente": "60",
+        "fundamento": "240×3/4×1/3=60"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-02-005-04",
+      "id_ativo": "Q-MAT-02-005-04",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-02-005-04",
+        "resposta_independente": "V, V, F",
+        "fundamento": "50; restante 3/5; (90−30)/2=30"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-001-01",
+      "id_ativo": "Q-MAT-03-001-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-001-01",
+        "resposta_independente": "Errado",
+        "fundamento": "(−3)²=9"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-001-02",
+      "id_ativo": "Q-MAT-03-001-02",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-001-02",
+        "resposta_independente": "8 e 1",
+        "fundamento": "expoentes somam 8; 5⁰=1"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-001-03",
+      "id_ativo": "Q-MAT-03-001-03",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-001-03",
+        "resposta_independente": "Somente I e III.",
+        "fundamento": "16;1/9;a⁶"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-001-04",
+      "id_ativo": "Q-MAT-03-001-04",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-001-04",
+        "resposta_independente": "12",
+        "fundamento": "3×32/8=12"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-002-01",
+      "id_ativo": "Q-MAT-03-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "Verificação direta: √49=7."
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-002-02",
+      "id_ativo": "Q-MAT-03-002-02",
+      "e03": true,
+      "e04": {
+        "id": "Q-MAT-03-002-02",
+        "resposta_independente": "4",
+        "fundamento": "−5+9=4"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-002-03",
+      "id_ativo": "Q-MAT-03-002-03",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-002-03",
+        "resposta_independente": "V, F, V",
+        "fundamento": "√900=30; 11≠√65;−4³=−64"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-002-04",
+      "id_ativo": "Q-MAT-03-002-04",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-002-04",
+        "resposta_independente": "5 e 6",
+        "fundamento": "(6−3+2)√2=5√2; |−6|=6"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-003-01",
+      "id_ativo": "Q-MAT-03-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "4,8/10000=0,00048"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-003-02",
+      "id_ativo": "Q-MAT-03-003-02",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-003-02",
+        "resposta_independente": "7.200.000 e 0,0051",
+        "fundamento": "7200000;0,0051"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-003-03",
+      "id_ativo": "Q-MAT-03-003-03",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-003-03",
+        "resposta_independente": "1-b, 2-c, 3-a",
+        "fundamento": "6×10⁻⁶;7,2×10⁴;4,5×10⁻¹"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-003-04",
+      "id_ativo": "Q-MAT-03-003-04",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-003-04",
+        "resposta_independente": "6×10⁷",
+        "fundamento": "1,5×4×10⁷=6×10⁷"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-004-01",
+      "id_ativo": "Q-MAT-03-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "8+14=22"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-004-02",
+      "id_ativo": "Q-MAT-03-004-02",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-004-02",
+        "resposta_independente": "17/5",
+        "fundamento": "(9+8)/(4+1)=17/5"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-004-03",
+      "id_ativo": "Q-MAT-03-004-03",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-004-03",
+        "resposta_independente": "Somente I e III.",
+        "fundamento": "4;5≠7;9−9=0"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-004-04",
+      "id_ativo": "Q-MAT-03-004-04",
+      "e03": true,
+      "e04": {
+        "id": "Q-MAT-03-004-04",
+        "resposta_independente": "4",
+        "fundamento": "(12+16)/7=4"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-005-01",
+      "id_ativo": "Q-MAT-03-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-005-01",
+        "resposta_independente": "Errado",
+        "fundamento": "62 milhões<590 milhões"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-005-02",
+      "id_ativo": "Q-MAT-03-005-02",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-005-02",
+        "resposta_independente": "1,2×10⁶",
+        "fundamento": "1200000>910000>850000>30000"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-005-03",
+      "id_ativo": "Q-MAT-03-005-03",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-005-03",
+        "resposta_independente": "7,44×10⁴",
+        "fundamento": "2,4×3,1×10⁴=7,44×10⁴"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-03-005-04",
+      "id_ativo": "Q-MAT-03-005-04",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-03-005-04",
+        "resposta_independente": "V, F, V",
+        "fundamento": "0,008;32 milhões>9 milhões;49<50<64"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-001-01",
+      "id_ativo": "Q-MAT-04-001-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "Verificação direta: 9=3×3."
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-001-02",
+      "id_ativo": "Q-MAT-04-001-02",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-001-02",
+        "resposta_independente": "72 e 18",
+        "fundamento": "72 múltiplo de 4;4+5+7+2=18"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-001-03",
+      "id_ativo": "Q-MAT-04-001-03",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-001-03",
+        "resposta_independente": "Somente I e III.",
+        "fundamento": "final 5; soma 15 não múltiplo de 9 mas de 3"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-001-04",
+      "id_ativo": "Q-MAT-04-001-04",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-001-04",
+        "resposta_independente": "8",
+        "fundamento": "2+4+8+4=18;84 divisível por 4"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-002-01",
+      "id_ativo": "Q-MAT-04-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "1 tem somente um divisor positivo"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-002-02",
+      "id_ativo": "Q-MAT-04-002-02",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-002-02",
+        "resposta_independente": "1-b, 2-c, 3-a",
+        "fundamento": "60=4×3×5;84=4×3×7;45=9×5"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-002-03",
+      "id_ativo": "Q-MAT-04-002-03",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-002-03",
+        "resposta_independente": "24",
+        "fundamento": "360=2³×3²×5;4×3×2=24"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-002-04",
+      "id_ativo": "Q-MAT-04-002-04",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-002-04",
+        "resposta_independente": "V, V, F",
+        "fundamento": "97 sem divisores primos ≤9;2 único par;91=7×13"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-003-01",
+      "id_ativo": "Q-MAT-04-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "MMC=2²×3²=36"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-003-02",
+      "id_ativo": "Q-MAT-04-003-02",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-003-02",
+        "resposta_independente": "120",
+        "fundamento": "2³×3×5=120"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-003-03",
+      "id_ativo": "Q-MAT-04-003-03",
+      "e03": true,
+      "e04": {
+        "id": "Q-MAT-04-003-03",
+        "resposta_independente": "180",
+        "fundamento": "2²×3²×5=180"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-003-04",
+      "id_ativo": "Q-MAT-04-003-04",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-003-04",
+        "resposta_independente": "48 e 9h58",
+        "fundamento": "MMC=48;9h10+48=9h58"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-004-01",
+      "id_ativo": "Q-MAT-04-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "MDC=2×7=14"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-004-02",
+      "id_ativo": "Q-MAT-04-004-02",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-004-02",
+        "resposta_independente": "24 e 24",
+        "fundamento": "MDC=24 e 24 kits"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-004-03",
+      "id_ativo": "Q-MAT-04-004-03",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-004-03",
+        "resposta_independente": "18 kits com 5 pastas e 7 envelopes cada.",
+        "fundamento": "MDC=18;90/18=5;126/18=7"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-004-04",
+      "id_ativo": "Q-MAT-04-004-04",
+      "e03": true,
+      "e04": {
+        "id": "Q-MAT-04-004-04",
+        "resposta_independente": "Somente I e II.",
+        "fundamento": "MDCs 8,1,20"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-005-01",
+      "id_ativo": "Q-MAT-04-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "primeiro reencontro pelo MMC"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-005-02",
+      "id_ativo": "Q-MAT-04-005-02",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-005-02",
+        "resposta_independente": "9h00",
+        "fundamento": "MMC=60 min;9h00"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-005-03",
+      "id_ativo": "Q-MAT-04-005-03",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-005-03",
+        "resposta_independente": "42 kits, com 2 lápis e 3 canetas cada.",
+        "fundamento": "MDC=42;84/42=2;126/42=3"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-04-005-04",
+      "id_ativo": "Q-MAT-04-005-04",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-04-005-04",
+        "resposta_independente": "V, V, V",
+        "fundamento": "MMC=36;MDC=18;24×4=96"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-05-001-01",
+      "id_ativo": "Q-MAT-05-001-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-05-001-01",
+        "resposta_independente": "Errado",
+        "fundamento": "24÷6×2=8"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-05-001-02",
+      "id_ativo": "Q-MAT-05-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-05-001-03",
+      "id_ativo": "Q-MAT-05-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-05-001-04",
+      "id_ativo": "Q-MAT-05-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-05-002-01",
+      "id_ativo": "Q-MAT-05-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-05-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "−|−7|=−7"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-05-002-02",
+      "id_ativo": "Q-MAT-05-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-05-002-03",
+      "id_ativo": "Q-MAT-05-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-05-002-04",
+      "id_ativo": "Q-MAT-05-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-05-003-01",
+      "id_ativo": "Q-MAT-05-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-05-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "200×50=10000"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-05-003-02",
+      "id_ativo": "Q-MAT-05-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-05-003-03",
+      "id_ativo": "Q-MAT-05-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-05-003-04",
+      "id_ativo": "Q-MAT-05-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-05-004-01",
+      "id_ativo": "Q-MAT-05-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-05-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "2(x+3)=2x+6"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-05-004-02",
+      "id_ativo": "Q-MAT-05-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-05-004-03",
+      "id_ativo": "Q-MAT-05-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-05-004-04",
+      "id_ativo": "Q-MAT-05-004-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-05-005-01",
+      "id_ativo": "Q-MAT-05-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-05-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "100+40−35=105"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-05-005-02",
+      "id_ativo": "Q-MAT-05-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-05-005-03",
+      "id_ativo": "Q-MAT-05-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-05-005-04",
+      "id_ativo": "Q-MAT-05-005-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-06-001-01",
+      "id_ativo": "Q-MAT-06-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-06-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "48/4=12"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-06-001-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "A taxa é a quantidade dividida pelo tempo: 54/6=9 processos por hora."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-06-001-02",
+      "id_ativo": "Q-MAT-06-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-06-001-03",
+      "id_ativo": "Q-MAT-06-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-06-001-04",
+      "id_ativo": "Q-MAT-06-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-06-002-01",
+      "id_ativo": "Q-MAT-06-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-06-002-01",
+        "resposta_independente": "Certo",
+        "fundamento": "Verificação direta: 60=60."
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-06-002-02",
+      "id_ativo": "Q-MAT-06-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-06-002-03",
+      "id_ativo": "Q-MAT-06-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-06-002-04",
+      "id_ativo": "Q-MAT-06-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-06-003-01",
+      "id_ativo": "Q-MAT-06-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-06-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "Verificação direta: P=pq."
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-06-003-02",
+      "id_ativo": "Q-MAT-06-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-06-003-03",
+      "id_ativo": "Q-MAT-06-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-06-003-04",
+      "id_ativo": "Q-MAT-06-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-06-004-01",
+      "id_ativo": "Q-MAT-06-004-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-06-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "prazo inversamente proporcional"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-06-004-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "Com trabalho e produtividade fixa, o prazo é inversamente proporcional à equipe; passa a um terço."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-06-004-02",
+      "id_ativo": "Q-MAT-06-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-06-004-03",
+      "id_ativo": "Q-MAT-06-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-06-004-04",
+      "id_ativo": "Q-MAT-06-004-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-06-005-01",
+      "id_ativo": "Q-MAT-06-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-06-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "600×2/5=240; 600×3/5=360"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-06-005-02",
+      "id_ativo": "Q-MAT-06-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-06-005-03",
+      "id_ativo": "Q-MAT-06-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-06-005-04",
+      "id_ativo": "Q-MAT-06-005-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-07-001-01",
+      "id_ativo": "Q-MAT-07-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-07-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "40/5×8=64"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-07-001-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "Cada caderno custa R$ 8, portanto sete custam R$ 56."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-07-001-02",
+      "id_ativo": "Q-MAT-07-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-07-001-03",
+      "id_ativo": "Q-MAT-07-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-07-001-04",
+      "id_ativo": "Q-MAT-07-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-07-002-01",
+      "id_ativo": "Q-MAT-07-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-07-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "prazo cai à metade"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-07-002-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "A razão dos prazos é inversa à das equipes: 6/9=2/3."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-07-002-02",
+      "id_ativo": "Q-MAT-07-002-02",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-07-002-03",
+      "id_ativo": "Q-MAT-07-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-07-002-04",
+      "id_ativo": "Q-MAT-07-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-07-003-01",
+      "id_ativo": "Q-MAT-07-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-07-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "200×8/4=400"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-07-003-02",
+      "id_ativo": "Q-MAT-07-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-07-003-03",
+      "id_ativo": "Q-MAT-07-003-03",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-07-003-04",
+      "id_ativo": "Q-MAT-07-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-07-004-01",
+      "id_ativo": "Q-MAT-07-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-07-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "200000 cm=2 km"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-07-004-02",
+      "id_ativo": "Q-MAT-07-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-07-004-03",
+      "id_ativo": "Q-MAT-07-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-07-004-04",
+      "id_ativo": "Q-MAT-07-004-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-07-005-01",
+      "id_ativo": "Q-MAT-07-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-07-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "150/2,5=60"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-07-005-02",
+      "id_ativo": "Q-MAT-07-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-07-005-03",
+      "id_ativo": "Q-MAT-07-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-07-005-04",
+      "id_ativo": "Q-MAT-07-005-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-08-001-01",
+      "id_ativo": "Q-MAT-08-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-08-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "12,5/100=1/8"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-08-001-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "7,5/100=75/1000=3/40; 3/20 corresponde a 15%."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-08-001-02",
+      "id_ativo": "Q-MAT-08-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-08-001-03",
+      "id_ativo": "Q-MAT-08-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-08-001-04",
+      "id_ativo": "Q-MAT-08-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-08-002-01",
+      "id_ativo": "Q-MAT-08-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-08-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "45/0,15=300"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-08-002-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "O total é 36/0,12=300, pois 12% de 300 é 36."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-08-002-02",
+      "id_ativo": "Q-MAT-08-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-08-002-03",
+      "id_ativo": "Q-MAT-08-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-08-002-04",
+      "id_ativo": "Q-MAT-08-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-08-003-01",
+      "id_ativo": "Q-MAT-08-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-08-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "150×0,8=120"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-08-003-02",
+      "id_ativo": "Q-MAT-08-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-08-003-03",
+      "id_ativo": "Q-MAT-08-003-03",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-08-003-04",
+      "id_ativo": "Q-MAT-08-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-08-004-01",
+      "id_ativo": "Q-MAT-08-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-08-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "1,1×0,9=0,99"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-08-004-02",
+      "id_ativo": "Q-MAT-08-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-08-004-03",
+      "id_ativo": "Q-MAT-08-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-08-004-04",
+      "id_ativo": "Q-MAT-08-004-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-08-005-01",
+      "id_ativo": "Q-MAT-08-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-08-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "20/100=20%"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-08-005-02",
+      "id_ativo": "Q-MAT-08-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-08-005-03",
+      "id_ativo": "Q-MAT-08-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-08-005-04",
+      "id_ativo": "Q-MAT-08-005-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-09-001-01",
+      "id_ativo": "Q-MAT-09-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-09-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "Verificação direta: M=C+J."
+      },
+      "versao_e04": {
+        "id": "Q-MAT-09-001-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "Essa soma é o montante M=C+J, não o valor isolado de J."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-09-001-02",
+      "id_ativo": "Q-MAT-09-001-02",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-09-001-03",
+      "id_ativo": "Q-MAT-09-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-09-001-04",
+      "id_ativo": "Q-MAT-09-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-09-002-01",
+      "id_ativo": "Q-MAT-09-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-09-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "juros fixos sobre o principal"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-09-002-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "Em juros simples a parcela por período é C×i=800×0,04=32."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-09-002-02",
+      "id_ativo": "Q-MAT-09-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-09-002-03",
+      "id_ativo": "Q-MAT-09-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-09-002-04",
+      "id_ativo": "Q-MAT-09-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-09-003-01",
+      "id_ativo": "Q-MAT-09-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-09-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "24/12=2%"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-09-003-02",
+      "id_ativo": "Q-MAT-09-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-09-003-03",
+      "id_ativo": "Q-MAT-09-003-03",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-09-003-04",
+      "id_ativo": "Q-MAT-09-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-09-004-01",
+      "id_ativo": "Q-MAT-09-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-09-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "por fora incide sobre nominal"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-09-004-02",
+      "id_ativo": "Q-MAT-09-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-09-004-03",
+      "id_ativo": "Q-MAT-09-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-09-004-04",
+      "id_ativo": "Q-MAT-09-004-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-09-005-01",
+      "id_ativo": "Q-MAT-09-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-09-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "200+3×250=950"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-09-005-02",
+      "id_ativo": "Q-MAT-09-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-09-005-03",
+      "id_ativo": "Q-MAT-09-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-09-005-04",
+      "id_ativo": "Q-MAT-09-005-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-10-001-01",
+      "id_ativo": "Q-MAT-10-001-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-10-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "C(1+i) em ambos"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-10-001-02",
+      "id_ativo": "Q-MAT-10-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-10-001-03",
+      "id_ativo": "Q-MAT-10-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-10-001-04",
+      "id_ativo": "Q-MAT-10-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-10-002-01",
+      "id_ativo": "Q-MAT-10-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-10-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "VP=M/(1+i)^n"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-10-002-02",
+      "id_ativo": "Q-MAT-10-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-10-002-03",
+      "id_ativo": "Q-MAT-10-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-10-002-04",
+      "id_ativo": "Q-MAT-10-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-10-003-01",
+      "id_ativo": "Q-MAT-10-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-10-003-01",
+        "resposta_independente": "Errado",
+        "fundamento": "nove meses=3 trimestres"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-10-003-02",
+      "id_ativo": "Q-MAT-10-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-10-003-03",
+      "id_ativo": "Q-MAT-10-003-03",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-10-003-04",
+      "id_ativo": "Q-MAT-10-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-10-004-01",
+      "id_ativo": "Q-MAT-10-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-10-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "1,1²−1=0,21"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-10-004-02",
+      "id_ativo": "Q-MAT-10-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-10-004-03",
+      "id_ativo": "Q-MAT-10-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-10-004-04",
+      "id_ativo": "Q-MAT-10-004-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-10-005-01",
+      "id_ativo": "Q-MAT-10-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-10-005-01",
+        "resposta_independente": "Errado",
+        "fundamento": "parcelas futuras descontadas a taxa positiva"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-10-005-02",
+      "id_ativo": "Q-MAT-10-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-10-005-03",
+      "id_ativo": "Q-MAT-10-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-10-005-04",
+      "id_ativo": "Q-MAT-10-005-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-11-001-01",
+      "id_ativo": "Q-MAT-11-001-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-11-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "capitalização multiplicativa"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-11-001-02",
+      "id_ativo": "Q-MAT-11-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-11-001-03",
+      "id_ativo": "Q-MAT-11-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-11-001-04",
+      "id_ativo": "Q-MAT-11-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-11-002-01",
+      "id_ativo": "Q-MAT-11-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-11-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "300+500−650=150"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-11-002-02",
+      "id_ativo": "Q-MAT-11-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-11-002-03",
+      "id_ativo": "Q-MAT-11-002-03",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-11-002-04",
+      "id_ativo": "Q-MAT-11-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-11-003-01",
+      "id_ativo": "Q-MAT-11-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-11-003-01",
+        "resposta_independente": "Errado",
+        "fundamento": "comparar valores na mesma data"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-11-003-02",
+      "id_ativo": "Q-MAT-11-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-11-003-03",
+      "id_ativo": "Q-MAT-11-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-11-003-04",
+      "id_ativo": "Q-MAT-11-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-11-004-01",
+      "id_ativo": "Q-MAT-11-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-11-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "110/100−1=10%"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-11-004-02",
+      "id_ativo": "Q-MAT-11-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-11-004-03",
+      "id_ativo": "Q-MAT-11-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-11-004-04",
+      "id_ativo": "Q-MAT-11-004-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-11-005-01",
+      "id_ativo": "Q-MAT-11-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-11-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "500+8×20=660"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-11-005-02",
+      "id_ativo": "Q-MAT-11-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-11-005-03",
+      "id_ativo": "Q-MAT-11-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-11-005-04",
+      "id_ativo": "Q-MAT-11-005-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-12-001-01",
+      "id_ativo": "Q-MAT-12-001-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-12-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "Verificação direta: 2x+5."
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-12-001-02",
+      "id_ativo": "Q-MAT-12-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-12-001-03",
+      "id_ativo": "Q-MAT-12-001-03",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-12-001-04",
+      "id_ativo": "Q-MAT-12-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-12-002-01",
+      "id_ativo": "Q-MAT-12-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-12-002-01",
+        "resposta_independente": "Certo",
+        "fundamento": "(3+4)x=7x"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-12-002-02",
+      "id_ativo": "Q-MAT-12-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-12-002-03",
+      "id_ativo": "Q-MAT-12-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-12-002-04",
+      "id_ativo": "Q-MAT-12-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-12-003-01",
+      "id_ativo": "Q-MAT-12-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-12-003-01",
+        "resposta_independente": "Errado",
+        "fundamento": "Verificação direta: −6x+8."
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-12-003-02",
+      "id_ativo": "Q-MAT-12-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-12-003-03",
+      "id_ativo": "Q-MAT-12-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-12-003-04",
+      "id_ativo": "Q-MAT-12-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-12-004-01",
+      "id_ativo": "Q-MAT-12-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-12-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "x²+8x+16"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-12-004-02",
+      "id_ativo": "Q-MAT-12-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-12-004-03",
+      "id_ativo": "Q-MAT-12-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-12-004-04",
+      "id_ativo": "Q-MAT-12-004-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-12-005-01",
+      "id_ativo": "Q-MAT-12-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-12-005-01",
+        "resposta_independente": "Errado",
+        "fundamento": "x=3 excluído"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-12-005-02",
+      "id_ativo": "Q-MAT-12-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-12-005-03",
+      "id_ativo": "Q-MAT-12-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-12-005-04",
+      "id_ativo": "Q-MAT-12-005-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-13-001-01",
+      "id_ativo": "Q-MAT-13-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-13-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "operação reversível"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-13-001-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "A equação x=1 vira 0=0, que admite todo real; a operação não é reversível."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-13-001-02",
+      "id_ativo": "Q-MAT-13-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-13-001-03",
+      "id_ativo": "Q-MAT-13-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-13-001-04",
+      "id_ativo": "Q-MAT-13-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-13-002-01",
+      "id_ativo": "Q-MAT-13-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-13-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "identidade válida para todo real"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-13-002-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "A distributiva transforma o membro esquerdo em 3x−6, idêntico ao direito."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-13-002-02",
+      "id_ativo": "Q-MAT-13-002-02",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-13-002-03",
+      "id_ativo": "Q-MAT-13-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-13-002-04",
+      "id_ativo": "Q-MAT-13-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-13-003-01",
+      "id_ativo": "Q-MAT-13-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-13-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "x+5+3=x+8"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-13-003-02",
+      "id_ativo": "Q-MAT-13-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-13-003-03",
+      "id_ativo": "Q-MAT-13-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-13-003-04",
+      "id_ativo": "Q-MAT-13-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-13-004-01",
+      "id_ativo": "Q-MAT-13-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-13-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "Verificação direta: x<−4."
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-13-004-02",
+      "id_ativo": "Q-MAT-13-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-13-004-03",
+      "id_ativo": "Q-MAT-13-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-13-004-04",
+      "id_ativo": "Q-MAT-13-004-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-13-005-01",
+      "id_ativo": "Q-MAT-13-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-13-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "substituição confirma igualdade"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-13-005-02",
+      "id_ativo": "Q-MAT-13-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-13-005-03",
+      "id_ativo": "Q-MAT-13-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-13-005-04",
+      "id_ativo": "Q-MAT-13-005-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-14-001-01",
+      "id_ativo": "Q-MAT-14-001-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-14-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "2+3=5;16+6=22"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-14-001-02",
+      "id_ativo": "Q-MAT-14-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-14-001-03",
+      "id_ativo": "Q-MAT-14-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-14-001-04",
+      "id_ativo": "Q-MAT-14-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-14-002-01",
+      "id_ativo": "Q-MAT-14-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-14-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "x=7,y=4"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-14-002-02",
+      "id_ativo": "Q-MAT-14-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-14-002-03",
+      "id_ativo": "Q-MAT-14-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-14-002-04",
+      "id_ativo": "Q-MAT-14-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-14-003-01",
+      "id_ativo": "Q-MAT-14-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-14-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "soma elimina y"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-14-003-02",
+      "id_ativo": "Q-MAT-14-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-14-003-03",
+      "id_ativo": "Q-MAT-14-003-03",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-14-003-04",
+      "id_ativo": "Q-MAT-14-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-14-004-01",
+      "id_ativo": "Q-MAT-14-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-14-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "paralelas distintas não se cruzam"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-14-004-02",
+      "id_ativo": "Q-MAT-14-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-14-004-03",
+      "id_ativo": "Q-MAT-14-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-14-004-04",
+      "id_ativo": "Q-MAT-14-004-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-14-005-01",
+      "id_ativo": "Q-MAT-14-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-14-005-01",
+        "resposta_independente": "Errado",
+        "fundamento": "equações dependentes não determinam solução única"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-14-005-02",
+      "id_ativo": "Q-MAT-14-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-14-005-03",
+      "id_ativo": "Q-MAT-14-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-14-005-04",
+      "id_ativo": "Q-MAT-14-005-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-15-001-01",
+      "id_ativo": "Q-MAT-15-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-15-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "Verificação direta: a≠0."
+      },
+      "versao_e04": {
+        "id": "Q-MAT-15-001-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "O coeficiente quadrático é zero; resta 3x−6=0, uma equação de primeiro grau."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-15-001-02",
+      "id_ativo": "Q-MAT-15-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-15-001-03",
+      "id_ativo": "Q-MAT-15-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-15-001-04",
+      "id_ativo": "Q-MAT-15-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-15-002-01",
+      "id_ativo": "Q-MAT-15-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-15-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "Δ negativo sem raízes reais"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-15-002-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "Δ=16−16=0; a raiz dupla é x=2, uma raiz real distinta."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-15-002-02",
+      "id_ativo": "Q-MAT-15-002-02",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-15-002-03",
+      "id_ativo": "Q-MAT-15-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-15-002-04",
+      "id_ativo": "Q-MAT-15-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-15-003-01",
+      "id_ativo": "Q-MAT-15-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-15-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "denominador 2a nos dois ramos"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-15-003-02",
+      "id_ativo": "Q-MAT-15-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-15-003-03",
+      "id_ativo": "Q-MAT-15-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-15-003-04",
+      "id_ativo": "Q-MAT-15-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-15-004-01",
+      "id_ativo": "Q-MAT-15-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-15-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "soma=−b/a"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-15-004-02",
+      "id_ativo": "Q-MAT-15-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-15-004-03",
+      "id_ativo": "Q-MAT-15-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-15-004-04",
+      "id_ativo": "Q-MAT-15-004-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-15-005-01",
+      "id_ativo": "Q-MAT-15-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-15-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "concavidade negativa implica máximo"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-15-005-02",
+      "id_ativo": "Q-MAT-15-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-15-005-03",
+      "id_ativo": "Q-MAT-15-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-15-005-04",
+      "id_ativo": "Q-MAT-15-005-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-16-001-01",
+      "id_ativo": "Q-MAT-16-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-16-001-01",
+        "resposta_independente": "Errado",
+        "fundamento": "cada entrada deve ter uma única imagem"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-16-001-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "Cada entrada recebe exatamente uma imagem; imagens iguais para entradas diferentes são permitidas."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-16-001-02",
+      "id_ativo": "Q-MAT-16-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-16-001-03",
+      "id_ativo": "Q-MAT-16-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-16-001-04",
+      "id_ativo": "Q-MAT-16-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-16-002-01",
+      "id_ativo": "Q-MAT-16-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-16-002-01",
+        "resposta_independente": "Certo",
+        "fundamento": "coeficiente −2; −2×3+6=0"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-16-002-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "O coeficiente angular −3 é negativo; f é decrescente e tem zero em x=3."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-16-002-02",
+      "id_ativo": "Q-MAT-16-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-16-002-03",
+      "id_ativo": "Q-MAT-16-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-16-002-04",
+      "id_ativo": "Q-MAT-16-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-16-003-01",
+      "id_ativo": "Q-MAT-16-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-16-003-01",
+        "resposta_independente": "Errado",
+        "fundamento": "(9−3)/(4−1)=2"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-16-003-02",
+      "id_ativo": "Q-MAT-16-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-16-003-03",
+      "id_ativo": "Q-MAT-16-003-03",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-16-003-04",
+      "id_ativo": "Q-MAT-16-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-16-004-01",
+      "id_ativo": "Q-MAT-16-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-16-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "concavidade positiva"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-16-004-02",
+      "id_ativo": "Q-MAT-16-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-16-004-03",
+      "id_ativo": "Q-MAT-16-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-16-004-04",
+      "id_ativo": "Q-MAT-16-004-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-16-005-01",
+      "id_ativo": "Q-MAT-16-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-16-005-01",
+        "resposta_independente": "Errado",
+        "fundamento": "três pontos não determinam função em todo domínio"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-16-005-02",
+      "id_ativo": "Q-MAT-16-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-16-005-03",
+      "id_ativo": "Q-MAT-16-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-16-005-04",
+      "id_ativo": "Q-MAT-16-005-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-17-001-01",
+      "id_ativo": "Q-MAT-17-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-17-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "4+5×3=19"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-17-001-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "O sétimo termo é 5+6×4=29, e 33 seria o oitavo."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-17-001-02",
+      "id_ativo": "Q-MAT-17-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-17-001-03",
+      "id_ativo": "Q-MAT-17-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-17-001-04",
+      "id_ativo": "Q-MAT-17-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-17-002-01",
+      "id_ativo": "Q-MAT-17-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-17-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "12+4×(−3)=0"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-17-002-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "A fórmula a₆=14+(6−1)×(−2) fornece 4."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-17-002-02",
+      "id_ativo": "Q-MAT-17-002-02",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-17-002-03",
+      "id_ativo": "Q-MAT-17-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-17-002-04",
+      "id_ativo": "Q-MAT-17-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-17-003-01",
+      "id_ativo": "Q-MAT-17-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-17-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "pareamento de extremos"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-17-003-02",
+      "id_ativo": "Q-MAT-17-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-17-003-03",
+      "id_ativo": "Q-MAT-17-003-03",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-17-003-04",
+      "id_ativo": "Q-MAT-17-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-17-004-01",
+      "id_ativo": "Q-MAT-17-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-17-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "3×2⁴=48"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-17-004-02",
+      "id_ativo": "Q-MAT-17-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-17-004-03",
+      "id_ativo": "Q-MAT-17-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-17-004-04",
+      "id_ativo": "Q-MAT-17-004-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-17-005-01",
+      "id_ativo": "Q-MAT-17-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-17-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "termos todos iguais a a₁"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-17-005-02",
+      "id_ativo": "Q-MAT-17-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-17-005-03",
+      "id_ativo": "Q-MAT-17-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-17-005-04",
+      "id_ativo": "Q-MAT-17-005-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-18-001-01",
+      "id_ativo": "Q-MAT-18-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-18-001-01",
+        "resposta_independente": "Errado",
+        "fundamento": "1 cm=10 mm"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-18-001-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "Como 1 m=100 cm, 2,5×100=250 cm."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-18-001-02",
+      "id_ativo": "Q-MAT-18-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-18-001-03",
+      "id_ativo": "Q-MAT-18-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-18-001-04",
+      "id_ativo": "Q-MAT-18-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-18-002-01",
+      "id_ativo": "Q-MAT-18-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-18-002-01",
+        "resposta_independente": "Certo",
+        "fundamento": "1000 dm³=1000 L"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-18-002-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "1 m³=1000 L, logo 0,4 m³=400 L."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-18-002-02",
+      "id_ativo": "Q-MAT-18-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-18-002-03",
+      "id_ativo": "Q-MAT-18-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-18-002-04",
+      "id_ativo": "Q-MAT-18-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-18-003-01",
+      "id_ativo": "Q-MAT-18-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-18-003-01",
+        "resposta_independente": "Errado",
+        "fundamento": "1+20/60=4/3 h"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-18-003-02",
+      "id_ativo": "Q-MAT-18-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-18-003-03",
+      "id_ativo": "Q-MAT-18-003-03",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-18-003-04",
+      "id_ativo": "Q-MAT-18-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-18-004-01",
+      "id_ativo": "Q-MAT-18-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-18-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "100²=10000"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-18-004-02",
+      "id_ativo": "Q-MAT-18-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-18-004-03",
+      "id_ativo": "Q-MAT-18-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-18-004-04",
+      "id_ativo": "Q-MAT-18-004-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-18-005-01",
+      "id_ativo": "Q-MAT-18-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-18-005-01",
+        "resposta_independente": "Errado",
+        "fundamento": "72/3,6=20 m/s"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-18-005-02",
+      "id_ativo": "Q-MAT-18-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-18-005-03",
+      "id_ativo": "Q-MAT-18-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-18-005-04",
+      "id_ativo": "Q-MAT-18-005-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-19-001-01",
+      "id_ativo": "Q-MAT-19-001-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-19-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "propriedade de paralelas"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-19-001-02",
+      "id_ativo": "Q-MAT-19-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-19-001-03",
+      "id_ativo": "Q-MAT-19-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-19-001-04",
+      "id_ativo": "Q-MAT-19-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-19-002-01",
+      "id_ativo": "Q-MAT-19-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-19-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "4+5=9 degenera"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-19-002-02",
+      "id_ativo": "Q-MAT-19-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-19-002-03",
+      "id_ativo": "Q-MAT-19-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-19-002-04",
+      "id_ativo": "Q-MAT-19-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-19-003-01",
+      "id_ativo": "Q-MAT-19-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-19-003-01",
+        "resposta_independente": "Errado",
+        "fundamento": "AAA garante semelhança, não congruência"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-19-003-02",
+      "id_ativo": "Q-MAT-19-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-19-003-03",
+      "id_ativo": "Q-MAT-19-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-19-003-04",
+      "id_ativo": "Q-MAT-19-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-19-004-01",
+      "id_ativo": "Q-MAT-19-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-19-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "√(25+144)=13"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-19-004-02",
+      "id_ativo": "Q-MAT-19-004-02",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-19-004-03",
+      "id_ativo": "Q-MAT-19-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-19-004-04",
+      "id_ativo": "Q-MAT-19-004-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-19-005-01",
+      "id_ativo": "Q-MAT-19-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-19-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "2(7+4)=22"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-19-005-02",
+      "id_ativo": "Q-MAT-19-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-19-005-03",
+      "id_ativo": "Q-MAT-19-005-03",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-19-005-04",
+      "id_ativo": "Q-MAT-19-005-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-20-001-01",
+      "id_ativo": "Q-MAT-20-001-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-20-001-01",
+        "resposta_independente": "Errado",
+        "fundamento": "losango não exige ângulos retos"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-20-001-02",
+      "id_ativo": "Q-MAT-20-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-20-001-03",
+      "id_ativo": "Q-MAT-20-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-20-001-04",
+      "id_ativo": "Q-MAT-20-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-20-002-01",
+      "id_ativo": "Q-MAT-20-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-20-002-01",
+        "resposta_independente": "Certo",
+        "fundamento": "12×5/2=30"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-20-002-02",
+      "id_ativo": "Q-MAT-20-002-02",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-20-002-03",
+      "id_ativo": "Q-MAT-20-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-20-002-04",
+      "id_ativo": "Q-MAT-20-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-20-003-01",
+      "id_ativo": "Q-MAT-20-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-20-003-01",
+        "resposta_independente": "Errado",
+        "fundamento": "10×6=60"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-20-003-02",
+      "id_ativo": "Q-MAT-20-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-20-003-03",
+      "id_ativo": "Q-MAT-20-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-20-003-04",
+      "id_ativo": "Q-MAT-20-003-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-20-004-01",
+      "id_ativo": "Q-MAT-20-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-20-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "π(2r)²=4πr²"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-20-004-02",
+      "id_ativo": "Q-MAT-20-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-20-004-03",
+      "id_ativo": "Q-MAT-20-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-20-004-04",
+      "id_ativo": "Q-MAT-20-004-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-20-005-01",
+      "id_ativo": "Q-MAT-20-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-20-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "96−16=80"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-20-005-02",
+      "id_ativo": "Q-MAT-20-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-20-005-03",
+      "id_ativo": "Q-MAT-20-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-20-005-04",
+      "id_ativo": "Q-MAT-20-005-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-21-001-01",
+      "id_ativo": "Q-MAT-21-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-21-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "V=Ab×h"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-21-001-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "O volume é 8×5=40 cm³, não a soma das medidas."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-21-001-02",
+      "id_ativo": "Q-MAT-21-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-21-001-03",
+      "id_ativo": "Q-MAT-21-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-21-001-04",
+      "id_ativo": "Q-MAT-21-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-21-002-01",
+      "id_ativo": "Q-MAT-21-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-21-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "raio ao quadrado produz fator 4"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-21-002-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "Como V=πr²h, com r fixo o volume varia diretamente com h."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-21-002-02",
+      "id_ativo": "Q-MAT-21-002-02",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-21-002-03",
+      "id_ativo": "Q-MAT-21-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-21-002-04",
+      "id_ativo": "Q-MAT-21-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-21-003-01",
+      "id_ativo": "Q-MAT-21-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-21-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "Vcone=Vcil/3"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-21-003-02",
+      "id_ativo": "Q-MAT-21-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-21-003-03",
+      "id_ativo": "Q-MAT-21-003-03",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-21-003-04",
+      "id_ativo": "Q-MAT-21-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-21-004-01",
+      "id_ativo": "Q-MAT-21-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-21-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "6×3²=54"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-21-004-02",
+      "id_ativo": "Q-MAT-21-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-21-004-03",
+      "id_ativo": "Q-MAT-21-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-21-004-04",
+      "id_ativo": "Q-MAT-21-004-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-21-005-01",
+      "id_ativo": "Q-MAT-21-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-21-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "1 m³=1000 L"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-21-005-02",
+      "id_ativo": "Q-MAT-21-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-21-005-03",
+      "id_ativo": "Q-MAT-21-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-21-005-04",
+      "id_ativo": "Q-MAT-21-005-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-22-001-01",
+      "id_ativo": "Q-MAT-22-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-22-001-01",
+        "resposta_independente": "Errado",
+        "fundamento": "6/24=25%"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-22-001-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "A frequência relativa é 8/40=0,2=20%."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-22-001-02",
+      "id_ativo": "Q-MAT-22-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-22-001-03",
+      "id_ativo": "Q-MAT-22-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-22-001-04",
+      "id_ativo": "Q-MAT-22-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-22-002-01",
+      "id_ativo": "Q-MAT-22-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-22-002-01",
+        "resposta_independente": "Certo",
+        "fundamento": "25>20>15"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-22-002-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "27 é maior que 22 e 18, por isso a segunda coluna representa o maior valor."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-22-002-02",
+      "id_ativo": "Q-MAT-22-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-22-002-03",
+      "id_ativo": "Q-MAT-22-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-22-002-04",
+      "id_ativo": "Q-MAT-22-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-22-003-01",
+      "id_ativo": "Q-MAT-22-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-22-003-01",
+        "resposta_independente": "Errado",
+        "fundamento": "90/360=25%"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-22-003-02",
+      "id_ativo": "Q-MAT-22-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-22-003-03",
+      "id_ativo": "Q-MAT-22-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-22-003-04",
+      "id_ativo": "Q-MAT-22-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-22-004-01",
+      "id_ativo": "Q-MAT-22-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-22-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "(125−100)/100=25%"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-22-004-02",
+      "id_ativo": "Q-MAT-22-004-02",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-22-004-03",
+      "id_ativo": "Q-MAT-22-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-22-004-04",
+      "id_ativo": "Q-MAT-22-004-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-22-005-01",
+      "id_ativo": "Q-MAT-22-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-22-005-01",
+        "resposta_independente": "Errado",
+        "fundamento": "30+80−70=40"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-22-005-02",
+      "id_ativo": "Q-MAT-22-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-22-005-03",
+      "id_ativo": "Q-MAT-22-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-22-005-04",
+      "id_ativo": "Q-MAT-22-005-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-23-001-01",
+      "id_ativo": "Q-MAT-23-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-23-001-01",
+        "resposta_independente": "Errado",
+        "fundamento": "120 é amostra"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-23-001-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "A população tem 500 servidores; os 80 selecionados são uma amostra."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-23-001-02",
+      "id_ativo": "Q-MAT-23-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-23-001-03",
+      "id_ativo": "Q-MAT-23-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-23-001-04",
+      "id_ativo": "Q-MAT-23-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-23-002-01",
+      "id_ativo": "Q-MAT-23-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-23-002-01",
+        "resposta_independente": "Certo",
+        "fundamento": "28/4=7"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-23-002-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "A soma é 32 e há quatro valores; 32/4=8."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-23-002-02",
+      "id_ativo": "Q-MAT-23-002-02",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-23-002-03",
+      "id_ativo": "Q-MAT-23-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-23-002-04",
+      "id_ativo": "Q-MAT-23-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-23-003-01",
+      "id_ativo": "Q-MAT-23-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-23-003-01",
+        "resposta_independente": "Errado",
+        "fundamento": "(3+7)/2=5"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-23-003-02",
+      "id_ativo": "Q-MAT-23-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-23-003-03",
+      "id_ativo": "Q-MAT-23-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-23-003-04",
+      "id_ativo": "Q-MAT-23-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-23-004-01",
+      "id_ativo": "Q-MAT-23-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-23-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "15−4=11"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-23-004-02",
+      "id_ativo": "Q-MAT-23-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-23-004-03",
+      "id_ativo": "Q-MAT-23-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-23-004-04",
+      "id_ativo": "Q-MAT-23-004-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-23-005-01",
+      "id_ativo": "Q-MAT-23-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-23-005-01",
+        "resposta_independente": "Errado",
+        "fundamento": "média ponderada pelos tamanhos"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-23-005-02",
+      "id_ativo": "Q-MAT-23-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-23-005-03",
+      "id_ativo": "Q-MAT-23-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-23-005-04",
+      "id_ativo": "Q-MAT-23-005-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-24-001-01",
+      "id_ativo": "Q-MAT-24-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-24-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "3×4=12"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-24-001-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "Para cada cor há três tamanhos; 5×3=15 combinações."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-24-001-02",
+      "id_ativo": "Q-MAT-24-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-24-001-03",
+      "id_ativo": "Q-MAT-24-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-24-001-04",
+      "id_ativo": "Q-MAT-24-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-24-002-01",
+      "id_ativo": "Q-MAT-24-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-24-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "C(5,2)=10"
+      },
+      "versao_e04": {
+        "id": "Q-MAT-24-002-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "A ordem é irrelevante: C(6,2)=6×5/2=15."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-24-002-02",
+      "id_ativo": "Q-MAT-24-002-02",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-24-002-03",
+      "id_ativo": "Q-MAT-24-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-24-002-04",
+      "id_ativo": "Q-MAT-24-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-24-003-01",
+      "id_ativo": "Q-MAT-24-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-24-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "evento é subconjunto"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-24-003-02",
+      "id_ativo": "Q-MAT-24-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-24-003-03",
+      "id_ativo": "Q-MAT-24-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-24-003-04",
+      "id_ativo": "Q-MAT-24-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-24-004-01",
+      "id_ativo": "Q-MAT-24-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-24-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "razão de contagens exige equiprobabilidade"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-24-004-02",
+      "id_ativo": "Q-MAT-24-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-24-004-03",
+      "id_ativo": "Q-MAT-24-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-24-004-04",
+      "id_ativo": "Q-MAT-24-004-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-24-005-01",
+      "id_ativo": "Q-MAT-24-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-MAT-24-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "1/2×1/2=1/4"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-MAT-24-005-02",
+      "id_ativo": "Q-MAT-24-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-24-005-03",
+      "id_ativo": "Q-MAT-24-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-MAT-24-005-04",
+      "id_ativo": "Q-MAT-24-005-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-01-001-01",
+      "id_ativo": "Q-RAC-01-001-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-01-001-01",
+        "resposta_independente": "Errado",
+        "fundamento": "pergunta não tem valor de verdade"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-01-001-02",
+      "id_ativo": "Q-RAC-01-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-01-001-03",
+      "id_ativo": "Q-RAC-01-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-01-001-04",
+      "id_ativo": "Q-RAC-01-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-01-002-01",
+      "id_ativo": "Q-RAC-01-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-01-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "negação usa conectivo unário"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-01-002-02",
+      "id_ativo": "Q-RAC-01-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-01-002-03",
+      "id_ativo": "Q-RAC-01-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-01-002-04",
+      "id_ativo": "Q-RAC-01-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-01-003-01",
+      "id_ativo": "Q-RAC-01-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-01-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "p e não p não podem ser ambos verdadeiros"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-01-003-02",
+      "id_ativo": "Q-RAC-01-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-01-003-03",
+      "id_ativo": "Q-RAC-01-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-01-003-04",
+      "id_ativo": "Q-RAC-01-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-01-004-01",
+      "id_ativo": "Q-RAC-01-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-01-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "p=F,q=F distingue as fórmulas"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-01-004-02",
+      "id_ativo": "Q-RAC-01-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-01-004-03",
+      "id_ativo": "Q-RAC-01-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-01-004-04",
+      "id_ativo": "Q-RAC-01-004-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-01-005-01",
+      "id_ativo": "Q-RAC-01-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-01-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "mas corresponde a conjunção"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-01-005-02",
+      "id_ativo": "Q-RAC-01-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-01-005-03",
+      "id_ativo": "Q-RAC-01-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-01-005-04",
+      "id_ativo": "Q-RAC-01-005-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-02-001-01",
+      "id_ativo": "Q-RAC-02-001-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-02-001-01",
+        "resposta_independente": "Errado",
+        "fundamento": "De Morgan: ¬p∨¬q"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-02-001-02",
+      "id_ativo": "Q-RAC-02-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-02-001-03",
+      "id_ativo": "Q-RAC-02-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-02-001-04",
+      "id_ativo": "Q-RAC-02-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-02-002-01",
+      "id_ativo": "Q-RAC-02-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-02-002-01",
+        "resposta_independente": "Certo",
+        "fundamento": "Verificação direta: V∨V=V."
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-02-002-02",
+      "id_ativo": "Q-RAC-02-002-02",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-02-002-03",
+      "id_ativo": "Q-RAC-02-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-02-002-04",
+      "id_ativo": "Q-RAC-02-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-02-003-01",
+      "id_ativo": "Q-RAC-02-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-02-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "Verificação direta: F→F=V."
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-02-003-02",
+      "id_ativo": "Q-RAC-02-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-02-003-03",
+      "id_ativo": "Q-RAC-02-003-03",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-02-003-04",
+      "id_ativo": "Q-RAC-02-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-02-004-01",
+      "id_ativo": "Q-RAC-02-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-02-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "Verificação direta: F↔F=V."
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-02-004-02",
+      "id_ativo": "Q-RAC-02-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-02-004-03",
+      "id_ativo": "Q-RAC-02-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-02-004-04",
+      "id_ativo": "Q-RAC-02-004-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-02-005-01",
+      "id_ativo": "Q-RAC-02-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-02-005-01",
+        "resposta_independente": "Errado",
+        "fundamento": "p se q significa q→p"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-02-005-02",
+      "id_ativo": "Q-RAC-02-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-02-005-03",
+      "id_ativo": "Q-RAC-02-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-02-005-04",
+      "id_ativo": "Q-RAC-02-005-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-03-001-01",
+      "id_ativo": "Q-RAC-03-001-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-03-001-01",
+        "resposta_independente": "Errado",
+        "fundamento": "Verificação direta: F→V=V."
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-03-001-02",
+      "id_ativo": "Q-RAC-03-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-03-001-03",
+      "id_ativo": "Q-RAC-03-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-03-001-04",
+      "id_ativo": "Q-RAC-03-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-03-002-01",
+      "id_ativo": "Q-RAC-03-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-03-002-01",
+        "resposta_independente": "Certo",
+        "fundamento": "Verificação direta: 2³=8."
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-03-002-02",
+      "id_ativo": "Q-RAC-03-002-02",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-03-002-03",
+      "id_ativo": "Q-RAC-03-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-03-002-04",
+      "id_ativo": "Q-RAC-03-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-03-003-01",
+      "id_ativo": "Q-RAC-03-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-03-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "terceiro excluído"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-03-003-02",
+      "id_ativo": "Q-RAC-03-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-03-003-03",
+      "id_ativo": "Q-RAC-03-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-03-003-04",
+      "id_ativo": "Q-RAC-03-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-03-004-01",
+      "id_ativo": "Q-RAC-03-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-03-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "p=V,q=F distingue"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-03-004-02",
+      "id_ativo": "Q-RAC-03-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-03-004-03",
+      "id_ativo": "Q-RAC-03-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-03-004-04",
+      "id_ativo": "Q-RAC-03-004-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-03-005-01",
+      "id_ativo": "Q-RAC-03-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-03-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "modus ponens"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-03-005-02",
+      "id_ativo": "Q-RAC-03-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-03-005-03",
+      "id_ativo": "Q-RAC-03-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-03-005-04",
+      "id_ativo": "Q-RAC-03-005-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-04-001-01",
+      "id_ativo": "Q-RAC-04-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-04-001-01",
+        "resposta_independente": "Errado",
+        "fundamento": "De Morgan troca ∨ por ∧"
+      },
+      "versao_e04": {
+        "id": "Q-RAC-04-001-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "Pela lei de De Morgan, negar a conjunção produz a disjunção das negações."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-04-001-02",
+      "id_ativo": "Q-RAC-04-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-04-001-03",
+      "id_ativo": "Q-RAC-04-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-04-001-04",
+      "id_ativo": "Q-RAC-04-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-04-002-01",
+      "id_ativo": "Q-RAC-04-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-04-002-01",
+        "resposta_independente": "Certo",
+        "fundamento": "tabela verdade equivalente"
+      },
+      "versao_e04": {
+        "id": "Q-RAC-04-002-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "Para p=F e q=F, a condicional é V, mas ¬p∧q é F."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-04-002-02",
+      "id_ativo": "Q-RAC-04-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-04-002-03",
+      "id_ativo": "Q-RAC-04-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-04-002-04",
+      "id_ativo": "Q-RAC-04-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-04-003-01",
+      "id_ativo": "Q-RAC-04-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-04-003-01",
+        "resposta_independente": "Errado",
+        "fundamento": "inversa não equivale; p=V,q=F distingue"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-04-003-02",
+      "id_ativo": "Q-RAC-04-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-04-003-03",
+      "id_ativo": "Q-RAC-04-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-04-003-04",
+      "id_ativo": "Q-RAC-04-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-04-004-01",
+      "id_ativo": "Q-RAC-04-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-04-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "concordância V,V ou F,F"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-04-004-02",
+      "id_ativo": "Q-RAC-04-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-04-004-03",
+      "id_ativo": "Q-RAC-04-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-04-004-04",
+      "id_ativo": "Q-RAC-04-004-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-04-005-01",
+      "id_ativo": "Q-RAC-04-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-04-005-01",
+        "resposta_independente": "Errado",
+        "fundamento": "absorção resulta p"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-04-005-02",
+      "id_ativo": "Q-RAC-04-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-04-005-03",
+      "id_ativo": "Q-RAC-04-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-04-005-04",
+      "id_ativo": "Q-RAC-04-005-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-05-001-01",
+      "id_ativo": "Q-RAC-05-001-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-05-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "De Morgan"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-05-001-02",
+      "id_ativo": "Q-RAC-05-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-05-001-03",
+      "id_ativo": "Q-RAC-05-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-05-001-04",
+      "id_ativo": "Q-RAC-05-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-05-002-01",
+      "id_ativo": "Q-RAC-05-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-05-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "contrapositiva equivale, negação é p∧¬q"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-05-002-02",
+      "id_ativo": "Q-RAC-05-002-02",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-05-002-03",
+      "id_ativo": "Q-RAC-05-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-05-002-04",
+      "id_ativo": "Q-RAC-05-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-05-003-01",
+      "id_ativo": "Q-RAC-05-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-05-003-01",
+        "resposta_independente": "Errado",
+        "fundamento": "existencial não exige unicidade"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-05-003-02",
+      "id_ativo": "Q-RAC-05-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-05-003-03",
+      "id_ativo": "Q-RAC-05-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-05-003-04",
+      "id_ativo": "Q-RAC-05-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-05-004-01",
+      "id_ativo": "Q-RAC-05-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-05-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "¬∀¬P=∃P"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-05-004-02",
+      "id_ativo": "Q-RAC-05-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-05-004-03",
+      "id_ativo": "Q-RAC-05-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-05-004-04",
+      "id_ativo": "Q-RAC-05-004-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-05-005-01",
+      "id_ativo": "Q-RAC-05-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-05-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "¬∀(D∨P)=∃(¬D∧¬P)"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-05-005-02",
+      "id_ativo": "Q-RAC-05-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-05-005-03",
+      "id_ativo": "Q-RAC-05-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-05-005-04",
+      "id_ativo": "Q-RAC-05-005-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-06-001-01",
+      "id_ativo": "Q-RAC-06-001-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-06-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "conclusão é o que se deduz"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-06-001-02",
+      "id_ativo": "Q-RAC-06-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-06-001-03",
+      "id_ativo": "Q-RAC-06-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-06-001-04",
+      "id_ativo": "Q-RAC-06-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-06-002-01",
+      "id_ativo": "Q-RAC-06-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-06-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "validade independe de verdade real"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-06-002-02",
+      "id_ativo": "Q-RAC-06-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-06-002-03",
+      "id_ativo": "Q-RAC-06-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-06-002-04",
+      "id_ativo": "Q-RAC-06-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-06-003-01",
+      "id_ativo": "Q-RAC-06-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-06-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "modus tollens"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-06-003-02",
+      "id_ativo": "Q-RAC-06-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-06-003-03",
+      "id_ativo": "Q-RAC-06-003-03",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-06-003-04",
+      "id_ativo": "Q-RAC-06-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-06-004-01",
+      "id_ativo": "Q-RAC-06-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-06-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "p=F,q=V é contraexemplo"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-06-004-02",
+      "id_ativo": "Q-RAC-06-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-06-004-03",
+      "id_ativo": "Q-RAC-06-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-06-004-04",
+      "id_ativo": "Q-RAC-06-004-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-06-005-01",
+      "id_ativo": "Q-RAC-06-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-06-005-01",
+        "resposta_independente": "Errado",
+        "fundamento": "contraexemplo exige premissas V e conclusão F"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-06-005-02",
+      "id_ativo": "Q-RAC-06-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-06-005-03",
+      "id_ativo": "Q-RAC-06-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-06-005-04",
+      "id_ativo": "Q-RAC-06-005-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-07-001-01",
+      "id_ativo": "Q-RAC-07-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-07-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "4 pertence a A"
+      },
+      "versao_e04": {
+        "id": "Q-RAC-07-001-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "4 não pertence a B; nem todos os elementos de {3,4} pertencem a B."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-07-001-02",
+      "id_ativo": "Q-RAC-07-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-07-001-03",
+      "id_ativo": "Q-RAC-07-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-07-001-04",
+      "id_ativo": "Q-RAC-07-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-07-002-01",
+      "id_ativo": "Q-RAC-07-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-07-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "interseção={3}"
+      },
+      "versao_e04": {
+        "id": "Q-RAC-07-002-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "Os elementos comuns aos dois conjuntos são precisamente 3 e 5."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-07-002-02",
+      "id_ativo": "Q-RAC-07-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-07-002-03",
+      "id_ativo": "Q-RAC-07-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-07-002-04",
+      "id_ativo": "Q-RAC-07-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-07-003-01",
+      "id_ativo": "Q-RAC-07-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-07-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "U\\A={2,4}"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-07-003-02",
+      "id_ativo": "Q-RAC-07-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-07-003-03",
+      "id_ativo": "Q-RAC-07-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-07-003-04",
+      "id_ativo": "Q-RAC-07-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-07-004-01",
+      "id_ativo": "Q-RAC-07-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-07-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "Verificação direta: 9−3=6."
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-07-004-02",
+      "id_ativo": "Q-RAC-07-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-07-004-03",
+      "id_ativo": "Q-RAC-07-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-07-004-04",
+      "id_ativo": "Q-RAC-07-004-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-07-005-01",
+      "id_ativo": "Q-RAC-07-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-07-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "25+20−8=37"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-07-005-02",
+      "id_ativo": "Q-RAC-07-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-07-005-03",
+      "id_ativo": "Q-RAC-07-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-07-005-04",
+      "id_ativo": "Q-RAC-07-005-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-08-001-01",
+      "id_ativo": "Q-RAC-08-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-08-001-01",
+        "resposta_independente": "Errado",
+        "fundamento": "ímpares 2,4,6,8 crescem 2"
+      },
+      "versao_e04": {
+        "id": "Q-RAC-08-001-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "As posições 1,3,5 contêm 3,6,9, com incrementos de 3."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-08-001-02",
+      "id_ativo": "Q-RAC-08-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-08-001-03",
+      "id_ativo": "Q-RAC-08-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-08-001-04",
+      "id_ativo": "Q-RAC-08-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-08-002-01",
+      "id_ativo": "Q-RAC-08-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-08-002-01",
+        "resposta_independente": "Certo",
+        "fundamento": "diferenças 3,5,7,9"
+      },
+      "versao_e04": {
+        "id": "Q-RAC-08-002-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "As diferenças são 3,5,7,9, portanto não constantes."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-08-002-02",
+      "id_ativo": "Q-RAC-08-002-02",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-08-002-03",
+      "id_ativo": "Q-RAC-08-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-08-002-04",
+      "id_ativo": "Q-RAC-08-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-08-003-01",
+      "id_ativo": "Q-RAC-08-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-08-003-01",
+        "resposta_independente": "Errado",
+        "fundamento": "letras avançam 3"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-08-003-02",
+      "id_ativo": "Q-RAC-08-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-08-003-03",
+      "id_ativo": "Q-RAC-08-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-08-003-04",
+      "id_ativo": "Q-RAC-08-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-08-004-01",
+      "id_ativo": "Q-RAC-08-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-08-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "3×5=15"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-08-004-02",
+      "id_ativo": "Q-RAC-08-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-08-004-03",
+      "id_ativo": "Q-RAC-08-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-08-004-04",
+      "id_ativo": "Q-RAC-08-004-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-08-005-01",
+      "id_ativo": "Q-RAC-08-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-08-005-01",
+        "resposta_independente": "Errado",
+        "fundamento": "14+3=17"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-08-005-02",
+      "id_ativo": "Q-RAC-08-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-08-005-03",
+      "id_ativo": "Q-RAC-08-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-08-005-04",
+      "id_ativo": "Q-RAC-08-005-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-09-001-01",
+      "id_ativo": "Q-RAC-09-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-09-001-01",
+        "resposta_independente": "Errado",
+        "fundamento": "Ana,Caio,Beto é possível"
+      },
+      "versao_e04": {
+        "id": "Q-RAC-09-001-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "A relação de precedência é transitiva: A<B e B<C implicam A<C."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-09-001-02",
+      "id_ativo": "Q-RAC-09-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-09-001-03",
+      "id_ativo": "Q-RAC-09-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-09-001-04",
+      "id_ativo": "Q-RAC-09-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-09-002-01",
+      "id_ativo": "Q-RAC-09-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-09-002-01",
+        "resposta_independente": "Certo",
+        "fundamento": "assento imediatamente seguinte"
+      },
+      "versao_e04": {
+        "id": "Q-RAC-09-002-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "O assento de Ana tem número uma unidade menor: posição(Ana)=posição(Beto)−1."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-09-002-02",
+      "id_ativo": "Q-RAC-09-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-09-002-03",
+      "id_ativo": "Q-RAC-09-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-09-002-04",
+      "id_ativo": "Q-RAC-09-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-09-003-01",
+      "id_ativo": "Q-RAC-09-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-09-003-01",
+        "resposta_independente": "Errado",
+        "fundamento": "direita do norte é leste"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-09-003-02",
+      "id_ativo": "Q-RAC-09-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-09-003-03",
+      "id_ativo": "Q-RAC-09-003-03",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-09-003-04",
+      "id_ativo": "Q-RAC-09-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-09-004-01",
+      "id_ativo": "Q-RAC-09-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-09-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "5+8−1=12"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-09-004-02",
+      "id_ativo": "Q-RAC-09-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-09-004-03",
+      "id_ativo": "Q-RAC-09-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-09-004-04",
+      "id_ativo": "Q-RAC-09-004-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-09-005-01",
+      "id_ativo": "Q-RAC-09-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-09-005-01",
+        "resposta_independente": "Errado",
+        "fundamento": "A,B,D,C é possível"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-09-005-02",
+      "id_ativo": "Q-RAC-09-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-09-005-03",
+      "id_ativo": "Q-RAC-09-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-09-005-04",
+      "id_ativo": "Q-RAC-09-005-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-10-001-01",
+      "id_ativo": "Q-RAC-10-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-10-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "bijeção elimina tarefa X"
+      },
+      "versao_e04": {
+        "id": "Q-RAC-10-001-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "Uma associação um a um proíbe reutilizar X para outra pessoa."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-10-001-02",
+      "id_ativo": "Q-RAC-10-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-10-001-03",
+      "id_ativo": "Q-RAC-10-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-10-001-04",
+      "id_ativo": "Q-RAC-10-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-10-002-01",
+      "id_ativo": "Q-RAC-10-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-10-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "verde também possível"
+      },
+      "versao_e04": {
+        "id": "Q-RAC-10-002-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "A atribuição a C elimina azul para B; sobra apenas verde."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-10-002-02",
+      "id_ativo": "Q-RAC-10-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-10-002-03",
+      "id_ativo": "Q-RAC-10-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-10-002-04",
+      "id_ativo": "Q-RAC-10-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-10-003-01",
+      "id_ativo": "Q-RAC-10-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-10-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "resta vermelho"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-10-003-02",
+      "id_ativo": "Q-RAC-10-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-10-003-03",
+      "id_ativo": "Q-RAC-10-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-10-003-04",
+      "id_ativo": "Q-RAC-10-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-10-004-01",
+      "id_ativo": "Q-RAC-10-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-10-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "afirmação do consequente inválida"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-10-004-02",
+      "id_ativo": "Q-RAC-10-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-10-004-03",
+      "id_ativo": "Q-RAC-10-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-10-004-04",
+      "id_ativo": "Q-RAC-10-004-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-10-005-01",
+      "id_ativo": "Q-RAC-10-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-10-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "todas as restrições precisam valer"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-10-005-02",
+      "id_ativo": "Q-RAC-10-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-10-005-03",
+      "id_ativo": "Q-RAC-10-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-10-005-04",
+      "id_ativo": "Q-RAC-10-005-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-11-001-01",
+      "id_ativo": "Q-RAC-11-001-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-11-001-01",
+        "resposta_independente": "Errado",
+        "fundamento": "diferença continua 5"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-11-001-02",
+      "id_ativo": "Q-RAC-11-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-11-001-03",
+      "id_ativo": "Q-RAC-11-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-11-001-04",
+      "id_ativo": "Q-RAC-11-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-11-002-01",
+      "id_ativo": "Q-RAC-11-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-11-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "nenhum inteiro entre 6 e 7"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-11-002-02",
+      "id_ativo": "Q-RAC-11-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-11-002-03",
+      "id_ativo": "Q-RAC-11-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-11-002-04",
+      "id_ativo": "Q-RAC-11-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-11-003-01",
+      "id_ativo": "Q-RAC-11-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-11-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "84×2/7=24 e 84×5/7=60"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-11-003-02",
+      "id_ativo": "Q-RAC-11-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-11-003-03",
+      "id_ativo": "Q-RAC-11-003-03",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-11-003-04",
+      "id_ativo": "Q-RAC-11-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-11-004-01",
+      "id_ativo": "Q-RAC-11-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-11-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "2x−6=18 implica x=12"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-11-004-02",
+      "id_ativo": "Q-RAC-11-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-11-004-03",
+      "id_ativo": "Q-RAC-11-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-11-004-04",
+      "id_ativo": "Q-RAC-11-004-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-11-005-01",
+      "id_ativo": "Q-RAC-11-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-11-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "violar condição necessária invalida opção"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-11-005-02",
+      "id_ativo": "Q-RAC-11-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-11-005-03",
+      "id_ativo": "Q-RAC-11-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-11-005-04",
+      "id_ativo": "Q-RAC-11-005-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-12-001-01",
+      "id_ativo": "Q-RAC-12-001-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-12-001-01",
+        "resposta_independente": "Errado",
+        "fundamento": "3×4=12"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-12-001-02",
+      "id_ativo": "Q-RAC-12-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-12-001-03",
+      "id_ativo": "Q-RAC-12-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-12-001-04",
+      "id_ativo": "Q-RAC-12-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-12-002-01",
+      "id_ativo": "Q-RAC-12-002-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-12-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "{5,6} tem 2 elementos"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-12-002-02",
+      "id_ativo": "Q-RAC-12-002-02",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-12-002-03",
+      "id_ativo": "Q-RAC-12-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-12-002-04",
+      "id_ativo": "Q-RAC-12-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-12-003-01",
+      "id_ativo": "Q-RAC-12-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-12-003-01",
+        "resposta_independente": "Errado",
+        "fundamento": "4×3=12"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-12-003-02",
+      "id_ativo": "Q-RAC-12-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-12-003-03",
+      "id_ativo": "Q-RAC-12-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-12-003-04",
+      "id_ativo": "Q-RAC-12-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-12-004-01",
+      "id_ativo": "Q-RAC-12-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-12-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "3/5×2/4=3/10"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-12-004-02",
+      "id_ativo": "Q-RAC-12-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-12-004-03",
+      "id_ativo": "Q-RAC-12-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-12-004-04",
+      "id_ativo": "Q-RAC-12-004-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-12-005-01",
+      "id_ativo": "Q-RAC-12-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-12-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "23+19−8=34"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-12-005-02",
+      "id_ativo": "Q-RAC-12-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-12-005-03",
+      "id_ativo": "Q-RAC-12-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-12-005-04",
+      "id_ativo": "Q-RAC-12-005-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-13-001-01",
+      "id_ativo": "Q-RAC-13-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-13-001-01",
+        "resposta_independente": "Errado",
+        "fundamento": "receber despacho é necessário, não suficiente"
+      },
+      "versao_e04": {
+        "id": "Q-RAC-13-001-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "Arquivamento implica despacho; sem despacho, não há arquivamento pela contrapositiva."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-13-001-02",
+      "id_ativo": "Q-RAC-13-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-13-001-03",
+      "id_ativo": "Q-RAC-13-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-13-001-04",
+      "id_ativo": "Q-RAC-13-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-13-002-01",
+      "id_ativo": "Q-RAC-13-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-13-002-01",
+        "resposta_independente": "Certo",
+        "fundamento": "transitividade da implicação"
+      },
+      "versao_e04": {
+        "id": "Q-RAC-13-002-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "Com A=F, B=F e C=V, ambas as regras e C são verdadeiras, mas A é falsa."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-13-002-02",
+      "id_ativo": "Q-RAC-13-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-13-002-03",
+      "id_ativo": "Q-RAC-13-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-13-002-04",
+      "id_ativo": "Q-RAC-13-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-13-003-01",
+      "id_ativo": "Q-RAC-13-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-13-003-01",
+        "resposta_independente": "Errado",
+        "fundamento": "incompatíveis podem ambas ser falsas"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-13-003-02",
+      "id_ativo": "Q-RAC-13-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-13-003-03",
+      "id_ativo": "Q-RAC-13-003-03",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-13-003-04",
+      "id_ativo": "Q-RAC-13-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-13-004-01",
+      "id_ativo": "Q-RAC-13-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-13-004-01",
+        "resposta_independente": "Certo",
+        "fundamento": "X⊆Y e Y∩Z=∅"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-13-004-02",
+      "id_ativo": "Q-RAC-13-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-13-004-03",
+      "id_ativo": "Q-RAC-13-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-13-004-04",
+      "id_ativo": "Q-RAC-13-004-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-13-005-01",
+      "id_ativo": "Q-RAC-13-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-13-005-01",
+        "resposta_independente": "Errado",
+        "fundamento": "exatamente uma verdadeira implica outra falsa"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-13-005-02",
+      "id_ativo": "Q-RAC-13-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-13-005-03",
+      "id_ativo": "Q-RAC-13-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-13-005-04",
+      "id_ativo": "Q-RAC-13-005-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-14-001-01",
+      "id_ativo": "Q-RAC-14-001-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-14-001-01",
+        "resposta_independente": "Certo",
+        "fundamento": "quarta rotação retorna ao norte"
+      },
+      "versao_e04": {
+        "id": "Q-RAC-14-001-01-V2",
+        "resposta_independente": "Errado",
+        "fundamento": "O quinto símbolo é ↑ e o sexto é →, pois o ciclo possui quatro passos."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-14-001-02",
+      "id_ativo": "Q-RAC-14-001-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-14-001-03",
+      "id_ativo": "Q-RAC-14-001-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-14-001-04",
+      "id_ativo": "Q-RAC-14-001-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-14-002-01",
+      "id_ativo": "Q-RAC-14-002-01-V2",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-14-002-01",
+        "resposta_independente": "Errado",
+        "fundamento": "reflexão vertical dá (−3,2)"
+      },
+      "versao_e04": {
+        "id": "Q-RAC-14-002-01-V2",
+        "resposta_independente": "Certo",
+        "fundamento": "Refletir no eixo vertical troca o sinal de x e mantém y."
+      },
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-14-002-02",
+      "id_ativo": "Q-RAC-14-002-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-14-002-03",
+      "id_ativo": "Q-RAC-14-002-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-14-002-04",
+      "id_ativo": "Q-RAC-14-002-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-14-003-01",
+      "id_ativo": "Q-RAC-14-003-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-14-003-01",
+        "resposta_independente": "Certo",
+        "fundamento": "√(9+16)=5 e 3+4=7"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-14-003-02",
+      "id_ativo": "Q-RAC-14-003-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-14-003-03",
+      "id_ativo": "Q-RAC-14-003-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-14-003-04",
+      "id_ativo": "Q-RAC-14-003-04",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-14-004-01",
+      "id_ativo": "Q-RAC-14-004-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-14-004-01",
+        "resposta_independente": "Errado",
+        "fundamento": "altera linha, não coluna"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-14-004-02",
+      "id_ativo": "Q-RAC-14-004-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-14-004-03",
+      "id_ativo": "Q-RAC-14-004-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-14-004-04",
+      "id_ativo": "Q-RAC-14-004-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-14-005-01",
+      "id_ativo": "Q-RAC-14-005-01",
+      "e03": false,
+      "e04": {
+        "id": "Q-RAC-14-005-01",
+        "resposta_independente": "Certo",
+        "fundamento": "10>10 é falso"
+      },
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    },
+    {
+      "id_original": "Q-RAC-14-005-02",
+      "id_ativo": "Q-RAC-14-005-02",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-14-005-03",
+      "id_ativo": "Q-RAC-14-005-03",
+      "e03": false,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "pendente"
+    },
+    {
+      "id_original": "Q-RAC-14-005-04",
+      "id_ativo": "Q-RAC-14-005-04",
+      "e03": true,
+      "e04": null,
+      "versao_e04": null,
+      "verificacao_ativa": "conferida"
+    }
+  ]
+}

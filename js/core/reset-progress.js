@@ -6,7 +6,7 @@ import { inspectStoredProgress, validateStateForSaving } from './storage-safety.
 import { createInitialState } from './state.js';
 import { getModuleById, MODULES } from '../data/modules.js';
 import { CURRICULUM_READY } from './curriculum-status.js';
-import { questionsForModule } from '../data/questions.js';
+import { allQuestionVersionsForModule } from '../data/questions.js';
 
 const obj = value => value && typeof value === 'object' && !Array.isArray(value) ? value : {};
 const clone = value => JSON.parse(JSON.stringify(value));
@@ -27,7 +27,7 @@ export function planProgressReset(current, scope = 'total', moduleId = '') {
   if (!module) return {ok:false,message:'Selecione um módulo válido.'};
   const result = clone(current), p = result.progress;
   const topics = new Set((module.subtopics || []).map(t => t.id));
-  const questionIds = new Set((questionsForModule(moduleId) || []).map(q => q.id));
+  const questionIds = new Set((allQuestionVersionsForModule(moduleId) || []).map(q => q.id));
   const belongsQuestion = id => questionIds.has(id) || (typeof id === 'string' && id.startsWith(`Q-${moduleId}-`));
   const belongsTopic = id => topics.has(id) || (typeof id === 'string' && id.startsWith(`${moduleId}-`));
   for (const name of ['modules','diagnostics','exercises']) {

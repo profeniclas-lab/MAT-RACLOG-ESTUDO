@@ -129,7 +129,7 @@ test('D03-07: diagnóstico parcial, aula e progresso usam o novo conteúdo MAT-0
 test('D03-08: sessão de exercícios concluída faz correção, autoavaliação e revisão MAT-06',()=>{
  const s=createInitialState(),id='MAT-06';assert.equal(createExerciseSession(s,id),true);
  const session=s.progress.exercises[id],ids=[...session.ids];
- for(let i=0;i<ids.length;i++){const q=qById(ids[i]);
+ for(let i=0;i<ids.length;i++){const q=exercisePool(id).find(item=>item.id===ids[i]);
   assert.equal(answerExercise(s,id,q.id,q.answer),true);
   const r=root();renderExercises(r,id,s);assert.match(r.innerHTML,/Fundamento/);
   assert.match(r.innerHTML,/Como foi seu desempenho/);

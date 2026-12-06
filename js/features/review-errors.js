@@ -12,10 +12,10 @@ import { errorAnalysis } from '../core/error-intelligence.js';
 import { errorRecoverySummary } from '../core/error-recovery.js';
 import { errorHistorySummary } from '../core/error-history.js';
 import { recommendErrorReinforcement } from '../core/error-reinforcement.js';
-import { questionsForModule } from '../data/questions.js';
+import { allQuestionVersionsForModule } from '../data/questions.js';
 
 const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const allQuestions = () => MODULES.flatMap(m => questionsForModule(m.id));
+const allQuestions = () => MODULES.flatMap(m => allQuestionVersionsForModule(m.id));
 const questionMap = () => new Map(allQuestions().filter(q => q?.id).map(q => [q.id, q]));
 const interval = Object.freeze({seguro:7,duvida:3,chute:1,desconhecimento:1,pegadinha:2,interpretacao:2,desatencao:3});
 const labels = {seguro:'Acertei com segurança',duvida:'Acertei com dúvida',chute:'Acertei por palpite',desconhecimento:'Errei por desconhecimento',pegadinha:'Errei por pegadinha',interpretacao:'Errei por interpretação',desatencao:'Errei por desatenção'};

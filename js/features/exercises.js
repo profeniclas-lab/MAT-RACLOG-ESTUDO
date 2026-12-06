@@ -1,5 +1,5 @@
 import { scheduleAdaptiveReview } from '../core/adaptive-review.js';
-import { questionsForModule } from '../data/questions.js';
+import { questionsForModule, allQuestionVersionsForModule } from '../data/questions.js';
 import { syncExerciseReview } from '../core/review-events.js';
 import { getModuleById } from '../data/modules.js';
 import { renderQuestionMedia, renderTechnicalNote } from '../core/question-media.js';
@@ -18,6 +18,7 @@ const selfAssessOptions=(correct)=>correct?['seguro','duvida','chute']:['desconh
 const shuffle=a=>{const x=[...a];for(let i=x.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[x[i],x[j]]=[x[j],x[i]];}return x;};
 export function exercisePool(moduleId){return questionsForModule(moduleId).filter(q=>q?.tipo!=='REAL'&&q?.origem!=='REAL')}
 /** Verifica inventário inteiro ANTES de iniciar (não apenas o total agregado). */
+const historicalPool=moduleId=>allQuestionVersionsForModule(moduleId).filter(q=>q?.tipo!=='REAL'&&q?.origem!=='REAL');
 export function exerciseInventory(moduleId){
  const module=getModuleById(moduleId);
  const questions=exercisePool(moduleId);
@@ -68,13 +69,13 @@ export function createExerciseSession(state,moduleId){
 }
 export function exerciseSummary(state,moduleId){
  const s=state.progress?.exercises?.[moduleId];if(!s?.ids?.length)return null;
- const pool=exercisePool(moduleId),correct=s.ids.reduce((n,id)=>{const q=pool.find(q=>q.id===id);return n+(q&&s.answers?.[id]===q.answer?1:0)},0);
+ const pool=historicalPool(moduleId),correct=s.ids.reduce((n,id)=>{const q=pool.find(q=>q.id===id);return n+(q&&s.answers?.[id]===q.answer?1:0)},0);
  const answered=s.ids.filter(id=>Number.isInteger(s.answers?.[id])).length;
  const assessed=s.ids.filter(id=>!!s.assessments?.[id]).length;
  return {total:s.ids.length,answered,assessed,correct,finished:!!s.finishedAt,score:Math.round(correct/s.ids.length*100)};
 }
 export function answerExercise(state,moduleId,qid,choice){
- const s=state.progress?.exercises?.[moduleId],q=exercisePool(moduleId).find(x=>x.id===qid);
+ const s=state.progress?.exercises?.[moduleId],q=historicalPool(moduleId).find(x=>x.id===qid);
  if(!s||!q||s.finishedAt||!s.ids.includes(qid)||Number.isInteger(s.answers[qid])||!Number.isInteger(choice)||choice<0||choice>=q.options.length)return false;
  s.answers[qid]=choice;
  const now=new Date().toISOString();
@@ -88,7 +89,7 @@ export function answerExercise(state,moduleId,qid,choice){
 }
 
 export function assessExercise(state,moduleId,qid,reason){
- const s=state.progress?.exercises?.[moduleId],q=exercisePool(moduleId).find(x=>x.id===qid);
+ const s=state.progress?.exercises?.[moduleId],q=historicalPool(moduleId).find(x=>x.id===qid);
  if(!s||!q||s.finishedAt||s.ids[s.cursor]!==qid||!Number.isInteger(s.answers?.[qid])||s.assessments?.[qid]||!REVIEW[reason])return false;
  const correct=s.answers[qid]===q.answer;
  if(!selfAssessOptions(correct).includes(reason))return false;
@@ -104,7 +105,7 @@ export function assessExercise(state,moduleId,qid,reason){
 }
 
 export function renderExercises(main,moduleId,state){
- const all=exercisePool(moduleId),s=state.progress?.exercises?.[moduleId],spec=exerciseInventory(moduleId);
+ const all=historicalPool(moduleId),s=state.progress?.exercises?.[moduleId],spec=exerciseInventory(moduleId);
  if(!spec.ready){main.innerHTML='<section class="exercise-panel"><button class="btn" data-action="exercise-back">← Voltar ao módulo</button><h1>Exercícios em preparação</h1><p>É necessário ter duas questões médias (uma C/E) e duas difíceis por subtópico, com ao menos seis difíceis no módulo.</p></section>';return;}
  const summary=exerciseSummary(state,moduleId);
  if(!s?.ids?.length){main.innerHTML=`<section class="exercise-panel"><button class="btn" data-action="exercise-back">← Voltar ao módulo</button><h1>Praticar o que aprendi</h1><p>${spec.mediumCount} questões médias (2 por subtópico) e 6 difíceis sorteadas entre ${spec.hardCount} disponíveis; total de ${spec.totalPerAttempt} por tentativa.</p><p>Você receberá a correção após responder a cada questão. As respostas são salvas no navegador.</p><button class="btn btn-primary" data-action="exercise-start">Iniciar atividade</button></section>`;return;}
