@@ -1,14 +1,31 @@
 /** Banco MAT/RAC: QUESTIONS é a fotografia original, preservada para auditorias
- * anteriores. O catálogo de prática usa exclusivamente as versões ativas. */
+ * anteriores. O catálogo de prática usa exclusivamente as versões ativas.
+ * Cada etapa de revisão substitui somente o ID ativo imediatamente anterior. */
 import {MAT_QUESTIONS} from './matematica/questions.js';
 import {RAC_QUESTIONS} from './raciocinio/questions.js';
 import {QUESTION_REVISIONS} from './question-versions.js';
+import {QUESTION_REVISIONS_E05} from './question-versions-e05.js';
 export const QUESTIONS=Object.freeze([...MAT_QUESTIONS,...RAC_QUESTIONS]);
-export const ACTIVE_QUESTIONS=Object.freeze(QUESTIONS.map(q=>{
- const revision=QUESTION_REVISIONS[q.id];
- return revision?Object.freeze({...q,...revision}):q;
-}));
-const archived = QUESTIONS.filter(q=>Object.hasOwn(QUESTION_REVISIONS,q.id));
+const archived=[];
+const known=new Set(QUESTIONS.map(q=>q.id));
+function applyRevisions(active,revisions){
+ const activeIds=new Set(active.map(q=>q.id));
+ for(const [id,r] of Object.entries(revisions)){
+  if(!activeIds.has(id)||r.previousId!==id||!r.id||known.has(r.id)){
+   throw new Error('Revisão de questão inválida: '+id);
+  }
+ }
+ return active.map(q=>{
+  const r=revisions[q.id];
+  if(!r)return q;
+  if(r.version!==(q.version??1)+1)throw new Error('Versão não sequencial: '+q.id);
+  if(known.has(r.id))throw new Error('ID de revisão duplicado: '+r.id);
+  known.add(r.id);archived.push(q);
+  return Object.freeze({...q,...r});
+ });
+}
+const e04=applyRevisions(QUESTIONS,QUESTION_REVISIONS);
+export const ACTIVE_QUESTIONS=Object.freeze(applyRevisions(e04,QUESTION_REVISIONS_E05));
 export const ALL_QUESTION_VERSIONS=Object.freeze([...ACTIVE_QUESTIONS,...archived]);
 const byId=new Map(ALL_QUESTION_VERSIONS.map(q=>[q.id,q]));
 export const questionById=id=>byId.get(id)||null;

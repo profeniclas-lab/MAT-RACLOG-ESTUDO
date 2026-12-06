@@ -30,7 +30,10 @@ test('E04: resolução registrada de 250 itens originais, com deduplicação de 
 });
 test('E04: 760 ativas, 44 precedentes arquivadas, versões únicas e inventário curricular íntegro',()=>{
  assert.equal(QUESTIONS.length,760);assert.equal(ACTIVE_QUESTIONS.length,760);
- assert.equal(ALL_QUESTION_VERSIONS.length,804);assert.equal(new Set(ALL_QUESTION_VERSIONS.map(q=>q.id)).size,804);
+ // O checkpoint E04 continua resolvível mesmo após novas versões.
+ const e04Ids=new Set(inv.itens.flatMap(r=>[r.id_original,r.id_ativo]));
+ assert.equal(e04Ids.size,804);assert.ok([...e04Ids].every(id=>questionById(id)));
+ assert.equal(new Set(ALL_QUESTION_VERSIONS.map(q=>q.id)).size,ALL_QUESTION_VERSIONS.length);
  for(const m of MODULES){const a=questionsForModule(m.id);assert.equal(a.length,20);for(const t of m.subtopics){assert.equal(a.filter(q=>q.subtopicId===t.id).length,4);}}
  for(const v of ACTIVE_QUESTIONS.filter(q=>q.previousId)){
   const old=questionById(v.previousId);assert.ok(old);assert.equal(v.moduleId,old.moduleId);assert.equal(v.subtopicId,old.subtopicId);assert.equal(v.type,old.type);assert.equal(v.difficulty,old.difficulty);
