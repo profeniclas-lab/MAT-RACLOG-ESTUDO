@@ -28,3 +28,12 @@
 /* Preserve enunciados de sequência V/F, inclusive nos simulados. */
 .qb-question-title,.question-stem-preline {white-space:pre-line;}
 .question-context-external a {color:var(--primary,#6651a0);font-weight:700;text-decoration:underline;}
+
+/* F00: conteúdos multimídia por alternativa; zoom independente da resposta. */
+.question-option-media{display:block;max-width:100%;min-width:0;margin:.4rem 0}
+.question-option-media img{display:block;max-width:100%;max-height:320px;width:auto;height:auto;object-fit:contain}
+.question-option-caption{display:block;font-size:.85em;overflow-wrap:anywhere}
+.question-option-zoom{display:flex;flex-wrap:wrap;gap:.45rem .9rem;margin:.5rem 0}
+.question-option-zoom a{color:var(--primary,#6651a0);text-decoration:underline;overflow-wrap:anywhere}
+.question-challenge-answer{margin:.7rem 0}
+.question-math-text,.qb-option-text,.qb-explanation p,.qb-explain-extra p,.exercise-feedback p,.lesson-panel p,.question-context-table td{white-space:pre-line;overflow-wrap:anywhere}

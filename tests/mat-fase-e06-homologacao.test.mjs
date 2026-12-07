@@ -9,7 +9,7 @@ import {renderRecoveryManager} from '../js/core/recovery-manager.js';
 import {settingsPageChecks} from '../js/features/settings.js';
 import {renderDashboard,dashboardLayoutChecks} from '../js/features/dashboard.js';
 import {buildDriveBackup,installDriveBackupUI} from '../js/core/google-drive-backup.js';
-import {ACTIVE_QUESTIONS,QUESTIONS,ALL_QUESTION_VERSIONS} from '../js/data/questions.js';
+import {ACTIVE_AUTHORIAL_QUESTIONS,QUESTIONS,ALL_AUTHORIAL_VERSIONS} from '../js/data/questions.js';
 import {QUESTION_COMMENTS_E06} from '../js/data/question-editorial-e06.js';
 import {LESSONS} from '../js/data/lessons.js';
 const storage=initial=>{
@@ -52,9 +52,9 @@ test('E06: Dashboard mantém quatro indicadores e oferece atalho real para Confi
  assert.match(root.innerHTML,/data-nav="configuracoes"/);
 });
 test('E06: 760 ativas, 813 IDs e feedback corrigido sem mudança avaliativa',()=>{
- assert.equal(ACTIVE_QUESTIONS.length,760);assert.equal(ALL_QUESTION_VERSIONS.length,813);
+ assert.equal(ACTIVE_AUTHORIAL_QUESTIONS.length,760);assert.equal(ALL_AUTHORIAL_VERSIONS.length,813);
  for(const [id,changes] of Object.entries(QUESTION_COMMENTS_E06)){
-  const a=ACTIVE_QUESTIONS.find(q=>q.id===id),o=QUESTIONS.find(q=>q.id===id);
+  const a=ACTIVE_AUTHORIAL_QUESTIONS.find(q=>q.id===id),o=QUESTIONS.find(q=>q.id===id);
   for(const field of ['id','stem','options','answer','difficulty','type','explanation'])assert.deepEqual(a[field],o[field]);
   for(const [i,c] of Object.entries(changes))assert.equal(a.optionComments[i],c);
  }

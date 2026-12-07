@@ -1,10 +1,12 @@
+import {ACTIVE_QUESTIONS} from '../js/data/questions.js';
+const activeTotalPattern=new RegExp('\\b'+ACTIVE_QUESTIONS.length+'\\b');
 /** Fase D02 — regressão curricular, integridade matemática e sessão do motor. */
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {MODULES, PENDING_MODULES, ALL_PLANNED_MODULES} from '../js/data/modules.js';
 import {getDiagnosticCards} from '../js/data/diagnostics.js';
 import {getLesson} from '../js/data/lessons.js';
-import {QUESTIONS, questionsForModule} from '../js/data/questions.js';
+import {QUESTIONS, authorialQuestionsForModule as questionsForModule} from '../js/data/questions.js';
 import {isPublishedModuleReady,CURRICULUM_READY} from '../js/core/curriculum-status.js';
 import {createInitialState} from '../js/core/state.js';
 import {getDiagnosticSummary,saveDiagnosticAnswer,renderDiagnostic} from '../js/features/diagnostic.js';
@@ -216,9 +218,9 @@ test('D02-08: sessão MAT-04 inteira registra correção e autoavaliação',()=>
 
 test('D02-09: telas globais mostram 240 questões e 60 cartões, com simulado MAT',()=>{
  const state=createInitialState();
- const bank=root();renderQuestionBank(bank,state); assert.match(bank.innerHTML,/760/);
+ const bank=root();renderQuestionBank(bank,state); assert.match(bank.innerHTML,activeTotalPattern);
  const cards=root();renderFlashcards(cards,state); assert.match(cards.innerHTML,/190/);
- const sim=root();renderSimulados(sim,state); assert.match(sim.innerHTML,/760/);
+ const sim=root();renderSimulados(sim,state); assert.match(sim.innerHTML,activeTotalPattern);
  const started=startSimulado(state,'MAT',20);assert.equal(started.ok,true,started.message);
  assert.equal(state.progress.simulados.active.ids.length,20);
 });

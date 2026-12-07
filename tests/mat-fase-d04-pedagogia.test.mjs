@@ -1,3 +1,5 @@
+import {ACTIVE_QUESTIONS} from '../js/data/questions.js';
+const activeTotalPattern=new RegExp('\\b'+ACTIVE_QUESTIONS.length+'\\b');
 /** Fase D04 — controle pedagógico MAT-07/MAT-08, sem mutações no navegador/Drive. */
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -6,7 +8,7 @@ import {MODULES,PENDING_MODULES,ALL_PLANNED_MODULES} from '../js/data/modules.js
 import {MAT_QUESTIONS} from '../js/data/matematica/questions.js';
 import {MAT_LESSONS} from '../js/data/matematica/lessons.js';
 import {MAT_DIAGNOSTICS} from '../js/data/matematica/diagnostics.js';
-import {QUESTIONS,questionsForModule} from '../js/data/questions.js';
+import {QUESTIONS,authorialQuestionsForModule as questionsForModule} from '../js/data/questions.js';
 import {getLesson} from '../js/data/lessons.js';
 import {getDiagnosticCards} from '../js/data/diagnostics.js';
 import {isPublishedModuleReady,CURRICULUM_READY} from '../js/core/curriculum-status.js';
@@ -191,7 +193,7 @@ test('D04-10: os 120 itens, as 30 aulas e os 6 módulos de diagnóstico anterior
 });
 test('D04-11: interfaces globais mostram 240 questões e 60 cartões',()=>{
  const s=createInitialState();
- for(const [render,pattern] of [[renderQuestionBank,/760/],[renderFlashcards,/190/],[renderSimulados,/760/]]){
+ for(const [render,pattern] of [[renderQuestionBank,activeTotalPattern],[renderFlashcards,/190/],[renderSimulados,activeTotalPattern]]){
   const el=root();render(el,s);assert.match(el.innerHTML,pattern);
  }
 });

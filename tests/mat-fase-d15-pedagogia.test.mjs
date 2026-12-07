@@ -1,3 +1,5 @@
+import {ACTIVE_QUESTIONS} from '../js/data/questions.js';
+const activeTotalPattern=new RegExp('\\b'+ACTIVE_QUESTIONS.length+'\\b');
 /** Fase D15 — RAC-05/RAC-06, negações, quantificadores e validade argumentativa. */
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -9,7 +11,7 @@ import {MAT_DIAGNOSTICS} from '../js/data/matematica/diagnostics.js';
 import {RAC_QUESTIONS} from '../js/data/raciocinio/questions.js';
 import {RAC_LESSONS} from '../js/data/raciocinio/lessons.js';
 import {RAC_DIAGNOSTICS} from '../js/data/raciocinio/diagnostics.js';
-import {QUESTIONS,questionsForModule} from '../js/data/questions.js';
+import {QUESTIONS,authorialQuestionsForModule as questionsForModule} from '../js/data/questions.js';
 import {getDiagnosticCards} from '../js/data/diagnostics.js';
 import {getLesson} from '../js/data/lessons.js';
 import {CURRICULUM_READY,isPublishedModuleReady,PUBLISHED_MODULE_COUNT} from '../js/core/curriculum-status.js';
@@ -173,7 +175,7 @@ test('D15-12: SHA de MAT e das 80 questões RAC anteriores; isolamento e telas i
  assert.equal(THEME_KEY,'matRaclogEstudo.ui.theme');assert.equal(BACKUP_FORMAT,'mat-raclog-estudo-progress-backup');
  assert.ok(QUESTIONS.every(q=>/^(MAT|RAC)-/.test(q.moduleId)));
  const s=createInitialState();assert.equal(inspectProgressIdentity(s).ok,true);
- for(const [fn,pat] of [[renderQuestionBank,/760/],[renderFlashcards,/190/],[renderSimulados,/760/]]){
+ for(const [fn,pat] of [[renderQuestionBank,activeTotalPattern],[renderFlashcards,/190/],[renderSimulados,activeTotalPattern]]){
   const el=root();fn(el,s);assert.match(el.innerHTML,pat);}
  assert.equal(validateProgressBackup(backup(s)).valid,true);
  s.progress.modules['POR-01']={started:true};assert.equal(validateProgressBackup(backup(s)).valid,false);

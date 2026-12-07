@@ -1,8 +1,10 @@
+import {ACTIVE_QUESTIONS} from '../js/data/questions.js';
+const activeTotalPattern=new RegExp('\\b'+ACTIVE_QUESTIONS.length+'\\b');
 /** Fase D01: testes de produção pedagógica e integração, sem gravar progresso. */
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {MODULES,PENDING_MODULES,ALL_PLANNED_MODULES} from '../js/data/modules.js';
-import {QUESTIONS,questionsForModule} from '../js/data/questions.js';
+import {QUESTIONS,authorialQuestionsForModule as questionsForModule} from '../js/data/questions.js';
 import {LESSONS,getLesson} from '../js/data/lessons.js';
 import {getDiagnosticCards} from '../js/data/diagnostics.js';
 import {createInitialState} from '../js/core/state.js';
@@ -159,7 +161,7 @@ test('D07: correção, autoavaliação e revisão completam uma tentativa',()=>{
 
 test('D08: Banco, Flashcards e Simulados exibem a nova disciplina',()=>{
  const state=createInitialState();
- for(const [render,label] of [[renderQuestionBank,/760/],[renderFlashcards,/190/],[renderSimulados,/760/]]){
+ for(const [render,label] of [[renderQuestionBank,activeTotalPattern],[renderFlashcards,/190/],[renderSimulados,activeTotalPattern]]){
   const target=root();render(target,state);
   assert.match(target.innerHTML,label);
   assert.doesNotMatch(target.innerHTML,/Q-POR|Q-RED/);

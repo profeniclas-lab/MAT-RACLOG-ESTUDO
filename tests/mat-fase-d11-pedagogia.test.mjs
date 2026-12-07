@@ -1,3 +1,5 @@
+import {ACTIVE_QUESTIONS} from '../js/data/questions.js';
+const activeTotalPattern=new RegExp('\\b'+ACTIVE_QUESTIONS.length+'\\b');
 /** Fase D11: valida MAT-21 e MAT-22, inclusive regressão dos 20 módulos anteriores. */
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -6,7 +8,7 @@ import {MODULES, PENDING_MODULES, ALL_PLANNED_MODULES, validateCatalog} from '..
 import {MAT_QUESTIONS} from '../js/data/matematica/questions.js';
 import {MAT_LESSONS} from '../js/data/matematica/lessons.js';
 import {MAT_DIAGNOSTICS} from '../js/data/matematica/diagnostics.js';
-import {QUESTIONS,questionsForModule} from '../js/data/questions.js';
+import {QUESTIONS,authorialQuestionsForModule as questionsForModule} from '../js/data/questions.js';
 import {getDiagnosticCards} from '../js/data/diagnostics.js';
 import {getLesson} from '../js/data/lessons.js';
 import {isPublishedModuleReady,CURRICULUM_READY,PUBLISHED_MODULE_COUNT} from '../js/core/curriculum-status.js';
@@ -175,7 +177,7 @@ test('D11-12: banco, simulados, identidade e backups MAT/RAC isolados',()=>{
  assert.equal(THEME_KEY,'matRaclogEstudo.ui.theme');assert.equal(BACKUP_FORMAT,'mat-raclog-estudo-progress-backup');
  assert.ok(QUESTIONS.every(q=>/^(MAT|RAC)-/.test(q.moduleId)));
  const s=createInitialState();assert.equal(inspectProgressIdentity(s).ok,true);
- for(const [fn,re] of [[renderQuestionBank,/760/],[renderFlashcards,/190/],[renderSimulados,/760/]]){
+ for(const [fn,re] of [[renderQuestionBank,activeTotalPattern],[renderFlashcards,/190/],[renderSimulados,activeTotalPattern]]){
   const el=root();fn(el,s);assert.match(el.innerHTML,re);}
  assert.equal(validateProgressBackup(backup(s)).valid,true);
  s.progress.modules['POR-01']={started:true};assert.equal(validateProgressBackup(backup(s)).valid,false);

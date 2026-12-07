@@ -1,3 +1,5 @@
+import {ACTIVE_QUESTIONS} from '../js/data/questions.js';
+const activeTotalPattern=new RegExp('\\b'+ACTIVE_QUESTIONS.length+'\\b');
 /** MAT-RACLOG-ESTUDO — Fase D06. Testes locais, sem rede e sem mutações no GitHub/Drive. */
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -6,7 +8,7 @@ import {MODULES,PENDING_MODULES,ALL_PLANNED_MODULES} from '../js/data/modules.js
 import {MAT_QUESTIONS} from '../js/data/matematica/questions.js';
 import {MAT_LESSONS} from '../js/data/matematica/lessons.js';
 import {MAT_DIAGNOSTICS} from '../js/data/matematica/diagnostics.js';
-import {QUESTIONS,questionsForModule} from '../js/data/questions.js';
+import {QUESTIONS,authorialQuestionsForModule as questionsForModule} from '../js/data/questions.js';
 import {getLesson} from '../js/data/lessons.js';
 import {getDiagnosticCards} from '../js/data/diagnostics.js';
 import {isPublishedModuleReady,CURRICULUM_READY,PUBLISHED_MODULE_COUNT} from '../js/core/curriculum-status.js';
@@ -189,7 +191,7 @@ test('D06-11: dados anteriores preservados e interfaces mostram novos totais',()
  assert.equal(hash(Object.fromEntries(Object.entries(MAT_LESSONS).filter(([k])=>k<'MAT-11'))),'87f383657091c45c48f315c3acdb52c6c423969f07f6234d3aed2ef235f8236d');
  assert.equal(hash(Object.fromEntries(Object.entries(MAT_DIAGNOSTICS).filter(([k])=>k<'MAT-11'))),'0269edc5fe5ee3b9f6b7ea7b4b234c816443679a47d038f988d09648aa5a13f0');
  const s=createInitialState();
- for(const [fn,re] of [[renderQuestionBank,/760/],[renderFlashcards,/190/],[renderSimulados,/760/]]){
+ for(const [fn,re] of [[renderQuestionBank,activeTotalPattern],[renderFlashcards,/190/],[renderSimulados,activeTotalPattern]]){
   const r=root();fn(r,s);assert.match(r.innerHTML,re);
  }
 });

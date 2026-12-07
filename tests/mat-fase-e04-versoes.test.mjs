@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {QUESTIONS,ACTIVE_QUESTIONS,ALL_QUESTION_VERSIONS,questionById,questionsForModule} from '../js/data/questions.js';
+import {ACTIVE_QUESTIONS,QUESTIONS,ACTIVE_AUTHORIAL_QUESTIONS,ALL_AUTHORIAL_VERSIONS,questionById,authorialQuestionsForModule} from '../js/data/questions.js';
 import {MODULES,getModuleById} from '../js/data/modules.js';
 import {createInitialState} from '../js/core/state.js';
 import {createExerciseSession,exerciseSummary,answerExercise,assessExercise,renderExercises} from '../js/features/exercises.js';
@@ -29,21 +29,21 @@ test('E04: resolução registrada de 250 itens originais, com deduplicação de 
  }
 });
 test('E04: 760 ativas, 44 precedentes arquivadas, versões únicas e inventário curricular íntegro',()=>{
- assert.equal(QUESTIONS.length,760);assert.equal(ACTIVE_QUESTIONS.length,760);
+ assert.equal(QUESTIONS.length,760);assert.equal(ACTIVE_AUTHORIAL_QUESTIONS.length,760);
  // O checkpoint E04 continua resolvível mesmo após novas versões.
  const e04Ids=new Set(inv.itens.flatMap(r=>[r.id_original,r.id_ativo]));
  assert.equal(e04Ids.size,804);assert.ok([...e04Ids].every(id=>questionById(id)));
- assert.equal(new Set(ALL_QUESTION_VERSIONS.map(q=>q.id)).size,ALL_QUESTION_VERSIONS.length);
- for(const m of MODULES){const a=questionsForModule(m.id);assert.equal(a.length,20);for(const t of m.subtopics){assert.equal(a.filter(q=>q.subtopicId===t.id).length,4);}}
- for(const v of ACTIVE_QUESTIONS.filter(q=>q.previousId)){
+ assert.equal(new Set(ALL_AUTHORIAL_VERSIONS.map(q=>q.id)).size,ALL_AUTHORIAL_VERSIONS.length);
+ for(const m of MODULES){const a=authorialQuestionsForModule(m.id);assert.equal(a.length,20);for(const t of m.subtopics){assert.equal(a.filter(q=>q.subtopicId===t.id).length,4);}}
+ for(const v of ACTIVE_AUTHORIAL_QUESTIONS.filter(q=>q.previousId)){
   const old=questionById(v.previousId);assert.ok(old);assert.equal(v.moduleId,old.moduleId);assert.equal(v.subtopicId,old.subtopicId);assert.equal(v.type,old.type);assert.equal(v.difficulty,old.difficulty);
-  assert.ok(!ACTIVE_QUESTIONS.includes(old));assert.ok(v.explanation.length>=60);
+  assert.ok(!ACTIVE_AUTHORIAL_QUESTIONS.includes(old));assert.ok(v.explanation.length>=60);
   assert.equal(v.optionComments.length,v.options.length);
   assert.deepEqual(v.optionComments.map((c,i)=>/^Corret[oa]:/.test(c)?i:-1).filter(i=>i>=0),[v.answer]);
  }
 });
 test('E04: nenhum módulo com cinco C/E iguais ou alternância perfeita',()=>{
- for(const m of MODULES){const ce=questionsForModule(m.id).filter(q=>q.type==='ce');
+ for(const m of MODULES){const ce=authorialQuestionsForModule(m.id).filter(q=>q.type==='ce');
   assert.equal(ce.length,5);assert.ok(ce.some(q=>q.answer===0)&&ce.some(q=>q.answer===1),m.id);
   assert.ok(ce.some((q,i)=>i>0&&q.answer===ce[i-1].answer),m.id);
  }
@@ -61,7 +61,7 @@ test('E04: redundâncias dos distratores eliminadas sem perder a condição irre
 test('E04: novas sessões não selecionam IDs arquivados (exercícios, banco, simulado)',()=>{
  const active=new Set(ACTIVE_QUESTIONS.map(q=>q.id));const s=createInitialState();
  for(const m of MODULES){assert.equal(createExerciseSession(s,m.id),true);assert.ok(s.progress.exercises[m.id].ids.every(id=>active.has(id)));}
- assert.equal(startBankSession(s),true);assert.equal(s.progress.questionBank.session.ids.length,760);assert.ok(s.progress.questionBank.session.ids.every(id=>active.has(id)));
+ assert.equal(startBankSession(s),true);assert.equal(s.progress.questionBank.session.ids.length,ACTIVE_QUESTIONS.length);assert.ok(s.progress.questionBank.session.ids.every(id=>active.has(id)));
  assert.equal(startSimulado(s,'todas',40).ok,true);assert.ok(s.progress.simulados.active.ids.every(id=>active.has(id)));
 });
 test('E04: tentativa antiga C/E mantém gabarito original e a nova usa gabarito próprio',()=>{

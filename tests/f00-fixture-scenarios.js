@@ -1,0 +1,51 @@
+/** Executado exclusivamente em cópia temporária; itens sintéticos não são provas. */
+import assert from 'node:assert/strict';
+import {ACTIVE_QUESTIONS,ACTIVE_REAL_QUESTIONS,ALL_QUESTION_VERSIONS,STUDY_ONLY_REAL_QUESTIONS,questionById} from '../js/data/questions.js';
+import {createInitialState} from '../js/core/state.js';
+import {updateBankFilter,startBankSession,answerBankQuestion,assessBankQuestion,nextBankQuestion,closeBankSession,renderQuestionBank} from '../js/features/banco-questoes.js';
+import {createExerciseSession,exercisePool} from '../js/features/exercises.js';
+import {startSimulado,answerSimulado,finishSimulado,renderSimulados} from '../js/features/simulados.js';
+import {beginReview,answerReview,assessReview,renderReviewQuestion} from '../js/features/review-errors.js';
+import {questionPerformance} from '../js/core/question-performance.js';
+import {inspectProgressIdentity} from '../js/core/progress-identity.js';
+import {validateProgressBackup} from '../js/core/progress-backup-validator.js';
+import {BACKUP_FORMAT,STORAGE_KEY} from '../js/core/app-identity.js';
+import {CURRICULUM_READY} from '../js/core/curriculum-status.js';
+import {planProgressReset} from '../js/core/reset-progress.js';
+const a='Q-REAL-MAT-L99-0001',v=a+'-V2',b='Q-REAL-MAT-L99-0002',neutral='Q-REAL-MAT-L99-0003';
+const root=()=>({innerHTML:'',querySelector(){return null},querySelectorAll(){return []}});
+assert.equal(ACTIVE_REAL_QUESTIONS.length,3);
+assert.equal(ACTIVE_QUESTIONS.length,763);assert.equal(ALL_QUESTION_VERSIONS.length,817);assert.equal(STUDY_ONLY_REAL_QUESTIONS.length,1);
+assert.equal(questionById(neutral),null);assert.ok(questionById(a));assert.ok(!ACTIVE_QUESTIONS.some(q=>q.id===a));assert.ok(CURRICULUM_READY);
+const state=createInitialState(),r=root();
+assert.ok(updateBankFilter(state,'area','MAT'));assert.ok(updateBankFilter(state,'moduleId','MAT-01'));assert.ok(updateBankFilter(state,'origem','real'));assert.ok(updateBankFilter(state,'situation','nao-respondidas'));
+renderQuestionBank(r,state);assert.match(r.innerHTML,/sem pontuação/);assert.match(r.innerHTML,/Anulada/);
+assert.ok(startBankSession(state));const session=state.progress.questionBank.session;
+assert.deepEqual(new Set(session.ids),new Set([v,b]));
+assert.deepEqual(session.orders[v],[0,1]);
+for(let i=0;i<2;i++){
+ const id=session.ids[session.cursor],q=questionById(id);
+ renderQuestionBank(r,state);assert.match(r.innerHTML,/Dados compartilhados de teste/);assert.match(r.innerHTML,/Questão REAL/);assert.doesNotMatch(r.innerHTML,/Resposta técnica independente/);
+ if(id===v){assert.match(r.innerHTML,/Ampliar imagem B/);assert.match(r.innerHTML,/data-bank-choice="1"/);}
+ assert.ok(answerBankQuestion(state,id,q.answer));assert.ok(assessBankQuestion(state,id,'seguro'));renderQuestionBank(r,state);assert.match(r.innerHTML,/Conferir resposta do desafio/);
+ if(i===0)assert.ok(nextBankQuestion(state));
+}
+assert.ok(closeBankSession(state));assert.equal(startBankSession(state),false);
+assert.ok(createExerciseSession(state,'MAT-01'));assert.equal(state.progress.exercises['MAT-01'].ids.length,16);assert.ok(exercisePool('MAT-01').every(q=>q.tipo!=='REAL'));
+assert.ok(startSimulado(state,'modulo:MAT-01',22).ok);
+const sim=state.progress.simulados.active;assert.ok(sim.ids.includes(v)&&sim.ids.includes(b));assert.ok(!sim.ids.includes(neutral));assert.deepEqual(sim.orders[v],[0,1]);
+sim.cursor=sim.ids.indexOf(v);renderSimulados(r,state);assert.match(r.innerHTML,/Dados compartilhados de teste/);assert.match(r.innerHTML,/Ampliar imagem B/);assert.doesNotMatch(r.innerHTML,/Resposta técnica independente/);
+for(const id of sim.ids)assert.ok(answerSimulado(state,id,questionById(id).answer));
+assert.ok(finishSimulado(state));assert.equal(sim.score,100);renderSimulados(r,state);assert.match(r.innerHTML,/Correção comentada/);assert.match(r.innerHTML,/Conferir resposta do desafio/);
+assert.ok(beginReview(state,v));assert.deepEqual(state.progress.reviewAttempts[v].order,[0,1]);renderReviewQuestion(r,state,'erros',v);assert.match(r.innerHTML,/Dados compartilhados de teste/);assert.match(r.innerHTML,/Ampliar imagem B/);
+assert.ok(answerReview(state,v,1));assert.ok(assessReview(state,v,'pegadinha'));
+assert.ok(state.progress.errors.some(x=>x.questionId===v));
+assert.ok(!beginReview(state,neutral));
+assert.ok(beginReview(state,a));assert.ok(answerReview(state,a,questionById(a).answer));assert.ok(assessReview(state,a,'seguro'));
+assert.ok(inspectProgressIdentity(state).ok);
+const backup={format:BACKUP_FORMAT,backupVersion:1,createdAt:new Date().toISOString(),storageKey:STORAGE_KEY,schemaVersion:3,state};
+assert.ok(validateProgressBackup(backup).valid);assert.deepEqual(JSON.parse(JSON.stringify(backup)).state.progress.questionHistory,state.progress.questionHistory);
+assert.ok(validateProgressBackup(backup).summary.moduleIds.includes('MAT-01'));
+assert.ok(!state.progress.questionHistory[neutral]);assert.equal(questionPerformance(ACTIVE_QUESTIONS,state).total,763);
+const reset=planProgressReset(state,'modulo','MAT-01');assert.ok(reset.ok);assert.ok(!reset.state.progress.questionHistory[v]);assert.ok(state.progress.questionHistory[v]);
+console.log('F00 fixture: banco, contexto efetivo, ordem, mídia, avaliação, exercício, simulado, revisão, versão histórica, backup, estatística e consulta neutra OK');

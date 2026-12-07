@@ -1,3 +1,5 @@
+import {ACTIVE_QUESTIONS} from '../js/data/questions.js';
+const activeTotalPattern=new RegExp('\\b'+ACTIVE_QUESTIONS.length+'\\b');
 /** Fase D05 — auditoria pedagógica MAT-09/MAT-10, execução sem rede ou GitHub. */
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -6,7 +8,7 @@ import {MODULES,PENDING_MODULES,ALL_PLANNED_MODULES} from '../js/data/modules.js
 import {MAT_QUESTIONS} from '../js/data/matematica/questions.js';
 import {MAT_LESSONS} from '../js/data/matematica/lessons.js';
 import {MAT_DIAGNOSTICS} from '../js/data/matematica/diagnostics.js';
-import {QUESTIONS,questionsForModule} from '../js/data/questions.js';
+import {QUESTIONS,authorialQuestionsForModule as questionsForModule} from '../js/data/questions.js';
 import {getLesson} from '../js/data/lessons.js';
 import {getDiagnosticCards} from '../js/data/diagnostics.js';
 import {CURRICULUM_READY,isPublishedModuleReady} from '../js/core/curriculum-status.js';
@@ -176,7 +178,7 @@ const expected={
   assert.equal(hash(Object.fromEntries(Object.entries(MAT_LESSONS).filter(([k])=>k<'MAT-09'))),'0166b3bd247de9334b67f795501acf709c7cfe4e77490faa64b34e90d4308a8c');
   assert.equal(hash(Object.fromEntries(Object.entries(MAT_DIAGNOSTICS).filter(([k])=>k<'MAT-09'))),'112605231c1385dee22f62e4c5d274cd22a304b8c30c6ecb4626455c76265c87');
   const s=createInitialState();
-  for(const [fn,re] of [[renderQuestionBank,/760/],[renderFlashcards,/190/],[renderSimulados,/760/]]){
+  for(const [fn,re] of [[renderQuestionBank,activeTotalPattern],[renderFlashcards,/190/],[renderSimulados,activeTotalPattern]]){
    const r=root();fn(r,s);assert.match(r.innerHTML,re);
   }
  });

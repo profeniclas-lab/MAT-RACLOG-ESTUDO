@@ -1,3 +1,5 @@
+import {ACTIVE_QUESTIONS} from '../js/data/questions.js';
+const activeTotalPattern=new RegExp('\\b'+ACTIVE_QUESTIONS.length+'\\b');
 /** D19: últimos módulos, conferência matemática independente, fluxo e regressão. */
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -9,7 +11,7 @@ import {RAC_DIAGNOSTICS} from '../js/data/raciocinio/diagnostics.js';
 import {MAT_QUESTIONS} from '../js/data/matematica/questions.js';
 import {MAT_LESSONS} from '../js/data/matematica/lessons.js';
 import {MAT_DIAGNOSTICS} from '../js/data/matematica/diagnostics.js';
-import {QUESTIONS,questionsForModule} from '../js/data/questions.js';
+import {QUESTIONS,authorialQuestionsForModule as questionsForModule} from '../js/data/questions.js';
 import {getDiagnosticCards} from '../js/data/diagnostics.js';
 import {getLesson} from '../js/data/lessons.js';
 import {CATALOG_READY,CURRICULUM_READY,PUBLISHED_MODULE_COUNT,isPublishedModuleReady} from '../js/core/curriculum-status.js';
@@ -184,7 +186,7 @@ test('D19-12: integridade dos 720 itens anteriores, isolamento, telas e backup',
  assert.equal(THEME_KEY,'matRaclogEstudo.ui.theme');assert.equal(BACKUP_FORMAT,'mat-raclog-estudo-progress-backup');
  assert.ok(QUESTIONS.every(q=>/^(?:MAT|RAC)-/.test(q.moduleId)));
  const st=createInitialState();assert.equal(inspectProgressIdentity(st).ok,true);
- for(const [fn,re] of [[renderQuestionBank,/760/],[renderFlashcards,/190/],[renderSimulados,/760/]]){
+ for(const [fn,re] of [[renderQuestionBank,activeTotalPattern],[renderFlashcards,/190/],[renderSimulados,activeTotalPattern]]){
   const r=root();fn(r,st);assert.match(r.innerHTML,re);}
  const el=root();renderModules(el,st);assert.match(el.innerHTML,/38 disponíveis · 0 em preparação/);
  assert.match(el.innerHTML,/Todos os módulos estão disponíveis para estudo/);

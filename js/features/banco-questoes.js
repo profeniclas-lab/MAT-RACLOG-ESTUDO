@@ -4,11 +4,12 @@
  */
 import { MODULES, AREAS } from '../data/modules.js';
 import { recordBankReview, assessBankReview } from '../core/review-events.js';
-import { questionsForModule, allQuestionVersionsForModule } from '../data/questions.js';
+import { questionsForModule, allQuestionVersionsForModule, STUDY_ONLY_REAL_QUESTIONS } from '../data/questions.js';
 import { matchesQuestionStatus, countQuestionStatuses, QUESTION_STATUS_OPTIONS } from '../core/question-status.js';
 
-import { renderQuestionMedia, renderTechnicalNote } from '../core/question-media.js';
+import { renderQuestionMedia, renderTechnicalNote, renderOptionContent, renderOptionZoom, renderChallengeAnswer } from '../core/question-media.js';
 import { renderQuestionContext, isQuestionContextAvailable } from '../core/question-context.js';
+import {makeOptionOrder} from '../core/question-order.js';
 const esc = value => String(value ?? '').replace(/[&<>"']/g, char =>
   ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const shuffle = values => {
@@ -142,7 +143,7 @@ export function startBankSession(state) {
   data.session = {
     ids: selection.map(q => q.id), cursor: 0, answers: {}, assessments:{}, assessmentRequired:true,
     orders: Object.fromEntries(selection.map(q => [q.id,
-      q.type === 'ce' ? q.options.map((_, i) => i) : shuffle(q.options.map((_, i) => i))])),
+      makeOptionOrder(q)])),
     startedAt: new Date().toISOString()
   };
   return true;
@@ -287,6 +288,7 @@ function renderFilters(main, state, data, all) {
         ${planned ? '' : 'disabled'}>Iniciar prática <span aria-hidden="true">→</span></button>
     </section>
     ${all.length ? '' : '<div class="notice">Nenhuma questão válida encontrada. Confira o catálogo de questões.</div>'}
+    ${renderStudyOnlyQuestions(STUDY_ONLY_REAL_QUESTIONS,filter)}
     <p class="qb-footnote">Suas respostas são registradas individualmente e continuam no histórico mesmo após encerrar uma sessão.</p>
   </section>`;
 }
@@ -313,13 +315,13 @@ function renderAnswer(main, session) {
   const commentItems = order.map((index, position) => {
     const comment = q.optionComments?.[index];
     return `<li><span class="qb-comment-letter">${q.type === 'ce' ? `Item ${position + 1}` : `${String.fromCharCode(65 + position)})`}</span>
-      <span><strong>${esc(q.options[index])}</strong>${comment ? ` — ${esc(comment)}` : ''}</span></li>`;
+      <span><strong>${renderOptionContent(q,index,esc)}</strong>${comment ? ` — ${esc(comment)}` : ''}</span></li>`;
   }).join('');
   const explanation = answered ? `<section class="qb-correction ${correct ? 'is-correct' : 'is-wrong'}" aria-live="polite">
     <div class="qb-feedback-head"><span aria-hidden="true">${correct ? '✓' : '!'}</span>
       <div><span class="qb-eyebrow">CORREÇÃO IMEDIATA</span>
         <h3>${correct ? 'Você acertou!' : 'Vamos revisar esta questão'}</h3></div></div>
-    <p><strong>Resposta correta:</strong> ${esc(q.options[q.answer])}</p>
+    <p><strong>Resposta correta:</strong> ${renderOptionContent(q,q.answer,esc)}</p>
     ${q.observacaoTecnicaGabarito ? `<div class="qb-explanation"><h4>Observação técnica sobre o gabarito</h4><p>${esc(q.observacaoTecnicaGabarito)}</p></div>` : ''}
     ${q.explanation ? `<div class="qb-explanation"><h4>Fundamento</h4><p>${esc(q.explanation)}</p></div>` : ''}
     ${order.some(i => q.optionComments?.[i]) ? `<details class="qb-details"><summary>Comentários das alternativas</summary>
@@ -329,6 +331,7 @@ function renderAnswer(main, session) {
     ${q.newExample ? `<div class="qb-explain-extra"><h4>Exemplo adicional</h4><p>${esc(q.newExample)}</p></div>` : ''}
     ${q.examTip ? `<div class="qb-explain-extra"><h4>Dica de prova</h4><p>${esc(q.examTip)}</p></div>` : ''}
     ${q.challenge ? `<div class="qb-explain-extra"><h4>Desafio</h4><p>${esc(q.challenge)}</p></div>` : ''}
+    ${renderChallengeAnswer(q,esc)}
   </section>` : '';
   const selfAssessment = answered && session.assessmentRequired===true ? `<section class="qb-assessment" aria-labelledby="qb-assessment-title">
     <h3 id="qb-assessment-title">Como foi seu desempenho nesta questão?</h3>
@@ -371,12 +374,13 @@ function renderAnswer(main, session) {
             data-bank-choice="${original}" ${answered ? 'disabled' : ''}
             ${chosen ? 'aria-pressed="true"' : ''}>
             <span class="qb-option-letter">${q.type === 'ce' ? '•' : String.fromCharCode(65 + position)}</span>
-            <span class="qb-option-text">${esc(q.options[original])}</span>
+            <span class="qb-option-text">${renderOptionContent(q,original,esc)}</span>
             ${right ? '<span class="qb-option-mark" aria-label="Alternativa correta">✓</span>' : ''}
             ${chosen && !right ? '<span class="qb-option-mark" aria-label="Sua resposta incorreta">×</span>' : ''}
           </button>`;
         }).join('')}
       </div>
+      ${renderOptionZoom(q,order,esc)}
     </article>
     ${explanation}
     ${selfAssessment}
@@ -391,4 +395,10 @@ export function renderQuestionBank(main, state) {
   const data = store(state);
   if (data.session) renderAnswer(main, data.session);
   else renderFilters(main, state, data, bank());
+}
+
+/** Consulta separada: nunca inicia tentativas nem escreve progresso. */
+export function renderStudyOnlyQuestions(items,filter={}){
+ const rows=items.filter(q=>(!filter.area||filter.area==='todas'||q.moduleId.startsWith(filter.area+'-'))&&(!filter.moduleId||filter.moduleId==='todos'||q.moduleId===filter.moduleId)&&(!filter.subtopicId||filter.subtopicId==='todos'||q.subtopicId===filter.subtopicId)&&(!filter.difficulty||filter.difficulty==='todas'||q.difficulty===filter.difficulty)&&filter.origem!=='autoral');
+ return rows.length?`<section class="qb-panel"><h2>Questões reais para consulta — sem pontuação</h2><p>Itens anulados ou com gabarito inconclusivo. Não entram em sessões, simulados, estatísticas ou revisão pontuável.</p>${rows.map(q=>`<details class="qb-details"><summary>${esc(q.moduleId)} · ${esc(q.topic)} · ${esc(({ANULADA:'Anulada',DIVERGENCIA_PENDENTE:'Divergência pendente',AMBIGUA:'Ambígua'})[q.revisao.status])}</summary><p>${esc(q.prova||'Prova não informada')} · ${esc(q.numeroQuestao??'Número não informado')}</p>${renderQuestionContext(q,esc)}<p class="question-stem-preline">${esc(q.stem)}</p>${renderQuestionMedia(q,esc)}<ol type="A">${q.options.map((_,i)=>`<li>${renderOptionContent(q,i,esc)} — ${esc(q.optionComments[i])}</li>`).join('')}</ol>${renderOptionZoom(q,q.options.map((_,i)=>i),esc)}${renderTechnicalNote(q,esc)}<p class="question-math-text">${esc(q.explanation)}</p><p>${esc(q.newExample)}</p><p>${esc(q.challenge)}</p>${renderChallengeAnswer(q,esc)}</details>`).join('')}</section>`:'';
 }

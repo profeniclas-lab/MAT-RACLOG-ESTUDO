@@ -1,4 +1,5 @@
 /** MAT-RACLOG-ESTUDO — validação de envelopes de backup, sem escrita. */
+import {questionById} from '../data/questions.js';
 import { STORAGE_KEY } from './storage.js';
 import { APP_ID, STATE_SCHEMA_VERSION } from './state.js';
 import { inspectProgressIdentity } from './progress-identity.js';
@@ -15,7 +16,7 @@ export function summarizeRecordedActivity(progress) {
   const modules = new Set();
   const include = id => {if (typeof id === 'string' && /^(?:MAT|RAC)-\d+$/.test(id)) modules.add(id);};
   const fromTopic = id => {const match=/^((?:MAT|RAC)-\d+)-\d+$/.exec(String(id));if(match)include(match[1]);};
-  const fromQuestion = id => {const match=/^Q-((?:MAT|RAC)-\d+)-/.exec(String(id));if(match)include(match[1]);};
+  const fromQuestion = id => {const match=/^Q-((?:MAT|RAC)-\d+)-/.exec(String(id));if(match)include(match[1]);else include(questionById(id)?.moduleId);};
   for(const id of Object.keys(isObject(p.modules)?p.modules:{}))include(id);
   for(const [id,diag] of Object.entries(isObject(p.diagnostics)?p.diagnostics:{}))if(Object.keys(isObject(diag?.answers)?diag.answers:{}).length)include(id);
   for(const [id,lesson] of Object.entries(isObject(p.lessons)?p.lessons:{}))if(lesson&&(lesson.completed===true||lesson.rating!==undefined))fromTopic(id);

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {QUESTIONS,ACTIVE_QUESTIONS,ALL_QUESTION_VERSIONS,questionById,questionsForModule} from '../js/data/questions.js';
+import {QUESTIONS,ACTIVE_AUTHORIAL_QUESTIONS,ALL_AUTHORIAL_VERSIONS,questionById,authorialQuestionsForModule} from '../js/data/questions.js';
 import {QUESTION_REVISIONS_E05} from '../js/data/question-versions-e05.js';
 import {createInitialState} from '../js/core/state.js';
 import {createExerciseSession,answerExercise,assessExercise} from '../js/features/exercises.js';
@@ -12,7 +12,7 @@ import {planProgressReset} from '../js/core/reset-progress.js';
 const read=n=>JSON.parse(readFileSync(new URL('../docs/'+n,import.meta.url),'utf8'));
 const e04=read('FASE_E04_INVENTARIO_MERITO.json'),e05=read('FASE_E05_INVENTARIO_MERITO.json');
 const revised=e05.itens.filter(x=>x.versao_e05);
-const activeIDs=new Set(ACTIVE_QUESTIONS.map(x=>x.id));
+const activeIDs=new Set(ACTIVE_AUTHORIAL_QUESTIONS.map(x=>x.id));
 test('E05: resolve exatamente os 442 pendentes e reconfere as 44 versões E04',()=>{
  const target=e04.itens.filter(x=>x.verificacao_ativa==='pendente'||x.versao_e04).map(x=>x.id_ativo).sort();
  assert.equal(target.length,486);
@@ -35,8 +35,8 @@ test('E05: inventário cobre cada posição ativa sem duplicação e preserva a 
  }
 });
 test('E05: nove novas versões, 813 IDs únicos, originais e E04 intactos',()=>{
- assert.equal(QUESTIONS.length,760);assert.equal(ALL_QUESTION_VERSIONS.length,813);
- assert.equal(new Set(ALL_QUESTION_VERSIONS.map(q=>q.id)).size,813);
+ assert.equal(QUESTIONS.length,760);assert.equal(ALL_AUTHORIAL_VERSIONS.length,813);
+ assert.equal(new Set(ALL_AUTHORIAL_VERSIONS.map(q=>q.id)).size,813);
  assert.equal(revised.length,9);
  assert.deepEqual(new Set(revised.map(r=>r.id_base_e04)),new Set(Object.keys(QUESTION_REVISIONS_E05)));
  for(const r of revised){
@@ -87,7 +87,7 @@ test('E05: retomada de questões antigas e novas preserva históricos separados 
  s.progress.exercises[m]={ids:[old],optionOrders:{[old]:[0,1,2,3]},answers:{},assessments:{},cursor:0};
  assert.ok(answerExercise(s,m,old,0));assert.ok(assessExercise(s,m,old,'seguro'));
  assert.ok(createExerciseSession(s,m));assert.ok(!s.progress.exercises[m].ids.includes(old));
- assert.ok(questionsForModule(m).some(q=>q.id===next));
+ assert.ok(authorialQuestionsForModule(m).some(q=>q.id===next));
  s.progress.exercises[m]={ids:[next],optionOrders:{[next]:[0,1,2,3]},answers:{},assessments:{},cursor:0};
  assert.ok(answerExercise(s,m,next,0));assert.ok(assessExercise(s,m,next,'seguro'));
  assert.equal(s.progress.questionHistory[old].correct,true);assert.equal(s.progress.questionHistory[next].correct,true);

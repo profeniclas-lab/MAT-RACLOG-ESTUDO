@@ -3,6 +3,7 @@
 import {ALL_PLANNED_MODULES,MODULES,validateCatalog} from '../data/modules.js';
 import {getDiagnosticCards} from '../data/diagnostics.js';
 import {getLesson} from '../data/lessons.js';
+import {isRealQuestion,realQuestionErrors} from './real-question-contract.js';
 import {questionsForModule} from '../data/questions.js';
 const lessonFields=['objective','concept','explanation','example','examTip','summary','reviewQuestion','reviewAnswer'];
 const ownsCurriculum=m=>/^(?:MAT|RAC)-\d+$/.test(m?.id)&&
@@ -20,6 +21,7 @@ export function isPublishedModuleReady(module){
  const questions=questionsForModule(module.id);
  const ids=new Set();
  for(const q of questions){
+  if(isRealQuestion(q)){if(ids.has(q.id)||q.moduleId!==module.id||realQuestionErrors(q).length)return false;ids.add(q.id);continue;}
   if(typeof q?.id!=='string'||ids.has(q.id)||q.moduleId!==module.id||
      !module.subtopics.some(t=>t.id===q.subtopicId)||!Array.isArray(q.options)||
      q.options.length<2||!Number.isInteger(q.answer)||q.answer<0||q.answer>=q.options.length||

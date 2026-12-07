@@ -6,7 +6,7 @@ import {MODULES,PENDING_MODULES,ALL_PLANNED_MODULES} from '../js/data/modules.js
 import {MAT_QUESTIONS} from '../js/data/matematica/questions.js';
 import {MAT_LESSONS} from '../js/data/matematica/lessons.js';
 import {MAT_DIAGNOSTICS} from '../js/data/matematica/diagnostics.js';
-import {QUESTIONS,questionsForModule} from '../js/data/questions.js';
+import {QUESTIONS,authorialQuestionsForModule as questionsForModule} from '../js/data/questions.js';
 import {getDiagnosticCards} from '../js/data/diagnostics.js';
 import {getLesson} from '../js/data/lessons.js';
 import {CURRICULUM_READY,isPublishedModuleReady} from '../js/core/curriculum-status.js';

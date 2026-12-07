@@ -1,7 +1,7 @@
 /** Fase 16 Lote 4: correção pedagógica, sem alterar progresso. */
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 import { renderSimuladoPerformance } from './simulado-performance.js';
-import { renderQuestionMedia, renderTechnicalNote } from './question-media.js';
+import { renderQuestionMedia, renderTechnicalNote, renderOptionContent, renderOptionZoom, renderChallengeAnswer, renderRealSource } from './question-media.js';
 import { renderQuestionContext } from './question-context.js';
 const letters='ABCDEFGHIJKLMNOPQRSTUVWXYZ';
 const block=(label,value)=>value?`<p><strong>${label}:</strong> ${esc(value)}</p>`:'';
@@ -19,16 +19,16 @@ export function renderSimuladoCorrection(session,lookup){
   const options=order.map((idx,pos)=>{
    const tags=[idx===q.answer?'Resposta correta':null,idx===selected?'Sua resposta':null].filter(Boolean);
    const comment=q.optionComments?.[idx];
-   return `<li style="margin:9px 0">${q.type==='ce'?'':letters[pos]+') '}${esc(q.options[idx])}${tags.length?` <strong>(${tags.join(' · ')})</strong>`:''}${comment?`<p style="margin:4px 0">${esc(comment)}</p>`:''}</li>`;
+   return `<li style="margin:9px 0">${q.type==='ce'?'':letters[pos]+') '}${renderOptionContent(q,idx,esc)}${tags.length?` <strong>(${tags.join(' · ')})</strong>`:''}${comment?`<p style="margin:4px 0">${esc(comment)}</p>`:''}</li>`;
   }).join('');
   const mistake=!ok?`<p><strong>O que revisar:</strong> compare sua escolha com a alternativa correta e leia o fundamento e os comentários abaixo.</p>`:'';
   return `<article class="lesson-panel" style="margin:14px 0">
    <h3>Questão ${index+1} — ${ok?'Acerto':'Erro'}</h3>
    <p><strong>${esc(q.subtopicId||q.moduleId||'Conteúdo não identificado')}</strong></p>
-   ${renderQuestionContext(q,esc)}<p class="question-stem-preline">${esc(q.stem)}</p>${renderQuestionMedia(q,esc)}
-   <ol style="padding-left:25px">${options}</ol>${mistake}
+   ${renderRealSource(q,esc)}${renderQuestionContext(q,esc)}<p class="question-stem-preline">${esc(q.stem)}</p>${renderQuestionMedia(q,esc)}
+   <ol style="padding-left:25px">${options}</ol>${renderOptionZoom(q,order,esc)}${mistake}
    ${renderTechnicalNote(q,esc)}${block('Fundamento',q.explanation)}${block('Conceito',q.concept)}
-   ${block('Atenção à pegadinha',q.trap)}${block('Exemplo adicional',q.newExample)}
+   ${block('Atenção à pegadinha',q.trap)}${block('Exemplo adicional',q.newExample)}${block('Dica de prova',q.examTip)}${block('Desafio',q.challenge)}${renderChallengeAnswer(q,esc)}
    </article>`;
  }).join('');
  const total=ids.length;
