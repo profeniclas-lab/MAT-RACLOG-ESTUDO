@@ -14,7 +14,10 @@ export function settingsPageChecks(root) {
     ['Exportar backup presente',!!root?.querySelector('[data-backup-export]')],
     ['Verificar backup presente',!!root?.querySelector('[data-backup-inspect]')],
     ['Restaurar backup presente',!!root?.querySelector('[data-backup-restore]')],
-    ['Controles de recuperação presentes',!!root?.querySelector('[data-recovery-export]')],
+    ['Seção de recuperação presente e controles coerentes',!!root?.querySelector('#settings-recovery') && (
+      !!root?.querySelector('#settings-recovery[data-recovery-state="empty"]') && !root?.querySelector('[data-recovery-export],[data-recovery-release]') ||
+      !!root?.querySelector('#settings-recovery[data-recovery-state="present"]') && !!root?.querySelector('[data-recovery-export]') && !!root?.querySelector('[data-recovery-release]')
+    )],
     ['Instruções de Google Drive presentes',!!root?.querySelector('a[href*="drive.google.com"]')],
     ['Controles de backup ativados',document.documentElement.dataset.f22BackupControls==='ready'],
     ['Controles de reinício presentes',!!root?.querySelector('[data-reset-progress]')&&!!root?.querySelector('#reset-scope')],

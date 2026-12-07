@@ -37,7 +37,7 @@ export function renderRecoveryManager(){
   ${info.updatedAt?`<p>Atualização anterior: ${esc(info.updatedAt)}</p>`:''}
   <button type="button" class="btn" data-recovery-export="1">Baixar cópia anterior (.json)</button>
   <button type="button" class="btn" data-recovery-release="1">Liberar cópia local</button>`:`<p>${esc(info.message)}</p>`;
-  return `<section aria-label="Gerenciar recuperação anterior" style="margin:16px 0;padding:14px;border:1px solid #aaa;border-radius:8px">
+  return `<section id="settings-recovery" data-recovery-state="${info.inaccessible?'inaccessible':info.exists?'present':'empty'}" aria-label="Gerenciar recuperação anterior" style="margin:16px 0;padding:14px;border:1px solid #aaa;border-radius:8px">
   <h2 class="section-title">Cópia local de recuperação</h2>${detail}
   <p class="page-subtitle">Baixe e preserve externamente a cópia antes de liberá-la. Somente arquivos MAT-RACLOG-ESTUDO são aceitos na restauração.</p>
   <p id="recovery-manager-result" role="status" aria-live="polite"></p></section>`;

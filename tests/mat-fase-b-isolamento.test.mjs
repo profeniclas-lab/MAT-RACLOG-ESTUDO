@@ -181,7 +181,7 @@ test('B11: inicialização mostra painel MAT/RAC sem acessar outras chaves',asyn
   await import('../js/app.js');
   assert.match(document.title,/MAT-RACLOG-ESTUDO/);
   assert.match(main.innerHTML,/Seu painel de estudos/);
-  assert.match(main.innerHTML,/matriz curricular/);
+  assert.match(main.innerHTML,/38 módulos disponíveis/);
   assert.equal(document.documentElement.dataset.f22BackupControls,'ready');
   assert.ok(storage.calls.every(([,key])=>key===STORAGE_KEY),JSON.stringify(storage.calls));
 });

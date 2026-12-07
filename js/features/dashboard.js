@@ -72,7 +72,7 @@ export function dashboardLayoutChecks(root) {
     ['Navegação para estatísticas disponível',!!root?.querySelector('[data-nav="estatisticas"]')],
     ['Navegação para Configurações disponível',!!root?.querySelector('[data-nav="configuracoes"]')]
   ];
-  return {version:'PT-CORR-01',generatedAt:new Date().toISOString(),readOnly:true,ok:checks.every(x=>x[1]),checks:checks.map(([name,passed])=>({name,passed}))};
+  return {version:'E06',generatedAt:new Date().toISOString(),readOnly:true,ok:checks.every(x=>x[1]),checks:checks.map(([name,passed])=>({name,passed}))};
 }
 export function formatDashboardLayoutReport(r) {
   return ['MAT-RACLOG-ESTUDO | VERIFICAÇÃO DO DASHBOARD','Gerado em: '+r.generatedAt,
@@ -87,7 +87,7 @@ export function renderDashboard(mainElement,state) {
   const nextDue=s.scheduled.filter(x=>Date.parse(x.dueAt)>Date.now()).sort((a,b)=>Date.parse(a.dueAt)-Date.parse(b.dueAt))[0];
   const copy=s.active.length?
     `Você iniciou ${s.active.length} módulo(s). Os módulos concluídos saem das pendências, mas continuam disponíveis em Módulos.`:
-    'Consulte a matriz curricular em Módulos. Aulas e questões serão liberadas em lotes durante a Fase D.';
+    `Escolha um dos ${MODULES.length} módulos disponíveis para começar seu percurso de Matemática e Raciocínio Lógico.`;
   mainElement.innerHTML=`<section aria-labelledby="pageTitle" id="dashboard-focus">
     <h1 class="page-title" id="pageTitle">Seu painel de estudos</h1>
     <p class="page-subtitle">${esc(copy)}</p>
@@ -102,7 +102,7 @@ export function renderDashboard(mainElement,state) {
     <section id="dashboard-pending" aria-labelledby="dashboard-pending-heading">
       <h2 class="section-title" id="dashboard-pending-heading">O que estudar agora</h2>
       ${next.length?`<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:12px">${next.map(moduleCard).join('')}</div>`:
-      `<p class="notice">${s.active.length?'Não há módulos iniciados pendentes. Continue revisando ou escolha outro módulo.':'Nenhum módulo iniciado. Os módulos em preparação ainda não geram progresso.'}</p>`}
+      `<p class="notice">${s.active.length?'Não há módulos iniciados pendentes. Continue revisando ou escolha outro módulo.':'Nenhum módulo iniciado. Selecione um módulo para começar a estudar.'}</p>`}
       <p style="margin:12px 0"><button type="button" class="btn" data-nav="modulos">Ver todos os módulos</button></p>
     </section>
     <section id="dashboard-reviews" aria-labelledby="dashboard-reviews-heading">
@@ -113,6 +113,7 @@ export function renderDashboard(mainElement,state) {
           <button type="button" class="btn btn-primary" data-nav="revisao">Abrir Revisão</button>
           <button type="button" class="btn" data-nav="erros">Meus Erros</button>
           <button type="button" class="btn" data-nav="estatisticas">Ver Estatísticas</button>
+          <button type="button" class="btn" data-nav="configuracoes">Abrir Configurações</button>
         </div>
       </div>
     </section>

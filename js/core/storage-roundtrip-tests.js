@@ -1,6 +1,7 @@
 /** MAT-RACLOG-ESTUDO — testes em armazenamento simulado; progresso real somente leitura. */
 import { STORAGE_KEY } from './storage.js';
 import { createInitialState, normalizeState } from './state.js';
+import { questionsForModule } from '../data/questions.js';
 import { inspectStoredProgress, validateStateForSaving } from './storage-safety.js';
 
 function mockStorage(seed = {}, options = {}) {
@@ -30,8 +31,9 @@ export function runStorageRoundtripTests(realStorage = window.localStorage) {
   const check = (name, passed, detail = '') => checks.push({ name, passed: !!passed, detail });
   const state = createInitialState();
   state.progress.modules['MAT-01'] = { percentage: 42, completed: false };
-  state.progress.questionHistory['Q-EXEMPLO'] = [{ correct: true, at: '2026-01-01T00:00:00.000Z' }];
-  state.progress.errors.push({ questionId: 'Q-ERRO', count: 1 });
+  const [correct,wrong]=questionsForModule('MAT-01');
+  state.progress.questionHistory[correct.id] = {lastAnswer:correct.answer,correct:true};
+  state.progress.errors.push({ questionId: wrong.id, count: 1 });
   const original = JSON.stringify(state);
   try {
     const isolated = mockStorage();

@@ -96,7 +96,7 @@ export function runPhase22Audit(settingsRoot){
       const s={progress:{questionHistory:{QA:{lastAnswer:1,assessment:'chute'},QB:{lastAnswer:1,assessment:'seguro'}}}};
       const r=questionPerformance(qs,s);return r.answered===2&&r.correct===2&&r.guessedCorrect===1&&r.secureCorrect===1;
     });
-    add('Backup PT válido e versão incompatível rejeitada',()=>{
+    add('Backup MAT-RACLOG válido e versão incompatível rejeitada',()=>{
       const s=createInitialState();const b={format:BACKUP_FORMAT,backupVersion:1,
         createdAt:new Date().toISOString(),storageKey:STORAGE_KEY,schemaVersion:s.schemaVersion,state:s};
       return validateProgressBackup(b).valid&&!validateProgressBackup({...b,backupVersion:42}).valid;
@@ -150,7 +150,7 @@ export function runPhase22Audit(settingsRoot){
     add('Auditoria não escreveu progresso real',()=>storageReadable&&window.localStorage.getItem(STORAGE_KEY)===beforeRaw);
   });
   const failed=checks.filter(x=>!x.passed).length;
-  return {version:'PT-CORR-01',generatedAt:new Date().toISOString(),readOnly:true,
+  return {version:'E06',generatedAt:new Date().toISOString(),readOnly:true,
     total:checks.length,passed:checks.length-failed,failed,ok:failed===0,groups,
     manualPending:[
       'Exportar e validar um backup JSON real antes de atualizar',

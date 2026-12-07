@@ -24,7 +24,7 @@ export function runIntegrationReport() {
     } catch(error){return {name,status:'FALHA',checks:[],note:String(error?.message||error)};}
   });
   const summary={ok:results.filter(s=>s.status==='OK').length,failed:results.filter(s=>s.status==='FALHA').length,pending:results.filter(s=>s.status==='PENDENTE').length};
-  return {version:'PT-CORR-01',generatedAt:new Date().toISOString(),scope:'Diagnóstico automatizado; armazenamento real somente leitura',summary,suites:results,
+  return {version:'E06',generatedAt:new Date().toISOString(),scope:'Diagnóstico automatizado; armazenamento real somente leitura',summary,suites:results,
     manualPending:['Recarga real em perfil de testes','Conflito entre duas abas reais','Restauração real em perfil separado','Confirmação de salvamento após cada fluxo pedagógico'],homologated:false};
 }
 export function formatIntegrationReport(r) {
