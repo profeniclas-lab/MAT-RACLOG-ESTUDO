@@ -79,7 +79,7 @@ test('E-06: distribuição de 4 questões por subtópico, com os sete formatos',
 
 test('E-07: 38 módulos oferecem 10 médias + 6 difíceis em sorteios distribuídos',()=>{
  for(const m of MODULES){const inv=exerciseInventory(m.id);assert.equal(inv.ready,true,m.id);
-  assert.equal(inv.mediumCount,10,m.id);assert.equal(inv.hardCount,10,m.id);assert.equal(inv.totalPerAttempt,16,m.id);
+  assert.equal(inv.mediumCount,10+exercisePool(m.id).filter(q=>q.expansionLot&&q.difficulty==='media').length,m.id);assert.equal(inv.hardCount,10+exercisePool(m.id).filter(q=>q.expansionLot&&q.difficulty==='dificil').length,m.id);assert.equal(inv.totalPerAttempt,16,m.id);
   const pool=new Map(exercisePool(m.id).map(q=>[q.id,q]));
   for(let j=0;j<12;j++){const state=createInitialState();assert.equal(createExerciseSession(state,m.id),true,m.id);
    const ids=state.progress.exercises[m.id].ids;

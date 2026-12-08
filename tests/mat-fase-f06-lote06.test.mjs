@@ -2,10 +2,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
-import {ACTIVE_QUESTIONS,ACTIVE_AUTHORIAL_QUESTIONS,ALL_AUTHORIAL_VERSIONS,ACTIVE_REAL_QUESTIONS,STUDY_ONLY_REAL_QUESTIONS,ALL_QUESTION_VERSIONS,questionById,questionsForModule} from '../js/data/questions.js';
+import {EXPANSION_AUTHORIAL_QUESTIONS,ACTIVE_QUESTIONS,BASE_AUTHORIAL_QUESTIONS as ACTIVE_AUTHORIAL_QUESTIONS,BASE_AUTHORIAL_VERSIONS as ALL_AUTHORIAL_VERSIONS,ACTIVE_REAL_QUESTIONS,STUDY_ONLY_REAL_QUESTIONS,ALL_QUESTION_VERSIONS,questionById,questionsForModule} from '../js/data/questions.js';
 import {MAT_REAL_L06} from '../js/data/matematica/questoes-reais-lote-06.js';
 import {RAC_REAL_L06} from '../js/data/raciocinio/questoes-reais-lote-06.js';
-import {TEXTOS_BASE} from '../js/data/textos-base.js';
+import {BASE_TEXTOS_BASE as TEXTOS_BASE} from '../js/data/textos-base.js';
 import {realQuestionErrors} from '../js/core/real-question-contract.js';
 import {renderQuestionMedia,renderOptionContent} from '../js/core/question-media.js';
 import {createInitialState} from '../js/core/state.js';
@@ -33,7 +33,7 @@ test('F06: preservação de todos os bancos e contextos anteriores',()=>{
  assert.equal(hash(STUDY_ONLY_REAL_QUESTIONS.filter(q=>/-L0[12345]-/.test(q.id))),'5a47eac1d9acb0333cea4233f412da0a95edf51e91435ad0c686873a53c839f1');
  assert.equal(hash(TEXTOS_BASE),'83bc5fdb45f41c9fedba27eb133cc7580f99b953e7fbf7a6d5621d795e04ce3d');
  assert.equal(ACTIVE_REAL_QUESTIONS.filter(q=>/-L0[123456]-/.test(q.id)).length,87);
- assert.equal(ACTIVE_QUESTIONS.length,760+ACTIVE_REAL_QUESTIONS.length);assert.equal(ALL_QUESTION_VERSIONS.length,813+ACTIVE_REAL_QUESTIONS.length);
+ assert.equal(ACTIVE_QUESTIONS.length,760+EXPANSION_AUTHORIAL_QUESTIONS.length+ACTIVE_REAL_QUESTIONS.length);assert.equal(ALL_QUESTION_VERSIONS.length,813+EXPANSION_AUTHORIAL_QUESTIONS.length+ACTIVE_REAL_QUESTIONS.length);
 });
 test('F06: conferências numéricas, lógicas e matriz',()=>{
  assert.equal((5+6)/(15-5-6),11/4);assert.equal((75*1.28+25*1.12),124);

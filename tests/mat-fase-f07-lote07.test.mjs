@@ -2,10 +2,10 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
-import {ACTIVE_QUESTIONS,ACTIVE_AUTHORIAL_QUESTIONS,ALL_AUTHORIAL_VERSIONS,ACTIVE_REAL_QUESTIONS,STUDY_ONLY_REAL_QUESTIONS,ALL_QUESTION_VERSIONS,questionById,questionsForModule} from '../js/data/questions.js';
+import {EXPANSION_AUTHORIAL_QUESTIONS,ACTIVE_QUESTIONS,BASE_AUTHORIAL_QUESTIONS as ACTIVE_AUTHORIAL_QUESTIONS,BASE_AUTHORIAL_VERSIONS as ALL_AUTHORIAL_VERSIONS,ACTIVE_REAL_QUESTIONS,STUDY_ONLY_REAL_QUESTIONS,ALL_QUESTION_VERSIONS,questionById,questionsForModule} from '../js/data/questions.js';
 import {MAT_REAL_L07,MAT_REAL_L07_STUDY_ONLY} from '../js/data/matematica/questoes-reais-lote-07.js';
 import {RAC_REAL_L07,RAC_REAL_L07_STUDY_ONLY} from '../js/data/raciocinio/questoes-reais-lote-07.js';
-import {TEXTOS_BASE} from '../js/data/textos-base.js';
+import {BASE_TEXTOS_BASE as TEXTOS_BASE} from '../js/data/textos-base.js';
 import {realQuestionErrors} from '../js/core/real-question-contract.js';
 import {renderQuestionMedia} from '../js/core/question-media.js';
 import {createInitialState} from '../js/core/state.js';
@@ -32,7 +32,7 @@ test('F07: preservação integral e contagens acumuladas',()=>{
  assert.equal(hash(STUDY_ONLY_REAL_QUESTIONS.filter(q=>!q.id.includes('-L07-'))),'5a47eac1d9acb0333cea4233f412da0a95edf51e91435ad0c686873a53c839f1');
  assert.equal(hash(TEXTOS_BASE),'83bc5fdb45f41c9fedba27eb133cc7580f99b953e7fbf7a6d5621d795e04ce3d');
  assert.equal(ACTIVE_REAL_QUESTIONS.filter(q=>/-L0[1-7]-/.test(q.id)).length,114);assert.equal(STUDY_ONLY_REAL_QUESTIONS.filter(q=>/-L0[1-7]-/.test(q.id)).length,4);
- assert.equal(ACTIVE_QUESTIONS.length,760+ACTIVE_REAL_QUESTIONS.length);assert.equal(ALL_QUESTION_VERSIONS.length,813+ACTIVE_REAL_QUESTIONS.length);
+ assert.equal(ACTIVE_QUESTIONS.length,760+EXPANSION_AUTHORIAL_QUESTIONS.length+ACTIVE_REAL_QUESTIONS.length);assert.equal(ALL_QUESTION_VERSIONS.length,813+EXPANSION_AUTHORIAL_QUESTIONS.length+ACTIVE_REAL_QUESTIONS.length);
 });
 test('F07: conferência independente numérica e lógica',()=>{
  assert.equal(30-30*3/5,12);const gcd=(a,b)=>b?gcd(b,a%b):a;assert.equal((840+520)/gcd(840,520),34);

@@ -2,7 +2,7 @@
 import { getTextoBase } from '../data/textos-base.js';
 import { renderQuestionMedia } from './question-media.js';
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-export const validContextImage = path => typeof path === 'string' && /^assets\/questoes-reais\/[a-z0-9\/_-]+\.(png|jpe?g|webp|gif)$/i.test(path) && !path.includes('..');
+export const validContextImage = path => typeof path === 'string' && /^assets\/questoes-(?:reais|autorais)\/[a-z0-9\/_-]+\.(png|jpe?g|webp|gif)$/i.test(path) && !path.includes('..');
 const validSource = url => typeof url==='string' && /^https:\/\/[a-z0-9.-]+(?:\/[^\s\"'<>]*)?$/i.test(url);
 const formatText = (v, fn) => fn(v).replace(/\r?\n/g, '<br>');
 const rich = (b,fn) => Array.isArray(b?.segmentos) ? b.segmentos.map(part => {
@@ -50,7 +50,7 @@ export function isQuestionContextAvailable(q){
  if(!q||q.materialPendente===true)return false;
  if(q.textoBaseId&&!getTextoBase(q.textoBaseId))return false;
  const shared=q.textoBaseId?getTextoBase(q.textoBaseId):null;
- if(shared&&(q.tipo==='REAL'||q.origem==='REAL')){
+ if(shared&&(q.tipo==='REAL'||q.origem==='REAL'||q.expansionLot)){
   if(shared.textoIntegralExterno===true||!Array.isArray(shared.blocos)||!shared.blocos.length)return false;
   if(shared.blocos.some(b=>!b||!['imagem','titulo','subtitulo','citacao','nota','tabela','paragrafo'].includes(b.tipo)
    ||(b.tipo==='imagem'&&(!validContextImage(b.src)||typeof b.alt!=='string'||!b.alt.trim()))

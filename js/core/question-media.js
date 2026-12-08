@@ -2,7 +2,7 @@
  * Não modifica estado, progresso, ordem de alternativas ou gabarito.
  */
 const safe = text => String(text ?? '').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-export const validImagePath = x => typeof x === 'string' && /^assets\/questoes-reais\/[a-z0-9\/_-]+\.(?:png|jpe?g|webp|gif)$/i.test(x) && !x.includes('..');
+export const validImagePath = x => typeof x === 'string' && /^assets\/questoes-(?:reais|autorais)\/[a-z0-9\/_-]+\.(?:png|jpe?g|webp|gif)$/i.test(x) && !x.includes('..');
 
 export function questionImages(q) {
  return Array.isArray(q?.imagens) ? q.imagens : q?.imagemQuestao ? [{src:q.imagemQuestao,alt:q.imagemAlt,obrigatoria:q.imagemObrigatoria}] : [];

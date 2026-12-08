@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {existsSync,readFileSync} from 'node:fs';
-import {QUESTIONS,ACTIVE_AUTHORIAL_QUESTIONS,ALL_AUTHORIAL_VERSIONS,ACTIVE_REAL_QUESTIONS,STUDY_ONLY_REAL_QUESTIONS,ACTIVE_QUESTIONS,ALL_QUESTION_VERSIONS,questionById} from '../js/data/questions.js';
+import {EXPANSION_AUTHORIAL_QUESTIONS,QUESTIONS,BASE_AUTHORIAL_QUESTIONS as ACTIVE_AUTHORIAL_QUESTIONS,BASE_AUTHORIAL_VERSIONS as ALL_AUTHORIAL_VERSIONS,ACTIVE_REAL_QUESTIONS,STUDY_ONLY_REAL_QUESTIONS,ACTIVE_QUESTIONS,ALL_QUESTION_VERSIONS,questionById} from '../js/data/questions.js';
 import {TEXTOS_BASE} from '../js/data/textos-base.js';
 import {realQuestionErrors} from '../js/core/real-question-contract.js';
 import {makeOptionOrder} from '../js/core/question-order.js';
@@ -13,7 +13,7 @@ import {CURRICULUM_READY} from '../js/core/curriculum-status.js';
 const fixture={id:'Q-REAL-MAT-L99-9999',moduleId:'MAT-01',subtopicId:'MAT-01-001',tipo:'REAL',origem:'REAL',type:'classica',difficulty:'facil',topic:'Teste',stem:'Qual o resultado de 2²?',options:['4','5'],answer:0,optionComments:['2 × 2 = 4','Não é 5'],explanation:'2² = 4',concept:'Potência',trap:'Somar',examTip:'Multiplique',newExample:'3² = 9',challenge:'4²?',desafioResposta:'16',fonte:{arquivo:'fixture de teste, não é prova real'},revisao:{status:'SEM_GABARITO_DOCUMENTAL',resolucaoIndex:0,gabaritoOficial:null},observacaoTecnicaGabarito:'Apenas resolução independente'};
 test('F00: preserva fotografia autoral e separa catálogo REAL e consulta',()=>{
  assert.equal(QUESTIONS.length,760);assert.equal(ACTIVE_AUTHORIAL_QUESTIONS.length,760);assert.equal(ALL_AUTHORIAL_VERSIONS.length,813);
- assert.equal(ACTIVE_QUESTIONS.length,760+ACTIVE_REAL_QUESTIONS.length);
+ assert.equal(ACTIVE_QUESTIONS.length,760+EXPANSION_AUTHORIAL_QUESTIONS.length+ACTIVE_REAL_QUESTIONS.length);
  assert.equal(new Set([...ALL_QUESTION_VERSIONS,...STUDY_ONLY_REAL_QUESTIONS].map(q=>q.id)).size,ALL_QUESTION_VERSIONS.length+STUDY_ONLY_REAL_QUESTIONS.length);
  assert.ok(CURRICULUM_READY);
  for(const q of STUDY_ONLY_REAL_QUESTIONS)assert.equal(questionById(q.id),null);

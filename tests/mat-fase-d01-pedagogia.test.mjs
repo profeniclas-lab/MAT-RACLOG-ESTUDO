@@ -4,7 +4,7 @@ const activeTotalPattern=new RegExp('\\b'+ACTIVE_QUESTIONS.length+'\\b');
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {MODULES,PENDING_MODULES,ALL_PLANNED_MODULES} from '../js/data/modules.js';
-import {QUESTIONS,authorialQuestionsForModule as questionsForModule} from '../js/data/questions.js';
+import {QUESTIONS,baseAuthorialQuestionsForModule as questionsForModule} from '../js/data/questions.js';
 import {LESSONS,getLesson} from '../js/data/lessons.js';
 import {getDiagnosticCards} from '../js/data/diagnostics.js';
 import {createInitialState} from '../js/core/state.js';
@@ -79,11 +79,11 @@ test('D03: quatro questões autorais por subtópico, níveis exatos e sete forma
  assert.equal(QUESTIONS.length,760);
 });
 
-test('D04: sessões de exercícios usam TODAS as médias e seis difíceis sorteadas',()=>{
+test('D04: sessões de exercícios usam duas médias por subtópico e seis difíceis sorteadas',()=>{
  for(const m of MODULES){
   const spec=exerciseInventory(m.id);
   assert.equal(spec.ready,true, spec.reasons.join('; '));
-  assert.equal(spec.mediumCount,10);assert.equal(spec.hardCount,10);
+  assert.equal(spec.mediumCount,10+exercisePool(m.id).filter(q=>q.expansionLot&&q.difficulty==='media').length);assert.equal(spec.hardCount,10+exercisePool(m.id).filter(q=>q.expansionLot&&q.difficulty==='dificil').length);
   assert.equal(spec.totalPerAttempt,16);
   let sometimes=0;
   for(let n=0;n<75;n++){

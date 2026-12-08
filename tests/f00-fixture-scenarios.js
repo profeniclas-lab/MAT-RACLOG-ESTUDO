@@ -1,6 +1,6 @@
 /** Executado exclusivamente em cópia temporária; itens sintéticos não são provas. */
 import assert from 'node:assert/strict';
-import {ACTIVE_QUESTIONS,ACTIVE_REAL_QUESTIONS,ALL_QUESTION_VERSIONS,STUDY_ONLY_REAL_QUESTIONS,questionById} from '../js/data/questions.js';
+import {EXPANSION_AUTHORIAL_QUESTIONS,ACTIVE_QUESTIONS,ACTIVE_REAL_QUESTIONS,ALL_QUESTION_VERSIONS,STUDY_ONLY_REAL_QUESTIONS,questionById} from '../js/data/questions.js';
 import {createInitialState} from '../js/core/state.js';
 import {updateBankFilter,startBankSession,answerBankQuestion,assessBankQuestion,nextBankQuestion,closeBankSession,renderQuestionBank} from '../js/features/banco-questoes.js';
 import {createExerciseSession,exercisePool} from '../js/features/exercises.js';
@@ -15,7 +15,7 @@ import {planProgressReset} from '../js/core/reset-progress.js';
 const a='Q-REAL-MAT-L99-0001',v=a+'-V2',b='Q-REAL-MAT-L99-0002',neutral='Q-REAL-MAT-L99-0003';
 const root=()=>({innerHTML:'',querySelector(){return null},querySelectorAll(){return []}});
 assert.equal(ACTIVE_REAL_QUESTIONS.length,3);
-assert.equal(ACTIVE_QUESTIONS.length,763);assert.equal(ALL_QUESTION_VERSIONS.length,817);assert.equal(STUDY_ONLY_REAL_QUESTIONS.length,1);
+assert.equal(ACTIVE_QUESTIONS.length,763+EXPANSION_AUTHORIAL_QUESTIONS.length);assert.equal(ALL_QUESTION_VERSIONS.length,817+EXPANSION_AUTHORIAL_QUESTIONS.length);assert.equal(STUDY_ONLY_REAL_QUESTIONS.length,1);
 assert.equal(questionById(neutral),null);assert.ok(questionById(a));assert.ok(!ACTIVE_QUESTIONS.some(q=>q.id===a));assert.ok(CURRICULUM_READY);
 const state=createInitialState(),r=root();
 assert.ok(updateBankFilter(state,'area','MAT'));assert.ok(updateBankFilter(state,'moduleId','MAT-01'));assert.ok(updateBankFilter(state,'origem','real'));assert.ok(updateBankFilter(state,'situation','nao-respondidas'));
@@ -46,6 +46,6 @@ assert.ok(inspectProgressIdentity(state).ok);
 const backup={format:BACKUP_FORMAT,backupVersion:1,createdAt:new Date().toISOString(),storageKey:STORAGE_KEY,schemaVersion:3,state};
 assert.ok(validateProgressBackup(backup).valid);assert.deepEqual(JSON.parse(JSON.stringify(backup)).state.progress.questionHistory,state.progress.questionHistory);
 assert.ok(validateProgressBackup(backup).summary.moduleIds.includes('MAT-01'));
-assert.ok(!state.progress.questionHistory[neutral]);assert.equal(questionPerformance(ACTIVE_QUESTIONS,state).total,763);
+assert.ok(!state.progress.questionHistory[neutral]);assert.equal(questionPerformance(ACTIVE_QUESTIONS,state).total,763+EXPANSION_AUTHORIAL_QUESTIONS.length);
 const reset=planProgressReset(state,'modulo','MAT-01');assert.ok(reset.ok);assert.ok(!reset.state.progress.questionHistory[v]);assert.ok(state.progress.questionHistory[v]);
 console.log('F00 fixture: banco, contexto efetivo, ordem, mídia, avaliação, exercício, simulado, revisão, versão histórica, backup, estatística e consulta neutra OK');

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {ACTIVE_QUESTIONS,QUESTIONS,ACTIVE_AUTHORIAL_QUESTIONS,ALL_AUTHORIAL_VERSIONS,questionById,authorialQuestionsForModule} from '../js/data/questions.js';
+import {ACTIVE_QUESTIONS,QUESTIONS,BASE_AUTHORIAL_QUESTIONS as ACTIVE_AUTHORIAL_QUESTIONS,BASE_AUTHORIAL_VERSIONS as ALL_AUTHORIAL_VERSIONS,questionById,baseAuthorialQuestionsForModule as authorialQuestionsForModule} from '../js/data/questions.js';
 import {MODULES,getModuleById} from '../js/data/modules.js';
 import {createInitialState} from '../js/core/state.js';
 import {createExerciseSession,exerciseSummary,answerExercise,assessExercise,renderExercises} from '../js/features/exercises.js';

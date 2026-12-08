@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {ACTIVE_QUESTIONS,ACTIVE_AUTHORIAL_QUESTIONS,ALL_AUTHORIAL_VERSIONS,ACTIVE_REAL_QUESTIONS,STUDY_ONLY_REAL_QUESTIONS,ALL_QUESTION_VERSIONS,questionById,questionsForModule} from '../js/data/questions.js';
+import {EXPANSION_AUTHORIAL_QUESTIONS,ACTIVE_QUESTIONS,BASE_AUTHORIAL_QUESTIONS as ACTIVE_AUTHORIAL_QUESTIONS,BASE_AUTHORIAL_VERSIONS as ALL_AUTHORIAL_VERSIONS,ACTIVE_REAL_QUESTIONS,STUDY_ONLY_REAL_QUESTIONS,ALL_QUESTION_VERSIONS,questionById,questionsForModule} from '../js/data/questions.js';
 import {MAT_REAL_L01} from '../js/data/matematica/questoes-reais-lote-01.js';
 import {RAC_REAL_L01,RAC_REAL_L01_STUDY_ONLY} from '../js/data/raciocinio/questoes-reais-lote-01.js';
 import {realQuestionErrors} from '../js/core/real-question-contract.js';
@@ -22,7 +22,7 @@ test('F01: preservação E06/F00, lote 01, IDs, gabaritos e anulação',()=>{
  assert.equal(neutral.numeroQuestao,39);assert.equal(neutral.answer,null);assert.equal(neutral.revisao.status,'ANULADA');assert.deepEqual(neutral.revisao.resolucaoIndices,[3,4]);assert.equal(questionById(neutral.id),null);assert.ok(STUDY_ONLY_REAL_QUESTIONS.some(q=>q.id===neutral.id));
  const expected={'Fundação FAFIPA':{6:1,7:1,8:4,9:4,10:0},IPEFAE:{11:0,12:2,13:1,14:2,15:2},'DEPSEC/UNIFAP':{36:4,37:3,38:1,40:4,41:4,43:3}};
  for(const q of lot){assert.equal(q.answer,expected[q.banca][q.numeroQuestao]);assert.deepEqual(realQuestionErrors(q),[]);assert.ok(questionById(q.id));assert.ok(questionsForModule(q.moduleId).some(x=>x.id===q.id));assert.ok(!exercisePool(q.moduleId).some(x=>x.id===q.id));}
- assert.equal(ACTIVE_QUESTIONS.length,760+ACTIVE_REAL_QUESTIONS.length);assert.ok(ALL_QUESTION_VERSIONS.length>=829);
+ assert.equal(ACTIVE_QUESTIONS.length,760+EXPANSION_AUTHORIAL_QUESTIONS.length+ACTIVE_REAL_QUESTIONS.length);assert.ok(ALL_QUESTION_VERSIONS.length>=829);
 });
 test('F01: estágio documental desconhecido exige nota e concordância dos índices',()=>{
  const q=lot.find(q=>q.revisao.status==='OFICIAL_STATUS_NAO_INFORMADO');

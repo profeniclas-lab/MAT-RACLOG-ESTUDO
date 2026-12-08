@@ -1,6 +1,9 @@
 /** Banco MAT/RAC: QUESTIONS é a fotografia original, preservada para auditorias
  * anteriores. O catálogo de prática usa exclusivamente as versões ativas.
  * Cada etapa de revisão substitui somente o ID ativo imediatamente anterior. */
+import {MAT_AUTHORIAL_EXPANSION} from './matematica/questoes-autorais.js';
+import {RAC_AUTHORIAL_EXPANSION} from './raciocinio/questoes-autorais.js';
+import {isQuestionContextAvailable} from '../core/question-context.js';
 import {MAT_QUESTIONS} from './matematica/questions.js';
 import {RAC_QUESTIONS} from './raciocinio/questions.js';
 import {QUESTION_REVISIONS} from './question-versions.js';
@@ -36,12 +39,20 @@ for(const [id,patch] of Object.entries(QUESTION_COMMENTS_E06)){
  const q=e05.find(x=>x.id===id);
  if(!q||Object.keys(patch).some(i=>!Number.isInteger(Number(i))||Number(i)<0||Number(i)>=q.options.length||Number(i)===q.answer))throw new Error('Correção editorial inválida: '+id);
 }
-export const ACTIVE_AUTHORIAL_QUESTIONS=Object.freeze(e05.map(q=>{
+export const BASE_AUTHORIAL_QUESTIONS=Object.freeze(e05.map(q=>{
  const patch=QUESTION_COMMENTS_E06[q.id];
  if(!patch)return q;
  return Object.freeze({...q,optionComments:Object.freeze(q.optionComments.map((c,i)=>patch[i]??c))});
 }));
+export const BASE_AUTHORIAL_VERSIONS=Object.freeze([...BASE_AUTHORIAL_QUESTIONS,...archived]);
+export const EXPANSION_AUTHORIAL_QUESTIONS=Object.freeze([...MAT_AUTHORIAL_EXPANSION,...RAC_AUTHORIAL_EXPANSION]);
+for(const q of EXPANSION_AUTHORIAL_QUESTIONS){
+ if(known.has(q.id)||q.tipo!=='AUTORAL'||q.origem!=='AUTORAL_INEDITA'||!/^G\d+$/.test(q.expansionLot)||!q.id.startsWith('Q-'+q.subtopicId+'-')||!q.desafioResposta?.trim()||!isQuestionContextAvailable(q))throw new Error('Expansão autoral inválida: '+q.id);
+ known.add(q.id);
+}
+export const ACTIVE_AUTHORIAL_QUESTIONS=Object.freeze([...BASE_AUTHORIAL_QUESTIONS,...EXPANSION_AUTHORIAL_QUESTIONS]);
 export const ALL_AUTHORIAL_VERSIONS=Object.freeze([...ACTIVE_AUTHORIAL_QUESTIONS,...archived]);
+export const baseAuthorialQuestionsForModule=id=>BASE_AUTHORIAL_QUESTIONS.filter(q=>q.moduleId===id);
 for(const [area,items] of [['MAT',[...MAT_REAL_QUESTIONS,...MAT_REAL_STUDY_ONLY]],['RAC',[...RAC_REAL_QUESTIONS,...RAC_REAL_STUDY_ONLY]]]){
  for(const q of items)if(!q?.moduleId?.startsWith(area+'-')||q.previousId||q.version&&q.version!==1||/-V\d+$/.test(q.id||''))throw new Error('Registro REAL original inválido: '+q?.id);
 }

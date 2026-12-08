@@ -9,7 +9,7 @@ import {renderRecoveryManager} from '../js/core/recovery-manager.js';
 import {settingsPageChecks} from '../js/features/settings.js';
 import {renderDashboard,dashboardLayoutChecks} from '../js/features/dashboard.js';
 import {buildDriveBackup,installDriveBackupUI} from '../js/core/google-drive-backup.js';
-import {ACTIVE_AUTHORIAL_QUESTIONS,QUESTIONS,ALL_AUTHORIAL_VERSIONS} from '../js/data/questions.js';
+import {BASE_AUTHORIAL_QUESTIONS as ACTIVE_AUTHORIAL_QUESTIONS,QUESTIONS,BASE_AUTHORIAL_VERSIONS as ALL_AUTHORIAL_VERSIONS} from '../js/data/questions.js';
 import {QUESTION_COMMENTS_E06} from '../js/data/question-editorial-e06.js';
 import {LESSONS} from '../js/data/lessons.js';
 const storage=initial=>{

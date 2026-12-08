@@ -4,6 +4,7 @@ import {ALL_PLANNED_MODULES,MODULES,validateCatalog} from '../data/modules.js';
 import {getDiagnosticCards} from '../data/diagnostics.js';
 import {getLesson} from '../data/lessons.js';
 import {isRealQuestion,realQuestionErrors} from './real-question-contract.js';
+import {isQuestionContextAvailable} from './question-context.js';
 import {questionsForModule} from '../data/questions.js';
 const lessonFields=['objective','concept','explanation','example','examTip','summary','reviewQuestion','reviewAnswer'];
 const ownsCurriculum=m=>/^(?:MAT|RAC)-\d+$/.test(m?.id)&&
@@ -31,11 +32,14 @@ export function isPublishedModuleReady(module){
      !['media','dificil'].includes(q.difficulty)||!q.stem?.trim()||!q.explanation?.trim()||
      !['concept','trap','examTip','newExample','challenge'].every(k=>typeof q[k]==='string'&&q[k].trim()))return false;
   if(q.type==='ce' && (q.options.length!==2||q.options[0]!=='Certo'||q.options[1]!=='Errado'))return false;
+  if(q.expansionLot&&(!q.desafioResposta?.trim()||!isQuestionContextAvailable(q)))return false;
   ids.add(q.id);
  }
  const author=questions.filter(q=>q.tipo!=='REAL'&&q.origem!=='REAL');
  return module.subtopics.every(t=>{
-  const q=author.filter(x=>x.subtopicId===t.id);
+  const q=author.filter(x=>x.subtopicId===t.id&&!x.expansionLot);
+  const expanded=author.filter(x=>x.subtopicId===t.id&&x.expansionLot);
+  if(expanded.length&&(expanded.length!==4||expanded.filter(x=>x.difficulty==='media'&&x.type==='ce').length!==1||expanded.filter(x=>x.difficulty==='dificil').length!==3))return false;
   return q.length===4&&q.filter(x=>x.difficulty==='media').length===2&&
     q.filter(x=>x.difficulty==='media'&&x.type==='ce').length===1&&
     q.filter(x=>x.difficulty==='media'&&x.type!=='ce').length===1&&
