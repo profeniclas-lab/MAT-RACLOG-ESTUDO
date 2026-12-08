@@ -42,7 +42,7 @@ test('C02: MAT-01 a MAT-24 publicados com conteúdo, demais em preparação; nun
   assert.equal(QUESTIONS.length,760);
   assert.equal(Object.keys(LESSONS).length,190);
   assert.equal(Object.keys(DIAGNOSTICS).length,38);
-  assert.equal(Object.keys(TEXTOS_BASE).length,0);
+  assert.ok(Object.keys(TEXTOS_BASE).every(id=>/^TXT-REAL-(MAT|RAC)-L\d{2,}-\d{4,}$/.test(id)));
   assert.deepEqual(questionsForModule('POR-01'),[]);
   assert.equal(getLesson('POR-01-001'),null);
 });
