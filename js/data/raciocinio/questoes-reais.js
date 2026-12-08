@@ -1,5 +1,6 @@
 /** Registro REAL por lote, preservando os IDs. */
 import {RAC_REAL_L01,RAC_REAL_L01_STUDY_ONLY} from "./questoes-reais-lote-01.js";
 import {RAC_REAL_L02,RAC_REAL_L02_STUDY_ONLY} from "./questoes-reais-lote-02.js";
-export const RAC_REAL_QUESTIONS=Object.freeze([...RAC_REAL_L01,...RAC_REAL_L02]);
+import {RAC_REAL_L03} from "./questoes-reais-lote-03.js";
+export const RAC_REAL_QUESTIONS=Object.freeze([...RAC_REAL_L01,...RAC_REAL_L02,...RAC_REAL_L03]);
 export const RAC_REAL_STUDY_ONLY=Object.freeze([...RAC_REAL_L01_STUDY_ONLY,...RAC_REAL_L02_STUDY_ONLY]);

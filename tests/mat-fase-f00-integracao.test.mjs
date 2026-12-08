@@ -22,7 +22,7 @@ test('F00: catálogo sintético em cópia isolada, incluindo regressão das fase
   mkdirSync(join(dir,'assets/questoes-reais/lote-99'),{recursive:true});
   put('assets/questoes-reais/lote-99/fixture.png',Buffer.from('iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+j4ioAAAAASUVORK5CYII=','base64'));
   const check=spawnSync(process.execPath,['tests/f00-fixture-scenarios.js'],{cwd:dir,encoding:'utf8'});assert.equal(check.status,0,check.stdout+check.stderr);
-  const files=readdirSync(join(dir,'tests')).filter(n=>n.endsWith('.test.mjs')&&n!=='mat-fase-f00-integracao.test.mjs'&&n!=='mat-fase-f01-lote01.test.mjs').map(n=>'tests/'+n);
+  const files=readdirSync(join(dir,'tests')).filter(n=>n.endsWith('.test.mjs')&&n!=='mat-fase-f00-integracao.test.mjs'&&!/^mat-fase-f\d+-lote\d+\.test\.mjs$/.test(n)).map(n=>'tests/'+n);
   const regression=spawnSync(process.execPath,['--test',...files],{cwd:dir,encoding:'utf8',maxBuffer:4*1024*1024});
   assert.equal(regression.status,0,(regression.stdout+regression.stderr).slice(-14000));
  }finally{rmSync(dir,{recursive:true,force:true});}

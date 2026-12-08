@@ -22,8 +22,8 @@ test('F02: nove questões homologadas, identidade, resposta, fonte, currículo e
  for(const q of RAC_REAL_L02){assert.deepEqual(realQuestionErrors(q),[]);assert.ok(questionById(q.id));assert.ok(questionsForModule(q.moduleId).some(x=>x.id===q.id));assert.ok(!exercisePool(q.moduleId).some(x=>x.id===q.id));assert.match(q.fonte.urlGabaritoConferido,/qconcursos/);}
  assert.equal(hash(ACTIVE_AUTHORIAL_QUESTIONS),'d3e080aaac8b5a907cd5f8da687f3d9463d99c769ec9b7f7baf6b17158a24ffd');
  assert.equal(hash(ALL_AUTHORIAL_VERSIONS),'7c249e401479e47708deb73bb37d8f056fa13753d03fdf2d88cdaa98315b12aa');
- assert.equal(ACTIVE_QUESTIONS.length,785);assert.equal(ACTIVE_REAL_QUESTIONS.length,25);assert.equal(STUDY_ONLY_REAL_QUESTIONS.length,2);assert.equal(ALL_QUESTION_VERSIONS.length,838);
- assert.equal(new Set(ACTIVE_QUESTIONS.map(q=>q.id)).size,785);
+ assert.equal(ACTIVE_QUESTIONS.length,760+ACTIVE_REAL_QUESTIONS.length);assert.equal(ACTIVE_REAL_QUESTIONS.filter(q=>/-L0[12]-/.test(q.id)).length,25);assert.equal(STUDY_ONLY_REAL_QUESTIONS.filter(q=>/-L0[12]-/.test(q.id)).length,2);assert.equal(ALL_QUESTION_VERSIONS.length,813+ACTIVE_REAL_QUESTIONS.length);
+ assert.equal(new Set(ACTIVE_QUESTIONS.map(q=>q.id)).size,ACTIVE_QUESTIONS.length);
  assert.ok([...MAT_REAL_L01,...RAC_REAL_L01].every(q=>questionById(q.id)));
  assert.ok(!ACTIVE_REAL_QUESTIONS.some(q=>q.orgao==='CEFET-MG'&&q.numeroQuestao===18));
 });
