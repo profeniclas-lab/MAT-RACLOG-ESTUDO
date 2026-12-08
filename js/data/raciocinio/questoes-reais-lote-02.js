@@ -1,0 +1,602 @@
+/** F02 — Lote REAL 02; transcrição e revisão pedagógica. */
+export const RAC_REAL_L02=Object.freeze([
+  {
+    "id": "Q-REAL-RAC-L02-0001",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-001",
+    "tipo": "REAL",
+    "origem": "REAL",
+    "type": "classica",
+    "difficulty": "media",
+    "topic": "Recíproca e condição necessária",
+    "stem": "Entre as proposições listadas, a única cuja recíproca é necessariamente verdadeira é:",
+    "options": [
+      "se Joca é um cachorro, então tem quatro patas.",
+      "se Carlos nasceu em Belo Horizonte, então é mineiro.",
+      "se me chamo Beatriz, então meu nome possui sete letras.",
+      "se estamos no mês de agosto, então esse mês tem 31 dias.",
+      "se estamos no outono, então a próxima estação é o inverno."
+    ],
+    "answer": 4,
+    "optionComments": [
+      "Ter quatro patas não implica ser cachorro: um gato também pode ter quatro patas.",
+      "Ser mineiro não implica ter nascido em Belo Horizonte: há outras cidades de Minas Gerais.",
+      "Ter sete letras não determina o nome Beatriz: Mariana também tem sete.",
+      "Janeiro, entre outros meses, também tem 31 dias.",
+      "No ciclo usual das estações, o inverno sucede necessariamente o outono."
+    ],
+    "explanation": "A recíproca de P → Q é Q → P. No ciclo convencional das quatro estações, se a próxima estação é o inverno, a atual é o outono. As demais recíprocas admitem contraexemplos: um gato tem quatro patas; uma pessoa nascida em Uberlândia é mineira; Mariana tem sete letras; janeiro tem 31 dias. Somente a relação entre as estações satisfaz a exigência.",
+    "concept": "Recíproca: trocar antecedente e consequente sem negá-los.",
+    "trap": "Supor que uma condicional verdadeira garante sua recíproca.",
+    "examTip": "Procure um contraexemplo para cada recíproca.",
+    "newExample": "Todo quadrado é retângulo, mas nem todo retângulo é quadrado.",
+    "challenge": "A recíproca de “se o número é múltiplo de 4, é par” é necessariamente verdadeira?",
+    "desafioResposta": "Não. 6 é par, mas não é múltiplo de 4.",
+    "banca": "Fundação CEFETMINAS",
+    "orgao": "CEFET-MG",
+    "ano": 2026,
+    "prova": "CEFET-MG 2026 — Assistente em Administração",
+    "cargo": "Assistente em Administração",
+    "numeroQuestao": 16,
+    "fonte": {
+      "arquivo": "cefet-mg-2026-cefet-mg-assistente-em-administracao-prova.pdf",
+      "arquivoGabarito": "cefet-mg-2026-cefet-mg-assistente-em-administracao-gabarito.pdf",
+      "arquivoTranscricao": "Lote5_CEFET_questoes(3).txt",
+      "pagina": "11",
+      "versao": "TIPO 1",
+      "disciplinaOriginal": "Matemática e Raciocínio Lógico",
+      "gabaritoTXT": "E",
+      "situacaoTXT": "SITUAÇÃO NÃO INFORMADA NO PDF",
+      "conferencia": "Resolução independente coincide com o TXT e com a lista de respostas do espelho Qconcursos (cinco itens RAC, na ordem original); estágio do gabarito original não confirmado.",
+      "urlGabaritoConferido": "https://www.qconcursos.com/questoes-de-concursos/provas/cefet-mg-2026-cefet-mg-assistente-em-administracao/questoes?discipline_ids%5B%5D=4"
+    },
+    "embaralharAlternativas": true,
+    "revisao": {
+      "status": "OFICIAL_STATUS_NAO_INFORMADO",
+      "gabaritoOficial": 4,
+      "resolucaoIndex": 4
+    },
+    "observacaoTecnicaGabarito": "O gabarito informado no TXT e no espelho de respostas consultado coincide com a resolução independente. O estágio preliminar ou definitivo não foi confirmado diretamente no PDF oficial."
+  },
+  {
+    "id": "Q-REAL-RAC-L02-0002",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-002",
+    "tipo": "REAL",
+    "origem": "REAL",
+    "type": "classica",
+    "difficulty": "media",
+    "topic": "Condições encadeadas e contraposição",
+    "stem": "Considere como verdadeiras as sentenças a seguir:\n• Todo advogado é criativo.\n• Todas as pessoas criativas não são ansiosas.\n\nA partir dessas sentenças, é correto afirmar que, se Leonardo",
+    "options": [
+      "é ansioso, então é criativo.",
+      "não é criativo, então é ansioso.",
+      "não é advogado, então é ansioso.",
+      "é ansioso, então não é advogado.",
+      "não é criativo, então não é ansioso."
+    ],
+    "answer": 3,
+    "optionComments": [
+      "Ansiedade implica não ser criativo, pelas premissas.",
+      "Não ser criativo não obriga a ser ansioso; é possível não ter nenhuma das características.",
+      "Não ser advogado não obriga a ser ansioso.",
+      "Correta: N → ¬C → ¬A.",
+      "Não ser criativo não permite concluir se a pessoa é ansiosa."
+    ],
+    "explanation": "Se A = advogado, C = criativo, N = ansioso, as premissas são A → C e C → ¬N. Logo A → ¬N. Sua contrapositiva é N → ¬A: se Leonardo é ansioso, não é advogado. Outra forma: N implica ¬C, e ¬C implica ¬A.",
+    "concept": "Encadeamento de implicações e contraposição.",
+    "trap": "Confundir a negação de uma condição suficiente com a negação da consequência.",
+    "examTip": "Desenhe as setas entre os predicados e retroceda quando houver negação.",
+    "newExample": "Todo A é B; nenhum B é C. Então nenhum A é C.",
+    "challenge": "Todo aprovado recebeu certificado; todo certificado foi registrado. Quem não foi registrado pode ter sido aprovado?",
+    "desafioResposta": "Não, pelas contrapositivas das duas implicações.",
+    "banca": "Fundação CEFETMINAS",
+    "orgao": "CEFET-MG",
+    "ano": 2026,
+    "prova": "CEFET-MG 2026 — Assistente em Administração",
+    "cargo": "Assistente em Administração",
+    "numeroQuestao": 17,
+    "fonte": {
+      "arquivo": "cefet-mg-2026-cefet-mg-assistente-em-administracao-prova.pdf",
+      "arquivoGabarito": "cefet-mg-2026-cefet-mg-assistente-em-administracao-gabarito.pdf",
+      "arquivoTranscricao": "Lote5_CEFET_questoes(3).txt",
+      "pagina": "11",
+      "versao": "TIPO 1",
+      "disciplinaOriginal": "Matemática e Raciocínio Lógico",
+      "gabaritoTXT": "D",
+      "situacaoTXT": "SITUAÇÃO NÃO INFORMADA NO PDF",
+      "conferencia": "Resolução independente coincide com o TXT e com a lista de respostas do espelho Qconcursos (cinco itens RAC, na ordem original); estágio do gabarito original não confirmado.",
+      "urlGabaritoConferido": "https://www.qconcursos.com/questoes-de-concursos/provas/cefet-mg-2026-cefet-mg-assistente-em-administracao/questoes?discipline_ids%5B%5D=4"
+    },
+    "embaralharAlternativas": true,
+    "revisao": {
+      "status": "OFICIAL_STATUS_NAO_INFORMADO",
+      "gabaritoOficial": 3,
+      "resolucaoIndex": 3
+    },
+    "observacaoTecnicaGabarito": "O gabarito informado no TXT e no espelho de respostas consultado coincide com a resolução independente. O estágio preliminar ou definitivo não foi confirmado diretamente no PDF oficial."
+  },
+  {
+    "id": "Q-REAL-RAC-L02-0003",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-001",
+    "tipo": "REAL",
+    "origem": "REAL",
+    "type": "classica",
+    "difficulty": "media",
+    "topic": "Padrão visual de crescimento em X",
+    "stem": "Observe a sequência de figuras.\n\nMantendo-se o padrão de formação dessas figuras e prolongando-se indefinidamente a sequência, qual será a quantidade de bolinhas formando a figura 2026?",
+    "options": [
+      "2027.",
+      "4529.",
+      "6413.",
+      "7891.",
+      "8105."
+    ],
+    "answer": 4,
+    "optionComments": [
+      "2027 corresponde a somar apenas 1 por figura, não 4.",
+      "4529 não é o resultado de 1 + 4 × 2026.",
+      "6413 não corresponde ao crescimento de quatro bolinhas por etapa.",
+      "7891 não corresponde à regra; sequer deixa resto 1 na divisão por 4.",
+      "8105 resulta de quatro braços com 2026 bolinhas e uma central."
+    ],
+    "explanation": "As figuras têm 5, 9, 13 e 17 bolinhas. Há uma bolinha central que não muda e quatro braços com n bolinhas cada na figura n. Logo aₙ = 1 + 4n. Para n = 2026: 1 + 4 × 2026 = 1 + 8104 = 8105. Conferência por PA: 5 + (2026 − 1) × 4 = 8105.",
+    "concept": "Padrões em figuras: identifique a parte fixa e a contribuição de cada etapa.",
+    "trap": "Contar duas vezes o ponto central ou multiplicar o número da figura por 5.",
+    "examTip": "Conte as primeiras figuras e confira a fórmula com todas elas.",
+    "newExample": "Um desenho com um centro e três braços de n pontos tem 3n + 1 pontos.",
+    "challenge": "Para o padrão de quatro braços da prova, quantas bolinhas tem a figura 50?",
+    "desafioResposta": "201: 4 × 50 + 1.",
+    "banca": "Fundação CEFETMINAS",
+    "orgao": "CEFET-MG",
+    "ano": 2026,
+    "prova": "CEFET-MG 2026 — Assistente em Administração",
+    "cargo": "Assistente em Administração",
+    "numeroQuestao": 19,
+    "fonte": {
+      "arquivo": "cefet-mg-2026-cefet-mg-assistente-em-administracao-prova.pdf",
+      "arquivoGabarito": "cefet-mg-2026-cefet-mg-assistente-em-administracao-gabarito.pdf",
+      "arquivoTranscricao": "Lote5_CEFET_questoes(3).txt",
+      "pagina": "12",
+      "versao": "TIPO 1",
+      "disciplinaOriginal": "Matemática e Raciocínio Lógico",
+      "gabaritoTXT": "E",
+      "situacaoTXT": "SITUAÇÃO NÃO INFORMADA NO PDF",
+      "conferencia": "Resolução independente coincide com o TXT e com a lista de respostas do espelho Qconcursos (cinco itens RAC, na ordem original); estágio do gabarito original não confirmado.",
+      "urlGabaritoConferido": "https://www.qconcursos.com/questoes-de-concursos/provas/cefet-mg-2026-cefet-mg-assistente-em-administracao/questoes?discipline_ids%5B%5D=4",
+      "arquivoImagem": "figura_questao_19_sequencia.png"
+    },
+    "embaralharAlternativas": false,
+    "revisao": {
+      "status": "OFICIAL_STATUS_NAO_INFORMADO",
+      "gabaritoOficial": 4,
+      "resolucaoIndex": 4
+    },
+    "observacaoTecnicaGabarito": "O gabarito informado no TXT e no espelho de respostas consultado coincide com a resolução independente. O estágio preliminar ou definitivo não foi confirmado diretamente no PDF oficial.",
+    "imagemObrigatoria": true,
+    "imagens": [
+      {
+        "src": "assets/questoes-reais/lote-02/cefet-2026-q19-sequencia.png",
+        "alt": "Quatro figuras em X: a primeira tem um ponto central e um ponto em cada braço; a segunda tem dois pontos em cada braço, a terceira três e a quarta quatro.",
+        "obrigatoria": true,
+        "legenda": "Imagem original fornecida pelo usuário; inclui enunciado e alternativas impressas."
+      }
+    ]
+  },
+  {
+    "id": "Q-REAL-RAC-L02-0004",
+    "moduleId": "RAC-04",
+    "subtopicId": "RAC-04-003",
+    "tipo": "REAL",
+    "origem": "REAL",
+    "type": "classica",
+    "difficulty": "media",
+    "topic": "Contrapositiva de disjunção",
+    "stem": "Considere a seguinte proposição:\n• “Se Rogério chega atrasado na empresa, então está chovendo ou ele foi deixar os filhos na escola”.\n\nQual afirmação está necessariamente correta a partir da proposição apresentada?",
+    "options": [
+      "Se está chovendo ou Rogério foi deixar os filhos na escola, então Rogério chega atrasado na empresa.",
+      "Se está chovendo e Rogério foi deixar os filhos na escola, então Rogério chega atrasado na empresa.",
+      "Se não está chovendo ou Rogério não foi deixar os filhos na escola, então Rogério não chega atrasado na empresa.",
+      "Se não está chovendo e Rogério não foi deixar os filhos na escola, então Rogério não chega atrasado na empresa.",
+      "Se Rogério não chega atrasado na empresa, então não está chovendo ou ele não foi deixar os filhos na escola."
+    ],
+    "answer": 3,
+    "optionComments": [
+      "É a recíproca; a chuva ou a ida à escola não obrigam o atraso.",
+      "Mesmo as duas causas juntas não obrigam o atraso pela proposição.",
+      "A ausência de só uma das condições não basta: a outra ainda pode ser verdadeira.",
+      "Correta: nega a disjunção por De Morgan e usa contraposição.",
+      "Negar o antecedente não permite concluir a negação da consequência."
+    ],
+    "explanation": "Se P = Rogério chega atrasado, Q = está chovendo e R = deixou os filhos na escola, temos P → (Q ∨ R). A contrapositiva é ¬(Q ∨ R) → ¬P. Por De Morgan, ¬(Q ∨ R) = ¬Q ∧ ¬R. Logo, se não chove e não foi deixar os filhos na escola, necessariamente não chega atrasado, dadas as premissas.",
+    "concept": "Contraposição e negação do OU inclusivo.",
+    "trap": "Trocar o OU por outro OU ao negar a consequência.",
+    "examTip": "Use ¬(Q ∨ R) = ¬Q ∧ ¬R antes de inverter as partes da condicional.",
+    "newExample": "Se há entrega, houve autorização ou registro. Sem ambos, não houve entrega.",
+    "challenge": "Qual a contrapositiva de P → (A ∨ B)?",
+    "desafioResposta": "(¬A ∧ ¬B) → ¬P.",
+    "banca": "Fundação CEFETMINAS",
+    "orgao": "CEFET-MG",
+    "ano": 2026,
+    "prova": "CEFET-MG 2026 — Assistente em Administração",
+    "cargo": "Assistente em Administração",
+    "numeroQuestao": 20,
+    "fonte": {
+      "arquivo": "cefet-mg-2026-cefet-mg-assistente-em-administracao-prova.pdf",
+      "arquivoGabarito": "cefet-mg-2026-cefet-mg-assistente-em-administracao-gabarito.pdf",
+      "arquivoTranscricao": "Lote5_CEFET_questoes(3).txt",
+      "pagina": "12, 13",
+      "versao": "TIPO 1",
+      "disciplinaOriginal": "Matemática e Raciocínio Lógico",
+      "gabaritoTXT": "D",
+      "situacaoTXT": "SITUAÇÃO NÃO INFORMADA NO PDF",
+      "conferencia": "Resolução independente coincide com o TXT e com a lista de respostas do espelho Qconcursos (cinco itens RAC, na ordem original); estágio do gabarito original não confirmado.",
+      "urlGabaritoConferido": "https://www.qconcursos.com/questoes-de-concursos/provas/cefet-mg-2026-cefet-mg-assistente-em-administracao/questoes?discipline_ids%5B%5D=4"
+    },
+    "embaralharAlternativas": true,
+    "revisao": {
+      "status": "OFICIAL_STATUS_NAO_INFORMADO",
+      "gabaritoOficial": 3,
+      "resolucaoIndex": 3
+    },
+    "observacaoTecnicaGabarito": "O gabarito informado no TXT e no espelho de respostas consultado coincide com a resolução independente. O estágio preliminar ou definitivo não foi confirmado diretamente no PDF oficial."
+  },
+  {
+    "id": "Q-REAL-RAC-L02-0005",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-004",
+    "tipo": "REAL",
+    "origem": "REAL",
+    "type": "classica",
+    "difficulty": "facil",
+    "topic": "Quantidade em exatamente um conjunto",
+    "stem": "Uma pesquisa de mercado foi realizada com consumidores de uma rede de lojas para analisar seus hábitos de compra. Cada participante pôde marcar uma ou mais das seguintes opções:\n\n( ) Realizo compras pelo aplicativo da rede.\n( ) Realizo compras pelo site da rede.\n\nOs resultados obtidos foram:\n• 160 consumidores realizam compras pelo aplicativo;\n• 110 consumidores realizam compras pelo site;\n• 70 consumidores utilizam as duas modalidades.\n\nCom base nesses dados, assinale quantos entrevistados utilizam apenas uma das modalidades de compra apontadas na pesquisa.",
+    "options": [
+      "130",
+      "170",
+      "200",
+      "270"
+    ],
+    "answer": 0,
+    "optionComments": [
+      "130 soma apenas as duas regiões exclusivas.",
+      "170 não equivale à soma dos grupos exclusivos 90 e 40.",
+      "200 corresponde à união, que inclui as pessoas que usam as duas modalidades.",
+      "270 é a soma bruta que conta duas vezes a interseção."
+    ],
+    "explanation": "Dos 160 consumidores do aplicativo, 70 também usam o site; só aplicativo = 90. Dos 110 do site, 70 também usam o aplicativo; só site = 40. Total exclusivo = 90 + 40 = 130. Pela diferença simétrica, 160 + 110 − 2 × 70 = 130.",
+    "concept": "Diferença simétrica: elementos em exatamente um dos conjuntos.",
+    "trap": "Subtrair a interseção uma única vez, obtendo a união.",
+    "examTip": "Separe as regiões exclusivas antes de somar.",
+    "newExample": "Se 40 usam A e 30 usam B, e 10 usam ambos, 30 + 20 = 50 usam apenas um.",
+    "challenge": "80 usam A, 60 usam B e 20 ambos. Quantos usam exatamente um?",
+    "desafioResposta": "100: 80 + 60 − 40.",
+    "banca": "FUMARC",
+    "orgao": "CRA-MG",
+    "ano": 2026,
+    "prova": "CRA-MG 2026 — Técnico em Administração",
+    "cargo": "Técnico em Administração",
+    "numeroQuestao": 11,
+    "fonte": {
+      "arquivo": "fumarc-2026-cra-mg-tecnico-em-administracao-prova.pdf",
+      "arquivoGabarito": "fumarc-2026-cra-mg-tecnico-em-administracao-gabarito.pdf",
+      "arquivoTranscricao": "Lote5_CRA_questoes(3).txt",
+      "pagina": "8",
+      "versao": "CADERNO 1",
+      "disciplinaOriginal": "Matemática e Raciocínio Lógico",
+      "gabaritoTXT": "A",
+      "situacaoTXT": "OFICIAL (sem indicação de preliminar/definitivo no arquivo)",
+      "conferencia": "Resolução independente coincide com o TXT e com a lista de respostas do espelho Qconcursos (cinco itens RAC, na ordem original); estágio do gabarito original não confirmado.",
+      "urlGabaritoConferido": "https://www.qconcursos.com/questoes-de-concursos/provas/fumarc-2026-cra-mg-tecnico-em-administracao/questoes?discipline_ids%5B%5D=4"
+    },
+    "embaralharAlternativas": true,
+    "revisao": {
+      "status": "OFICIAL_STATUS_NAO_INFORMADO",
+      "gabaritoOficial": 0,
+      "resolucaoIndex": 0
+    },
+    "observacaoTecnicaGabarito": "O gabarito informado no TXT e no espelho de respostas consultado coincide com a resolução independente. O estágio preliminar ou definitivo não foi confirmado diretamente no PDF oficial."
+  },
+  {
+    "id": "Q-REAL-RAC-L02-0006",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-005",
+    "tipo": "REAL",
+    "origem": "REAL",
+    "type": "classica",
+    "difficulty": "facil",
+    "topic": "Valoração de conectivos",
+    "stem": "Na reunião matinal da equipe, foram destacadas duas ações independentes consideradas essenciais para o bom andamento do trabalho naquele dia: entregar o relatório no prazo e verificar se o sistema apresentou falhas. Ao final do dia, o gerente recebeu as seguintes informações:\n• p: O relatório foi entregue no prazo.\n• q: O sistema apresentou falhas.\n\nEntretanto, sabe-se que:\n• p é falsa;\n• q é verdadeira.\n\nCom base nessas informações, assinale a alternativa que apresenta uma proposição composta verdadeira.",
+    "options": [
+      "O relatório foi entregue no prazo e o sistema não apresentou falhas.",
+      "O relatório foi entregue no prazo ou o sistema não apresentou falhas.",
+      "O relatório não foi entregue no prazo e o sistema apresentou falhas.",
+      "O relatório não foi entregue no prazo e o sistema não apresentou falhas."
+    ],
+    "answer": 2,
+    "optionComments": [
+      "F ∧ F = F.",
+      "F ∨ F = F.",
+      "V ∧ V = V.",
+      "V ∧ F = F."
+    ],
+    "explanation": "P = F e Q = V. Logo ¬P = V e ¬Q = F. Avaliando as quatro expressões na ordem original: P ∧ ¬Q = F; P ∨ ¬Q = F; ¬P ∧ Q = V; ¬P ∧ ¬Q = F. Existe apenas uma expressão verdadeira.",
+    "concept": "Conjunção, disjunção inclusiva e negação em uma valoração conhecida.",
+    "trap": "Interpretar como verdadeira uma frase que nega Q quando Q é verdadeira.",
+    "examTip": "Escreva P, Q, ¬P e ¬Q antes de avaliar as opções.",
+    "newExample": "Se P = V e Q = F, então P ∧ ¬Q = V.",
+    "challenge": "Se P = F e Q = V, qual o valor de ¬P ∨ ¬Q?",
+    "desafioResposta": "V: V ∨ F = V.",
+    "banca": "FUMARC",
+    "orgao": "CRA-MG",
+    "ano": 2026,
+    "prova": "CRA-MG 2026 — Técnico em Administração",
+    "cargo": "Técnico em Administração",
+    "numeroQuestao": 12,
+    "fonte": {
+      "arquivo": "fumarc-2026-cra-mg-tecnico-em-administracao-prova.pdf",
+      "arquivoGabarito": "fumarc-2026-cra-mg-tecnico-em-administracao-gabarito.pdf",
+      "arquivoTranscricao": "Lote5_CRA_questoes(3).txt",
+      "pagina": "8, 9",
+      "versao": "CADERNO 1",
+      "disciplinaOriginal": "Matemática e Raciocínio Lógico",
+      "gabaritoTXT": "C",
+      "situacaoTXT": "OFICIAL (sem indicação de preliminar/definitivo no arquivo)",
+      "conferencia": "Resolução independente coincide com o TXT e com a lista de respostas do espelho Qconcursos (cinco itens RAC, na ordem original); estágio do gabarito original não confirmado.",
+      "urlGabaritoConferido": "https://www.qconcursos.com/questoes-de-concursos/provas/fumarc-2026-cra-mg-tecnico-em-administracao/questoes?discipline_ids%5B%5D=4"
+    },
+    "embaralharAlternativas": true,
+    "revisao": {
+      "status": "OFICIAL_STATUS_NAO_INFORMADO",
+      "gabaritoOficial": 2,
+      "resolucaoIndex": 2
+    },
+    "observacaoTecnicaGabarito": "O gabarito informado no TXT e no espelho de respostas consultado coincide com a resolução independente. O estágio preliminar ou definitivo não foi confirmado diretamente no PDF oficial."
+  },
+  {
+    "id": "Q-REAL-RAC-L02-0007",
+    "moduleId": "RAC-09",
+    "subtopicId": "RAC-09-005",
+    "tipo": "REAL",
+    "origem": "REAL",
+    "type": "classica",
+    "difficulty": "media",
+    "topic": "Restrições simultâneas de posição",
+    "stem": "Quatro caixas — vermelha, azul, cinza e roxa — estão empilhadas verticalmente, uma sobre a outra. Sabe-se que\n• a caixa cinza está imediatamente acima da caixa azul.\n• a caixa vermelha está abaixo da caixa roxa.\n• a caixa roxa não está no topo da pilha.\n• a caixa azul não está na base.\n\nBaseado nas informações acima, a caixa na base da pilha é",
+    "options": [
+      "azul.",
+      "cinza.",
+      "roxa.",
+      "vermelha."
+    ],
+    "answer": 3,
+    "optionComments": [
+      "A premissa expressamente proíbe azul na base.",
+      "Cinza precisa estar imediatamente acima de azul, portanto nunca na base.",
+      "Roxa precisa ter vermelha abaixo dela, logo não pode estar na base.",
+      "Vermelha é a única possível; a ordem é cinza, azul, roxa, vermelha."
+    ],
+    "explanation": "O bloco cinza–azul ocupa duas posições consecutivas (de cima para baixo). Como azul não está na base, o bloco pode ser 1–2 ou 2–3. Se ocupar 2–3, sobram topo e base para roxa e vermelha; roxa não pode estar no topo nem na base (vermelha precisa estar abaixo). Assim o bloco ocupa 1–2; roxa fica em 3 e vermelha em 4. A base é vermelha.",
+    "concept": "Ordenação com restrições de adjacência e precedência.",
+    "trap": "Resolver apenas uma condição e ignorar as demais.",
+    "examTip": "Trate elementos consecutivos como um bloco e teste as posições possíveis.",
+    "newExample": "A acima de B e B acima de C implica A–B–C, de cima para baixo.",
+    "challenge": "Quatro livros A, B, C e D. A imediatamente acima de B, B não na base, C abaixo de D e D não no topo. Qual a base?",
+    "desafioResposta": "C: a ordem é A, B, D, C.",
+    "banca": "FUMARC",
+    "orgao": "CRA-MG",
+    "ano": 2026,
+    "prova": "CRA-MG 2026 — Técnico em Administração",
+    "cargo": "Técnico em Administração",
+    "numeroQuestao": 13,
+    "fonte": {
+      "arquivo": "fumarc-2026-cra-mg-tecnico-em-administracao-prova.pdf",
+      "arquivoGabarito": "fumarc-2026-cra-mg-tecnico-em-administracao-gabarito.pdf",
+      "arquivoTranscricao": "Lote5_CRA_questoes(3).txt",
+      "pagina": "9, 10",
+      "versao": "CADERNO 1",
+      "disciplinaOriginal": "Matemática e Raciocínio Lógico",
+      "gabaritoTXT": "D",
+      "situacaoTXT": "OFICIAL (sem indicação de preliminar/definitivo no arquivo)",
+      "conferencia": "Resolução independente coincide com o TXT e com a lista de respostas do espelho Qconcursos (cinco itens RAC, na ordem original); estágio do gabarito original não confirmado.",
+      "urlGabaritoConferido": "https://www.qconcursos.com/questoes-de-concursos/provas/fumarc-2026-cra-mg-tecnico-em-administracao/questoes?discipline_ids%5B%5D=4"
+    },
+    "embaralharAlternativas": true,
+    "revisao": {
+      "status": "OFICIAL_STATUS_NAO_INFORMADO",
+      "gabaritoOficial": 3,
+      "resolucaoIndex": 3
+    },
+    "observacaoTecnicaGabarito": "O gabarito informado no TXT e no espelho de respostas consultado coincide com a resolução independente. O estágio preliminar ou definitivo não foi confirmado diretamente no PDF oficial."
+  },
+  {
+    "id": "Q-REAL-RAC-L02-0008",
+    "moduleId": "RAC-11",
+    "subtopicId": "RAC-11-002",
+    "tipo": "REAL",
+    "origem": "REAL",
+    "type": "classica",
+    "difficulty": "media",
+    "topic": "Comparação de limiares e impossibilidade lógica",
+    "stem": "Pedro é praticante de esportes e realiza regularmente treinos de corrida e ciclismo.\n\nSabe-se que:\n• Correr 8 km exige mais condicionamento físico do que pedalar 20 km.\n• Pedro possui condicionamento físico para pedalar no máximo 18 km.\n\nCom base nessas informações, é CORRETO concluir que",
+    "options": [
+      "Pedro não tem condicionamento físico suficiente para correr 6 km.",
+      "Pedro não tem condicionamento físico suficiente para correr 8 km.",
+      "Pedro tem condicionamento físico suficiente para correr 8 km.",
+      "Pedro tem condicionamento físico suficiente para pedalar 20 km."
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Não há relação fornecida entre 6 km de corrida e o limite de Pedro.",
+      "Correta: o limiar maior está além daquele que Pedro não alcança.",
+      "Contraria a comparação dada de exigência e a limitação de Pedro.",
+      "Contraria explicitamente o máximo de 18 km."
+    ],
+    "explanation": "Pelas premissas do enunciado, o nível exigido para correr 8 km é maior que o exigido para pedalar 20 km. Pedro consegue pedalar no máximo 18 km, portanto não alcança o limiar dos 20 km. Consequentemente não alcança o limiar ainda maior dos 8 km de corrida. Não há informação suficiente a respeito de 6 km. É uma dedução sobre as condições da questão, não recomendação esportiva.",
+    "concept": "Comparação transitiva de exigências: impossibilidade de atingir limiar maior quando o menor não é atingido.",
+    "trap": "Converter distâncias de modalidades diferentes sem uma relação fornecida.",
+    "examTip": "Ordene os limiares em vez de comparar diretamente quilômetros de atividades distintas.",
+    "newExample": "Uma máquina suporta 18 unidades de carga; o teste exige mais de 20. Ela não atende ao teste.",
+    "challenge": "Um processo exige competência acima do nível B; uma pessoa possui nível inferior a B. Pode atender à exigência?",
+    "desafioResposta": "Não, pelas relações de ordem dadas.",
+    "banca": "FUMARC",
+    "orgao": "CRA-MG",
+    "ano": 2026,
+    "prova": "CRA-MG 2026 — Técnico em Administração",
+    "cargo": "Técnico em Administração",
+    "numeroQuestao": 14,
+    "fonte": {
+      "arquivo": "fumarc-2026-cra-mg-tecnico-em-administracao-prova.pdf",
+      "arquivoGabarito": "fumarc-2026-cra-mg-tecnico-em-administracao-gabarito.pdf",
+      "arquivoTranscricao": "Lote5_CRA_questoes(3).txt",
+      "pagina": "10",
+      "versao": "CADERNO 1",
+      "disciplinaOriginal": "Matemática e Raciocínio Lógico",
+      "gabaritoTXT": "B",
+      "situacaoTXT": "OFICIAL (sem indicação de preliminar/definitivo no arquivo)",
+      "conferencia": "Resolução independente coincide com o TXT e com a lista de respostas do espelho Qconcursos (cinco itens RAC, na ordem original); estágio do gabarito original não confirmado.",
+      "urlGabaritoConferido": "https://www.qconcursos.com/questoes-de-concursos/provas/fumarc-2026-cra-mg-tecnico-em-administracao/questoes?discipline_ids%5B%5D=4"
+    },
+    "embaralharAlternativas": true,
+    "revisao": {
+      "status": "OFICIAL_STATUS_NAO_INFORMADO",
+      "gabaritoOficial": 1,
+      "resolucaoIndex": 1
+    },
+    "observacaoTecnicaGabarito": "O gabarito informado no TXT e no espelho de respostas consultado coincide com a resolução independente. O estágio preliminar ou definitivo não foi confirmado diretamente no PDF oficial."
+  },
+  {
+    "id": "Q-REAL-RAC-L02-0009",
+    "moduleId": "RAC-03",
+    "subtopicId": "RAC-03-003",
+    "tipo": "REAL",
+    "origem": "REAL",
+    "type": "classica",
+    "difficulty": "facil",
+    "topic": "Contradição proposicional",
+    "stem": "Na lógica proposicional, uma contradição é uma proposição composta cujo valor lógico é sempre falso, independentemente dos valores lógicos das proposições que a compõem.\n\nDadas as proposições simples p e q, assinale a alternativa que apresenta uma contradição.",
+    "options": [
+      "~ p ∨ ~q",
+      "p ∧ ~ p",
+      "p ∧ q",
+      "p ∨ q"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Pode ser verdadeira, por exemplo se P e Q forem falsas.",
+      "Sempre falsa: P e ¬P nunca são ambas verdadeiras.",
+      "Verdadeira quando P e Q são verdadeiras.",
+      "Verdadeira quando pelo menos uma proposição é verdadeira."
+    ],
+    "explanation": "Uma contradição é falsa em todas as valorações. Em P ∧ ¬P, se P = V temos V ∧ F = F; se P = F temos F ∧ V = F. As demais opções podem ser verdadeiras: ¬P ∨ ¬Q quando P = Q = F e P ∧ Q ou P ∨ Q quando P = Q = V.",
+    "concept": "Contradição: resultado F em todas as linhas da tabela-verdade.",
+    "trap": "Confundir falsidade em uma única linha com contradição.",
+    "examTip": "Para refutar uma suposta contradição, basta achar uma valoração verdadeira.",
+    "newExample": "P ∨ ¬P é tautologia; P ∧ ¬P é contradição.",
+    "challenge": "Classifique (P ∨ Q) ∧ ¬(P ∨ Q).",
+    "desafioResposta": "Contradição; é da forma X ∧ ¬X.",
+    "banca": "FUMARC",
+    "orgao": "CRA-MG",
+    "ano": 2026,
+    "prova": "CRA-MG 2026 — Técnico em Administração",
+    "cargo": "Técnico em Administração",
+    "numeroQuestao": 15,
+    "fonte": {
+      "arquivo": "fumarc-2026-cra-mg-tecnico-em-administracao-prova.pdf",
+      "arquivoGabarito": "fumarc-2026-cra-mg-tecnico-em-administracao-gabarito.pdf",
+      "arquivoTranscricao": "Lote5_CRA_questoes(3).txt",
+      "pagina": "10, 11",
+      "versao": "CADERNO 1",
+      "disciplinaOriginal": "Matemática e Raciocínio Lógico",
+      "gabaritoTXT": "B",
+      "situacaoTXT": "OFICIAL (sem indicação de preliminar/definitivo no arquivo)",
+      "conferencia": "Resolução independente coincide com o TXT e com a lista de respostas do espelho Qconcursos (cinco itens RAC, na ordem original); estágio do gabarito original não confirmado.",
+      "urlGabaritoConferido": "https://www.qconcursos.com/questoes-de-concursos/provas/fumarc-2026-cra-mg-tecnico-em-administracao/questoes?discipline_ids%5B%5D=4"
+    },
+    "embaralharAlternativas": true,
+    "revisao": {
+      "status": "OFICIAL_STATUS_NAO_INFORMADO",
+      "gabaritoOficial": 1,
+      "resolucaoIndex": 1
+    },
+    "observacaoTecnicaGabarito": "O gabarito informado no TXT e no espelho de respostas consultado coincide com a resolução independente. O estágio preliminar ou definitivo não foi confirmado diretamente no PDF oficial."
+  }
+]);
+
+/** Q18: contexto recuperado; consulta neutra por ambiguidade, sem alterar IDs anteriores. */
+export const RAC_REAL_L02_STUDY_ONLY=Object.freeze([
+  {
+    "id": "Q-REAL-RAC-L02-0010",
+    "moduleId": "RAC-13",
+    "subtopicId": "RAC-13-001",
+    "tipo": "REAL",
+    "origem": "REAL",
+    "type": "classica",
+    "difficulty": "media",
+    "topic": "Condições necessárias, conjunção e disjunção inclusiva",
+    "stem": "Observe a tirinha a seguir.\n\nDisponível em: https://www.humorcomciencia.com/tirinhas/ Acesso em: 09 mar 26.\n\nNa tirinha, considere verdadeiras, nos três quadros, as falas ditas pela ave aos bichos presentes na plateia (terceiro quadrinho).\n\nAssim, a partir das informações apresentadas, expressa uma sentença necessariamente correta a afirmação:",
+    "options": [
+      "se o leão não acordar às 4h da manhã, então não quer voar.",
+      "se a girafa quiser voar, então terá que acordar às 4h da manhã.",
+      "se o peixe quiser voar, é necessário mudar o mindset ou comprar o curso.",
+      "se o macaco quiser voar, é necessário mudar o mindset e comprar o curso.",
+      "se a foca quiser voar, precisa, necessariamente, mudar o mindset, comprar o curso e acordar às 4h da manhã."
+    ],
+    "answer": null,
+    "optionComments": [
+      "Não decorre das premissas. A ave relata seu próprio horário de despertar; não afirma que acordar às 4h seja condição necessária para querer voar.",
+      "Não decorre das premissas. A fala sobre acordar às 4h é pessoal e não estabelece essa exigência para a girafa.",
+      "Também decorre das premissas na lógica clássica: M ∧ C implica M ∨ C (OU inclusivo). A alternativa é mais fraca que a conjunção, mas continua necessariamente verdadeira. Se o OU fosse explicitamente exclusivo, seria falsa.",
+      "Gabarito documental D. As duas condicionais têm o mesmo antecedente: querer voar implica mudar o mindset e comprar o curso. Esta alternativa expressa integralmente ambas as condições necessárias.",
+      "Não decorre das premissas. A afirmação acrescenta acordar às 4h, condição não imposta pela ave aos animais."
+    ],
+    "explanation": "Considere V = querer voar, M = mudar o mindset, C = comprar o curso e H = acordar às 4h. O primeiro quadro relata um hábito da própria ave; não estabelece V → H. Os quadros seguintes estabelecem V → M e V → C. Logo V → (M ∧ C), exatamente o conteúdo de D. Pela lógica clássica, M ∧ C implica M ∨ C, de modo que V → (M ∨ C) também é consequência necessária; portanto C também é defensável. Verificação: supondo V verdadeira, as premissas obrigam M e C verdadeiras, tornando a conjunção e a disjunção inclusiva verdadeiras; se V é falsa, ambas as condicionais são verdadeiras. D é a condição mais completa, mas o enunciado pede uma afirmação necessariamente correta, não a mais completa. Não há indicação expressa de OU exclusivo. Por isso o item é ambíguo e fica em consulta sem pontuação, preservando o gabarito D.",
+    "concept": "Condições necessárias com antecedente comum: (V → M) ∧ (V → C) equivale a V → (M ∧ C). A conjunção implica a disjunção inclusiva.",
+    "trap": "Confundir um relato pessoal com uma condição necessária; confundir OU inclusivo com OU exclusivo; supor que uma consequência mais fraca seja falsa por não expressar todas as condições.",
+    "examTip": "Formalize cada premissa e teste todas as opções. Se houver duas consequências necessárias, identifique a ambiguidade e não force a exclusividade do OU sem indicação no enunciado.",
+    "newExample": "Se um documento for protocolado, terá identificação e assinatura. Logo, se for protocolado, terá identificação ou assinatura (OU inclusivo); a conjunção é mais informativa, mas as duas consequências são verdadeiras.",
+    "challenge": "Se P → Q e P → R, é válida a conclusão P → (Q ∨ R)? Justifique.",
+    "desafioResposta": "Sim. Se P é verdadeira, Q e R são ambas verdadeiras, logo Q ∨ R também é verdadeira. Se P é falsa, a condicional é verdadeira pela lógica clássica.",
+    "banca": "Fundação CEFETMINAS",
+    "orgao": "CEFET-MG",
+    "ano": 2026,
+    "prova": "CEFET-MG 2026 — Assistente em Administração",
+    "cargo": "Assistente em Administração",
+    "numeroQuestao": 18,
+    "fonte": {
+      "arquivo": "cefet-mg-2026-cefet-mg-assistente-em-administracao-prova.pdf",
+      "arquivoGabarito": "cefet-mg-2026-cefet-mg-assistente-em-administracao-gabarito.pdf",
+      "arquivoTranscricao": "Lote5_CEFET_questoes(3).txt",
+      "arquivoImagem": "figura_questao_18_tirinha(1).png",
+      "pagina": "11, 12",
+      "versao": "TIPO 1",
+      "disciplinaOriginal": "Matemática e Raciocínio Lógico",
+      "gabaritoTXT": "D",
+      "situacaoTXT": "SITUAÇÃO NÃO INFORMADA NO PDF",
+      "conferencia": "TXT e espelho Qconcursos informam D; resolução independente identifica C e D sob interpretação inclusiva. Estágio do gabarito original não confirmado. Não há confirmação documental de anulação.",
+      "urlGabaritoConferido": "https://www.qconcursos.com/questoes-de-concursos/provas/cefet-mg-2026-cefet-mg-assistente-em-administracao/questoes?discipline_ids%5B%5D=4",
+      "creditoImagem": "Humor com Ciência — https://www.humorcomciencia.com/tirinhas/ (acesso indicado na prova: 09 mar 26)."
+    },
+    "embaralharAlternativas": false,
+    "imagemObrigatoria": true,
+    "imagens": [
+      {
+        "src": "assets/questoes-reais/lote-02/cefet-2026-q18-tirinha.png",
+        "alt": "Tirinha Co-co-coach, três quadros. Primeiro: a ave afirma “Eu acordo às 4h da manhã para atingir meus objetivos”. Segundo: “Se quiser voar, você precisa mudar seu mindset”. Terceiro: “Se quiser voar, precisa comprar meu curso”, diante de uma plateia de animais.",
+        "obrigatoria": true,
+        "legenda": "Tirinha original enviada pelo usuário. Crédito: Humor com Ciência."
+      }
+    ],
+    "revisao": {
+      "status": "AMBIGUA",
+      "gabaritoInformadoTXT": 3,
+      "gabaritoOficial": 3,
+      "resolucaoIndices": [
+        2,
+        3
+      ]
+    },
+    "observacaoTecnicaGabarito": "Gabarito documental: D (TXT e espelho consultado). C também é consequência lógica necessária se o OU for inclusivo, como usual na lógica clássica. D expressa a condição mais completa, mas o enunciado não exige a mais completa. Não há confirmação de anulação nem de estágio definitivo. Consulta sem pontuação por ambiguidade lógica."
+  }
+]);
