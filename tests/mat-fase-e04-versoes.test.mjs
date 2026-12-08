@@ -68,7 +68,13 @@ test('E04: tentativa antiga C/E mantém gabarito original e a nova usa gabarito 
  const s=createInitialState();s.progress.exercises['MAT-01']={ids:[original],optionOrders:{[original]:[0,1]},answers:{},assessments:{},cursor:0};
  assert.equal(answerExercise(s,'MAT-01',original,0),true);assert.equal(assessExercise(s,'MAT-01',original,'seguro'),true);
  assert.equal(exerciseSummary(s,'MAT-01').score,100);const r=root();renderExercises(r,'MAT-01',s);assert.match(r.innerHTML,/Todo número inteiro/);
- assert.equal(createExerciseSession(s,'MAT-01'),true);assert.ok(s.progress.exercises['MAT-01'].ids.includes(revision));
+ // Com a expansão G03, a média C/E revisada concorre com outra média C/E do subtópico.
+ for(let attempt=0;attempt<100;attempt++){
+  assert.equal(createExerciseSession(s,'MAT-01'),true);
+  const ids=s.progress.exercises['MAT-01'].ids;assert.ok(!ids.includes(original));
+  if(ids.includes(revision))break;
+ }
+ assert.ok(s.progress.exercises['MAT-01'].ids.includes(revision));
  assert.equal(answerExercise(s,'MAT-01',revision,1),true);assert.equal(s.progress.questionHistory[original].correct,true);assert.equal(s.progress.questionHistory[revision].correct,true);
  assert.equal(inspectProgressIdentity(s).ok,true);assert.equal(validateProgressBackup(backup(s)).valid,true);
 });

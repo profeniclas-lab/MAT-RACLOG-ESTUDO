@@ -6,7 +6,7 @@ import assert from 'node:assert/strict';
 import {MODULES, PENDING_MODULES, ALL_PLANNED_MODULES} from '../js/data/modules.js';
 import {getDiagnosticCards} from '../js/data/diagnostics.js';
 import {getLesson} from '../js/data/lessons.js';
-import {QUESTIONS, authorialQuestionsForModule as questionsForModule} from '../js/data/questions.js';
+import {QUESTIONS, baseAuthorialQuestionsForModule as questionsForModule} from '../js/data/questions.js';
 import {isPublishedModuleReady,CURRICULUM_READY} from '../js/core/curriculum-status.js';
 import {createInitialState} from '../js/core/state.js';
 import {getDiagnosticSummary,saveDiagnosticAnswer,renderDiagnostic} from '../js/features/diagnostic.js';
@@ -146,16 +146,16 @@ test('D02-05: cálculos independentes confirmam MMC, MDC, potências e estimativ
  assert.equal(lcm(8,12)*gcd(8,12),8*12);
 });
 
-test('D02-06: 50 sessões por módulo apresentam 10 médias e 6 difíceis sem duplicação',()=>{
+test('D02-06: 180 sessões por módulo apresentam 10 médias e 6 difíceis sem duplicação',()=>{
  for(const id of targetIds){
   const inventory=exerciseInventory(id);
   assert.equal(inventory.ready,true,inventory.reasons.join(' / '));
-  assert.equal(inventory.mediumCount,10);
-  assert.equal(inventory.hardCount,10);
+  assert.equal(inventory.mediumCount,10+exercisePool(id).filter(q=>q.expansionLot&&q.difficulty==="media").length);
+  assert.equal(inventory.hardCount,10+exercisePool(id).filter(q=>q.expansionLot&&q.difficulty==="dificil").length);
   assert.equal(inventory.totalPerAttempt,16);
   const all=exercisePool(id);
   const seenHard=new Set();
-  for(let i=0;i<50;i++){
+  for(let i=0;i<180;i++){
    const state=createInitialState();
    assert.equal(createExerciseSession(state,id),true);
    const ses=state.progress.exercises[id];
@@ -176,7 +176,7 @@ test('D02-06: 50 sessões por módulo apresentam 10 médias e 6 difíceis sem du
     if(q.difficulty==='dificil')seenHard.add(q.id);
    }
   }
-  assert.equal(seenHard.size,10,`nem todas as difíceis sorteadas de ${id}`);
+  assert.equal(seenHard.size,inventory.hardCount,`nem todas as difíceis sorteadas de ${id}`);
  }
 });
 
