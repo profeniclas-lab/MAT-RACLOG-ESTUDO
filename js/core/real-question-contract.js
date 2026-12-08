@@ -5,7 +5,7 @@ import { validImagePath, questionImages } from './question-media.js';
 export const isRealQuestion=q=>q?.tipo==='REAL'||q?.origem==='REAL';
 const nonempty=x=>typeof x==='string'&&x.trim().length>0;
 const types=['ce','classica','vf','vfseq','afirmacoes','combinacao','associacao','lacunas','caso','exceto'];
-const status=['OFICIAL_DEFINITIVO','OFICIAL_PRELIMINAR','SEM_GABARITO_DOCUMENTAL','DIVERGENCIA_OFICIAL'];
+const status=['OFICIAL_DEFINITIVO','OFICIAL_PRELIMINAR','OFICIAL_STATUS_NAO_INFORMADO','SEM_GABARITO_DOCUMENTAL','DIVERGENCIA_OFICIAL'];
 export function realQuestionErrors(q,{studyOnly=false}={}){
  const errors=[];
  const check=(ok,msg)=>{if(!ok)errors.push(msg);};
@@ -39,7 +39,7 @@ export function realQuestionErrors(q,{studyOnly=false}={}){
   if(st==='SEM_GABARITO_DOCUMENTAL')check(q.revisao?.gabaritoOficial==null&&answer===q.revisao?.resolucaoIndex&&nonempty(q.observacaoTecnicaGabarito),'Gabarito técnico deve ser identificado');
   else {
    check(q.revisao?.gabaritoOficial===answer,'Índice oficial deve coincidir com answer');
-   if(st==='OFICIAL_PRELIMINAR')check(nonempty(q.observacaoTecnicaGabarito),'Gabarito preliminar deve ser identificado');
+   if(st==='OFICIAL_PRELIMINAR'||st==='OFICIAL_STATUS_NAO_INFORMADO')check(nonempty(q.observacaoTecnicaGabarito),'Gabarito preliminar ou de estágio não informado deve ser identificado');
    if(st==='DIVERGENCIA_OFICIAL')check(answer!==q.revisao?.resolucaoIndex&&nonempty(q.observacaoTecnicaGabarito),'Divergência deve ser explicada');
    else check(answer===q.revisao?.resolucaoIndex,'Divergência não sinalizada');
   }
