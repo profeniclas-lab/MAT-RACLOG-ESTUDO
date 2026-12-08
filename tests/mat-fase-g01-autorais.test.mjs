@@ -22,8 +22,10 @@ test('G01: preservação do snapshot efetivamente ativo em 08/12/2026',()=>{
  assert.equal(hash(ACTIVE_REAL_QUESTIONS),'24c47fc5fee633520ecd174852804860cab2fc2c58a07f23f917c7a5e6a0ba2d');
  assert.equal(hash(STUDY_ONLY_REAL_QUESTIONS),'53f3b671b39917056ee270f9727b28c8e6cc565b9973363a94d548479d51a5a7');
  assert.equal(hash(BASE_TEXTOS_BASE),'83bc5fdb45f41c9fedba27eb133cc7580f99b953e7fbf7a6d5621d795e04ce3d');
- assert.equal(ACTIVE_AUTHORIAL_QUESTIONS.length,780);assert.equal(ACTIVE_QUESTIONS.length,893);assert.equal(ALL_QUESTION_VERSIONS.length,946);
- assert.equal(new Set([...ALL_QUESTION_VERSIONS,...STUDY_ONLY_REAL_QUESTIONS].map(q=>q.id)).size,950);
+ const later=EXPANSION_AUTHORIAL_QUESTIONS.filter(q=>q.expansionLot!=='G01').length;
+ assert.equal(hash(lot),'2946f66a7c773cb3d6c96cd4dadfdeba0dbe0cd2c1d5c8de792c1270d3cdd86c');
+ assert.equal(ACTIVE_AUTHORIAL_QUESTIONS.length,780+later);assert.equal(ACTIVE_QUESTIONS.length,893+later);assert.equal(ALL_QUESTION_VERSIONS.length,946+later);
+ assert.equal(new Set([...ALL_QUESTION_VERSIONS,...STUDY_ONLY_REAL_QUESTIONS].map(q=>q.id)).size,950+later);
  assert.equal(questionsForModule('MAT-22').length,40);assert.ok(CURRICULUM_READY);
 });
 test('G01: contrato, inéditos, distribuição, comentários, desafios e gabaritos equilibrados',()=>{

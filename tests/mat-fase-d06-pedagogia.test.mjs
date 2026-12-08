@@ -8,7 +8,7 @@ import {MODULES,PENDING_MODULES,ALL_PLANNED_MODULES} from '../js/data/modules.js
 import {MAT_QUESTIONS} from '../js/data/matematica/questions.js';
 import {MAT_LESSONS} from '../js/data/matematica/lessons.js';
 import {MAT_DIAGNOSTICS} from '../js/data/matematica/diagnostics.js';
-import {QUESTIONS,authorialQuestionsForModule as questionsForModule} from '../js/data/questions.js';
+import {QUESTIONS,baseAuthorialQuestionsForModule as questionsForModule} from '../js/data/questions.js';
 import {getLesson} from '../js/data/lessons.js';
 import {getDiagnosticCards} from '../js/data/diagnostics.js';
 import {isPublishedModuleReady,CURRICULUM_READY,PUBLISHED_MODULE_COUNT} from '../js/core/curriculum-status.js';
@@ -137,7 +137,7 @@ test('D06-07: equivalências algébricas e restrições verificadas para valores
 test('D06-08: 100 sorteios por módulo com 10 médias, 6 difíceis e cobertura equilibrada',()=>{
  for(const m of mods){const inv=exerciseInventory(m.id);
   assert.equal(inv.ready,true,inv.reasons?.join('; '));
-  assert.equal(inv.mediumCount,10);assert.equal(inv.hardCount,10);assert.equal(inv.totalPerAttempt,16);
+  assert.equal(inv.mediumCount,10+exercisePool(m.id).filter(q=>q.expansionLot&&q.difficulty==='media').length);assert.equal(inv.hardCount,10+exercisePool(m.id).filter(q=>q.expansionLot&&q.difficulty==='dificil').length);assert.equal(inv.totalPerAttempt,16);
   const seen=new Set();
   for(let trial=0;trial<100;trial++){
    const s=createInitialState();assert.equal(createExerciseSession(s,m.id),true);
@@ -155,7 +155,7 @@ test('D06-08: 100 sorteios por módulo com 10 médias, 6 difíceis e cobertura e
     if(q.type==='ce')assert.deepEqual(optionOrders[q.id],[0,1]);
    }
   }
-  assert.equal(seen.size,10,'As difíceis devem ter oportunidade de aparecer em novos sorteios');
+  assert.equal(seen.size,inv.hardCount,'As difíceis devem ter oportunidade de aparecer em novos sorteios');
  }
 });
 

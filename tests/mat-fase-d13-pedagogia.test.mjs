@@ -9,7 +9,7 @@ import {MAT_QUESTIONS} from '../js/data/matematica/questions.js';
 import {MAT_LESSONS} from '../js/data/matematica/lessons.js';
 import {MAT_DIAGNOSTICS} from '../js/data/matematica/diagnostics.js';
 import {RAC_QUESTIONS} from '../js/data/raciocinio/questions.js';
-import {QUESTIONS,authorialQuestionsForModule as questionsForModule} from '../js/data/questions.js';
+import {QUESTIONS,baseAuthorialQuestionsForModule as questionsForModule} from '../js/data/questions.js';
 import {getDiagnosticCards} from '../js/data/diagnostics.js';
 import {getLesson} from '../js/data/lessons.js';
 import {isPublishedModuleReady,CURRICULUM_READY,PUBLISHED_MODULE_COUNT} from '../js/core/curriculum-status.js';
@@ -117,7 +117,7 @@ test('D13-07: implicação material, contrapositiva e bicondicional verificadas 
 });
 test('D13-08: inventário e 100 sorteios por módulo — 10 médias e 6 difíceis',()=>{
  for(const m of mods){const spec=exerciseInventory(m.id);assert.equal(spec.ready,true,JSON.stringify(spec.reasons));
-  assert.equal(spec.mediumCount,10);assert.equal(spec.hardCount,10);assert.equal(spec.totalPerAttempt,16);
+  assert.equal(spec.mediumCount,10+exercisePool(m.id).filter(q=>q.expansionLot&&q.difficulty==='media').length);assert.equal(spec.hardCount,10+exercisePool(m.id).filter(q=>q.expansionLot&&q.difficulty==='dificil').length);assert.equal(spec.totalPerAttempt,16);
   const seen=new Set();
   for(let n=0;n<100;n++){const state=createInitialState();assert.equal(createExerciseSession(state,m.id),true);
    const {ids,optionOrders}=state.progress.exercises[m.id];assert.equal(ids.length,16);
@@ -133,7 +133,7 @@ test('D13-08: inventário e 100 sorteios por módulo — 10 médias e 6 difícei
     assert.deepEqual([...optionOrders[q.id]].sort((a,b)=>a-b),q.options.map((_,i)=>i));
     if(q.type==='ce')assert.deepEqual(optionOrders[q.id],[0,1]);}
   }
-  assert.equal(seen.size,10);
+  assert.equal(seen.size,spec.hardCount);
  }
 });
 test('D13-09: diagnóstico, pontuação parcial e aula persistem em backup próprio',()=>{
