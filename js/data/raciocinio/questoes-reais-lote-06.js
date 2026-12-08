@@ -1,0 +1,278 @@
+/** F06 — Lote REAL 06. */
+export const RAC_REAL_L06=Object.freeze([
+  {
+    "id": "Q-REAL-RAC-L06-0001",
+    "moduleId": "RAC-10",
+    "subtopicId": "RAC-10-002",
+    "tipo": "REAL",
+    "origem": "REAL",
+    "type": "classica",
+    "difficulty": "media",
+    "topic": "Associação por restrições",
+    "stem": "Em um laboratório do IFSP, três técnicos — “A”, “B” e “C” — trabalham em turnos distintos – manhã, tarde e noite – e são responsáveis por setores diferentes – Química, Física e Biologia. Sabe-se que: I. “A” não trabalha à tarde. II. O responsável pelo setor de Física trabalha no turno da noite. III. “C” não trabalha à noite e não atua na Química. Com base apenas nessas informações, assinale a única alternativa que mostra uma possível associação correta de cada técnico ao seu turno e setor.",
+    "options": [
+      "A – noite – Química; B – tarde – Física; C – manhã – Biologia.",
+      "A – manhã – Química; B – noite – Física; C – tarde – Biologia.",
+      "A – tarde – Biologia; B – manhã – Física; C – noite – Química.",
+      "A – manhã – Biologia; B – tarde – Química; C – noite – Física."
+    ],
+    "answer": 1,
+    "optionComments": [
+      "Física está à tarde, violando II.",
+      "Satisfaz I, II e III.",
+      "A está à tarde, Física de manhã e C à noite/Química.",
+      "C trabalha à noite, violando III."
+    ],
+    "explanation": "Teste as três pistas em cada alternativa. A não pode estar à tarde; Física deve estar à noite; C não pode estar à noite nem em Química. Em B, A está manhã/Química, B noite/Física e C tarde/Biologia: todas são satisfeitas. A questão pede uma associação possível entre as alternativas, não prova de unicidade global.",
+    "concept": "Restrições simultâneas devem ser satisfeitas juntas.",
+    "trap": "Escolher opção que satisfaz apenas uma pista.",
+    "examTip": "Elimine uma alternativa assim que violar uma condição.",
+    "newExample": "Se A não usa azul e B usa verde, A vermelho e B verde é possível.",
+    "challenge": "A não trabalha à tarde; B trabalha à noite. Em turnos distintos manhã/tarde/noite, onde está A?",
+    "desafioResposta": "Manhã.",
+    "banca": "IFSP",
+    "orgao": "Instituto Federal de São Paulo",
+    "ano": 2025,
+    "prova": "Edital 229/2025; versão não informada",
+    "cargo": "Assistente em Administração",
+    "numeroQuestao": 18,
+    "fonte": {
+      "arquivo": "if-sp-2025-if-sp-assistente-em-administracao-prova.pdf",
+      "arquivoTranscricao": "Lote9_IFSP_questoes.txt",
+      "pagina": "6, 7",
+      "anoTXT": "Não confirmado (edital 2025; gabarito de 20/01/2026)",
+      "disciplinaOriginal": "Não informado; classificação para o repositório: Matemática e raciocínio lógico",
+      "gabaritoTXT": "B",
+      "situacaoTXT": "definitivo",
+      "arquivoGabarito": "if-sp-2025-if-sp-assistente-em-administracao-gabarito.pdf (anexo)",
+      "urlConferencia": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/142299/if-sp-2025-if-sp-assistente-em-administracao-gabarito.pdf",
+      "conferencia": "Gabarito definitivo IFSP de 20/01/2026, cargo Assistente em Administração, conferido no PDF público."
+    },
+    "embaralharAlternativas": true,
+    "revisao": {
+      "status": "OFICIAL_DEFINITIVO",
+      "gabaritoOficial": 1,
+      "resolucaoIndex": 1
+    }
+  },
+  {
+    "id": "Q-REAL-RAC-L06-0002",
+    "moduleId": "RAC-05",
+    "subtopicId": "RAC-05-001",
+    "tipo": "REAL",
+    "origem": "REAL",
+    "type": "classica",
+    "difficulty": "facil",
+    "topic": "Negação da conjunção",
+    "stem": "A proposição “O campus atualizou o sistema e enviou os dados à Reitoria” é negada corretamente por:",
+    "options": [
+      "O campus atualizou o sistema ou não enviou os dados à Reitoria.",
+      "O campus enviou os dados à Reitoria, mas não atualizou o sistema.",
+      "O campus não atualizou o sistema e não enviou os dados à Reitoria.",
+      "O campus não atualizou o sistema ou não enviou os dados à Reitoria."
+    ],
+    "answer": 3,
+    "optionComments": [
+      "P∨¬Q não nega a conjunção: é verdadeira quando P e Q são verdadeiras.",
+      "Q∧¬P é só um dos casos de falha.",
+      "¬P∧¬Q exige falha nas duas ações, restrição indevida.",
+      "¬P∨¬Q é a negação exata."
+    ],
+    "explanation": "P=atualizou o sistema; Q=enviou os dados. A frase é P∧Q. Pela lei de De Morgan, ¬(P∧Q)=¬P∨¬Q. Basta que ao menos uma ação não tenha sido feita.",
+    "concept": "Negar E produz OU entre as negações.",
+    "trap": "Negar os termos mantendo E.",
+    "examTip": "Lembre que a conjunção só é verdadeira com duas parcelas verdadeiras.",
+    "newExample": "Negação de “leu e assinou”: não leu ou não assinou.",
+    "challenge": "Negue “Ana chegou e telefonou”.",
+    "desafioResposta": "Ana não chegou ou não telefonou.",
+    "banca": "IFSP",
+    "orgao": "Instituto Federal de São Paulo",
+    "ano": 2025,
+    "prova": "Edital 229/2025; versão não informada",
+    "cargo": "Assistente em Administração",
+    "numeroQuestao": 20,
+    "fonte": {
+      "arquivo": "if-sp-2025-if-sp-assistente-em-administracao-prova.pdf",
+      "arquivoTranscricao": "Lote9_IFSP_questoes.txt",
+      "pagina": "7",
+      "anoTXT": "Não confirmado (edital 2025; gabarito de 20/01/2026)",
+      "disciplinaOriginal": "Não informado; classificação para o repositório: Matemática e raciocínio lógico",
+      "gabaritoTXT": "D",
+      "situacaoTXT": "definitivo",
+      "arquivoGabarito": "if-sp-2025-if-sp-assistente-em-administracao-gabarito.pdf (anexo)",
+      "urlConferencia": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/142299/if-sp-2025-if-sp-assistente-em-administracao-gabarito.pdf",
+      "conferencia": "Gabarito definitivo IFSP de 20/01/2026, cargo Assistente em Administração, conferido no PDF público."
+    },
+    "embaralharAlternativas": true,
+    "revisao": {
+      "status": "OFICIAL_DEFINITIVO",
+      "gabaritoOficial": 3,
+      "resolucaoIndex": 3
+    }
+  },
+  {
+    "id": "Q-REAL-RAC-L06-0003",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-004",
+    "tipo": "REAL",
+    "origem": "REAL",
+    "type": "classica",
+    "difficulty": "facil",
+    "topic": "Exatamente um dos dois conjuntos",
+    "stem": "A Secretaria de Administração abriu reembolso da taxa de inscrição de um curso de aprimoramento. Para deferimento, cada solicitante deve anexar a nota fiscal do curso e/ou o comprovante de pagamento. Os solicitantes podem anexar um ou ambos os documentos. No fechamento do mês, registrou-se o seguinte cenário: • 180 anexaram nota fiscal; • 160 anexaram o comprovante de pagamento; e • 100 anexaram os dois documentos. De acordo com essas informações, quantos solicitantes apresentaram exatamente um dos dois documentos?",
+    "options": [
+      "140.",
+      "160.",
+      "240.",
+      "260."
+    ],
+    "answer": 0,
+    "optionComments": [
+      "140 soma somente os dois grupos exclusivos.",
+      "160 inclui pessoas com ambos no conjunto dos comprovantes.",
+      "240 conta a união (inclui quem anexou ambos).",
+      "260 não é o número exclusivo nem a união."
+    ],
+    "explanation": "Somente nota: 180−100=80. Somente comprovante: 160−100=60. Total exatamente um: 80+60=140. Equivalentemente, 180+160−2×100=140.",
+    "concept": "Para exatamente um, subtraia a interseção duas vezes da soma.",
+    "trap": "Confundir união com diferença simétrica.",
+    "examTip": "Separe as regiões do diagrama de Venn.",
+    "newExample": "A=30, B=20, ambos=10: exatamente um=30.",
+    "challenge": "A=25, B=15, ambos=5: exatamente um?",
+    "desafioResposta": "30.",
+    "banca": "Instituto Consulplan",
+    "orgao": "Prefeitura de Manaus — SEMED",
+    "ano": 2025,
+    "prova": "Tipo 1 — Branca — manhã",
+    "cargo": "Técnico Municipal – Assistente de Administração",
+    "numeroQuestao": 15,
+    "fonte": {
+      "arquivo": "instituto-consulplan-2025-prefeitura-de-manaus-am-assistente-em-administracao-prova.pdf",
+      "arquivoTranscricao": "Lote9_MANAUS_questoes.txt",
+      "pagina": "6",
+      "anoTXT": "Não confirmado (edital 1/2025)",
+      "disciplinaOriginal": "Não informado; classificação para o repositório: Matemática e raciocínio lógico",
+      "gabaritoTXT": "A",
+      "situacaoTXT": "definitivo",
+      "arquivoGabarito": "instituto-consulplan-2025-prefeitura-de-manaus-am-assistente-em-administracao-gabarito.pdf (anexo)",
+      "urlConferencia": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/146118/instituto-consulplan-2025-prefeitura-de-manaus-am-professor-nivel-superior-lingua-inglesa-gabarito.pdf#page=51",
+      "conferencia": "Gabarito pós-recurso, tipo 1 branca, cargo Técnico Municipal – Assistente de Administração, conferido no PDF público."
+    },
+    "embaralharAlternativas": true,
+    "revisao": {
+      "status": "OFICIAL_DEFINITIVO",
+      "gabaritoOficial": 0,
+      "resolucaoIndex": 0
+    }
+  },
+  {
+    "id": "Q-REAL-RAC-L06-0004",
+    "moduleId": "RAC-07",
+    "subtopicId": "RAC-07-004",
+    "tipo": "REAL",
+    "origem": "REAL",
+    "type": "classica",
+    "difficulty": "facil",
+    "topic": "Complementar da união",
+    "stem": "Em uma escola, 60 servidores foram convidados a participar de dois cursos de capacitação. Destes, 40 fizeram o curso de Excel e 30 fizeram o curso de primeiros-socorros. Sabe-se que 12 servidores fizeram ambos os cursos. Tendo em vista que as capacitações não eram obrigatórias, a quantidade de servidores que não fizeram nenhum dos dois cursos é:",
+    "options": [
+      "2.",
+      "3.",
+      "4.",
+      "5."
+    ],
+    "answer": 0,
+    "optionComments": [
+      "2 é o total fora da união.",
+      "3 deixaria somente 57 participantes.",
+      "4 deixaria 56 participantes.",
+      "5 deixaria 55 participantes."
+    ],
+    "explanation": "A união vale 40+30−12=58. Como são 60 convidados, nenhum =60−58=2. Conferência: só Excel 28, só primeiros-socorros 18, ambos 12; soma 58.",
+    "concept": "Inclusão-exclusão corrige dupla contagem da interseção.",
+    "trap": "Somar 40+30 sem descontar quem fez ambos.",
+    "examTip": "Calcule união antes do complementar.",
+    "newExample": "Em 50 pessoas, A=30,B=20, ambos=10: nenhum=10.",
+    "challenge": "Em 80, A=40,B=35, ambos=15: nenhum?",
+    "desafioResposta": "20.",
+    "banca": "Instituto Consulplan",
+    "orgao": "Prefeitura de Manaus — SEMED",
+    "ano": 2025,
+    "prova": "Tipo 1 — Branca — manhã",
+    "cargo": "Técnico Municipal – Assistente de Administração",
+    "numeroQuestao": 17,
+    "fonte": {
+      "arquivo": "instituto-consulplan-2025-prefeitura-de-manaus-am-assistente-em-administracao-prova.pdf",
+      "arquivoTranscricao": "Lote9_MANAUS_questoes.txt",
+      "pagina": "6",
+      "anoTXT": "Não confirmado (edital 1/2025)",
+      "disciplinaOriginal": "Não informado; classificação para o repositório: Matemática e raciocínio lógico",
+      "gabaritoTXT": "A",
+      "situacaoTXT": "definitivo",
+      "arquivoGabarito": "instituto-consulplan-2025-prefeitura-de-manaus-am-assistente-em-administracao-gabarito.pdf (anexo)",
+      "urlConferencia": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/146118/instituto-consulplan-2025-prefeitura-de-manaus-am-professor-nivel-superior-lingua-inglesa-gabarito.pdf#page=51",
+      "conferencia": "Gabarito pós-recurso, tipo 1 branca, cargo Técnico Municipal – Assistente de Administração, conferido no PDF público."
+    },
+    "embaralharAlternativas": true,
+    "revisao": {
+      "status": "OFICIAL_DEFINITIVO",
+      "gabaritoOficial": 0,
+      "resolucaoIndex": 0
+    }
+  },
+  {
+    "id": "Q-REAL-RAC-L06-0005",
+    "moduleId": "RAC-14",
+    "subtopicId": "RAC-14-004",
+    "tipo": "REAL",
+    "origem": "REAL",
+    "type": "classica",
+    "difficulty": "media",
+    "topic": "Preenchimento de matriz por índices",
+    "stem": "Certa escola está organizando uma feira de ciências que durará 3 dias e pretende construir uma tabela que represente a quantidade esperada de visitantes em cada turno (manhã, tarde e noite) durante todo o evento. Para estimar o número de visitantes, a coordenação decidiu utilizar a seguinte lei de formação para preencher uma matriz A₃×₃: aᵢⱼ = 2i + j em que: • i representa o dia (1°, 2° e 3°); • j representa o turno (1 = manhã; 2 = tarde; e 3 = noite); e • aᵢⱼ representa a estimativa de pessoas no dia i no turno j. Pode-se afirmar que a matriz que indica a estimativa de pessoas nesses três dias de evento será:",
+    "options": [
+      "[[3, 4, 2], [7, 8, 7], [7, 6, 9]]",
+      "[[3, 4, 5], [5, 6, 7], [7, 8, 9]]",
+      "[[3, 4, 3], [5, 5, 7], [7, 2, 9]]",
+      "[[3, 4, 1], [5, 2, 7], [7, 5, 9]]"
+    ],
+    "answer": 1,
+    "optionComments": [
+      "A erra a(1,3), que deve ser 5.",
+      "B satisfaz a regra em todas as posições.",
+      "C erra a(1,3), cujo valor é 5.",
+      "D erra a(1,3), cujo valor é 5."
+    ],
+    "explanation": "Para i=1, j=1,2,3: 2+j produz 3,4,5. Para i=2, 4+j dá 5,6,7. Para i=3, 6+j dá 7,8,9. Em cada linha, os valores crescem 1; ao descer uma linha, crescem 2. Apenas B tem as nove entradas corretas.",
+    "concept": "Índice i indica linha e j coluna; substitua ambos na expressão.",
+    "trap": "Inverter os índices.",
+    "examTip": "Preencha cada linha mantendo i fixo.",
+    "newExample": "Com a(i,j)=3i+j, linha i=2 e colunas 1,2: 7,8.",
+    "challenge": "Calcule a(3,2) para a(i,j)=4i−j.",
+    "desafioResposta": "10.",
+    "banca": "Instituto Consulplan",
+    "orgao": "Prefeitura de Manaus — SEMED",
+    "ano": 2025,
+    "prova": "Tipo 1 — Branca — manhã",
+    "cargo": "Técnico Municipal – Assistente de Administração",
+    "numeroQuestao": 18,
+    "fonte": {
+      "arquivo": "instituto-consulplan-2025-prefeitura-de-manaus-am-assistente-em-administracao-prova.pdf",
+      "arquivoTranscricao": "Lote9_MANAUS_questoes.txt",
+      "pagina": "7",
+      "anoTXT": "Não confirmado (edital 1/2025)",
+      "disciplinaOriginal": "Não informado; classificação para o repositório: Matemática e raciocínio lógico",
+      "gabaritoTXT": "B",
+      "situacaoTXT": "definitivo",
+      "arquivoGabarito": "instituto-consulplan-2025-prefeitura-de-manaus-am-assistente-em-administracao-gabarito.pdf (anexo)",
+      "urlConferencia": "https://arquivos.qconcursos.com/prova/arquivo_gabarito/146118/instituto-consulplan-2025-prefeitura-de-manaus-am-professor-nivel-superior-lingua-inglesa-gabarito.pdf#page=51",
+      "conferencia": "Gabarito pós-recurso, tipo 1 branca, cargo Técnico Municipal – Assistente de Administração, conferido no PDF público."
+    },
+    "embaralharAlternativas": true,
+    "revisao": {
+      "status": "OFICIAL_DEFINITIVO",
+      "gabaritoOficial": 1,
+      "resolucaoIndex": 1
+    }
+  }
+]);
