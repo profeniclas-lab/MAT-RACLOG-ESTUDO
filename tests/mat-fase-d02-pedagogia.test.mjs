@@ -201,7 +201,7 @@ test('D02-08: sessão MAT-04 inteira registra correção e autoavaliação',()=>
  assert.equal(createExerciseSession(state,id),true);
  const ids=state.progress.exercises[id].ids;
  for(let i=0;i<ids.length;i++){
-  const q=qById(ids[i]);
+  const q=ACTIVE_QUESTIONS.find(q=>q.id===ids[i]);
   assert.equal(answerExercise(state,id,q.id,q.answer),true);
   assert.equal(assessExercise(state,id,q.id,'seguro'),true);
   if(i<ids.length-1)assert.equal(nextExercise(state,id),true);

@@ -55,7 +55,10 @@ test('F07: tabela original, banco REAL e simulados',()=>{
  assert.match(renderQuestionMedia(q),/unifesp-q18-tabela.png/);
  const s=createInitialState();assert.ok(updateBankFilter(s,'origem','real'));assert.ok(updateBankFilter(s,'limit','todas'));assert.ok(startBankSession(s));assert.ok(lot.every(q=>s.progress.questionBank.session.ids.includes(q.id)));assert.ok(neutral.every(q=>!s.progress.questionBank.session.ids.includes(q.id)));
  for(const moduleId of ['MAT-04','MAT-11','MAT-19','MAT-21','MAT-23','RAC-05']){
- const m=createInitialState();assert.ok(startSimulado(m,'modulo:'+moduleId,questionsForModule(moduleId).length).ok);const sim=m.progress.simulados.active;assert.ok(lot.filter(q=>q.moduleId===moduleId).every(q=>sim.ids.includes(q.id)));
+ const pool=questionsForModule(moduleId),size=Math.min(40,pool.length);
+ const m=createInitialState();assert.ok(startSimulado(m,'modulo:'+moduleId,size).ok);const sim=m.progress.simulados.active;
+ assert.equal(new Set(sim.ids).size,size);assert.ok(sim.ids.every(id=>pool.some(q=>q.id===id)));
+ if(pool.length<=40)assert.ok(lot.filter(q=>q.moduleId===moduleId).every(q=>sim.ids.includes(q.id)));
  for(const id of sim.ids)assert.ok(answerSimulado(m,id,questionById(id).answer));assert.ok(finishSimulado(m));assert.equal(sim.score,100);}
 });
 

@@ -1,0 +1,108 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {BASE_AUTHORIAL_QUESTIONS,BASE_AUTHORIAL_VERSIONS,ACTIVE_REAL_QUESTIONS,STUDY_ONLY_REAL_QUESTIONS,ACTIVE_AUTHORIAL_QUESTIONS,ACTIVE_QUESTIONS,ALL_QUESTION_VERSIONS,EXPANSION_AUTHORIAL_QUESTIONS,questionsForModule,questionById} from '../js/data/questions.js';
+import {MAT_AUTHORIAL_G04 as lot} from '../js/data/matematica/questoes-autorais-lote-g04.js';
+import {CURRICULUM_READY} from '../js/core/curriculum-status.js';
+import {isQuestionContextAvailable} from '../js/core/question-context.js';
+import {renderChallengeAnswer} from '../js/core/question-media.js';
+import {createInitialState} from '../js/core/state.js';
+import {exerciseInventory,createExerciseSession} from '../js/features/exercises.js';
+import {updateBankFilter,startBankSession,answerBankQuestion,renderQuestionBank} from '../js/features/banco-questoes.js';
+import {startSimulado,answerSimulado,finishSimulado,renderSimulados} from '../js/features/simulados.js';
+const hash=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
+const tally=(items,f)=>items.reduce((a,x)=>(a[f(x)]=(a[f(x)]||0)+1,a),{});
+const ce=b=>b?'Certo':'Errado',vf=(...b)=>b.map(x=>x?'V':'F').join(', ');
+const near=(x,y)=>Math.abs(x-y)<1e-9;
+const check=(q,answer)=>{assert.equal(q.options[q.answer],answer,q.id);assert.equal(q.options.filter(x=>x===answer).length,1,q.id);};
+const modules=['MAT-04','MAT-11'];
+const previous=EXPANSION_AUTHORIAL_QUESTIONS.filter(q=>['G01','G02','G03'].includes(q.expansionLot));
+test('G04: preserva núcleo, G01/G02/G03, questões reais e catálogo cumulativo',()=>{
+ assert.equal(hash(BASE_AUTHORIAL_QUESTIONS),'d3e080aaac8b5a907cd5f8da687f3d9463d99c769ec9b7f7baf6b17158a24ffd');
+ assert.equal(hash(BASE_AUTHORIAL_VERSIONS),'7c249e401479e47708deb73bb37d8f056fa13753d03fdf2d88cdaa98315b12aa');
+ assert.equal(hash(ACTIVE_REAL_QUESTIONS),'24c47fc5fee633520ecd174852804860cab2fc2c58a07f23f917c7a5e6a0ba2d');
+ assert.equal(hash(STUDY_ONLY_REAL_QUESTIONS),'53f3b671b39917056ee270f9727b28c8e6cc565b9973363a94d548479d51a5a7');
+ assert.equal(hash(previous),'4cc2cd64a3019a19876f41abcb63513edde178698da4f56377248259d4a25a03');
+ const later=EXPANSION_AUTHORIAL_QUESTIONS.filter(q=>!['G01','G02','G03','G04'].includes(q.expansionLot)).length;
+ assert.equal(ACTIVE_QUESTIONS.length,1013+later);assert.equal(ACTIVE_AUTHORIAL_QUESTIONS.length,900+later);assert.equal(ALL_QUESTION_VERSIONS.length,1066+later);
+ assert.equal(new Set([...ALL_QUESTION_VERSIONS,...STUDY_ONLY_REAL_QUESTIONS].map(q=>q.id)).size,1070+later);assert.ok(CURRICULUM_READY);
+ for(const id of modules){assert.equal(questionsForModule(id).length,41);assert.equal(ACTIVE_REAL_QUESTIONS.filter(q=>q.moduleId===id).length,1);}
+});
+test('G04: originais, 40 itens, 7 formatos nos dois módulos e campos didáticos',()=>{
+ const norm=x=>x.normalize('NFKC').toLowerCase().replace(/\s+/g,' ').trim();
+ const seen=new Set([...BASE_AUTHORIAL_VERSIONS,...previous,...ACTIVE_REAL_QUESTIONS,...STUDY_ONLY_REAL_QUESTIONS].map(q=>norm(q.stem)));
+ assert.equal(lot.length,40);
+ for(const id of modules){const items=lot.filter(q=>q.moduleId===id);assert.equal(items.length,20);assert.deepEqual(tally(items,q=>q.difficulty),{media:5,dificil:15});
+ assert.deepEqual(new Set(items.map(q=>q.type)),new Set(['ce','caso','classica','vfseq','afirmacoes','associacao','lacunas']));
+ assert.deepEqual(tally(items.filter(q=>q.type!=='ce'),q=>q.answer),{0:4,1:4,2:4,3:3});assert.deepEqual(tally(items.filter(q=>q.type==='ce'),q=>q.answer),{0:3,1:2});
+ for(let j=1;j<=5;j++){const g=items.filter(q=>q.subtopicId===id+'-00'+j);assert.equal(g.length,4);assert.equal(g.filter(q=>q.type==='ce'&&q.difficulty==='media').length,1);}}
+ for(const q of lot){assert.ok(!seen.has(norm(q.stem)),q.id);seen.add(norm(q.stem));assert.equal(q.tipo,'AUTORAL');assert.equal(q.origem,'AUTORAL_INEDITA');assert.equal(q.expansionLot,'G04');assert.equal(questionById(q.id),q);
+ assert.equal(q.options.length,q.optionComments.length);assert.equal(new Set(q.options).size,q.options.length);assert.deepEqual(q.optionComments.flatMap((s,i)=>s.startsWith('Correta:')?[i]:[]),[q.answer]);
+ for(const k of ['explanation','concept','trap','examTip','newExample','challenge','desafioResposta'])assert.ok(q[k]?.trim().length>0,q.id+'/'+k);
+ assert.ok(isQuestionContextAvailable(q));assert.match(renderChallengeAnswer(q),/Conferir resposta do desafio/);}
+});
+const gcd=(a,b)=>b?gcd(b,a%b):a;
+const lcm=(a,b)=>a*b/gcd(a,b);
+const range=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i);
+const divisors=n=>range(1,n).filter(d=>n%d===0);
+const money=n=>'R$ '+n.toLocaleString('pt-BR',{maximumFractionDigits:2});
+test('G04: MAT-04 — reconstituição dos 20 gabaritos por enumeração e aritmética',()=>{
+ const out=[];
+ out.push(ce(30%60===0));
+ const combos=range(0,9).flatMap(a=>range(0,9).map(b=>[a,b])).filter(([a,b])=>Number('73'+a+'2'+b)%45===0);
+ assert.deepEqual(combos,[[1,5],[6,0]]);out.push('I, II e III');
+ const multiple=range(2876,3000).find(n=>n%8===0&&n%9===0);assert.equal(multiple,2880);out.push((multiple-2875)+'; 2.880');
+ out.push(vf(range(1,500).every(n=>n%12||n%18||n%36===0),12%24===0,range(1,500).every(n=>n%10||n%2===0)));
+ out.push(ce(11**2<143&&143<12**2));assert.equal(143%11,0);
+ const sq=range(1,100).map(n=>n*n).find(n=>n%150===0);out.push(String(sq));
+ assert.deepEqual(divisors(81),[1,3,9,27,81]);assert.deepEqual(divisors(77),[1,7,11,77]);assert.equal(divisors(101).length,2);assert.equal(96,2**5*3);out.push('1–C; 2–B; 3–D; 4–A');
+ const caps=divisors(360).filter(n=>n>=5&&n<=25&&divisors(n).length===3);assert.deepEqual(caps,[9]);out.push(String(caps[0]));
+ out.push(ce(lcm(14,42)===42));
+ out.push(String(range(0,240).filter(n=>n%24===0&&n>=12&&(n-12)%36===0).length));
+ const n=range(1,360).find(n=>lcm(72,n)===360);out.push(n+'; '+gcd(72,n));
+ const m=lcm(18,80);assert.equal(m,720);assert.equal(range(1001,2000).find(n=>n%18===0&&n%80===0),1440);out.push('I, II e III, apenas');
+ out.push(ce(divisors(8).length===2&&divisors(9).length===2));assert.equal(gcd(8,9),1);
+ const lengths=divisors(336).filter(n=>252%n===0);out.push(Math.min(...lengths.map(n=>(336/n+252/n-2)*2))+' unidades');
+ const bs=range(1,420).filter(n=>gcd(60,n)===12&&lcm(60,n)===420);assert.deepEqual(bs,[84]);out.push(String(bs[0]));
+ const labels={1:'A',25:'B',18:'C',3:'D'};out.push([[144,90],[126,165],[75,125],[64,81]].map(([a,b],i)=>(i+1)+'–'+labels[gcd(a,b)]).join('; '));
+ out.push(ce(gcd(8,12)>1&&1%gcd(8,12)!==0));
+ const g=gcd(gcd(168,210),294);out.push(String(Math.ceil((168/g+210/g+294/g)/8)));
+ out.push(String(range(1,180).filter(n=>n%15===0||n%20===0).length));
+ out.push(vf(lcm(18,24)===72,gcd(126,168)===42,(126+168)/42===3));
+ lot.filter(q=>q.moduleId==='MAT-04').forEach((q,i)=>check(q,out[i]));assert.equal(out.length,20);
+});
+test('G04: MAT-11 — reconstituição dos 20 gabaritos por fluxos e fórmulas',()=>{
+ const out=[];const vp=(amount,i,t)=>amount/(1+i)**t;
+ const balances=(start,moves)=>moves.map(n=>start+=n);
+ out.push(ce(near(vp(121,.1,2),100)));
+ assert.ok(near(vp(1260,.05,1)+vp(2205,.05,2),3200));out.push('R$ 3.200');
+ assert.ok(near(2000*1.1*1.05,2310)&&near(1.1*1.05-1,.155));out.push('R$ 2.310; 15,5%');
+ assert.ok(near(vp(1210,.1,2),1000)&&vp(1320,.1,3)<1000&&near(1210*1.1,1331));out.push('I, II e III');
+ out.push(ce(800+200-500>0&&200-500<0));
+ out.push(money(-Math.min(...balances(1400,[-900,350,-1100,600]))));
+ assert.deepEqual(balances(900,[500,-240,-660,180]),[1400,1160,500,680]);out.push('1–D; 2–B; 3–A; 4–C');
+ out.push(vf(500-450===50,1000+500-450===1200,1200-(1000+500-450)===150));
+ out.push(ce(near(vp(110,.1,1),110)));
+ const plans=[2100,900+vp(1452,.1,2),vp(1155,.1,1)+vp(1155,.1,2)];assert.equal(plans.indexOf(Math.min(...plans)),2);assert.ok(near(plans[2],2004.5454545454545));out.push('C, aproximadamente R$ 2.004,55');
+ assert.ok(near((1500-600)*1.1**2,1089));out.push('R$ 1.089');
+ assert.ok(near(800*.92,736)&&near(320+480*1.1,848)&&near(320+vp(528,.1,1),800));out.push('I e III, apenas');
+ out.push(ce(near(vp(242,.1,2),200)));
+ const vals=[.1,.155,.05,.2].filter(i=>near(vp(550,i,1)+vp(605,i,2),1000));assert.deepEqual(vals,[.1]);out.push('10%');
+ out.push(vf(near(600/480-1,.25),vp(600,.2,1)>480,vp(600,.3,1)>480));
+ assert.ok(near(Math.sqrt(1210/1000)-1,.1)&&near(1150/1000-1,.15));out.push('10%; 15%');
+ out.push(ce(100/20+5>100/10+5));
+ out.push(String(range(0,150).filter(q=>1150+32*q<=4000-350).at(-1)));
+ assert.deepEqual([900+15*60,15*60,(900+15*60)/60,2100-(900+15*60)],[1800,900,30,300]);out.push('1–C; 2–D; 3–A; 4–B');
+ out.push(String(range(0,100).find(q=>600+12*q<360+18*q)));
+ lot.filter(q=>q.moduleId==='MAT-11').forEach((q,i)=>check(q,out[i]));assert.equal(out.length,20);
+});
+test('G04: exercícios 16 itens, filtros reais/autorais, correção e simulados de 40',()=>{
+ for(const id of modules){const inv=exerciseInventory(id);assert.deepEqual([inv.ready,inv.mediumCount,inv.hardCount,inv.totalPerAttempt],[true,15,25,16]);const seen=new Set();
+ for(let i=0;i<180;i++){const s=createInitialState();assert.ok(createExerciseSession(s,id));const ids=s.progress.exercises[id].ids,items=ids.map(questionById);assert.equal(ids.length,16);assert.equal(new Set(ids).size,16);assert.equal(items.filter(q=>q.difficulty==='dificil').length,6);
+ for(let j=1;j<=5;j++){const g=items.filter(q=>q.subtopicId===id+'-00'+j);assert.equal(g.filter(q=>q.difficulty==='media'&&q.type==='ce').length,1);assert.equal(g.filter(q=>q.difficulty==='media'&&q.type!=='ce').length,1);assert.ok(g.some(q=>q.difficulty==='dificil'));}ids.forEach(q=>seen.add(q));}assert.equal(seen.size,40);
+ const s=createInitialState();assert.ok(updateBankFilter(s,'moduleId',id));assert.ok(updateBankFilter(s,'origem','autoral'));assert.ok(startBankSession(s));const session=s.progress.questionBank.session;assert.equal(session.ids.length,40);
+ const q=lot.find(q=>q.moduleId===id);session.cursor=session.ids.indexOf(q.id);const root={innerHTML:'',querySelector(){return null},querySelectorAll(){return []}};renderQuestionBank(root,s);assert.ok(root.innerHTML.includes(q.stem.slice(0,20)));assert.ok(answerBankQuestion(s,q.id,q.answer));
+ const real=createInitialState();assert.ok(updateBankFilter(real,'moduleId',id));assert.ok(updateBankFilter(real,'origem','real'));assert.ok(startBankSession(real));assert.equal(real.progress.questionBank.session.ids.length,1);
+ assert.ok(startSimulado(s,'modulo:'+id,40).ok);const sim=s.progress.simulados.active;assert.equal(new Set(sim.ids).size,40);assert.ok(sim.ids.some(qid=>lot.some(q=>q.id===qid)));for(const qid of sim.ids)assert.ok(answerSimulado(s,qid,questionById(qid).answer));assert.ok(finishSimulado(s));assert.equal(sim.score,100);
+ }
+});
